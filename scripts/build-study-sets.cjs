@@ -41,7 +41,7 @@ const CATEGORIES = [
     ],
     groups: [
       { id: 'numbers:math', label: 'Mathematics', subThemes: ['general'] },
-      { id: 'numbers:ordinal', label: 'Ordinal numbers', subThemes: ['ordinal_numbers'], maxValue: 10 }
+      { id: 'numbers:ordinal', label: 'Ordinal numbers', subThemes: ['ordinal_numbers'], maxValue: 10, uniqueValues: true }
     ],
     catchAll: { id: 'numbers:all', label: 'All numbers' }
   }
@@ -157,11 +157,15 @@ function buildLanguage(lang, category, report) {
       .map((entry) => ({ id: entry.id, word: entry.word, value: (entry.morphology || {}).value }))
       .sort((a, b) => (group.maxValue ? a.value - b.value : 0) || String(a.word).localeCompare(String(b.word)));
     if (!members.length) continue;
+    // French has premier/première/premières for 1; teach one card per ordinal value.
+    const deckMembers = group.uniqueValues
+      ? members.filter((member, index) => members.findIndex((other) => other.value === member.value) === index)
+      : members;
     sets.push({
       id: group.id,
       label: group.label,
-      count: members.length,
-      ids: members.map((member) => member.id)
+      count: deckMembers.length,
+      ids: deckMembers.map((member) => member.id)
     });
   }
 
