@@ -1,5 +1,11 @@
 # Quantities deck (ka)
 
-Candidate words with no determiner entry yet. They are unverified: a native speaker or reliable dictionary should confirm each one before it is added.
+Added from English and Russian Wiktionary:
 
-არაფერი, ზოგიერთი, ნებისმიერი, უამრავი, ცოტა რამ, საკმარისი, უმეტესობა
+- `ka:sakmarisi:adjective` — საკმარისი “enough, sufficient”
+- `ka:zogierti:pronoun` — ზოგიერთი “some”
+- `ka:nebsmieri:adjective` — ნებისმიერი “any”
+
+Remaining candidates need native review or another reliable source:
+
+არაფერი, უამრავი, ცოტა რამ, უმეტესობა

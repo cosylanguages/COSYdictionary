@@ -1,5 +1,11 @@
 # Quantities deck (tt)
 
-Candidate words with no determiner entry yet. They are unverified: a native speaker or reliable dictionary should confirm each one before it is added.
+Added from Russian Wiktionary:
 
-бернәрсә дә, кайбер, теләсә нинди, бик күп, бераз, җитәрлек, күбрәк, күпчелек
+- `tt:zhitarlek:adjective` — җитәрлек “enough, sufficient”
+- `tt:beraz:adverb` — бераз “a little”
+- `tt:kayber:pronoun` — кайбер “some”
+
+Remaining candidates need native review or another reliable source:
+
+бернәрсә дә, теләсә нинди, бик күп, күбрәк, күпчелек
