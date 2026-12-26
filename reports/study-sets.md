@@ -9,9 +9,9 @@ left out of the ranged sets and listed under "unresolved" instead of guessed.
 
 | Language | Numerals | Values read | 0–9 | 10–99 | Large | Ordinals | Quantities | All | Unresolved |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ba | 112 | 112 | 10 | 90 | 12 | 10 | 5 | 112 | 0 |
+| ba | 112 | 112 | 10 | 90 | 12 | 10 | 6 | 112 | 0 |
 | br | 112 | 112 | 10 | 90 | 12 | 10 | 4 | 112 | 0 |
-| cv | 112 | 112 | 10 | 90 | 12 | 10 | 3 | 112 | 0 |
+| cv | 112 | 112 | 10 | 90 | 12 | 10 | 7 | 112 | 0 |
 | de | 112 | 112 | 10 | 90 | 12 | 10 | 17 | 112 | 0 |
 | el | 112 | 112 | 10 | 90 | 12 | 10 | 17 | 112 | 0 |
 | en | 112 | 112 | 10 | 90 | 12 | 10 | 15 | 112 | 0 |
