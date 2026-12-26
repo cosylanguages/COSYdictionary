@@ -41,7 +41,7 @@ const CATEGORIES = [
     ],
     groups: [
       { id: 'numbers:math', label: 'Mathematics', subThemes: ['general'] },
-      { id: 'numbers:ordinal', label: 'Ordinal numbers', subThemes: ['ordinal_numbers'], maxValue: 10, uniqueValues: true }
+      { id: 'numbers:ordinal', label: 'Ordinal numbers', subThemes: ['ordinal_numbers'], maxValue: 10, uniqueValues: true, level: 'A2' }
     ],
     catchAll: { id: 'numbers:all', label: 'All numbers' }
   }
@@ -164,6 +164,7 @@ function buildLanguage(lang, category, report) {
     sets.push({
       id: group.id,
       label: group.label,
+      ...(group.level ? { level: group.level } : {}),
       count: deckMembers.length,
       ids: deckMembers.map((member) => member.id)
     });
