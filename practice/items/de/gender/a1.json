@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A1",
-  "count": 427,
+  "count": 428,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4502,6 +4502,51 @@
       },
       "tags": [
         "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:farbe:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Farbe",
+        "transcription": "/ˈfaʁbə/",
+        "definition": "Rot, Blau und Grün sind Beispiele dafür.",
+        "example": "Welche Farbe hat Ihr Auto?"
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Farbe » is feminine. Example: Welche Farbe hat Ihr Auto?",
+      "source": {
+        "entry": "de:farbe:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Farbe",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "colors",
         "general"
       ]
     },

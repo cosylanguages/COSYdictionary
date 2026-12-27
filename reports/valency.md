@@ -1,6 +1,6 @@
 # Valency audit
 
-Generated: 2026-12-26
+Generated: 2026-12-27
 
 Entries with `valency`: **6185**
 Entries with a complement-taking transitivity but no `valency`: **849** (report-only)
@@ -38,8 +38,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1508 |
-| A2 | 1488 |
+| A1 | 1511 |
+| A2 | 1485 |
 | B1 | 1038 |
 | B2 | 960 |
 | C1 | 650 |

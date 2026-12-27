@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1852,
+  "count": 1856,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2608,10 +2608,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Qui a l'éclat ou la couleur de l'argent."
+        "text": "Comme un métal gris et brillant."
       },
       "answer": "argenté",
-      "explain": "« argenté » means: Qui a l'éclat ou la couleur de l'argent. Example: C'est un objet argenté.",
+      "explain": "« argenté » means: Comme un métal gris et brillant. Example: Mon téléphone est argenté.",
       "source": {
         "entry": "fr:argente:adjective",
         "repo": "COSYdictionary",
@@ -5057,6 +5057,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:beige:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Un marron très pâle, comme le sable."
+      },
+      "answer": "beige",
+      "explain": "« beige » means: Un marron très pâle, comme le sable. Example: Le fauteuil est beige.",
+      "source": {
+        "entry": "fr:beige:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=beige"
+      },
+      "tags": [
+        "Couleurs",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:belge:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -5362,10 +5389,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur de la neige fraîche."
+        "text": "Comme la neige ou le lait."
       },
       "answer": "blanc",
-      "explain": "« blanc » means: De la couleur de la neige fraîche. Example: Elle porte un beau t-shirt blanc.",
+      "explain": "« blanc » means: Comme la neige ou le lait. Example: Le mur est blanc.",
       "source": {
         "entry": "fr:blanc:adjective",
         "repo": "COSYdictionary",
@@ -5443,10 +5470,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur du ciel dégagé."
+        "text": "Comme le ciel quand il fait beau."
       },
       "answer": "bleu",
-      "explain": "« bleu » means: De la couleur du ciel dégagé. Example: Le ciel est bleu aujourd'hui.",
+      "explain": "« bleu » means: Comme le ciel quand il fait beau. Example: Il a un pull bleu.",
       "source": {
         "entry": "fr:bleu:adjective",
         "repo": "COSYdictionary",
@@ -10430,6 +10457,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:clair:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Pas fort, avec beaucoup de blanc."
+      },
+      "answer": "clair",
+      "explain": "« clair » means: Pas fort, avec beaucoup de blanc. Example: Elle porte un jean bleu clair.",
+      "source": {
+        "entry": "fr:clair:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=clair"
+      },
+      "tags": [
+        "Couleurs",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:classe-ecole:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -10978,10 +11032,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Utiliser un stylo ou un crayon pour mettre de la couleur sur une image."
+        "text": "Mettre du rouge, du bleu ou du vert sur un dessin."
       },
       "answer": "colorier",
-      "explain": "« colorier » means: Utiliser un stylo ou un crayon pour mettre de la couleur sur une image. Example: Colorie l'image en bleu.",
+      "explain": "« colorier » means: Mettre du rouge, du bleu ou du vert sur un dessin. Example: Je vais colorier le plan avec un crayon.",
       "source": {
         "entry": "fr:colorier:verb",
         "repo": "COSYdictionary",
@@ -10991,7 +11045,7 @@
         "entry": "vocabulary/fr/index.html?word=colorier"
       },
       "tags": [
-        "Éducation & Écoles",
+        "Couleurs",
         "Général"
       ]
     },
@@ -11896,10 +11950,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ce que l'on voit, comme le rouge."
+        "text": "Le rouge, le bleu et le vert en sont des exemples."
       },
       "answer": "couleur",
-      "explain": "« couleur » means: Ce que l'on voit, comme le rouge. Example: Le rouge est ma couleur préférée.",
+      "explain": "« couleur » means: Le rouge, le bleu et le vert en sont des exemples. Example: Quelle est la couleur de votre voiture ?",
       "source": {
         "entry": "fr:couleur:noun",
         "repo": "COSYdictionary",
@@ -11909,8 +11963,8 @@
         "entry": "vocabulary/fr/index.html?word=couleur"
       },
       "tags": [
-        "Vocabulaire général",
-        "Objets courants"
+        "Couleurs",
+        "Général"
       ]
     },
     {
@@ -14920,10 +14974,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Qui a la couleur de l'or."
+        "text": "Comme un métal jaune et cher."
       },
       "answer": "doré",
-      "explain": "« doré » means: Qui a la couleur de l'or. Example: Le bijou est doré.",
+      "explain": "« doré » means: Comme un métal jaune et cher. Example: Le cadre est doré.",
       "source": {
         "entry": "fr:dore:adjective",
         "repo": "COSYdictionary",
@@ -20339,6 +20393,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:fonce:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Pas pâle, avec beaucoup de noir."
+      },
+      "answer": "foncé",
+      "explain": "« foncé » means: Pas pâle, avec beaucoup de noir. Example: Il porte un costume bleu foncé.",
+      "source": {
+        "entry": "fr:fonce:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=fonc%C3%A9"
+      },
+      "tags": [
+        "Couleurs",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:football:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -21778,10 +21859,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur intermédiaire entre le noir et le blanc."
+        "text": "Entre le noir et le blanc."
       },
       "answer": "gris",
-      "explain": "« gris » means: De la couleur intermédiaire entre le noir et le blanc. Example: Le ciel nuageux est gris ce matin.",
+      "explain": "« gris » means: Entre le noir et le blanc. Example: Aujourd’hui, le ciel est gris.",
       "source": {
         "entry": "fr:gris:adjective",
         "repo": "COSYdictionary",
@@ -23479,10 +23560,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur du soleil ou du citron."
+        "text": "Comme une banane ou le soleil."
       },
       "answer": "jaune",
-      "explain": "« jaune » means: De la couleur du soleil ou du citron. Example: Le soleil brillant est jaune.",
+      "explain": "« jaune » means: Comme une banane ou le soleil. Example: Le taxi est jaune.",
       "source": {
         "entry": "fr:jaune:adjective",
         "repo": "COSYdictionary",
@@ -26935,10 +27016,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur du bois ou du chocolat."
+        "text": "Comme le café ou le chocolat."
       },
       "answer": "marron",
-      "explain": "« marron » means: De la couleur du bois ou du chocolat. Example: Il porte de belles chaussures marron.",
+      "explain": "« marron » means: Comme le café ou le chocolat. Example: Mon manteau est marron.",
       "source": {
         "entry": "fr:marron:adjective",
         "repo": "COSYdictionary",
@@ -29797,10 +29878,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur de la nuit sombre."
+        "text": "La teinte la plus foncée, comme la nuit."
       },
       "answer": "noir",
-      "explain": "« noir » means: De la couleur de la nuit sombre. Example: Il a un petit chat noir très mignon.",
+      "explain": "« noir » means: La teinte la plus foncée, comme la nuit. Example: Il a un sac noir.",
       "source": {
         "entry": "fr:noir:adjective",
         "repo": "COSYdictionary",
@@ -30877,10 +30958,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur du fruit du même nom."
+        "text": "Entre le rouge et le jaune, comme une carotte."
       },
       "answer": "orange",
-      "explain": "« orange » means: De la couleur du fruit du même nom. Example: Ce pantalon orange est très original.",
+      "explain": "« orange » means: Entre le rouge et le jaune, comme une carotte. Example: Son manteau est orange.",
       "source": {
         "entry": "fr:orange:adjective",
         "repo": "COSYdictionary",
@@ -39139,10 +39220,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur claire entre le rouge et le blanc."
+        "text": "Entre le rouge et le blanc."
       },
       "answer": "rose",
-      "explain": "« rose » means: De la couleur claire entre le rouge et le blanc. Example: Elle aime porter cette robe rose.",
+      "explain": "« rose » means: Entre le rouge et le blanc. Example: Il porte un polo rose.",
       "source": {
         "entry": "fr:rose:adjective",
         "repo": "COSYdictionary",
@@ -39220,10 +39301,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur du sang ou de la tomate."
+        "text": "Comme le sang ou la tomate."
       },
       "answer": "rouge",
-      "explain": "« rouge » means: De la couleur du sang ou de la tomate. Example: Elle mange une pomme rouge bien sucrée.",
+      "explain": "« rouge » means: Comme le sang ou la tomate. Example: Mon sac est rouge.",
       "source": {
         "entry": "fr:rouge:adjective",
         "repo": "COSYdictionary",
@@ -48373,10 +48454,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur de l'herbe fraîche."
+        "text": "Comme l’herbe."
       },
       "answer": "vert",
-      "explain": "« vert » means: De la couleur de l'herbe fraîche. Example: Les arbres de la forêt sont très verts.",
+      "explain": "« vert » means: Comme l’herbe. Example: Le canapé est vert.",
       "source": {
         "entry": "fr:vert:adjective",
         "repo": "COSYdictionary",
@@ -48711,6 +48792,33 @@
       },
       "tags": [
         "Descriptions & Adjectifs",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:vif:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Très fort et facile à voir."
+      },
+      "answer": "vif",
+      "explain": "« vif » means: Très fort et facile à voir. Example: J’aime le rouge vif.",
+      "source": {
+        "entry": "fr:vif:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=vif"
+      },
+      "tags": [
+        "Couleurs",
         "Général"
       ]
     },
@@ -49075,10 +49183,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De la couleur de la lavande ou des violettes."
+        "text": "Entre le rouge et le bleu."
       },
       "answer": "violet",
-      "explain": "« violet » means: De la couleur de la lavande ou des violettes. Example: Elle a acheté des fleurs violettes.",
+      "explain": "« violet » means: Entre le rouge et le bleu. Example: J’ai un foulard violet.",
       "source": {
         "entry": "fr:violet:adjective",
         "repo": "COSYdictionary",

@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1227,
+  "count": 1232,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -880,10 +880,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Цвет, который имеет чистый снег."
+        "text": "Как снег или молоко."
       },
       "answer": "белый",
-      "explain": "« белый » means: Цвет, который имеет чистый снег. Example: На столе лежит белый лист бумаги.",
+      "explain": "« белый » means: Как снег или молоко. Example: Наш потолок белый.",
       "source": {
         "entry": "ru:belyi:adjective",
         "repo": "COSYdictionary",
@@ -1003,6 +1003,33 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:bezhevyi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Очень бледный коричневый, как песок."
+      },
+      "answer": "бежевый",
+      "explain": "« бежевый » means: Очень бледный коричневый, как песок. Example: У нас бежевый диван.",
+      "source": {
+        "entry": "ru:bezhevyi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D0%B5%D0%B6%D0%B5%D0%B2%D1%8B%D0%B9"
+      },
+      "tags": [
+        "colors",
+        "general"
       ]
     },
     {
@@ -2365,10 +2392,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Самый тёмный цвет, цвет угля или ночи."
+        "text": "Самый тёмный, как ночь."
       },
       "answer": "чёрный",
-      "explain": "« чёрный » means: Самый тёмный цвет, цвет угля или ночи. Example: У меня есть красивый чёрный кот.",
+      "explain": "« чёрный » means: Самый тёмный, как ночь. Example: Я пью чёрный кофе.",
       "source": {
         "entry": "ru:chornyi:adjective",
         "repo": "COSYdictionary",
@@ -5389,10 +5416,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Цвет, который получается из синего и красного."
+        "text": "Между красным и синим."
       },
       "answer": "фиолетовый",
-      "explain": "« фиолетовый » means: Цвет, который получается из синего и красного. Example: У неё есть красивое фиолетовое платье.",
+      "explain": "« фиолетовый » means: Между красным и синим. Example: У меня фиолетовый зонт.",
       "source": {
         "entry": "ru:fioletovyi:adjective",
         "repo": "COSYdictionary",
@@ -8629,10 +8656,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Цвет, который имеет дерево, кофе и шоколад."
+        "text": "Как кофе или шоколад."
       },
       "answer": "коричневый",
-      "explain": "« коричневый » means: Цвет, который имеет дерево, кофе и шоколад. Example: На полу лежит коричневый деревянный стол.",
+      "explain": "« коричневый » means: Как кофе или шоколад. Example: У меня коричневый чемодан.",
       "source": {
         "entry": "ru:korichnevyi:adjective",
         "repo": "COSYdictionary",
@@ -8899,10 +8926,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Цвет, который имеют спелые яблоки и спелая земляника."
+        "text": "Как кровь или помидор."
       },
       "answer": "красный",
-      "explain": "« красный » means: Цвет, который имеют спелые яблоки и спелая земляника. Example: Она купила сочное красное яблоко сегодня.",
+      "explain": "« красный » means: Как кровь или помидор. Example: Мой рюкзак красный.",
       "source": {
         "entry": "ru:krasnyi:adjective",
         "repo": "COSYdictionary",
@@ -14866,10 +14893,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Цвет, который получается при смешивании красного и жёлтого."
+        "text": "Между красным и жёлтым, как морковь."
       },
       "answer": "оранжевый",
-      "explain": "« оранжевый » means: Цвет, который получается при смешивании красного и жёлтого. Example: Маленький котёнок ест оранжевую морковь.",
+      "explain": "« оранжевый » means: Между красным и жёлтым, как морковь. Example: У неё оранжевый шарф.",
       "source": {
         "entry": "ru:oranzhevyi:adjective",
         "repo": "COSYdictionary",
@@ -21284,6 +21311,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:raskrashivat:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Делать рисунок разноцветным."
+      },
+      "answer": "раскрашивать",
+      "explain": "« раскрашивать » means: Делать рисунок разноцветным. Example: Я люблю раскрашивать картинки.",
+      "source": {
+        "entry": "ru:raskrashivat:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%80%D0%B0%D1%81%D0%BA%D1%80%D0%B0%D1%88%D0%B8%D0%B2%D0%B0%D1%82%D1%8C"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:rasporyadok:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -21859,10 +21913,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Светло-красный цвет, цвет многих красивых цветов."
+        "text": "Между красным и белым."
       },
       "answer": "розовый",
-      "explain": "« розовый » means: Светло-красный цвет, цвет многих красивых цветов. Example: Девочка носит красивую розовую шапку.",
+      "explain": "« розовый » means: Между красным и белым. Example: На нём розовый свитер.",
       "source": {
         "entry": "ru:rozovyi:adjective",
         "repo": "COSYdictionary",
@@ -23039,6 +23093,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:serebryanyi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Как серый блестящий металл."
+      },
+      "answer": "серебряный",
+      "explain": "« серебряный » means: Как серый блестящий металл. Example: Это серебряный браслет.",
+      "source": {
+        "entry": "ru:serebryanyi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D1%8F%D0%BD%D1%8B%D0%B9"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:seryi:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -23047,10 +23128,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Цвет между белым и чёрным, цвет туч или мыши."
+        "text": "Между чёрным и белым."
       },
       "answer": "серый",
-      "explain": "« серый » means: Цвет между белым и чёрным, цвет туч или мыши. Example: По улице бегает серый маленький заяц.",
+      "explain": "« серый » means: Между чёрным и белым. Example: Сегодня день серый.",
       "source": {
         "entry": "ru:seryi:adjective",
         "repo": "COSYdictionary",
@@ -24073,10 +24154,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Тёмно-голубой цвет, цвет безоблачного неба или моря."
+        "text": "Как море или вечернее небо."
       },
       "answer": "синий",
-      "explain": "« синий » means: Тёмно-голубой цвет, цвет безоблачного неба или моря. Example: Мальчик надел синюю куртку в школу.",
+      "explain": "« синий » means: Как море или вечернее небо. Example: У него синий свитер.",
       "source": {
         "entry": "ru:sinii:adjective",
         "repo": "COSYdictionary",
@@ -26198,6 +26279,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:svetlyi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Не яркий, с большим количеством белого."
+      },
+      "answer": "светлый",
+      "explain": "« светлый » means: Не яркий, с большим количеством белого. Example: У меня светлый плащ.",
+      "source": {
+        "entry": "ru:svetlyi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D1%8B%D0%B9"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:svinya:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -26761,6 +26869,33 @@
       "tags": [
         "body",
         "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:temnyi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Не бледный, с большим количеством чёрного."
+      },
+      "answer": "тёмный",
+      "explain": "« тёмный » means: Не бледный, с большим количеством чёрного. Example: На нём тёмный костюм.",
+      "source": {
+        "entry": "ru:temnyi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9"
+      },
+      "tags": [
+        "colors",
+        "general"
       ]
     },
     {
@@ -27583,10 +27718,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Окраска предмета, улавливаемая глазами."
+        "text": "Красный, синий и зелёный — это примеры."
       },
       "answer": "цвет",
-      "explain": "« цвет » means: Окраска предмета, улавливаемая глазами. Example: Какой цвет тебе нравится больше всего?",
+      "explain": "« цвет » means: Красный, синий и зелёный — это примеры. Example: Какой цвет у вашей машины?",
       "source": {
         "entry": "ru:tsvet:noun",
         "repo": "COSYdictionary",
@@ -27596,8 +27731,8 @@
         "entry": "vocabulary/ru/index.html?word=%D1%86%D0%B2%D0%B5%D1%82"
       },
       "tags": [
-        "general",
-        "common_things"
+        "colors",
+        "general"
       ]
     },
     {
@@ -31598,6 +31733,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:yarkii:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Очень сильный и заметный."
+      },
+      "answer": "яркий",
+      "explain": "« яркий » means: Очень сильный и заметный. Example: Мне нравится этот яркий шарф.",
+      "source": {
+        "entry": "ru:yarkii:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%8F%D1%80%D0%BA%D0%B8%D0%B9"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:yashchik:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -32462,33 +32624,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "ru:zelyonyi:adjective#vocab:recall",
-      "owner": "COSYdictionary",
-      "lang": "ru",
-      "level": "A1",
-      "facet": "word.vocab.recall",
-      "format": "type",
-      "prompt": "Type the word that means this.",
-      "stimulus": {
-        "text": "Цвет, который имеет свежая трава и листья деревьев."
-      },
-      "answer": "зелёный",
-      "explain": "« зелёный » means: Цвет, который имеет свежая трава и листья деревьев. Example: На весеннем дереве растут зелёные листья.",
-      "source": {
-        "entry": "ru:zelyonyi:adjective",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/ru/a1/colors.json"
-      },
-      "links": {
-        "entry": "vocabulary/ru/index.html?word=%D0%B7%D0%B5%D0%BB%D1%91%D0%BD%D1%8B%D0%B9"
-      },
-      "tags": [
-        "colors",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "ru:zemlya:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -32767,10 +32902,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Яркий цвет, цвет лимона и яркого солнца."
+        "text": "Как банан или солнце."
       },
       "answer": "жёлтый",
-      "explain": "« жёлтый » means: Яркий цвет, цвет лимона и яркого солнца. Example: Она купила спелый жёлтый банан вчера.",
+      "explain": "« жёлтый » means: Как банан или солнце. Example: Этот автобус жёлтый.",
       "source": {
         "entry": "ru:zholtyi:adjective",
         "repo": "COSYdictionary",
@@ -32983,10 +33118,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Блестящий жёлтый цвет, цвет чистого золота."
+        "text": "Как дорогой жёлтый металл."
       },
       "answer": "золотой",
-      "explain": "« золотой » means: Блестящий жёлтый цвет, цвет чистого золота. Example: Бабушка носит золотое кольцо на руке.",
+      "explain": "« золотой » means: Как дорогой жёлтый металл. Example: У неё золотой браслет.",
       "source": {
         "entry": "ru:zolotoi:adjective",
         "repo": "COSYdictionary",

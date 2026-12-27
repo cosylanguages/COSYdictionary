@@ -3194,6 +3194,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:beige:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "A very pale brown, like sand."
+      },
+      "answer": "beige",
+      "explain": "« beige » means: A very pale brown, like sand. Example: The sofa is beige.",
+      "source": {
+        "entry": "en:beige:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=beige"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:bell:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "en",
@@ -3634,10 +3661,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "having the darkest color, like night"
+        "text": "The darkest of all, like the night."
       },
       "answer": "black",
-      "explain": "« black » means: having the darkest color, like night Example: She wore a black coat today.",
+      "explain": "« black » means: The darkest of all, like the night. Example: I drink black coffee.",
       "source": {
         "entry": "en:black:adjective",
         "repo": "COSYdictionary",
@@ -3769,10 +3796,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "having the color of a clear sky"
+        "text": "Like the sky on a sunny day."
       },
       "answer": "blue",
-      "explain": "« blue » means: having the color of a clear sky Example: The sky is blue today.",
+      "explain": "« blue » means: Like the sky on a sunny day. Example: He has a blue shirt.",
       "source": {
         "entry": "en:blue:adjective",
         "repo": "COSYdictionary",
@@ -4498,10 +4525,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "giving off much light"
+        "text": "Very strong and easy to see."
       },
       "answer": "bright",
-      "explain": "« bright » means: giving off much light Example: A bright sun shines today.",
+      "explain": "« bright » means: Very strong and easy to see. Example: I like bright colours.",
       "source": {
         "entry": "en:bright:adjective",
         "repo": "COSYdictionary",
@@ -4511,7 +4538,7 @@
         "entry": "vocabulary/en/index.html?word=bright"
       },
       "tags": [
-        "descriptors",
+        "colors",
         "general"
       ]
     },
@@ -4579,10 +4606,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "the color of earth and wood"
+        "text": "Like coffee or chocolate."
       },
       "answer": "brown",
-      "explain": "« brown » means: the color of earth and wood Example: He wore brown leather shoes.",
+      "explain": "« brown » means: Like coffee or chocolate. Example: My shoes are brown.",
       "source": {
         "entry": "en:brown:adjective",
         "repo": "COSYdictionary",
@@ -7738,10 +7765,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "the way something looks, such as red or blue (British spelling)"
+        "text": "Red, blue and green are examples of this."
       },
       "answer": "colour",
-      "explain": "« colour » means: the way something looks, such as red or blue (British spelling) Example: Red is her favorite colour.",
+      "explain": "« colour » means: Red, blue and green are examples of this. Example: What colour is your car?",
       "source": {
         "entry": "en:colour:noun",
         "repo": "COSYdictionary",
@@ -7752,7 +7779,7 @@
       },
       "tags": [
         "colors",
-        "primary_colors"
+        "general"
       ]
     },
     {
@@ -7765,10 +7792,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "To add red, blue or green to a drawing."
+        "text": "To put red, blue or other paint or pencil on a picture."
       },
       "answer": "colour",
-      "explain": "« colour » means: To add red, blue or green to a drawing. Example: She likes to colour the drawings with crayons.",
+      "explain": "« colour » means: To put red, blue or other paint or pencil on a picture. Example: I colour the map with a pencil.",
       "source": {
         "entry": "en:colour:verb",
         "repo": "COSYdictionary",
@@ -9493,10 +9520,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "having little or no light"
+        "text": "Not pale, with a lot of black in it."
       },
       "answer": "dark",
-      "explain": "« dark » means: having little or no light Example: He wore a dark blue coat.",
+      "explain": "« dark » means: Not pale, with a lot of black in it. Example: He wears a dark blue suit.",
       "source": {
         "entry": "en:dark:adjective",
         "repo": "COSYdictionary",
@@ -16648,10 +16675,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "the color of shiny yellow metal"
+        "text": "Like expensive yellow metal."
       },
       "answer": "gold",
-      "explain": "« gold » means: the color of shiny yellow metal Example: She wore a gold ring.",
+      "explain": "« gold » means: Like expensive yellow metal. Example: She has a gold watch.",
       "source": {
         "entry": "en:gold:adjective",
         "repo": "COSYdictionary",
@@ -17315,33 +17342,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "en:green:adjective#vocab:recall",
-      "owner": "COSYdictionary",
-      "lang": "en",
-      "level": "A1",
-      "facet": "word.vocab.recall",
-      "format": "type",
-      "prompt": "Type the word that means this.",
-      "stimulus": {
-        "text": "the color of fresh grass leaves"
-      },
-      "answer": "green",
-      "explain": "« green » means: the color of fresh grass leaves Example: The trees have green leaves now.",
-      "source": {
-        "entry": "en:green:adjective",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/en/a1/colors.json"
-      },
-      "links": {
-        "entry": "vocabulary/en/index.html?word=green"
-      },
-      "tags": [
-        "colors",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "en:grey:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "en",
@@ -17350,10 +17350,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "the colour of clouds on a rainy day (British spelling)"
+        "text": "Between black and white."
       },
       "answer": "grey",
-      "explain": "« grey » means: the colour of clouds on a rainy day (British spelling) Example: The sky turned grey before rain.",
+      "explain": "« grey » means: Between black and white. Example: The sky is grey today.",
       "source": {
         "entry": "en:grey:adjective",
         "repo": "COSYdictionary",
@@ -22507,10 +22507,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "bright and not dark"
+        "text": "Not strong, with a lot of white in it."
       },
       "answer": "light",
-      "explain": "« light » means: bright and not dark Example: The kitchen is bright and light.",
+      "explain": "« light » means: Not strong, with a lot of white in it. Example: She has a light blue dress.",
       "source": {
         "entry": "en:light:adjective",
         "repo": "COSYdictionary",
@@ -28231,10 +28231,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "having the colour between red and yellow"
+        "text": "Between red and yellow, like a carrot."
       },
       "answer": "orange",
-      "explain": "« orange » means: having the colour between red and yellow Example: The cat has orange fur.",
+      "explain": "« orange » means: Between red and yellow, like a carrot. Example: Her coat is orange.",
       "source": {
         "entry": "en:orange:adjective",
         "repo": "COSYdictionary",
@@ -30040,10 +30040,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "the light red color of roses"
+        "text": "Between red and white."
       },
       "answer": "pink",
-      "explain": "« pink » means: the light red color of roses Example: The girl picked a pink flower.",
+      "explain": "« pink » means: Between red and white. Example: His shirt is pink.",
       "source": {
         "entry": "en:pink:adjective",
         "repo": "COSYdictionary",
@@ -31471,10 +31471,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "having a color made by mixing red and blue"
+        "text": "Between red and blue."
       },
       "answer": "purple",
-      "explain": "« purple » means: having a color made by mixing red and blue Example: She likes her purple dress.",
+      "explain": "« purple » means: Between red and blue. Example: I have a purple scarf.",
       "source": {
         "entry": "en:purple:adjective",
         "repo": "COSYdictionary",
@@ -32524,10 +32524,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "the color of blood or tomatoes"
+        "text": "Like blood or a tomato."
       },
       "answer": "red",
-      "explain": "« red » means: the color of blood or tomatoes Example: He drives a red car to work.",
+      "explain": "« red » means: Like blood or a tomato. Example: My bag is red.",
       "source": {
         "entry": "en:red:adjective",
         "repo": "COSYdictionary",
@@ -35872,10 +35872,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "the color of shiny grey metal"
+        "text": "Like shiny grey metal."
       },
       "answer": "silver",
-      "explain": "« silver » means: the color of shiny grey metal Example: She wore a shiny silver ring.",
+      "explain": "« silver » means: Like shiny grey metal. Example: My phone is silver.",
       "source": {
         "entry": "en:silver:adjective",
         "repo": "COSYdictionary",
@@ -46618,10 +46618,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "having the lightest color, like snow"
+        "text": "Like snow or milk."
       },
       "answer": "white",
-      "explain": "« white » means: having the lightest color, like snow Example: Fresh snow is bright white.",
+      "explain": "« white » means: Like snow or milk. Example: The walls are white.",
       "source": {
         "entry": "en:white:adjective",
         "repo": "COSYdictionary",
@@ -47752,10 +47752,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "the color of sun or lemons"
+        "text": "Like a banana or the sun."
       },
       "answer": "yellow",
-      "explain": "« yellow » means: the color of sun or lemons Example: He bought a bright yellow hat.",
+      "explain": "« yellow » means: Like a banana or the sun. Example: The taxi is yellow.",
       "source": {
         "entry": "en:yellow:adjective",
         "repo": "COSYdictionary",

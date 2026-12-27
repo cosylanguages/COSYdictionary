@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Colours: added an A1 Colours deck in all 14 languages, new colour entries in en, es, it, de, pt, ru, el and br, A1 definitions and examples in eight languages, and black/white and light/dark opposites. Gaps in hy, ka, ba, br, cv, tt are in reports/needs-review/.
 - Study Sets: Ordinal numbers now publishes one card per value in every language; the French deck no longer repeats 1st as `premier`, `première` and `premières`. The Quantities decks also include existing quantity entries in Breton (`nebeut a`, `pep`), Armenian (`ամեն`, `յուրաքանչյուր`), Georgian (`ნაკლები`, `ყოველ`) and Tatar (`һәр`, `ким`), bringing those decks to 4, 4, 9 and 8 entries. No dictionary entries changed.
 - Study Sets: the Ordinal numbers decks now declare CEFR `A2`, while Quantities remains `A1`. This makes level-filtered browsing show each deck at its intended level. All 14 languages have both decks. No dictionary entries changed.
 - Quantities: added five sourced entries — Chuvash `пӗтӗм` (all/whole), `темиҫе` (several), `ҫителӗклӗ` (enough) and `кӑштах` (a little), and Bashkir `күпселек` (majority/most). The Chuvash and Bashkir Quantities decks now hold 7 and 6 entries. Chuvash forms and definitions were checked against the Chuvash–Russian dictionary (1982) on `samah.chv.su`; Bashkir `күпселек` follows the Bashkir section of Russian Wiktionary. Examples are project-authored and await native review in `reports/needs-review/quantities-cv.md` and `reports/needs-review/quantities-ba.md`.

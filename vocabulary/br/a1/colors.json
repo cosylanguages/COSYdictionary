@@ -17,7 +17,7 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "transcription": "/ˈryːs/",
     "emoji": "🟥",
     "no_antonym": true,
@@ -42,7 +42,7 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "transcription": "/ˈɡlɑːs/",
     "emoji": "🟦",
     "no_antonym": true,
@@ -67,7 +67,7 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "transcription": "/ˈɡweːr/",
     "emoji": "🟩",
     "no_antonym": true,
@@ -92,12 +92,14 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "transcription": "/ˈɡɥɛnː/",
     "emoji": "⬜",
-    "no_antonym": true,
     "pos": "adjective",
-    "sense_group": "br:gwenn:adjective"
+    "sense_group": "br:gwenn:adjective",
+    "antonym_ids": [
+      "br:du-1:adjective"
+    ]
   },
   {
     "id": "br:du-1:adjective",
@@ -117,12 +119,14 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "transcription": "/ˈdyː/",
     "emoji": "⬛",
-    "no_antonym": true,
     "pos": "adjective",
-    "sense_group": "br:du:adjective"
+    "sense_group": "br:du:adjective",
+    "antonym_ids": [
+      "br:gwenn-1:adjective"
+    ]
   },
   {
     "id": "br:melen-1:adjective",
@@ -142,7 +146,7 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "transcription": "/ˈmeːlɛn/",
     "emoji": "🟨",
     "no_antonym": true,
@@ -167,7 +171,7 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "transcription": "/ˈɡɛlː/",
     "no_emoji": true,
     "no_antonym": true,
@@ -217,7 +221,7 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "transcription": "/ˈroːs/",
     "no_emoji": true,
     "no_antonym": true,
@@ -242,11 +246,86 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "transcription": "/oˈrãː.ʒes/",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
     "sense_group": "br:orañjez:adjective"
+  },
+  {
+    "id": "br:liv:noun",
+    "word": "liv",
+    "language": "br",
+    "pos": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "colors",
+    "sub_theme": "general",
+    "transcription": "/liw/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ruz, glas ha melen, da skouer."
+        ],
+        "examples": [
+          "Pe liv eo ho karr?"
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "br:liv:noun"
+  },
+  {
+    "id": "br:livan:verb",
+    "word": "livañ",
+    "language": "br",
+    "pos": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "colors",
+    "sub_theme": "general",
+    "transcription": "/ˈliːvã/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Lakaat ruz pe glas war un dresadenn."
+        ],
+        "examples": [
+          "Me a garfe livañ ar skeudenn."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "br:livañ:verb"
+  },
+  {
+    "id": "br:mouk:adjective",
+    "word": "mouk",
+    "language": "br",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "colors",
+    "sub_theme": "general",
+    "transcription": "/muːk/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Etre ruz ha glas."
+        ],
+        "examples": [
+          "Ur sac'h mouk am eus."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "br:mouk:adjective"
   }
 ]

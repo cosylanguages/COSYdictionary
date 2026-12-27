@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 974,
+  "count": 979,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -826,10 +826,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Del color del sol."
+        "text": "Como un plátano o el sol."
       },
       "answer": "amarillo",
-      "explain": "« amarillo » means: Del color del sol. Example: El limón es amarillo.",
+      "explain": "« amarillo » means: Como un plátano o el sol. Example: El taxi es amarillo.",
       "source": {
         "entry": "es:amarillo:adjective",
         "repo": "COSYdictionary",
@@ -1690,10 +1690,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Del color de un cielo despejado."
+        "text": "Como el cielo en un día de sol."
       },
       "answer": "azul",
-      "explain": "« azul » means: Del color de un cielo despejado. Example: El cielo es azul.",
+      "explain": "« azul » means: Como el cielo en un día de sol. Example: Su jersey es azul.",
       "source": {
         "entry": "es:azul:adjective",
         "repo": "COSYdictionary",
@@ -2114,6 +2114,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:beige:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Un marrón muy pálido, como la arena."
+      },
+      "answer": "beige",
+      "explain": "« beige » means: Un marrón muy pálido, como la arena. Example: El sillón es beige.",
+      "source": {
+        "entry": "es:beige:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=beige"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:belga:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -2203,10 +2230,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Del color de la nieve."
+        "text": "Como la nieve o la leche."
       },
       "answer": "blanco",
-      "explain": "« blanco » means: Del color de la nieve. Example: El vino blanco está frío.",
+      "explain": "« blanco » means: Como la nieve o la leche. Example: El techo es blanco.",
       "source": {
         "entry": "es:blanco:adjective",
         "repo": "COSYdictionary",
@@ -2569,6 +2596,33 @@
       "tags": [
         "health",
         "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:brillante:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Muy fuerte, que se ve muy bien."
+      },
+      "answer": "brillante",
+      "explain": "« brillante » means: Muy fuerte, que se ve muy bien. Example: Me gusta el rojo brillante.",
+      "source": {
+        "entry": "es:brillante:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=brillante"
+      },
+      "tags": [
+        "colors",
+        "general"
       ]
     },
     {
@@ -4436,6 +4490,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:claro:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Poco fuerte, con mucho blanco."
+      },
+      "answer": "claro",
+      "explain": "« claro » means: Poco fuerte, con mucho blanco. Example: Lleva un vestido azul claro.",
+      "source": {
+        "entry": "es:claro:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=claro"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:clase:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -4606,10 +4687,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Sensación que producen los rayos de luz."
+        "text": "El rojo, el azul y el verde son ejemplos."
       },
       "answer": "color",
-      "explain": "« color » means: Sensación que producen los rayos de luz. Example: Mi color favorito es el azul.",
+      "explain": "« color » means: El rojo, el azul y el verde son ejemplos. Example: ¿De qué color es su coche?",
       "source": {
         "entry": "es:color:noun",
         "repo": "COSYdictionary",
@@ -4617,6 +4698,33 @@
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=color"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:colorear:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Poner rojo, azul o verde en un dibujo."
+      },
+      "answer": "colorear",
+      "explain": "« colorear » means: Poner rojo, azul o verde en un dibujo. Example: Voy a colorear el mapa.",
+      "source": {
+        "entry": "es:colorear:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=colorear"
       },
       "tags": [
         "colors",
@@ -7225,10 +7333,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De color de oro."
+        "text": "Como un metal amarillo y caro."
       },
       "answer": "dorado",
-      "explain": "« dorado » means: De color de oro. Example: El sol deja un reflejo dorado.",
+      "explain": "« dorado » means: Como un metal amarillo y caro. Example: El marco es dorado.",
       "source": {
         "entry": "es:dorado:adjective",
         "repo": "COSYdictionary",
@@ -10465,10 +10573,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De un color entre blanco y negro."
+        "text": "Entre el negro y el blanco."
       },
       "answer": "gris",
-      "explain": "« gris » means: De un color entre blanco y negro. Example: Es un día muy gris.",
+      "explain": "« gris » means: Entre el negro y el blanco. Example: Hoy el cielo está gris.",
       "source": {
         "entry": "es:gris:adjective",
         "repo": "COSYdictionary",
@@ -13840,10 +13948,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Del color de la madera o la tierra."
+        "text": "Como el café o el chocolate."
       },
       "answer": "marrón",
-      "explain": "« marrón » means: Del color de la madera o la tierra. Example: Es un día muy marrón.",
+      "explain": "« marrón » means: Como el café o el chocolate. Example: Mi abrigo es marrón.",
       "source": {
         "entry": "es:marron:adjective",
         "repo": "COSYdictionary",
@@ -14704,10 +14812,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Del color que resulta de mezclar azul y rojo."
+        "text": "Entre el rojo y el azul."
       },
       "answer": "morado",
-      "explain": "« morado » means: Del color que resulta de mezclar azul y rojo. Example: Llevaba una camisa morada.",
+      "explain": "« morado » means: Entre el rojo y el azul. Example: Tengo un pañuelo morado.",
       "source": {
         "entry": "es:morado:adjective",
         "repo": "COSYdictionary",
@@ -15055,10 +15163,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Del color anaranjado."
+        "text": "Entre el rojo y el amarillo, como una zanahoria."
       },
       "answer": "naranja",
-      "explain": "« naranja » means: Del color anaranjado. Example: Es un día muy naranja.",
+      "explain": "« naranja » means: Entre el rojo y el amarillo, como una zanahoria. Example: Su abrigo es naranja.",
       "source": {
         "entry": "es:naranja:adjective",
         "repo": "COSYdictionary",
@@ -15271,10 +15379,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Del color más oscuro."
+        "text": "El tono más oscuro, como la noche."
       },
       "answer": "negro",
-      "explain": "« negro » means: Del color más oscuro. Example: El gato negro duerme en el sofá.",
+      "explain": "« negro » means: El tono más oscuro, como la noche. Example: Tomo café negro.",
       "source": {
         "entry": "es:negro:adjective",
         "repo": "COSYdictionary",
@@ -17180,6 +17288,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:oscuro:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Poco pálido, con mucho negro."
+      },
+      "answer": "oscuro",
+      "explain": "« oscuro » means: Poco pálido, con mucho negro. Example: Lleva un traje azul oscuro.",
+      "source": {
+        "entry": "es:oscuro:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=oscuro"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:oso:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -18835,10 +18970,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De color de plata."
+        "text": "Como un metal gris que brilla."
       },
       "answer": "plateado",
-      "explain": "« plateado » means: De color de plata. Example: El coche tiene un brillo plateado.",
+      "explain": "« plateado » means: Como un metal gris que brilla. Example: Mi móvil es plateado.",
       "source": {
         "entry": "es:plateado:adjective",
         "repo": "COSYdictionary",
@@ -20725,10 +20860,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Del color de la sangre."
+        "text": "Como la sangre o el tomate."
       },
       "answer": "rojo",
-      "explain": "« rojo » means: Del color de la sangre. Example: El semáforo está rojo.",
+      "explain": "« rojo » means: Como la sangre o el tomate. Example: Mi bolso es rojo.",
       "source": {
         "entry": "es:rojo:adjective",
         "repo": "COSYdictionary",
@@ -20833,10 +20968,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "De un color rojo pálido."
+        "text": "Entre el rojo y el blanco."
       },
       "answer": "rosa",
-      "explain": "« rosa » means: De un color rojo pálido. Example: Es un día muy rosa.",
+      "explain": "« rosa » means: Entre el rojo y el blanco. Example: Lleva un polo rosa.",
       "source": {
         "entry": "es:rosa:adjective",
         "repo": "COSYdictionary",
@@ -25666,10 +25801,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Del color de la hierba."
+        "text": "Como la hierba."
       },
       "answer": "verde",
-      "explain": "« verde » means: Del color de la hierba. Example: La hierba es verde.",
+      "explain": "« verde » means: Como la hierba. Example: El sofá es verde.",
       "source": {
         "entry": "es:verde:adjective",
         "repo": "COSYdictionary",

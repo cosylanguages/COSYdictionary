@@ -27,6 +27,17 @@ const REPORT = path.join(ROOT, 'reports', 'study-sets.md');
 const CHECK = process.argv.includes('--check');
 // Quantity words live under many themes, so this one deck is an explicit id list.
 const QUANTITIES = require('../shared/audit/quantity-set.json');
+const COLOURS = require('../shared/audit/colour-set.json');
+
+/** The colours deck is an explicit, ordered id list: it mixes adjectives, one noun and one verb. */
+function buildColours(lang) {
+  const ids = COLOURS.languages[lang] || [];
+  if (!ids.length) return null;
+  const known = new Set(readEntries(path.join(ROOT, 'vocabulary', lang)).entries.map((row) => row.entry.id));
+  const gone = ids.filter((id) => !known.has(id));
+  if (gone.length) throw new Error(`${lang}: colour-set.json names missing entries: ${gone.join(', ')}`);
+  return { id: 'colors', label: 'Colours', sets: [{ id: 'colors:all', label: 'Colours', level: COLOURS.level, count: ids.length, ids }] };
+}
 
 const CATEGORIES = [
   {
@@ -294,6 +305,8 @@ function main() {
     for (const lang of languages()) {
       const data = buildLanguage(lang, category, report);
       if (!data) continue;
+      const colours = buildColours(lang);
+      if (colours) data.categories.push(colours);
       files.set(path.join(OUT_DIR, `${lang}.json`), `${JSON.stringify(data, null, 2)}\n`);
       entry.languages[lang] = {
         file: `${lang}.json`,

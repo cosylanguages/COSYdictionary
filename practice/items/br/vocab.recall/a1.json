@@ -4,7 +4,7 @@
   "lang": "br",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 635,
+  "count": 638,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -9458,6 +9458,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:liv:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ruz, glas ha melen, da skouer."
+      },
+      "answer": "liv",
+      "explain": "« liv » means: Ruz, glas ha melen, da skouer. Example: Pe liv eo ho karr?",
+      "source": {
+        "entry": "br:liv:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=liv"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:livan:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Lakaat ruz pe glas war un dresadenn."
+      },
+      "answer": "livañ",
+      "explain": "« livañ » means: Lakaat ruz pe glas war un dresadenn. Example: Me a garfe livañ ar skeudenn.",
+      "source": {
+        "entry": "br:livan:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=liva%C3%B1"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:loar-1:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -10722,6 +10776,33 @@
       },
       "tags": [
         "weather",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:mouk:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Etre ruz ha glas."
+      },
+      "answer": "mouk",
+      "explain": "« mouk » means: Etre ruz ha glas. Example: Ur sac'h mouk am eus.",
+      "source": {
+        "entry": "br:mouk:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=mouk"
+      },
+      "tags": [
+        "colors",
         "general"
       ]
     },

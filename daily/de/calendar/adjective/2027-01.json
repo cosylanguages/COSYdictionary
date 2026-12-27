@@ -39,10 +39,13 @@
         "id": "de:schwarz:adjective",
         "word": "schwarz",
         "pos": "adjective",
-        "definition": "So wie die Nacht.",
-        "example": "Er trägt einen schwarzen Mantel.",
+        "definition": "Der dunkelste Ton, wie die Nacht.",
+        "example": "Mein Rucksack ist schwarz.",
         "transcription": "/ʃvaʁt͡s/",
-        "emoji": "⬛"
+        "emoji": "⬛",
+        "antonyms": [
+          "weiß"
+        ]
       },
       "B1": {
         "id": "de:fettreich:adjective",
@@ -179,8 +182,8 @@
         "id": "de:rot:adjective",
         "word": "rot",
         "pos": "adjective",
-        "definition": "So wie eine Rose.",
-        "example": "Sie hat eine rote Tasche.",
+        "definition": "Wie Blut oder eine Tomate.",
+        "example": "Meine Tasche ist rot.",
         "transcription": "/ʁoːt/",
         "emoji": "🟥"
       },
@@ -204,13 +207,13 @@
     },
     "2027-01-08": {
       "A1": {
-        "id": "de:gruen:adjective",
-        "word": "grün",
+        "id": "de:gelb:adjective",
+        "word": "gelb",
         "pos": "adjective",
-        "definition": "So wie das Gras.",
-        "example": "Sie trägt ein grünes Kleid.",
-        "transcription": "/ɡʁyːn/",
-        "emoji": "🟩"
+        "definition": "Wie eine Banane oder die Sonne.",
+        "example": "Das Taxi ist gelb.",
+        "transcription": "/ɡɛlp/",
+        "emoji": "🟨"
       },
       "B1": {
         "id": "de:offiziell:adjective",
@@ -232,13 +235,13 @@
     },
     "2027-01-09": {
       "A1": {
-        "id": "de:gelb:adjective",
-        "word": "gelb",
+        "id": "de:gluecklich:adjective",
+        "word": "glücklich",
         "pos": "adjective",
-        "definition": "Die Farbe der Sonne habend.",
-        "example": "Sie hat einen gelben Regenschirm.",
-        "transcription": "/ɡɛlp/",
-        "emoji": "🟨"
+        "definition": "Vergnügen oder Freude empfindend.",
+        "example": "Ich bin heute glücklich.",
+        "transcription": "/ˈɡlʏklɪç/",
+        "emoji": "😊"
       },
       "B1": {
         "id": "de:originell:adjective",
@@ -260,13 +263,13 @@
     },
     "2027-01-10": {
       "A1": {
-        "id": "de:gluecklich:adjective",
-        "word": "glücklich",
+        "id": "de:regnerisch:adjective",
+        "word": "regnerisch",
         "pos": "adjective",
-        "definition": "Vergnügen oder Freude empfindend.",
-        "example": "Ich bin heute glücklich.",
-        "transcription": "/ˈɡlʏklɪç/",
-        "emoji": "😊"
+        "definition": "Viel Regen habend.",
+        "example": "Es ist ein regnerischer Tag.",
+        "transcription": "/ˈʁeːɡnəʁɪʃ/",
+        "emoji": "🌧️"
       },
       "B1": {
         "id": "de:unabhaengig:adjective",
@@ -291,13 +294,16 @@
     },
     "2027-01-11": {
       "A1": {
-        "id": "de:regnerisch:adjective",
-        "word": "regnerisch",
+        "id": "de:weiss:adjective",
+        "word": "weiß",
         "pos": "adjective",
-        "definition": "Viel Regen habend.",
-        "example": "Es ist ein regnerischer Tag.",
-        "transcription": "/ˈʁeːɡnəʁɪʃ/",
-        "emoji": "🌧️"
+        "definition": "Wie Schnee oder Milch.",
+        "example": "Die Wand ist weiß.",
+        "transcription": "/vaɪ̯s/",
+        "emoji": "⬜",
+        "antonyms": [
+          "schwarz"
+        ]
       },
       "B1": {
         "id": "de:arm:adjective",
@@ -319,13 +325,15 @@
     },
     "2027-01-12": {
       "A1": {
-        "id": "de:weiss:adjective",
-        "word": "weiß",
+        "id": "de:kalt:adjective",
+        "word": "kalt",
         "pos": "adjective",
-        "definition": "Die Farbe von Schnee habend.",
-        "example": "Die Wände sind weiß.",
-        "transcription": "/vaɪ̯s/",
-        "emoji": "⬜"
+        "definition": "Eine niedrige Temperatur habend.",
+        "example": "Das Wasser ist kalt.",
+        "emoji": "❄️",
+        "antonyms": [
+          "heiß"
+        ]
       },
       "B1": {
         "id": "de:modern:adjective",
@@ -347,14 +355,16 @@
     },
     "2027-01-13": {
       "A1": {
-        "id": "de:kalt:adjective",
-        "word": "kalt",
+        "id": "de:gesund:adjective",
+        "word": "gesund",
         "pos": "adjective",
-        "definition": "Eine niedrige Temperatur habend.",
-        "example": "Das Wasser ist kalt.",
-        "emoji": "❄️",
+        "definition": "Gut für den Körper; nicht krank.",
+        "example": "Gemüse ist gesundes Essen.",
+        "transcription": "/ɡəˈzʊnt/",
+        "emoji": "🥗",
         "antonyms": [
-          "heiß"
+          "krank",
+          "ungesund"
         ]
       },
       "B1": {
@@ -377,17 +387,13 @@
     },
     "2027-01-14": {
       "A1": {
-        "id": "de:gesund:adjective",
-        "word": "gesund",
+        "id": "de:letzte:adjective",
+        "word": "letzte",
         "pos": "adjective",
-        "definition": "Gut für den Körper; nicht krank.",
-        "example": "Gemüse ist gesundes Essen.",
-        "transcription": "/ɡəˈzʊnt/",
-        "emoji": "🥗",
-        "antonyms": [
-          "krank",
-          "ungesund"
-        ]
+        "definition": "Dass etwas am Ende einer Reihe steht.",
+        "example": "Das ist die letzte Chance.",
+        "transcription": "/ˈlɛtstə/",
+        "emoji": "🔚"
       },
       "B1": {
         "id": "de:schadlich:adjective",
@@ -409,13 +415,16 @@
     },
     "2027-01-15": {
       "A1": {
-        "id": "de:letzte:adjective",
-        "word": "letzte",
+        "id": "de:entspannt:adjective",
+        "word": "entspannt",
         "pos": "adjective",
-        "definition": "Dass etwas am Ende einer Reihe steht.",
-        "example": "Das ist die letzte Chance.",
-        "transcription": "/ˈlɛtstə/",
-        "emoji": "🔚"
+        "definition": "Ruhig; nicht besorgt.",
+        "example": "Am Wochenende fühle ich mich entspannt.",
+        "transcription": "/ɛntˈʃpant/",
+        "emoji": "😌",
+        "antonyms": [
+          "gestresst"
+        ]
       },
       "B1": {
         "id": "de:sitzend:adjective",
@@ -437,15 +446,15 @@
     },
     "2027-01-16": {
       "A1": {
-        "id": "de:entspannt:adjective",
-        "word": "entspannt",
+        "id": "de:gut:adjective",
+        "word": "gut",
         "pos": "adjective",
-        "definition": "Ruhig; nicht besorgt.",
-        "example": "Am Wochenende fühle ich mich entspannt.",
-        "transcription": "/ɛntˈʃpant/",
-        "emoji": "😌",
+        "definition": "Sehr schön oder richtig.",
+        "example": "Das ist eine gute Stelle.",
+        "transcription": "/ɡuːt/",
+        "emoji": "👍",
         "antonyms": [
-          "gestresst"
+          "schlecht"
         ]
       },
       "B1": {
@@ -468,16 +477,13 @@
     },
     "2027-01-17": {
       "A1": {
-        "id": "de:gut:adjective",
-        "word": "gut",
+        "id": "de:sonnig:adjective",
+        "word": "sonnig",
         "pos": "adjective",
-        "definition": "Sehr schön oder richtig.",
-        "example": "Das ist eine gute Stelle.",
-        "transcription": "/ɡuːt/",
-        "emoji": "👍",
-        "antonyms": [
-          "schlecht"
-        ]
+        "definition": "Viel Licht von der Sonne habend.",
+        "example": "Es ist ein sonniger Tag.",
+        "transcription": "/ˈzɔnɪç/",
+        "emoji": "☀️"
       },
       "B1": {
         "id": "de:nachhaltig:adjective",
@@ -499,13 +505,13 @@
     },
     "2027-01-18": {
       "A1": {
-        "id": "de:sonnig:adjective",
-        "word": "sonnig",
+        "id": "de:wichtig:adjective",
+        "word": "wichtig",
         "pos": "adjective",
-        "definition": "Viel Licht von der Sonne habend.",
-        "example": "Es ist ein sonniger Tag.",
-        "transcription": "/ˈzɔnɪç/",
-        "emoji": "☀️"
+        "definition": "Von großem Wert oder großer Wirkung.",
+        "example": "Schlaf ist sehr wichtig.",
+        "transcription": "/ˈvɪçtɪç/",
+        "emoji": "❗"
       },
       "B1": {
         "id": "de:ideal:adjective",
@@ -527,13 +533,13 @@
     },
     "2027-01-19": {
       "A1": {
-        "id": "de:wichtig:adjective",
-        "word": "wichtig",
+        "id": "de:ledig:adjective",
+        "word": "ledig",
         "pos": "adjective",
-        "definition": "Von großem Wert oder großer Wirkung.",
-        "example": "Schlaf ist sehr wichtig.",
-        "transcription": "/ˈvɪçtɪç/",
-        "emoji": "❗"
+        "definition": "Dass man nicht verheiratet ist.",
+        "example": "Er ist noch ledig.",
+        "transcription": "/ˈleːdɪç/",
+        "emoji": "💔"
       },
       "B1": {
         "id": "de:okologisch:adjective",
@@ -555,13 +561,16 @@
     },
     "2027-01-20": {
       "A1": {
-        "id": "de:ledig:adjective",
-        "word": "ledig",
+        "id": "de:schwierig:adjective",
+        "word": "schwierig",
         "pos": "adjective",
-        "definition": "Dass man nicht verheiratet ist.",
-        "example": "Er ist noch ledig.",
-        "transcription": "/ˈleːdɪç/",
-        "emoji": "💔"
+        "definition": "Schwer zu tun oder zu verstehen.",
+        "example": "Diese Arbeit ist schwierig.",
+        "transcription": "/ˈʃviːʁɪç/",
+        "emoji": "❌",
+        "antonyms": [
+          "einfach"
+        ]
       },
       "B1": {
         "id": "de:privat:adjective",
@@ -583,16 +592,13 @@
     },
     "2027-01-21": {
       "A1": {
-        "id": "de:schwierig:adjective",
-        "word": "schwierig",
+        "id": "de:australisch:adjective",
+        "word": "australisch",
         "pos": "adjective",
-        "definition": "Schwer zu tun oder zu verstehen.",
-        "example": "Diese Arbeit ist schwierig.",
-        "transcription": "/ˈʃviːʁɪç/",
-        "emoji": "❌",
-        "antonyms": [
-          "einfach"
-        ]
+        "definition": "Aus Australien stammend oder Australien betreffend.",
+        "example": "Das australische Wetter ist warm.",
+        "transcription": "/aʊ̯sˈtʁaːlɪʃ/",
+        "emoji": "🇦🇺"
       },
       "B1": {
         "id": "de:politisch:adjective",
@@ -614,13 +620,13 @@
     },
     "2027-01-22": {
       "A1": {
-        "id": "de:australisch:adjective",
-        "word": "australisch",
+        "id": "de:beschaeftigt:adjective",
+        "word": "beschäftigt",
         "pos": "adjective",
-        "definition": "Aus Australien stammend oder Australien betreffend.",
-        "example": "Das australische Wetter ist warm.",
-        "transcription": "/aʊ̯sˈtʁaːlɪʃ/",
-        "emoji": "🇦🇺"
+        "definition": "Viel zu tun habend.",
+        "example": "Ich bin diese Woche sehr beschäftigt.",
+        "transcription": "/bəˈʃɛftɪçt/",
+        "emoji": "🏃"
       },
       "B1": {
         "id": "de:aktuell:adjective",
@@ -642,13 +648,13 @@
     },
     "2027-01-23": {
       "A1": {
-        "id": "de:beschaeftigt:adjective",
-        "word": "beschäftigt",
+        "id": "de:norwegisch:adjective",
+        "word": "norwegisch",
         "pos": "adjective",
-        "definition": "Viel zu tun habend.",
-        "example": "Ich bin diese Woche sehr beschäftigt.",
-        "transcription": "/bəˈʃɛftɪçt/",
-        "emoji": "🏃"
+        "definition": "Aus Norwegen stammend oder Norwegen betreffend.",
+        "example": "Die norwegischen Fjorde sind beeindruckend.",
+        "transcription": "/nɔʁˈveːɡɪʃ/",
+        "emoji": "🇳🇴"
       },
       "B1": {
         "id": "de:abhaengig:adjective",
@@ -674,13 +680,13 @@
     },
     "2027-01-24": {
       "A1": {
-        "id": "de:norwegisch:adjective",
-        "word": "norwegisch",
+        "id": "de:ganz:adjective",
+        "word": "ganz",
         "pos": "adjective",
-        "definition": "Aus Norwegen stammend oder Norwegen betreffend.",
-        "example": "Die norwegischen Fjorde sind beeindruckend.",
-        "transcription": "/nɔʁˈveːɡɪʃ/",
-        "emoji": "🇳🇴"
+        "definition": "Dass etwas vollständig ist.",
+        "example": "Das ist ganz einfach.",
+        "transcription": "/ɡants/",
+        "emoji": "💯"
       },
       "B1": {
         "id": "de:bestimmt:adjective",
@@ -702,13 +708,13 @@
     },
     "2027-01-25": {
       "A1": {
-        "id": "de:ganz:adjective",
-        "word": "ganz",
+        "id": "de:portugiesisch:adjective",
+        "word": "portugiesisch",
         "pos": "adjective",
-        "definition": "Dass etwas vollständig ist.",
-        "example": "Das ist ganz einfach.",
-        "transcription": "/ɡants/",
-        "emoji": "💯"
+        "definition": "Aus Portugal.",
+        "example": "Die portugiesische Sprache ist schön.",
+        "transcription": "/pɔʁtuˈɡiːzɪʃ/",
+        "emoji": "🇵🇹"
       },
       "B1": {
         "id": "de:bereit:adjective",
@@ -730,13 +736,16 @@
     },
     "2027-01-26": {
       "A1": {
-        "id": "de:portugiesisch:adjective",
-        "word": "portugiesisch",
+        "id": "de:geschlossen:adjective",
+        "word": "geschlossen",
         "pos": "adjective",
-        "definition": "Aus Portugal.",
-        "example": "Die portugiesische Sprache ist schön.",
-        "transcription": "/pɔʁtuˈɡiːzɪʃ/",
-        "emoji": "🇵🇹"
+        "definition": "Zugemacht, sodass man nicht hineingehen kann.",
+        "example": "Die Bank ist sonntags geschlossen.",
+        "transcription": "/ɡəˈʃlɔsn̩/",
+        "emoji": "🔒",
+        "antonyms": [
+          "offen"
+        ]
       },
       "B1": {
         "id": "de:erforderlich:adjective",
@@ -758,16 +767,13 @@
     },
     "2027-01-27": {
       "A1": {
-        "id": "de:geschlossen:adjective",
-        "word": "geschlossen",
+        "id": "de:salzig:adjective",
+        "word": "salzig",
         "pos": "adjective",
-        "definition": "Zugemacht, sodass man nicht hineingehen kann.",
-        "example": "Die Bank ist sonntags geschlossen.",
-        "transcription": "/ɡəˈʃlɔsn̩/",
-        "emoji": "🔒",
-        "antonyms": [
-          "offen"
-        ]
+        "definition": "Dass etwas nach Salz schmeckt.",
+        "example": "Die Suppe ist zu salzig.",
+        "transcription": "/ˈzaltsɪç/",
+        "emoji": "🧂"
       },
       "B1": {
         "id": "de:bewusst:adjective",
@@ -789,13 +795,13 @@
     },
     "2027-01-28": {
       "A1": {
-        "id": "de:salzig:adjective",
-        "word": "salzig",
+        "id": "de:muede:adjective",
+        "word": "müde",
         "pos": "adjective",
-        "definition": "Dass etwas nach Salz schmeckt.",
-        "example": "Die Suppe ist zu salzig.",
-        "transcription": "/ˈzaltsɪç/",
-        "emoji": "🧂"
+        "definition": "Ruhe oder Schlaf brauchend.",
+        "example": "Ich bin nach der Arbeit sehr müde.",
+        "transcription": "/ˈmyːdə/",
+        "emoji": "😫"
       },
       "B1": {
         "id": "de:ausreichend:adjective",
@@ -817,13 +823,13 @@
     },
     "2027-01-29": {
       "A1": {
-        "id": "de:muede:adjective",
-        "word": "müde",
+        "id": "de:verheiratet:adjective",
+        "word": "verheiratet",
         "pos": "adjective",
-        "definition": "Ruhe oder Schlaf brauchend.",
-        "example": "Ich bin nach der Arbeit sehr müde.",
-        "transcription": "/ˈmyːdə/",
-        "emoji": "😫"
+        "definition": "Dass man einen Ehepartner hat.",
+        "example": "Meine Schwester ist verheiratet.",
+        "transcription": "/fɛʁˈhiːʁatət/",
+        "emoji": "💍"
       },
       "B1": {
         "id": "de:bescheiden:adjective",
@@ -845,13 +851,16 @@
     },
     "2027-01-30": {
       "A1": {
-        "id": "de:verheiratet:adjective",
-        "word": "verheiratet",
+        "id": "de:nuetzlich:adjective",
+        "word": "nützlich",
         "pos": "adjective",
-        "definition": "Dass man einen Ehepartner hat.",
-        "example": "Meine Schwester ist verheiratet.",
-        "transcription": "/fɛʁˈhiːʁatət/",
-        "emoji": "💍"
+        "definition": "Gut zu benutzen.",
+        "example": "Ein Auto ist auf dem Land sehr nützlich.",
+        "transcription": "/ˈnʏt͡slɪç/",
+        "emoji": "🛠️",
+        "antonyms": [
+          "nutzlos"
+        ]
       },
       "B1": {
         "id": "de:geeignet:adjective",
@@ -873,16 +882,13 @@
     },
     "2027-01-31": {
       "A1": {
-        "id": "de:nuetzlich:adjective",
-        "word": "nützlich",
+        "id": "de:blau:adjective",
+        "word": "blau",
         "pos": "adjective",
-        "definition": "Gut zu benutzen.",
-        "example": "Ein Auto ist auf dem Land sehr nützlich.",
-        "transcription": "/ˈnʏt͡slɪç/",
-        "emoji": "🛠️",
-        "antonyms": [
-          "nutzlos"
-        ]
+        "definition": "Wie der Himmel bei Sonne.",
+        "example": "Sein Pullover ist blau.",
+        "transcription": "/blaʊ̯/",
+        "emoji": "🟦"
       },
       "B1": {
         "id": "de:gemeinsam:adjective",

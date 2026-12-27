@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A2",
-  "count": 1009,
+  "count": 1008,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -10267,51 +10267,6 @@
       },
       "tags": [
         "family",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:farbe:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "Farbe",
-        "transcription": "/ˈfaʁbə/",
-        "definition": "Das, was man mit den Augen sieht, zum Beispiel Rot.",
-        "example": "Die Farbe gefällt mir."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "neuter",
-          "label": "Neuter"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« Farbe » is feminine. Example: Die Farbe gefällt mir.",
-      "source": {
-        "entry": "de:farbe:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/colors.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Farbe",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
-      },
-      "tags": [
-        "colors",
         "general"
       ]
     },

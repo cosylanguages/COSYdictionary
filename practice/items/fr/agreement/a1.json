@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.agreement",
   "level": "A1",
-  "count": 98,
+  "count": 102,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -575,7 +575,7 @@
         "text": "la famille ___",
         "emoji": "⚪",
         "transcription": "/blɑ̃/",
-        "definition": "De la couleur de la neige fraîche."
+        "definition": "Comme la neige ou le lait."
       },
       "options": [
         {
@@ -623,7 +623,7 @@
         "text": "le juin ___",
         "emoji": "⚪",
         "transcription": "/blɑ̃/",
-        "definition": "De la couleur de la neige fraîche."
+        "definition": "Comme la neige ou le lait."
       },
       "options": [
         {
@@ -1780,6 +1780,100 @@
       "tags": [
         "Descriptions & Adjectifs",
         "Apparence physique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:fonce:adjective#agreement:fs",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "la viande ___",
+        "transcription": "/fɔ̃se/",
+        "definition": "Pas pâle, avec beaucoup de noir."
+      },
+      "options": [
+        {
+          "value": "foncé",
+          "label": "foncé"
+        },
+        {
+          "value": "foncée",
+          "label": "foncée"
+        },
+        {
+          "value": "foncés",
+          "label": "foncés"
+        },
+        {
+          "value": "foncées",
+          "label": "foncées"
+        }
+      ],
+      "answer": "foncée",
+      "explain": "« la viande » is feminine singular, so « foncé » becomes « foncée ».",
+      "source": {
+        "entry": "fr:fonce:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=fonc%C3%A9"
+      },
+      "tags": [
+        "Couleurs",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:fonce:adjective#agreement:ms",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "le résultat ___",
+        "transcription": "/fɔ̃se/",
+        "definition": "Pas pâle, avec beaucoup de noir."
+      },
+      "options": [
+        {
+          "value": "foncé",
+          "label": "foncé"
+        },
+        {
+          "value": "foncée",
+          "label": "foncée"
+        },
+        {
+          "value": "foncés",
+          "label": "foncés"
+        },
+        {
+          "value": "foncées",
+          "label": "foncées"
+        }
+      ],
+      "answer": "foncé",
+      "explain": "« le résultat » is masculine singular, so « foncé » stays « foncé ».",
+      "source": {
+        "entry": "fr:fonce:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=fonc%C3%A9"
+      },
+      "tags": [
+        "Couleurs",
+        "Général"
       ]
     },
     {
@@ -3383,7 +3477,7 @@
         "text": "l'expérience ___",
         "emoji": "⚫",
         "transcription": "/nwaʁ/",
-        "definition": "De la couleur de la nuit sombre."
+        "definition": "La teinte la plus foncée, comme la nuit."
       },
       "options": [
         {
@@ -3431,7 +3525,7 @@
         "text": "le visage ___",
         "emoji": "⚫",
         "transcription": "/nwaʁ/",
-        "definition": "De la couleur de la nuit sombre."
+        "definition": "La teinte la plus foncée, comme la nuit."
       },
       "options": [
         {
@@ -4505,6 +4599,100 @@
       },
       "tags": [
         "Descriptions & Adjectifs",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:vif:adjective#agreement:fs",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "la vie ___",
+        "transcription": "/vif/",
+        "definition": "Très fort et facile à voir."
+      },
+      "options": [
+        {
+          "value": "vif",
+          "label": "vif"
+        },
+        {
+          "value": "vive",
+          "label": "vive"
+        },
+        {
+          "value": "vifs",
+          "label": "vifs"
+        },
+        {
+          "value": "vives",
+          "label": "vives"
+        }
+      ],
+      "answer": "vive",
+      "explain": "« la vie » is feminine singular, so « vif » becomes « vive ».",
+      "source": {
+        "entry": "fr:vif:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=vif"
+      },
+      "tags": [
+        "Couleurs",
+        "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:vif:adjective#agreement:ms",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "l'escalier ___",
+        "transcription": "/vif/",
+        "definition": "Très fort et facile à voir."
+      },
+      "options": [
+        {
+          "value": "vif",
+          "label": "vif"
+        },
+        {
+          "value": "vive",
+          "label": "vive"
+        },
+        {
+          "value": "vifs",
+          "label": "vifs"
+        },
+        {
+          "value": "vives",
+          "label": "vives"
+        }
+      ],
+      "answer": "vif",
+      "explain": "« l'escalier » is masculine singular, so « vif » stays « vif ».",
+      "source": {
+        "entry": "fr:vif:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=vif"
+      },
+      "tags": [
+        "Couleurs",
         "Général"
       ]
     },

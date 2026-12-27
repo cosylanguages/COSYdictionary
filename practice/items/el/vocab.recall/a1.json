@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1210,
+  "count": 1215,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1609,10 +1609,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που δεν είναι κλειστός"
+        "text": "Όχι έντονος, με πολύ άσπρο."
       },
       "answer": "ανοιχτός",
-      "explain": "« ανοιχτός » means: που δεν είναι κλειστός Example: Η πόρτα είναι ανοιχτή.",
+      "explain": "« ανοιχτός » means: Όχι έντονος, με πολύ άσπρο. Example: Ο τόνος είναι ανοιχτός.",
       "source": {
         "entry": "el:anoichtos:adjective",
         "repo": "COSYdictionary",
@@ -1622,7 +1622,7 @@
         "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%BF%CE%B9%CF%87%CF%84%CF%8C%CF%82"
       },
       "tags": [
-        "descriptors",
+        "colors",
         "general"
       ]
     },
@@ -2762,6 +2762,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:asimi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Όπως ένα γκρι μέταλλο που γυαλίζει."
+      },
+      "answer": "ασημί",
+      "explain": "« ασημί » means: Όπως ένα γκρι μέταλλο που γυαλίζει. Example: Το κινητό μου είναι ασημί.",
+      "source": {
+        "entry": "el:asimi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%83%CE%B7%CE%BC%CE%AF"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:aspro:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -2770,10 +2797,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Που έχει το χρώμα του χιονιού ή του γάλακτος."
+        "text": "Όπως το χιόνι ή το γάλα."
       },
       "answer": "άσπρος",
-      "explain": "« άσπρος » means: Που έχει το χρώμα του χιονιού ή του γάλακτος. Example: Το σπίτι έχει άσπρο χρώμα.",
+      "explain": "« άσπρος » means: Όπως το χιόνι ή το γάλα. Example: Ο τοίχος είναι άσπρος.",
       "source": {
         "entry": "el:aspro:adjective",
         "repo": "COSYdictionary",
@@ -3298,6 +3325,33 @@
       "tags": [
         "grammar",
         "pronouns"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:bez:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Πολύ ανοιχτό καφέ, όπως η άμμος."
+      },
+      "answer": "μπεζ",
+      "explain": "« μπεζ » means: Πολύ ανοιχτό καφέ, όπως η άμμος. Example: Η πολυθρόνα είναι μπεζ.",
+      "source": {
+        "entry": "el:bez:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CF%80%CE%B5%CE%B6"
+      },
+      "tags": [
+        "colors",
+        "general"
       ]
     },
     {
@@ -4336,10 +4390,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "οπτική ιδιότητα του φωτός"
+        "text": "Το κόκκινο, το μπλε και το πράσινο είναι παραδείγματα."
       },
       "answer": "χρώμα",
-      "explain": "« χρώμα » means: οπτική ιδιότητα του φωτός Example: Το αγαπημένο μου χρώμα είναι το μπλε.",
+      "explain": "« χρώμα » means: Το κόκκινο, το μπλε και το πράσινο είναι παραδείγματα. Example: Τι χρώμα έχει το αυτοκίνητό σας;",
       "source": {
         "entry": "el:chroma:noun",
         "repo": "COSYdictionary",
@@ -4349,8 +4403,8 @@
         "entry": "vocabulary/el/index.html?word=%CF%87%CF%81%CF%8E%CE%BC%CE%B1"
       },
       "tags": [
-        "general",
-        "common_things"
+        "colors",
+        "general"
       ]
     },
     {
@@ -4378,6 +4432,33 @@
       "tags": [
         "technology",
         "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:chromatizo:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Βάζω κόκκινο, μπλε ή πράσινο σε μια ζωγραφιά."
+      },
+      "answer": "χρωματίζω",
+      "explain": "« χρωματίζω » means: Βάζω κόκκινο, μπλε ή πράσινο σε μια ζωγραφιά. Example: Κάθε βράδυ χρωματίζω μια εικόνα.",
+      "source": {
+        "entry": "el:chromatizo:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%87%CF%81%CF%89%CE%BC%CE%B1%CF%84%CE%AF%CE%B6%CF%89"
+      },
+      "tags": [
+        "colors",
+        "general"
       ]
     },
     {
@@ -4444,10 +4525,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που έχει το χρώμα του πολύτιμου μετάλλου"
+        "text": "Όπως ένα ακριβό κίτρινο μέταλλο."
       },
       "answer": "χρυσός",
-      "explain": "« χρυσός » means: που έχει το χρώμα του πολύτιμου μετάλλου Example: Φοράει ένα χρυσό δαχτυλίδι.",
+      "explain": "« χρυσός » means: Όπως ένα ακριβό κίτρινο μέταλλο. Example: Ο σταυρός είναι χρυσός.",
       "source": {
         "entry": "el:chryso:adjective",
         "repo": "COSYdictionary",
@@ -10187,6 +10268,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:foteinos:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Πολύ δυνατός και εύκολος να τον δεις."
+      },
+      "answer": "φωτεινός",
+      "explain": "« φωτεινός » means: Πολύ δυνατός και εύκολος να τον δεις. Example: Αυτός ο τόνος είναι φωτεινός.",
+      "source": {
+        "entry": "el:foteinos:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CF%89%CF%84%CE%B5%CE%B9%CE%BD%CF%8C%CF%82"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:fotia:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -11383,10 +11491,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ενδιάμεσο χρώμα μεταξύ άσπρου και μαύρου"
+        "text": "Ανάμεσα στο μαύρο και το άσπρο."
       },
       "answer": "γκρι",
-      "explain": "« γκρι » means: ενδιάμεσο χρώμα μεταξύ άσπρου και μαύρου Example: Τα σύννεφα είναι γκρι.",
+      "explain": "« γκρι » means: Ανάμεσα στο μαύρο και το άσπρο. Example: Σήμερα ο ουρανός είναι γκρι.",
       "source": {
         "entry": "el:gktri:adjective",
         "repo": "COSYdictionary",
@@ -12760,10 +12868,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Που έχει το χρώμα του ροφήματος από καβουρδισμένους κόκκους."
+        "text": "Όπως η σοκολάτα."
       },
       "answer": "καφέ",
-      "explain": "« καφέ » means: Που έχει το χρώμα του ροφήματος από καβουρδισμένους κόκκους. Example: Ο σκύλος είναι καφέ.",
+      "explain": "« καφέ » means: Όπως η σοκολάτα. Example: Τα παπούτσια μου είναι καφέ.",
       "source": {
         "entry": "el:kafe:adjective",
         "repo": "COSYdictionary",
@@ -14569,10 +14677,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που έχει το χρώμα του ήλιου"
+        "text": "Όπως η μπανάνα ή ο ήλιος."
       },
       "answer": "κίτρινος",
-      "explain": "« κίτρινος » means: που έχει το χρώμα του ήλιου Example: Το λεμόνι είναι κίτρινο.",
+      "explain": "« κίτρινος » means: Όπως η μπανάνα ή ο ήλιος. Example: Ο φάκελος είναι κίτρινος.",
       "source": {
         "entry": "el:kitrino:adjective",
         "repo": "COSYdictionary",
@@ -14893,10 +15001,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που έχει το χρώμα του αίματος"
+        "text": "Όπως το αίμα ή η ντομάτα."
       },
       "answer": "κόκκινος",
-      "explain": "« κόκκινος » means: που έχει το χρώμα του αίματος Example: Φοράει κόκκινο μπλουζάκι.",
+      "explain": "« κόκκινος » means: Όπως το αίμα ή η ντομάτα. Example: Ο τοίχος είναι κόκκινος.",
       "source": {
         "entry": "el:kokkino:adjective",
         "repo": "COSYdictionary",
@@ -17080,10 +17188,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που έχει το χρώμα της νύχτας"
+        "text": "Ο πιο σκοτεινός τόνος, όπως η νύχτα."
       },
       "answer": "μαύρος",
-      "explain": "« μαύρος » means: που έχει το χρώμα της νύχτας Example: Ο γάτος είναι μαύρος.",
+      "explain": "« μαύρος » means: Ο πιο σκοτεινός τόνος, όπως η νύχτα. Example: Ο σκύλος μου είναι μαύρος.",
       "source": {
         "entry": "el:mayro:adjective",
         "repo": "COSYdictionary",
@@ -18592,10 +18700,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "χρώμα μεταξύ μπλε και κόκκινου"
+        "text": "Ανάμεσα στο κόκκινο και το μπλε."
       },
       "answer": "μωβ",
-      "explain": "« μωβ » means: χρώμα μεταξύ μπλε και κόκκινου Example: Το λουλούδι είναι μωβ.",
+      "explain": "« μωβ » means: Ανάμεσα στο κόκκινο και το μπλε. Example: Έχω ένα μωβ φουλάρι.",
       "source": {
         "entry": "el:mov:adjective",
         "repo": "COSYdictionary",
@@ -18943,10 +19051,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που έχει το χρώμα της θάλασσας"
+        "text": "Όπως η θάλασσα."
       },
       "answer": "μπλε",
-      "explain": "« μπλε » means: που έχει το χρώμα της θάλασσας Example: Ο ουρανός είναι μπλε σήμερα.",
+      "explain": "« μπλε » means: Όπως η θάλασσα. Example: Το πουκάμισό μου είναι μπλε.",
       "source": {
         "entry": "el:mple:adjective",
         "repo": "COSYdictionary",
@@ -24397,10 +24505,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που έχει το χρώμα του εσπεριδοειδούς καρπού"
+        "text": "Ανάμεσα στο κόκκινο και το κίτρινο, όπως το καρότο."
       },
       "answer": "πορτοκαλής",
-      "explain": "« πορτοκαλής » means: που έχει το χρώμα του εσπεριδοειδούς καρπού Example: Το πορτοκάλι είναι πορτοκαλί.",
+      "explain": "« πορτοκαλής » means: Ανάμεσα στο κόκκινο και το κίτρινο, όπως το καρότο. Example: Ο καναπές είναι πορτοκαλής.",
       "source": {
         "entry": "el:portokali:adjective",
         "repo": "COSYdictionary",
@@ -24829,10 +24937,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που έχει το χρώμα του γρασιδιού"
+        "text": "Όπως το γρασίδι."
       },
       "answer": "πράσινος",
-      "explain": "« πράσινος » means: που έχει το χρώμα του γρασιδιού Example: Το γρασίδι είναι πράσινο.",
+      "explain": "« πράσινος » means: Όπως το γρασίδι. Example: Ο καναπές είναι πράσινος.",
       "source": {
         "entry": "el:prasino:adjective",
         "repo": "COSYdictionary",
@@ -25963,10 +26071,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ανοιχτό κόκκινο χρώμα"
+        "text": "Ανάμεσα στο κόκκινο και το άσπρο."
       },
       "answer": "ροζ",
-      "explain": "« ροζ » means: ανοιχτό κόκκινο χρώμα Example: Αγόρασε μια ροζ τσάντα.",
+      "explain": "« ροζ » means: Ανάμεσα στο κόκκινο και το άσπρο. Example: Φοράει ροζ μπλούζα.",
       "source": {
         "entry": "el:roz:adjective",
         "repo": "COSYdictionary",
@@ -27111,6 +27219,33 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:skouros:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Όχι χλωμός, με πολύ μαύρο."
+      },
+      "answer": "σκούρος",
+      "explain": "« σκούρος » means: Όχι χλωμός, με πολύ μαύρο. Example: Ο καναπές είναι σκούρος.",
+      "source": {
+        "entry": "el:skouros:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CE%BA%CE%BF%CF%8D%CF%81%CE%BF%CF%82"
+      },
+      "tags": [
+        "colors",
         "general"
       ]
     },

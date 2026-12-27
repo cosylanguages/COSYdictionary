@@ -19,7 +19,7 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "adjective",
     "sense_group": "ka:იისფერი:adjective"
@@ -143,11 +143,13 @@
       }
     },
     "theme": "colors",
-    "sub_theme": "descriptors",
-    "updated": "2026-12-13",
-    "no_antonym": true,
+    "sub_theme": "general",
+    "updated": "2026-12-27",
     "pos": "adjective",
-    "sense_group": "ka:მუქი:adjective"
+    "sense_group": "ka:მუქი:adjective",
+    "antonym_ids": [
+      "ka:gia:adjective"
+    ]
   },
   {
     "id": "ka:motsispro:adjective",
@@ -244,12 +246,87 @@
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
     "plural_form": "ფერები",
     "sense_group": "ka:ფერი:noun"
+  },
+  {
+    "id": "ka:kashkasha:adjective",
+    "word": "კაშკაშა",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "kashkasha",
+    "emoji": "✨",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "რომელიც ძლიერ შუქს ან ფერს ასხივებს."
+        ],
+        "examples": [
+          "კაშკაშა მზე დილით ამოვიდა."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "ka:კაშკაშა:adjective"
+  },
+  {
+    "id": "ka:okrosperi:adjective",
+    "word": "ოქროსფერი",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "okrosperi",
+    "emoji": "🟡",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ოქროს ფერის, მოყვითალო-მოყავისფრო."
+        ],
+        "examples": [
+          "ოქროსფერი შუქი ოთახში ანათებდა."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "ka:ოქროსფერი:adjective"
+  },
+  {
+    "id": "ka:vertskhlisperi:adjective",
+    "word": "ვერცხლისფერი",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "vertskhlisperi",
+    "emoji": "⚪",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ვერცხლის ფერის, მოვერცხლისფრო-ნაცრისფერი."
+        ],
+        "examples": [
+          "ვერცხლისფერი მანქანა ეზოში დგას."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "ka:ვერცხლისფერი:adjective"
   }
 ]

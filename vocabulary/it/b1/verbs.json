@@ -26,7 +26,7 @@
     },
     "theme": "family",
     "sub_theme": "relationships",
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "transcription": "/sos.teˈneː.re/",
     "emoji": "🤲",
     "is_irregular": true,
@@ -66,11 +66,11 @@
     "unresolved_synonyms": [
       "supportare"
     ],
-    "unresolved_antonyms": [
-      "ostacolare"
-    ],
     "replaces": "sostenere",
-    "sense_index": 1
+    "sense_index": 1,
+    "antonym_ids": [
+      "it:ostacolare:verb"
+    ]
   },
   {
     "id": "it:coincidere:verb",
@@ -339,7 +339,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-17",
+    "updated": "2026-12-27",
     "transcription": "/kon.si.deˈraː.re/",
     "emoji": "🤔",
     "no_antonym": true,
@@ -369,10 +369,8 @@
     "pos": "verb",
     "sense_group": "it:considerare:verb",
     "synonym_ids": [
-      "it:valutare:verb"
-    ],
-    "unresolved_synonyms": [
-      "esaminare"
+      "it:valutare:verb",
+      "it:esaminare:verb"
     ],
     "replaces": "considerare"
   },

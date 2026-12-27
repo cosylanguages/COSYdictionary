@@ -9,16 +9,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "So wie eine Rose."
+          "Wie Blut oder eine Tomate."
         ],
         "examples": [
-          "Sie hat eine rote Tasche."
+          "Meine Tasche ist rot."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "emoji": "🟥",
     "no_antonym": true,
     "pos": "adjective",
@@ -34,16 +34,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "So wie der Himmel ohne Wolken."
+          "Wie der Himmel bei Sonne."
         ],
         "examples": [
-          "Sein Auto ist blau."
+          "Sein Pullover ist blau."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "emoji": "🟦",
     "no_antonym": true,
     "pos": "adjective",
@@ -59,16 +59,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "So wie das Gras."
+          "Wie Gras."
         ],
         "examples": [
-          "Sie trägt ein grünes Kleid."
+          "Das Sofa ist grün."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "emoji": "🟩",
     "no_antonym": true,
     "pos": "adjective",
@@ -84,20 +84,22 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Die Farbe von Schnee habend."
+          "Wie Schnee oder Milch."
         ],
         "examples": [
-          "Die Wände sind weiß."
+          "Die Wand ist weiß."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "emoji": "⬜",
-    "no_antonym": true,
     "pos": "adjective",
-    "sense_group": "de:weiß:adjective"
+    "sense_group": "de:weiß:adjective",
+    "antonym_ids": [
+      "de:schwarz:adjective"
+    ]
   },
   {
     "id": "de:schwarz:adjective",
@@ -109,20 +111,22 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "So wie die Nacht."
+          "Der dunkelste Ton, wie die Nacht."
         ],
         "examples": [
-          "Er trägt einen schwarzen Mantel."
+          "Mein Rucksack ist schwarz."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "emoji": "⬛",
-    "no_antonym": true,
     "pos": "adjective",
-    "sense_group": "de:schwarz:adjective"
+    "sense_group": "de:schwarz:adjective",
+    "antonym_ids": [
+      "de:weiss:adjective"
+    ]
   },
   {
     "id": "de:gelb:adjective",
@@ -134,16 +138,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Die Farbe der Sonne habend."
+          "Wie eine Banane oder die Sonne."
         ],
         "examples": [
-          "Sie hat einen gelben Regenschirm."
+          "Das Taxi ist gelb."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "emoji": "🟨",
     "no_antonym": true,
     "pos": "adjective",
@@ -159,16 +163,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Die Farbe von Holz habend."
+          "Wie Kaffee oder Schokolade."
         ],
         "examples": [
-          "Sie hat braune Augen."
+          "Meine Schuhe sind braun."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
@@ -187,13 +191,13 @@
           "Zwischen Schwarz und Weiß."
         ],
         "examples": [
-          "Er hat graues Haar."
+          "Heute ist der Himmel grau."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
@@ -209,16 +213,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Blassrot."
+          "Zwischen Rot und Weiß."
         ],
         "examples": [
-          "Sie bevorzugt Rosa gegenüber Rot."
+          "Sein Hemd ist rosa."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
@@ -260,16 +264,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Eine Farbe zwischen rot und blau."
+          "Zwischen Rot und Blau."
         ],
         "examples": [
-          "Das Hemd ist lila."
+          "Mein Schal ist lila."
         ]
       }
     },
     "theme": "colors",
-    "sub_theme": "primary_colors",
-    "updated": "2026-12-13",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "adjective",
     "sense_group": "de:lila:adjective"
@@ -284,19 +288,228 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "So wie die Sonne am Abend."
+          "Zwischen Rot und Gelb, wie eine Karotte."
         ],
         "examples": [
-          "Die Jacke ist orange."
+          "Ihr Mantel ist orange."
         ]
       }
     },
     "theme": "colors",
     "sub_theme": "general",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
     "sense_group": "de:orange:adjective"
+  },
+  {
+    "id": "de:farbe:noun",
+    "word": "Farbe",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈfaʁbə/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Rot, Blau und Grün sind Beispiele dafür."
+        ],
+        "examples": [
+          "Welche Farbe hat Ihr Auto?"
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "die",
+    "gender": "feminine",
+    "plural_form": "Farben",
+    "pos": "noun",
+    "sense_group": "de:farbe:noun"
+  },
+  {
+    "id": "de:ausmalen:verb",
+    "word": "ausmalen",
+    "language": "de",
+    "pos": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "colors",
+    "sub_theme": "general",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Bild mit Stiften bunt machen."
+        ],
+        "examples": [
+          "Ich möchte das Bild ausmalen."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "de:ausmalen:verb",
+    "transcription": "/ˈaʊ̯sˌmaːlən/"
+  },
+  {
+    "id": "de:hell:adjective",
+    "word": "hell",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/hɛl/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Nicht kräftig, mit viel Weiß."
+        ],
+        "examples": [
+          "Das Blau ist sehr hell."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "de:hell:adjective",
+    "antonym_ids": [
+      "de:dunkel:adjective"
+    ]
+  },
+  {
+    "id": "de:dunkel:adjective",
+    "word": "dunkel",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈdʊŋkl̩/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Nicht blass, mit viel Schwarz."
+        ],
+        "examples": [
+          "Der Anzug ist dunkel."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "adjective",
+    "sense_group": "de:dunkel:adjective",
+    "antonym_ids": [
+      "de:hell:adjective"
+    ]
+  },
+  {
+    "id": "de:leuchtend:adjective",
+    "word": "leuchtend",
+    "language": "de",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "colors",
+    "sub_theme": "general",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Sehr kräftig und gut zu sehen."
+        ],
+        "examples": [
+          "Das Rot ist leuchtend und schön."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "de:leuchtend:adjective",
+    "transcription": "/ˈlɔɪ̯çtn̩t/"
+  },
+  {
+    "id": "de:golden:adjective",
+    "word": "golden",
+    "language": "de",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "colors",
+    "sub_theme": "general",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Wie ein teures gelbes Metall."
+        ],
+        "examples": [
+          "Die Uhr ist golden."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "de:golden:adjective",
+    "transcription": "/ˈɡɔldn̩/"
+  },
+  {
+    "id": "de:silbern:adjective",
+    "word": "silbern",
+    "language": "de",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "colors",
+    "sub_theme": "general",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Wie ein graues Metall, das glänzt."
+        ],
+        "examples": [
+          "Mein Handy ist silbern."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "de:silbern:adjective",
+    "transcription": "/ˈzɪlbɐn/"
+  },
+  {
+    "id": "de:beige:adjective",
+    "word": "beige",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/beːʃ/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein sehr blasses Braun, wie Sand."
+        ],
+        "examples": [
+          "Der Sessel ist beige."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adjective",
+    "sense_group": "de:beige:adjective"
   }
 ]

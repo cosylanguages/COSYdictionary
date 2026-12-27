@@ -183,7 +183,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "transcription": "/im.peˈdiː.re/",
     "emoji": "🛑",
     "sub_theme": "mental_cognition",
@@ -204,13 +204,11 @@
     "pos": "verb",
     "sense_group": "it:impedire:verb",
     "synonym_ids": [
-      "it:prevenire:verb"
+      "it:prevenire:verb",
+      "it:ostacolare:verb"
     ],
     "antonym_ids": [
       "it:permettere:verb"
-    ],
-    "unresolved_synonyms": [
-      "ostacolare"
     ]
   },
   {
@@ -325,7 +323,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "transcription": "/inˈsis.te.re/",
     "emoji": "🔁",
     "related_forms": [
@@ -350,11 +348,13 @@
     "pos": "verb",
     "sense_group": "it:insistere:verb",
     "unresolved_synonyms": [
-      "persistere",
       "ribadire"
     ],
     "unresolved_antonyms": [
       "desistere"
+    ],
+    "synonym_ids": [
+      "it:persistere:verb"
     ]
   },
   {
@@ -1283,7 +1283,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "transcription": "/am.miˈraː.re/",
     "emoji": "🤩",
     "no_antonym": true,
@@ -1305,8 +1305,10 @@
     "pos": "verb",
     "sense_group": "it:ammirare:verb",
     "unresolved_synonyms": [
-      "contemplare",
       "stimare"
+    ],
+    "synonym_ids": [
+      "it:contemplare:verb"
     ]
   },
   {
@@ -1829,7 +1831,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "transcription": "/re.aˈdʒiː.re/",
     "emoji": "⚡",
     "no_antonym": true,
@@ -1849,10 +1851,8 @@
     "pos": "verb",
     "sense_group": "it:reagire:verb",
     "synonym_ids": [
-      "it:rispondere:verb"
-    ],
-    "unresolved_synonyms": [
-      "replicare"
+      "it:rispondere:verb",
+      "it:replicare:verb"
     ]
   },
   {

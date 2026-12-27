@@ -614,13 +614,13 @@
         "emoji": "💭"
       },
       "A2": {
-        "id": "it:nazionale:adjective",
-        "word": "nazionale",
+        "id": "it:fritto:adjective",
+        "word": "fritto",
         "pos": "adjective",
-        "definition": "Che appartiene o si riferisce all'intera nazione.",
-        "example": "La squadra nazionale di calcio gioca la partita stasera.",
-        "transcription": "/nat.tsjoˈnaː.le/",
-        "emoji": "🇮🇹"
+        "definition": "Cotto in olio o grasso bollente.",
+        "example": "I bambini adorano mangiare il pesce fritto.",
+        "transcription": "/ˈfrit.to/",
+        "emoji": "🍟"
       },
       "B1": {
         "id": "it:occasione:noun",
@@ -1287,13 +1287,15 @@
         "emoji": "⚖️"
       },
       "A2": {
-        "id": "it:fritto:adjective",
-        "word": "fritto",
-        "pos": "adjective",
-        "definition": "Cotto in olio o grasso bollente.",
-        "example": "I bambini adorano mangiare il pesce fritto.",
-        "transcription": "/ˈfrit.to/",
-        "emoji": "🍟"
+        "id": "it:energia:noun",
+        "word": "energia",
+        "pos": "noun",
+        "definition": "Capacità di produrre lavoro o luce ed elettricità.",
+        "example": "I pannelli solari producono energia pulita per la casa.",
+        "transcription": "/e.nerˈdʒiː.a/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "⚡"
       },
       "B1": {
         "id": "it:rete:noun",
@@ -1435,15 +1437,15 @@
         ]
       },
       "A2": {
-        "id": "it:energia:noun",
-        "word": "energia",
+        "id": "it:riunione:noun",
+        "word": "riunione",
         "pos": "noun",
-        "definition": "Capacità di produrre lavoro o luce ed elettricità.",
-        "example": "I pannelli solari producono energia pulita per la casa.",
-        "transcription": "/e.nerˈdʒiː.a/",
-        "article": "l'",
+        "definition": "Incontro di lavoro per discutere progetti e decisioni.",
+        "example": "Abbiamo una riunione aziendale importante alle dieci.",
+        "transcription": "/ri.uˈnjoː.ne/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "⚡"
+        "emoji": "🤝"
       },
       "B1": {
         "id": "it:prodotto:noun",
@@ -2118,15 +2120,13 @@
         "emoji": "🇺🇦"
       },
       "A2": {
-        "id": "it:riunione:noun",
-        "word": "riunione",
-        "pos": "noun",
-        "definition": "Incontro di lavoro per discutere progetti e decisioni.",
-        "example": "Abbiamo una riunione aziendale importante alle dieci.",
-        "transcription": "/ri.uˈnjoː.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🤝"
+        "id": "it:regolare:adjective",
+        "word": "regolare",
+        "pos": "adjective",
+        "definition": "Che accade a tempi o intervalli fissi.",
+        "example": "Il suo ritmo di sonno è regolare.",
+        "transcription": "/reɡoˈlare/",
+        "emoji": "🔁"
       },
       "B1": {
         "id": "it:sospettoso:adjective",
@@ -2197,13 +2197,15 @@
         ]
       },
       "A2": {
-        "id": "it:regolare:adjective",
-        "word": "regolare",
-        "pos": "adjective",
-        "definition": "Che accade a tempi o intervalli fissi.",
-        "example": "Il suo ritmo di sonno è regolare.",
-        "transcription": "/reɡoˈlare/",
-        "emoji": "🔁"
+        "id": "it:vulcano:noun",
+        "word": "vulcano",
+        "pos": "noun",
+        "definition": "Un monte che può eruttare lava.",
+        "example": "Il vulcano è spento da molti anni.",
+        "transcription": "/vul.ˈka.no/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🌋"
       },
       "B1": {
         "id": "it:incline:adjective",
@@ -2273,15 +2275,18 @@
         "emoji": "🐰"
       },
       "A2": {
-        "id": "it:vulcano:noun",
-        "word": "vulcano",
+        "id": "it:ritardo:noun",
+        "word": "ritardo",
         "pos": "noun",
-        "definition": "Un monte che può eruttare lava.",
-        "example": "Il vulcano è spento da molti anni.",
-        "transcription": "/vul.ˈka.no/",
+        "definition": "Differenza di tempo rispetto all'orario stabilito.",
+        "example": "L'aereo ha accumulato mezz'ora di ritardo a causa del maltempo.",
+        "transcription": "/riˈtar.do/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🌋"
+        "emoji": "⏱️",
+        "antonyms": [
+          "anticipo"
+        ]
       },
       "B1": {
         "id": "it:asilo:noun",
@@ -2352,18 +2357,15 @@
         "emoji": "🍌"
       },
       "A2": {
-        "id": "it:ritardo:noun",
-        "word": "ritardo",
+        "id": "it:distanza:noun",
+        "word": "distanza",
         "pos": "noun",
-        "definition": "Differenza di tempo rispetto all'orario stabilito.",
-        "example": "L'aereo ha accumulato mezz'ora di ritardo a causa del maltempo.",
-        "transcription": "/riˈtar.do/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "⏱️",
-        "antonyms": [
-          "anticipo"
-        ]
+        "definition": "Lo spazio tra due punti.",
+        "example": "La distanza tra le due città è di cento chilometri.",
+        "transcription": "/di.ˈstan.tsa/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📍"
       },
       "B1": {
         "id": "it:autore:noun",
