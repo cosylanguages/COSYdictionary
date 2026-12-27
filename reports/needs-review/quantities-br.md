@@ -1,5 +1,11 @@
 # Quantities deck (br)
 
-Candidate words with no determiner entry yet. They are unverified: a native speaker or reliable dictionary should confirm each one before it is added.
+Added from English Wiktionary and Breton Wiktionary:
 
-tout, hini ebet, netra, un nebeut, lod, forzh pehini, kalz, nebeut, un tammig, a-walc'h, muioc'h, ar muiañ
+- `br:a-walc-h:adverb` — a-walc'h “enough, quite”
+- `br:kalz:adverb` — kalz “many, a lot”
+- `br:nebeut:adverb` — nebeut “little”
+
+Remaining candidates need native review or another reliable source:
+
+tout, hini ebet, netra, un nebeut, lod, forzh pehini, muioc'h, un tammig, ar muiañ

@@ -4,7 +4,7 @@
   "lang": "ba",
   "facet": "word.vocab.recall",
   "level": "A2",
-  "count": 1212,
+  "count": 1215,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -13724,6 +13724,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:kupselek:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A2",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Халыҡтың йәки әйберҙәрҙең күп өлөшө."
+      },
+      "answer": "күпселек",
+      "explain": "« күпселек » means: Халыҡтың йәки әйберҙәрҙең күп өлөшө. Example: Күпселек кеше ҡалала йәшәй.",
+      "source": {
+        "entry": "ba:kupselek:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a2/general.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%BA%D2%AF%D0%BF%D1%81%D0%B5%D0%BB%D0%B5%D0%BA"
+      },
+      "tags": [
+        "general",
+        "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:kura:postposition#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ba",
@@ -15556,6 +15583,60 @@
       "tags": [
         "society",
         "culture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:milliard:number#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A2",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "1 000 000 000 һанына тиң миҡдар"
+      },
+      "answer": "миллиард",
+      "explain": "« миллиард » means: 1 000 000 000 һанына тиң миҡдар Example: Ҡала бюджеты миллиард һумға артты.",
+      "source": {
+        "entry": "ba:milliard:number",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a2/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%B0%D1%80%D0%B4"
+      },
+      "tags": [
+        "numbers",
+        "cardinal_numbers"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:million:number#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A2",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "1 000 000 һанына тиң миҡдар"
+      },
+      "answer": "миллион",
+      "explain": "« миллион » means: 1 000 000 һанына тиң миҡдар Example: Миллион китап баҫып сығарылды.",
+      "source": {
+        "entry": "ba:million:number",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a2/numbers.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%BC%D0%B8%D0%BB%D0%BB%D0%B8%D0%BE%D0%BD"
+      },
+      "tags": [
+        "numbers",
+        "cardinal_numbers"
       ]
     },
     {

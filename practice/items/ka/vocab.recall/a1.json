@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1073,
+  "count": 1076,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -934,10 +934,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "უარყოფითი რაოდენობითი განსაზღვრება, რომელიც გამორიცხავს ყველა ელემენტს."
+        "text": "არავინ, არაფერი."
       },
       "answer": "არცერთი",
-      "explain": "« არცერთი » means: უარყოფითი რაოდენობითი განსაზღვრება, რომელიც გამორიცხავს ყველა ელემენტს. Example: არცერთი მოსწავლე არ დარჩა.",
+      "explain": "« არცერთი » means: არავინ, არაფერი. Example: არცერთი ადამიანი არ დარჩა.",
       "source": {
         "entry": "ka:artserti:determiner",
         "repo": "COSYdictionary",
@@ -8578,7 +8578,7 @@
         "text": "რიგით ამბობს რიცხვებს."
       },
       "answer": "ითვლის",
-      "explain": "« ითვლის » means: რიგით ამბობს რიცხვებს. Example: ბავშვი ათამდე ითვლის.",
+      "explain": "« ითვლის » means: რიგით ამბობს რიცხვებს. Example: ადამიანი ათამდე ითვლის.",
       "source": {
         "entry": "ka:itvlis:verb",
         "repo": "COSYdictionary",
@@ -15965,6 +15965,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:nebsmieri:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "ყველა, არჩევანის გარეშე."
+      },
+      "answer": "ნებისმიერი",
+      "explain": "« ნებისმიერი » means: ყველა, არჩევანის გარეშე. Example: ნებისმიერი ადამიანი შეიძლება დარეგისტრირდეს.",
+      "source": {
+        "entry": "ka:nebsmieri:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/grammar.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9C%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%E1%83%9B%E1%83%98%E1%83%94%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "grammar",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:nela:adverb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ka",
@@ -18538,10 +18565,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ყველა ერთეულს გამოხატავს დროის ან სივრცის მონაკვეთში."
+        "text": "ყველა ერთეული."
       },
       "answer": "ყოველ",
-      "explain": "« ყოველ » means: ყველა ერთეულს გამოხატავს დროის ან სივრცის მონაკვეთში. Example: ყოველ დილით ვვარჯიშობ.",
+      "explain": "« ყოველ » means: ყველა ერთეული. Example: ყოველ დილით ვვარჯიშობ.",
       "source": {
         "entry": "ka:qovel:determiner",
         "repo": "COSYdictionary",
@@ -18754,10 +18781,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "რაოდენობითი განსაზღვრება, რომელიც მოიცავს მთელ ჯგუფს."
+        "text": "მთელი ჯგუფი."
       },
       "answer": "ყველა",
-      "explain": "« ყველა » means: რაოდენობითი განსაზღვრება, რომელიც მოიცავს მთელ ჯგუფს. Example: ყველა მოსწავლე წავიდა.",
+      "explain": "« ყველა » means: მთელი ჯგუფი. Example: ყველა ადამიანი წავიდა.",
       "source": {
         "entry": "ka:qvela:determiner",
         "repo": "COSYdictionary",
@@ -19162,7 +19189,7 @@
         "text": "მცირე, მაგრამ ერთზე მეტი რაოდენობა."
       },
       "answer": "რამდენიმე",
-      "explain": "« რამდენიმე » means: მცირე, მაგრამ ერთზე მეტი რაოდენობა. Example: რამდენიმე სტუდენტი დარჩა.",
+      "explain": "« რამდენიმე » means: მცირე, მაგრამ ერთზე მეტი რაოდენობა. Example: რამდენიმე ადამიანი დარჩა.",
       "source": {
         "entry": "ka:ramdenime:determiner",
         "repo": "COSYdictionary",
@@ -20524,6 +20551,33 @@
       "tags": [
         "housing",
         "building_types"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:sakmarisi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "საჭირო რაოდენობის."
+      },
+      "answer": "საკმარისი",
+      "explain": "« საკმარისი » means: საჭირო რაოდენობის. Example: ჩვენ გვაქვს საკმარისი დრო.",
+      "source": {
+        "entry": "ka:sakmarisi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/grammar.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%90%E1%83%99%E1%83%9B%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1%E1%83%98"
+      },
+      "tags": [
+        "grammar",
+        "general"
       ]
     },
     {
@@ -27016,10 +27070,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "რაოდენობითი განსაზღვრება მცირე რაოდენობისთვის."
+        "text": "მცირე რაოდენობა."
       },
       "answer": "ცოტა",
-      "explain": "« ცოტა » means: რაოდენობითი განსაზღვრება მცირე რაოდენობისთვის. Example: ცოტა დრო დარჩა.",
+      "explain": "« ცოტა » means: მცირე რაოდენობა. Example: ცოტა დრო დარჩა.",
       "source": {
         "entry": "ka:tsota:determiner",
         "repo": "COSYdictionary",
@@ -28840,6 +28894,33 @@
       "tags": [
         "media",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:zogierti:pronoun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "გარკვეული ნაწილი, ყველა არა."
+      },
+      "answer": "ზოგიერთი",
+      "explain": "« ზოგიერთი » means: გარკვეული ნაწილი, ყველა არა. Example: ზოგიერთი ადამიანი აქ არ არის.",
+      "source": {
+        "entry": "ka:zogierti:pronoun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/grammar.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%96%E1%83%9D%E1%83%92%E1%83%98%E1%83%94%E1%83%A0%E1%83%97%E1%83%98"
+      },
+      "tags": [
+        "grammar",
+        "pronouns"
       ]
     },
     {

@@ -1,5 +1,12 @@
 # Quantities deck (hy)
 
-Candidate words with no determiner entry yet. They are unverified: a native speaker or reliable dictionary should confirm each one before it is added.
+Added from English Wiktionary:
 
-ամբողջ, ոչինչ, մի քանի, որոշ, ցանկացած, շատ, քիչ, մի քիչ, բավական, ավելի, մեծ մասը
+- `hy:shat:adjective` — շատ “a lot of, many, much”
+- `hy:kich:adjective` — քիչ “few, little”
+- `hy:bavakan:adjective` — բավական “enough, sufficient”
+- `hy:aveli:adverb` — ավելի “more”
+
+Remaining candidates need native review or another reliable source:
+
+ամբողջ, ոչինչ, մի քանի, որոշ, ցանկացած, մի քիչ, մեծ մասը

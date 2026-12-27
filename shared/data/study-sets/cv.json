@@ -5,7 +5,7 @@
     {
       "id": "numbers",
       "label": "Numbers",
-      "entries": 110,
+      "entries": 112,
       "sets": [
         {
           "id": "numbers:0-9",
@@ -124,7 +124,7 @@
         {
           "id": "numbers:large",
           "label": "Large numbers",
-          "count": 10,
+          "count": 12,
           "ids": [
             "cv:cer:number",
             "cv:ik-cer:number",
@@ -135,7 +135,9 @@
             "cv:chich-cer:number",
             "cv:sakar-cer:number",
             "cv:takhar-cer:number",
-            "cv:pin:number"
+            "cv:pin:number",
+            "cv:million:number",
+            "cv:milliard:number"
           ]
         },
         {
@@ -160,6 +162,7 @@
         {
           "id": "numbers:ordinal",
           "label": "Ordinal numbers",
+          "level": "A2",
           "count": 10,
           "ids": [
             "cv:perremesh:number",
@@ -178,17 +181,21 @@
           "id": "numbers:quantities",
           "label": "Quantities",
           "level": "A1",
-          "count": 3,
+          "count": 7,
           "ids": [
             "cv:pur:determiner",
             "cv:numay:determiner",
-            "cv:sakhal:determiner"
+            "cv:sakhal:determiner",
+            "cv:petem:determiner",
+            "cv:temice:determiner",
+            "cv:citelekle:adjective",
+            "cv:kashtakh:adverb"
           ]
         },
         {
           "id": "numbers:all",
           "label": "All numbers",
-          "count": 110,
+          "count": 112,
           "ids": [
             "cv:nol:number",
             "cv:perre:number",
@@ -299,7 +306,9 @@
             "cv:chich-cer:number",
             "cv:sakar-cer:number",
             "cv:takhar-cer:number",
-            "cv:pin:number"
+            "cv:pin:number",
+            "cv:million:number",
+            "cv:milliard:number"
           ]
         }
       ]

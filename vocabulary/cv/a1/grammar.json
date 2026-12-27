@@ -525,7 +525,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Пысӑк шутри япаласене кӑтартакан сӑмах."
+          "Пысӑк шут."
         ],
         "examples": [
           "Нумай ҫын килчӗ."
@@ -534,7 +534,7 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-13",
+    "updated": "2026-12-26",
     "no_emoji": true,
     "no_antonym": true,
     "sense_group": "cv:нумай:determiner"
@@ -786,7 +786,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Кӗҫӗн шутри япаласене кӑтартакан сӑмах."
+          "Кӗҫӗн шут."
         ],
         "examples": [
           "Сахал вӑхӑт юлчӗ."
@@ -795,7 +795,7 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-13",
+    "updated": "2026-12-26",
     "no_emoji": true,
     "no_antonym": true,
     "sense_group": "cv:сахал:determiner"
@@ -815,16 +815,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Тулли төркӗме кӑтартакан сӑмах."
+          "Тулли төркӗм."
         ],
         "examples": [
-          "Пур ачасем килчӗҫ."
+          "Пур ҫын килчӗ."
         ]
       }
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-13",
+    "updated": "2026-12-26",
     "no_emoji": true,
     "no_antonym": true,
     "sense_group": "cv:пур:determiner"
@@ -1279,5 +1279,115 @@
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
     ],
     "status": "needs_review"
+  },
+  {
+    "id": "cv:petem:determiner",
+    "word": "пӗтӗм",
+    "language": "cv",
+    "pos": "determiner",
+    "unit_type": "word",
+    "morphology": {
+      "determiner_type": "quantifier"
+    },
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "pĕtĕm",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Тулли, кашни пайӗ."
+        ],
+        "examples": [
+          "Пӗтӗм ҫемье музейа кайрӗ."
+        ]
+      }
+    },
+    "theme": "grammar",
+    "sub_theme": "pronouns",
+    "updated": "2026-12-26",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "cv:пӗтӗм:determiner"
+  },
+  {
+    "id": "cv:temice:determiner",
+    "word": "темиҫе",
+    "language": "cv",
+    "pos": "determiner",
+    "unit_type": "word",
+    "morphology": {
+      "determiner_type": "quantifier"
+    },
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "temiśe",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Нумай мар, пӗрререн ытла."
+        ],
+        "examples": [
+          "Темиҫе ҫын килчӗ."
+        ]
+      }
+    },
+    "theme": "grammar",
+    "sub_theme": "pronouns",
+    "updated": "2026-12-26",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "cv:темиҫе:determiner"
+  },
+  {
+    "id": "cv:citelekle:adjective",
+    "word": "ҫителӗклӗ",
+    "language": "cv",
+    "pos": "adjective",
+    "unit_type": "word",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "śitelĕklĕ",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кирлӗ чухлӗ, туллин."
+        ],
+        "examples": [
+          "Вӗренме ҫителӗклӗ вӑхӑт пур."
+        ]
+      }
+    },
+    "theme": "descriptors",
+    "sub_theme": "general",
+    "updated": "2026-12-26",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "cv:ҫителӗклӗ:adjective"
+  },
+  {
+    "id": "cv:kashtakh:adverb",
+    "word": "кӑштах",
+    "language": "cv",
+    "pos": "adverb",
+    "unit_type": "word",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "kăshtakh",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Сахалрах, пӗчӗкрех."
+        ],
+        "examples": [
+          "Кӑштах шыв пар-ха."
+        ]
+      }
+    },
+    "theme": "grammar",
+    "sub_theme": "adverbs",
+    "updated": "2026-12-26",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "cv:кӑштах:adverb"
   }
 ]

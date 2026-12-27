@@ -3116,7 +3116,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Бәләкәй миҡдарҙағы әйберҙәрҙе аныҡлаусы һүҙ."
+          "Бәләкәй миҡдар."
         ],
         "examples": [
           "Аҙ ваҡыт ҡалды."
@@ -4055,10 +4055,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Бөтә әйберҙәрҙе лә ҡамтыусы һүҙ."
+          "Бөтә әйберҙәр йә кешеләр."
         ],
         "examples": [
-          "Барлыҡ уҡыусылар килде."
+          "Барлыҡ кешеләр килде."
         ]
       }
     },
@@ -5176,10 +5176,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Билдәһеҙ бәләкәй һанды белдереүсе һүҙ."
+          "Билдәһеҙ бәләкәй һан."
         ],
         "examples": [
-          "Бер нисә уҡыусы ҡалды."
+          "Бер нисә кеше ҡалды."
         ]
       }
     },
@@ -6609,10 +6609,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Барлыҡ әйберҙәрҙе йә кешеләрҙе аныҡлаусы һүҙ."
+          "Барлыҡ әйберҙәр йә кешеләр."
         ],
         "examples": [
-          "Бөтә уҡыусылар килде."
+          "Бөтә кешеләр килде."
         ]
       }
     },
@@ -13544,7 +13544,7 @@
           "Һандарҙы тәртип менән әйтеү."
         ],
         "examples": [
-          "Һанау балаға еңел."
+          "Һанау еңел."
         ]
       }
     },
@@ -24020,7 +24020,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Ҙур миҡдарҙағы әйберҙәрҙе аныҡлаусы һүҙ."
+          "Ҙур миҡдар."
         ],
         "examples": [
           "Күп кеше килде."
@@ -24081,6 +24081,29 @@
     "transliteration": "küper",
     "plural_form": "күперҙәр",
     "countability": "countable"
+  },
+  {
+    "id": "ba:kupselek:noun",
+    "word": "күпселек",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "Халыҡтың йәки әйберҙәрҙең күп өлөшө."
+        ],
+        "examples": [
+          "Күпселек кеше ҡалала йәшәй."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "general",
+    "sub_theme": "abstract_concepts",
+    "transliteration": "küpselek",
+    "countability": "invariable"
   },
   {
     "id": "ba:kura:postposition",
@@ -26898,6 +26921,54 @@
     "theme": "society",
     "sub_theme": "culture",
     "transliteration": "milli"
+  },
+  {
+    "id": "ba:milliard:number",
+    "word": "миллиард",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "1 000 000 000 һанына тиң миҡдар"
+        ],
+        "examples": [
+          "Ҡала бюджеты миллиард һумға артты."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "morphology": {
+      "value": 1000000000,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "milliard"
+  },
+  {
+    "id": "ba:million:number",
+    "word": "миллион",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "1 000 000 һанына тиң миҡдар"
+        ],
+        "examples": [
+          "Миллион китап баҫып сығарылды."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "morphology": {
+      "value": 1000000,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "million"
   },
   {
     "id": "ba:min:pronoun",

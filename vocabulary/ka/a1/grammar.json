@@ -425,7 +425,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ყველა ერთეულს გამოხატავს დროის ან სივრცის მონაკვეთში."
+          "ყველა ერთეული."
         ],
         "examples": [
           "ყოველ დილით ვვარჯიშობ."
@@ -434,7 +434,7 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-13",
+    "updated": "2026-12-26",
     "no_antonym": true,
     "no_emoji": true,
     "sense_group": "ka:ყოველ:determiner"
@@ -1011,13 +1011,13 @@
           "მცირე, მაგრამ ერთზე მეტი რაოდენობა."
         ],
         "examples": [
-          "რამდენიმე სტუდენტი დარჩა."
+          "რამდენიმე ადამიანი დარჩა."
         ]
       }
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-13",
+    "updated": "2026-12-26",
     "no_antonym": true,
     "no_emoji": true,
     "sense_group": "ka:რამდენიმე:determiner"
@@ -2144,16 +2144,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "რაოდენობითი განსაზღვრება, რომელიც მოიცავს მთელ ჯგუფს."
+          "მთელი ჯგუფი."
         ],
         "examples": [
-          "ყველა მოსწავლე წავიდა."
+          "ყველა ადამიანი წავიდა."
         ]
       }
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-13",
+    "updated": "2026-12-26",
     "no_emoji": true,
     "no_antonym": true,
     "sense_group": "ka:ყველა:determiner"
@@ -2173,7 +2173,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "რაოდენობითი განსაზღვრება მცირე რაოდენობისთვის."
+          "მცირე რაოდენობა."
         ],
         "examples": [
           "ცოტა დრო დარჩა."
@@ -2182,7 +2182,7 @@
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-13",
+    "updated": "2026-12-26",
     "no_emoji": true,
     "no_antonym": true,
     "sense_group": "ka:ცოტა:determiner"
@@ -2202,16 +2202,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "უარყოფითი რაოდენობითი განსაზღვრება, რომელიც გამორიცხავს ყველა ელემენტს."
+          "არავინ, არაფერი."
         ],
         "examples": [
-          "არცერთი მოსწავლე არ დარჩა."
+          "არცერთი ადამიანი არ დარჩა."
         ]
       }
     },
     "theme": "grammar",
     "sub_theme": "pronouns",
-    "updated": "2026-12-13",
+    "updated": "2026-12-26",
     "no_emoji": true,
     "no_antonym": true,
     "sense_group": "ka:არცერთი:determiner"
@@ -2268,5 +2268,83 @@
     "updated": "2026-12-17",
     "transliteration": "imitom rom",
     "emoji": "🔗"
+  },
+  {
+    "id": "ka:sakmarisi:adjective",
+    "word": "საკმარისი",
+    "language": "ka",
+    "pos": "adjective",
+    "unit_type": "word",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "sakmarisi",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "საჭირო რაოდენობის."
+        ],
+        "examples": [
+          "ჩვენ გვაქვს საკმარისი დრო."
+        ]
+      }
+    },
+    "theme": "grammar",
+    "sub_theme": "general",
+    "updated": "2026-12-26",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "ka:საკმარისი:adjective"
+  },
+  {
+    "id": "ka:zogierti:pronoun",
+    "word": "ზოგიერთი",
+    "language": "ka",
+    "pos": "pronoun",
+    "unit_type": "word",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "zogierti",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "გარკვეული ნაწილი, ყველა არა."
+        ],
+        "examples": [
+          "ზოგიერთი ადამიანი აქ არ არის."
+        ]
+      }
+    },
+    "theme": "grammar",
+    "sub_theme": "pronouns",
+    "updated": "2026-12-26",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "ka:ზოგიერთი:pronoun"
+  },
+  {
+    "id": "ka:nebsmieri:adjective",
+    "word": "ნებისმიერი",
+    "language": "ka",
+    "pos": "adjective",
+    "unit_type": "word",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "nebsmieri",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ყველა, არჩევანის გარეშე."
+        ],
+        "examples": [
+          "ნებისმიერი ადამიანი შეიძლება დარეგისტრირდეს."
+        ]
+      }
+    },
+    "theme": "grammar",
+    "sub_theme": "general",
+    "updated": "2026-12-26",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "ka:ნებისმიერი:adjective"
   }
 ]

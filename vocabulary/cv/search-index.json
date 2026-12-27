@@ -2369,6 +2369,27 @@
     "transitivity": "intransitive"
   },
   {
+    "id": "cv:citelekle:adjective",
+    "word": "ҫителӗклӗ",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кирлӗ чухлӗ, туллин."
+        ],
+        "examples": [
+          "Вӗренме ҫителӗклӗ вӑхӑт пур."
+        ]
+      }
+    },
+    "pos": "adjective",
+    "unit_type": "word",
+    "theme": "descriptors",
+    "sub_theme": "general",
+    "transliteration": "śitelĕklĕ"
+  },
+  {
     "id": "cv:citerme:verb",
     "word": "ҫитерме",
     "emoji": "🌾",
@@ -5923,6 +5944,27 @@
     "countability": "countable"
   },
   {
+    "id": "cv:kashtakh:adverb",
+    "word": "кӑштах",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Сахалрах, пӗчӗкрех."
+        ],
+        "examples": [
+          "Кӑштах шыв пар-ха."
+        ]
+      }
+    },
+    "pos": "adverb",
+    "unit_type": "word",
+    "theme": "grammar",
+    "sub_theme": "adverbs",
+    "transliteration": "kăshtakh"
+  },
+  {
     "id": "cv:kaskhi-apat:noun",
     "word": "каҫхи апат",
     "emoji": "🍽️",
@@ -9291,6 +9333,54 @@
     "countability": "invariable"
   },
   {
+    "id": "cv:milliard:number",
+    "word": "миллиард",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "1 000 000 000 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Проектӑн хакӗ миллиард тенкӗ."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "morphology": {
+      "value": 1000000000,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "milliard"
+  },
+  {
+    "id": "cv:million:number",
+    "word": "миллион",
+    "level": "A2",
+    "introduced_at": "A2",
+    "cefr_views": {
+      "A2": {
+        "definitions": [
+          "1 000 000 хисепе танлашакан хисеп"
+        ],
+        "examples": [
+          "Ку хулара миллион ҫын пурӑнать."
+        ]
+      }
+    },
+    "pos": "numeral",
+    "morphology": {
+      "value": 1000000,
+      "number_type": "cardinal"
+    },
+    "theme": "numbers",
+    "sub_theme": "cardinal_numbers",
+    "transliteration": "million"
+  },
+  {
     "id": "cv:minus:particle",
     "word": "минус",
     "level": "A1",
@@ -9488,7 +9578,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Пысӑк шутри япаласене кӑтартакан сӑмах."
+          "Пысӑк шут."
         ],
         "examples": [
           "Нумай ҫын килчӗ."
@@ -10583,6 +10673,30 @@
     "transliteration": "pĕrremĕsh"
   },
   {
+    "id": "cv:petem:determiner",
+    "word": "пӗтӗм",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Тулли, кашни пайӗ."
+        ],
+        "examples": [
+          "Пӗтӗм ҫемье музейа кайрӗ."
+        ]
+      }
+    },
+    "pos": "determiner",
+    "unit_type": "word",
+    "morphology": {
+      "determiner_type": "quantifier"
+    },
+    "theme": "grammar",
+    "sub_theme": "pronouns",
+    "transliteration": "pĕtĕm"
+  },
+  {
     "id": "cv:peterme:verb",
     "word": "пӗтерме",
     "level": "A1",
@@ -11344,10 +11458,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Тулли төркӗме кӑтартакан сӑмах."
+          "Тулли төркӗм."
         ],
         "examples": [
-          "Пур ачасем килчӗҫ."
+          "Пур ҫын килчӗ."
         ]
       }
     },
@@ -11892,7 +12006,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Кӗҫӗн шутри япаласене кӑтартакан сӑмах."
+          "Кӗҫӗн шут."
         ],
         "examples": [
           "Сахал вӑхӑт юлчӗ."
@@ -12993,7 +13107,7 @@
           "Хисепсене ретлӗн калани."
         ],
         "examples": [
-          "Ача вуннӑ таран шутлать."
+          "Ҫын вуннӑ таран шутлать."
         ]
       }
     },
@@ -14653,6 +14767,30 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "transliteration": "teleylĕ"
+  },
+  {
+    "id": "cv:temice:determiner",
+    "word": "темиҫе",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Нумай мар, пӗрререн ытла."
+        ],
+        "examples": [
+          "Темиҫе ҫын килчӗ."
+        ]
+      }
+    },
+    "pos": "determiner",
+    "unit_type": "word",
+    "morphology": {
+      "determiner_type": "quantifier"
+    },
+    "theme": "grammar",
+    "sub_theme": "pronouns",
+    "transliteration": "temiśe"
   },
   {
     "id": "cv:tep:adjective",

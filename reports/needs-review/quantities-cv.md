@@ -1,5 +1,12 @@
 # Quantities deck (cv)
 
-Candidate words with no determiner entry yet. They are unverified: a native speaker or reliable dictionary should confirm each one before it is added.
+Added from the Chuvash–Russian dictionary (1982, `samah.chv.su`):
 
-пӗтӗм, нимӗн те, темиҫе, хӑш-пӗр, кирек хӑш, питӗ нумай, кӑштах, ҫителӗклӗ, ытларах
+- `cv:petem:determiner` — пӗтӗм “all, whole”
+- `cv:temice:determiner` — темиҫе “several”
+- `cv:citelekle:adjective` — ҫителӗклӗ “enough”
+- `cv:kashtakh:adverb` — кӑштах “a little”
+
+Remaining candidates need native review or another reliable source:
+
+нимӗн те, хӑш-пӗр, кирек хӑш, питӗ нумай, ытларах

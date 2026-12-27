@@ -14,34 +14,34 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 57276 |
+| Entries scanned | 58420 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
-| Wrong-script strings | 1 |
-| Chuvash Latin substitutions | 0 |
+| Wrong-script strings | 3 |
+| Chuvash Latin substitutions | 24 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 3353 |
-| Strings with many unknown words | 15964 |
+| Strings with above-level content words | 3403 |
+| Strings with many unknown words | 15709 |
 | Sentences above the level length limit | 19 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2218 | 0 | 0 | 0 | 0 | 15 | 1228 | 0 |
-| br | 674 | 0 | 0 | 0 | 0 | 0 | 517 | 3 |
-| cv | 753 | 0 | 0 | 0 | 0 | 0 | 9 | 0 |
-| de | 3222 | 0 | 0 | 0 | 0 | 104 | 183 | 6 |
-| el | 3644 | 0 | 1 | 0 | 0 | 55 | 2820 | 0 |
-| en | 18464 | 0 | 0 | 0 | 0 | 2186 | 26 | 5 |
-| es | 2762 | 0 | 0 | 0 | 0 | 109 | 951 | 1 |
-| fr | 7789 | 0 | 0 | 0 | 0 | 259 | 22 | 0 |
-| hy | 1456 | 0 | 0 | 0 | 0 | 5 | 1696 | 0 |
-| it | 4697 | 0 | 0 | 0 | 0 | 448 | 3028 | 4 |
-| ka | 2880 | 0 | 0 | 0 | 0 | 1 | 16 | 0 |
-| pt | 2623 | 0 | 0 | 0 | 0 | 117 | 1060 | 0 |
-| ru | 3893 | 0 | 0 | 0 | 0 | 38 | 4404 | 0 |
-| tt | 2201 | 0 | 0 | 0 | 0 | 16 | 4 | 0 |
+| ba | 2261 | 0 | 0 | 0 | 0 | 17 | 1250 | 0 |
+| br | 721 | 0 | 0 | 0 | 0 | 0 | 405 | 3 |
+| cv | 801 | 0 | 0 | 24 | 0 | 0 | 9 | 0 |
+| de | 3357 | 0 | 0 | 0 | 0 | 113 | 188 | 6 |
+| el | 3775 | 0 | 3 | 0 | 0 | 55 | 2886 | 0 |
+| en | 18460 | 0 | 0 | 0 | 0 | 2183 | 26 | 5 |
+| es | 2896 | 0 | 0 | 0 | 0 | 112 | 960 | 1 |
+| fr | 7888 | 0 | 0 | 0 | 0 | 273 | 23 | 0 |
+| hy | 1497 | 0 | 0 | 0 | 0 | 6 | 1550 | 0 |
+| it | 4826 | 0 | 0 | 0 | 0 | 462 | 2954 | 4 |
+| ka | 2920 | 0 | 0 | 0 | 0 | 3 | 15 | 0 |
+| pt | 2739 | 0 | 0 | 0 | 0 | 118 | 949 | 0 |
+| ru | 4034 | 0 | 0 | 0 | 0 | 41 | 4490 | 0 |
+| tt | 2245 | 0 | 0 | 0 | 0 | 20 | 4 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -55,7 +55,9 @@ None.
 
 ### 2.1 Wrong script
 
+- `el:ypolambano:verb (C1, examples)`: Υπολαμβάνω ότι έχεις ήδη διαβάσει το email.
 - `el:pantachouparon:adjective (C1, examples)`: Τα smartphones έχουν γίνει πανταχού παρόντα, ακόμη και στα πιο απομακρυσμένα χωριά.
+- `el:pantachou-paron:phrase (C1, examples)`: Τα smartphones έγιναν πανταχού παρόντα.
 
 Accepted exceptions:
 - `ru:stavit-tochki-nad-i:idiom` (The Latin i is part of the idiom.)
@@ -67,7 +69,30 @@ Accepted exceptions:
 
 Chuvash Cyrillic uses `ӑ ӗ ҫ ӳ`. These strings use the Latin lookalikes `ă ĕ ç ÿ` instead, producing mixed-script text. This is a systematic orthography defect, not a foreign-language contamination.
 
-None.
+- `cv:syva-pul:phrase (A1, examples)`: Сывă пул!
+- `cv:syva-pul:phrase (A1, examples)`: Сывă пул, Анна!
+- `cv:syva-pul:phrase (A1, examples)`: Сывă пул, ыран тĕл пулăпăр!
+- `cv:tarhasshan:interjection (A1, examples)`: Тархасшăн!
+- `cv:tarhasshan:interjection (A1, examples)`: Тархасшăн, Анна.
+- `cv:tarhasshan:interjection (A1, examples)`: —Тав! —Тархасшăн!
+- `cv:shapla:particle (A1, examples)`: Çапла!
+- `cv:shapla:particle (A1, examples)`: Çапла, тархасшăн.
+- `cv:shapla:particle (A1, examples)`: Çапла, эпӗ кофе ыйтатӑп.
+- `cv:shuk:particle (A1, examples)`: Çук!
+- `cv:shuk:particle (A1, examples)`: Çук, тав.
+- `cv:shuk:particle (A1, examples)`: Çук, эпӗ чей ыйтмастӑп.
+- `cv:problema-shuk:phrase (A1, examples)`: Проблема çук!
+- `cv:problema-shuk:phrase (A1, examples)`: —Тав! —Проблема çук.
+- `cv:problema-shuk:phrase (A1, examples)`: Проблема çук, Анна.
+- `cv:pallashni:phrase (A1, examples)`: Паллашнипе савӑнӑç!
+- `cv:pallashni:phrase (A1, examples)`: Паллашнипе савӑнӑç, Анна!
+- `cv:pallashni:phrase (A1, examples)`: —Ку Анна. —Паллашнипе савӑнӑç!
+- `cv:kachcha:noun (A1, definitions)`: юрату хутшӑнӑвӗ пур ҫамрӑк арçын
+- `cv:chei:noun (A1, examples)`: Чей, тархасшăн.
+- `cv:kofe:noun (A1, examples)`: Кофе, тархасшăн.
+- `cv:uksha:noun (A1, examples)`: Укçа!
+- `cv:uksha:noun (A1, examples)`: Манӑн укçа пур.
+- `cv:uksha:noun (A1, examples)`: Эпӗ укçапа тӳлетӗп.
 
 ### 2.3 English-looking strings in non-English entries
 
@@ -91,28 +116,40 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:muk:noun (A1, definitions)`: Дымлы урында үҫкән йәшел үҫемлек. [дымлы:A2, үҫемлек:A2]
 - `ba:ena:noun (A1, definitions)`: Тегеү өсөн ҡулланылған осло ҡорал. [тегеү:A2, осло:A2]
 - `ba:es-1:noun (A1, definitions)`: Тегеү өсөн ҡулланылған йоҡа еп. [тегеү:A2, йоҡа:A2]
-- `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [тигеҙ:A2, йомро:A2, формалы:A2]
+- `ba:tungarak:adjective (A1, definitions)`: Тигеҙ йомро формалы. [йомро:A2, формалы:A2]
+- `ba:bireu:verb (A1, definitions)`: Берәй нәмәне икенсе кешегә тапшырыу. [икенсе:A2, тапшырыу:A2]
+- `ba:sayakhat-iteu:verb (A1, definitions)`: Бер урындан икенсе урынға сәфәр ҡылыу. [икенсе:A2, сәфәр:A2]
+- `ba:tanyshtyryu:verb (A1, definitions)`: Яңы кешене икенсе кеше менән таныш итеү. [икенсе:A2, таныш:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
-- `ba:timerse:noun (A1, definitions)`: Тимерҙән әйбер эшләүсе оҫта. [әйбер:A2, оҫта:A2]
 - `de:tut-mir-leid:phrase (A1, definitions)`: Ausdruck von Bedauern. [ausdruck:B1, bedauern:B1]
+- `de:bitte:interjection (A1, definitions)`: ein höfliches Wort zum Bitten und als Antwort auf danke [bitten:A2, antwort:A2]
 - `de:dienstag:noun (A1, examples)`: Ich spiele oft am Dienstag Fußball. [spiele:A2, fußball:A2]
 - `de:krank:adjective (A1, definitions)`: Leidet an einer Krankheit oder fühlt sich unwohl. [leidet:B1, krankheit:B1]
 - `de:hoch:adjective (A1, definitions)`: Über dem Durchschnitt an Höhe. [durchschnitt:B1, hohe:A2]
 - `de:hoch:adjective (A1, examples)`: Die Miete in dieser Gegend ist sehr hoch. [miete:A2, gegend:B1]
 - `de:niedrig:adjective (A1, definitions)`: Unter dem Durchschnitt an Höhe. [durchschnitt:B1, hohe:A2]
 - `de:schnell:adjective (A1, definitions)`: Sich mit hoher Geschwindigkeit bewegend. [geschwindigkeit:B1, bewegend:A2]
+- `de:tee:noun (A1, definitions)`: ein heißes Getränk aus Blättern [getrank:A2, blattern:A2]
+- `de:fruehstueck:noun (A1, definitions)`: Die erste Mahlzeit des Tages. [erste:A2, mahlzeit:B1]
 - `de:dank:noun (A1, definitions)`: Ausdruck der Anerkennung für eine erhaltene Hilfe oder ein Geschenk. [ausdruck:B1, anerkennung:B2, hilfe:A2, geschenk:B1]
 - `de:interesse:noun (A1, definitions)`: Aufmerksamkeit oder Neugier für ein Thema oder eine Sache. [neugier:A2, thema:A2, sache:A2]
 - `de:lust:noun (A1, definitions)`: Verlangen oder Wunsch nach etwas Gemütlichem oder Leckerem. [verlangen:B1, gemutlichem:A2, leckerem:A2]
+- `de:ding:noun (A1, definitions)`: Ein Gegenstand oder eine Sache. [gegenstand:A2, sache:A2]
+- `de:ich:pronoun (A1, definitions)`: Erste Person Singular. [erste:A2, singular:A2]
+- `de:du:pronoun (A1, definitions)`: Zweite Person Singular. [zweite:A2, singular:A2]
+- `de:wir:pronoun (A1, definitions)`: Erste Person Plural. [erste:A2, plural:A2]
 - `de:wie:adverb (A1, definitions)`: Fragt nach einer Art oder einem Zustand. [art:B1, zustand:A2]
 - `de:bei:preposition (A1, definitions)`: Drückt eine Nähe oder einen Ort aus. [nahe:B2, ort:A2]
 - `de:fuer:preposition (A1, definitions)`: Drückt einen Zweck oder einen Empfänger aus. [zweck:A2, empfanger:B1]
+- `de:es:pronoun (A1, definitions)`: Dritte Person Singular Neutrum. [dritte:A2, singular:A2]
+- `de:ihr:pronoun (A1, definitions)`: Zweite Person Plural. [zweite:A2, plural:A2]
 - `de:der:determiner (A1, definitions)`: Bestimmter Artikel für ein männliches Nomen im Nominativ. [bestimmter:B1, artikel:A2, mannliches:A2]
 - `de:die:determiner (A1, definitions)`: Bestimmter Artikel für ein weibliches Nomen im Nominativ. [bestimmter:B1, artikel:A2, weibliches:A2]
 - `de:das:determiner (A1, definitions)`: Bestimmter Artikel für ein neutrales Nomen im Nominativ. [bestimmter:B1, artikel:A2]
 - `de:ein:determiner (A1, definitions)`: Unbestimmter Artikel für männliche oder neutrale Nomen im Nominativ. [artikel:A2, mannliche:A2]
 - `de:eine:determiner (A1, definitions)`: Unbestimmter Artikel für ein weibliches Nomen im Nominativ. [artikel:A2, weibliches:A2]
-- `de:alle:determiner (A1, definitions)`: Quantifizierender Artikel für die gesamte Gruppe. [artikel:A2, gruppe:A2]
+- `de:kein:determiner (A1, definitions)`: Nicht ein; steht vor männlichen und sächlichen Wörtern. [mannlichen:A2, sachlichen:B1]
+- `de:alle:determiner (A1, definitions)`: Jede Person oder Sache einer Gruppe. [sache:A2, gruppe:A2]
 - `de:den:determiner (A1, definitions)`: Bestimmter Artikel für ein männliches Nomen im Akkusativ. [bestimmter:B1, artikel:A2, mannliches:A2]
 - `de:dem:determiner (A1, definitions)`: Bestimmter Artikel für ein männliches oder neutrales Nomen im Dativ. [bestimmter:B1, artikel:A2, mannliches:A2]
 - `de:des:determiner (A1, definitions)`: Bestimmter Artikel für ein männliches oder neutrales Nomen im Genitiv. [bestimmter:B1, artikel:A2, mannliches:A2]
@@ -120,11 +157,9 @@ A string is listed when it has at least two content words above the entry level 
 - `de:einem:determiner (A1, definitions)`: Unbestimmter Artikel für ein männliches oder neutrales Nomen im Dativ. [artikel:A2, mannliches:A2]
 - `de:eines:determiner (A1, definitions)`: Unbestimmter Artikel für ein männliches oder neutrales Nomen im Genitiv. [artikel:A2, mannliches:A2]
 - `de:einer:determiner (A1, definitions)`: Unbestimmter Artikel für ein weibliches Nomen im Dativ oder Genitiv. [artikel:A2, weibliches:A2]
-- `de:viele:determiner (A1, definitions)`: Quantifizierender Artikel für eine große Anzahl. [artikel:A2, große:A2]
-- `de:wenige:determiner (A1, examples)`: Wenige Schüler haben die Aufgabe gelöst. [aufgabe:A2, gelost:B1]
+- `de:keine:determiner (A1, definitions)`: Nicht eine; steht vor weiblichen Wörtern und im Plural. [weiblichen:A2, plural:A2]
 - `de:jeder:determiner (A1, definitions)`: Quantifizierender Artikel für jede männliche Person oder Sache im Nominativ. [artikel:A2, mannliche:A2, sache:A2]
 - `de:jede:determiner (A1, definitions)`: Quantifizierender Artikel für eine weibliche Person oder Sache im Nominativ. [artikel:A2, weibliche:A2, sache:A2]
-- `de:jedes:determiner (A1, definitions)`: Quantifizierender Artikel für ein neutrales Ding im Nominativ. [artikel:A2, ding:A2]
 - `de:dein:determiner (A1, definitions)`: Possessivartikel für eine männliche oder neutrale Sache, die einer angesprochenen Person gehört. [mannliche:A2, sache:A2]
 - `de:deine:determiner (A1, definitions)`: Possessivartikel für eine weibliche Sache oder eine Pluralgruppe, die einer angesprochenen Person gehört. [weibliche:A2, sache:A2]
 - `de:deinen:determiner (A1, definitions)`: Possessivartikel für eine männliche Sache im Akkusativ, die einer angesprochenen Person gehört. [mannliche:A2, sache:A2]
@@ -151,6 +186,7 @@ A string is listed when it has at least two content words above the entry level 
 - `de:welcher:pronoun (A1, definitions)`: Fragepronomen für eine männliche Person oder Sache. [mannliche:A2, sache:A2]
 - `de:nase:noun (A1, definitions)`: Ein Teil des Gesichts zum Riechen. [gesichts:A2, riechen:A2]
 - `de:stiege:noun (A1, definitions)`: Eine Folge von Stufen, die von einem Stockwerk zum anderen führt. [folge:B1, fuhrt:B1]
+- `de:zaehlen:verb (A1, definitions)`: Nummern der Reihe nach nennen oder eine Menge ermitteln. [nummern:A2, nennen:A2, ermitteln:C1]
 - `de:haben:verb (A1, definitions)`: Etwas besitzen; etwas erleben. [besitzen:A2, erleben:B1]
 - `de:rufen:verb (A1, definitions)`: Mit lauter Stimme nach jemandem verlangen. [stimme:A2, verlangen:B1]
 - `de:sollen:verb (A1, definitions)`: Dass etwas erwartet oder verlangt wird. [erwartet:B1, verlangt:B1]
@@ -162,23 +198,12 @@ A string is listed when it has at least two content words above the entry level 
 - `de:organisieren:verb (A1, definitions)`: Etwas planmäßig vorbereiten oder gestalten. [vorbereiten:A2, gestalten:B1]
 - `de:abfahren:verb (A1, definitions)`: Mit einem Fahrzeug einen Ort verlassen. [fahrzeug:A2, ort:A2]
 - `de:rechnen:verb (A1, definitions)`: Mathematische Aufgaben lösen. [aufgaben:A2, losen:B1]
-- `de:zaehlen:verb (A1, definitions)`: Nummern der Reihe nach nennen oder eine Menge ermitteln. [nummern:A2, nennen:A2]
 - `de:achten:verb (A1, examples)`: Beim Einkaufen achtet sie immer auf die Qualität. [einkaufen:A2, qualitat:B1]
 - `de:einverstanden-sein:verb (A1, definitions)`: Eine Entscheidung oder Meinung zustimmend akzeptieren. [entscheidung:B1, meinung:B1, akzeptieren:B1]
 - `de:freuen:verb (A1, definitions)`: Freude bezüglich eines zukünftigen («auf») oder vergangenen/gegenwärtigen Ereignisses («über») empfinden. [freude:A2, ereignisses:B1]
 - `de:interessieren:verb (A1, examples)`: Interessierst du dich für moderne Kunst? [moderne:B1, kunst:A2]
 - `de:interessieren:verb (A1, examples)`: Er interessiert sich sehr für Geschichte. [interessiert:A2, geschichte:A2]
 - `de:kuemmern:verb (A1, definitions)`: Sorge tragen, sich eine Angelegenheit annehmen. [sorge:A2, annehmen:B1]
-- `de:leid-tun:verb (A1, definitions)`: Bedauern ausdrücken. [bedauern:B1, ausdrucken:B2]
-- `de:traeumen:verb (A1, definitions)`: Im Schlaf oder in Gedanken Sehnsucht nach etwas haben. [gedanken:B1, sehnsucht:A2]
-- `de:traeumen:verb (A1, examples)`: Ich träume oft von einer langen Reise um die Welt. [traume:B1, langen:A2, welt:A2]
-- `de:zusammenpassen:verb (A1, examples)`: Diese zwei Farben passen sehr gut zusammen. [farben:A2, passen:A2]
-- `de:zusammenpassen:verb (A1, examples)`: Das Hemd passt nicht mit dieser Krawatte zusammen. [passt:A2, krawatte:A2]
-- `de:kellnerin:noun (A1, definitions)`: Eine weibliche Person, die im Restaurant bedient. [weibliche:A2, bedient:B1]
-- `de:aussehen:verb (A2, definitions)`: Einen bestimmten Eindruck zu machen. [bestimmten:B1, eindruck:B1]
-- `de:vergleichen:verb (A2, definitions)`: Gemeinsamkeiten und Unterschiede feststellen. [unterschiede:B1, feststellen:B2]
-- `de:ungesund:adjective (A2, definitions)`: Der Gesundheit schädlich. [gesundheit:B1, schadlich:B1]
-- `de:note:noun (A2, definitions)`: Die Bewertung einer Leistung in der Schule. [bewertung:B2, leistung:B2]
 
 ### 3.2 Strings with many unknown words
 
@@ -200,6 +225,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:terpe:noun (A1, definitions)`: Энәле арҡалы бәләкәй хайуан. [энәле, арҡалы, хайуан]
 - `ba:oko:noun (A1, definitions)`: Төндә оса торған ҡош. [төндә, оса, торған]
 - `ba:yarghanat:noun (A1, definitions)`: Төндә оса торған йәнлек. [төндә, оса, торған]
+- `ba:yort-khayuany:noun (A1, definitions)`: өйҙә кешеләр менән йәшәгән хайуан [өйҙә, йәшәгән, хайуан]
 - `ba:yorek:noun (A1, definitions)`: Ҡанды тән буйлап йөрөтөүсе орган. [ҡанды, буйлап, йөрөтөүсе, орган]
 - `ba:upka:noun (A1, definitions)`: Һулыш алыуға ярҙам иткән орган. [һулыш, алыуға, ярҙам, иткән, орган]
 - `ba:bawer:noun (A1, definitions)`: Ҡанды таҙартыуҙа ҡатнашҡан эске орган. [ҡанды, таҙартыуҙа, ҡатнашҡан, эске, орган]
@@ -242,8 +268,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:elmak:noun (A1, examples)`: Пальтоны элмәккә элдем. [пальтоны, элмәккә, элдем]
 - `ba:baylawes:noun (A1, definitions)`: Башҡа бәйләй торған туҡыма. [бәйләй, торған, туҡыма]
 - `ba:bilbaw:noun (A1, definitions)`: Билде быуып тора торған туҡыма. [билде, быуып, торған, туҡыма]
-- `ba:rakhmat:interjection (A1, definitions)`: Ярҙам өсөн әйтелә торған һүҙ. [ярҙам, әйтелә, торған]
-- `ba:ay:interjection (A1, definitions)`: Ҡапыл ауыртыуҙы белдерә. [ҡапыл, ауыртыуҙы, белдерә]
+- `ba:rakhmat:interjection (A1, definitions)`: яхшылыҡ өсөн әйтелә торған һүҙ [яхшылыҡ, әйтелә, торған]
 
 ### 3.3 Sentences above the level length limit
 

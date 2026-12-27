@@ -4,7 +4,7 @@
   "lang": "tt",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 844,
+  "count": 846,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1879,10 +1879,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кечкенә микъдарны белдерүче билгеләүче."
+        "text": "Кечкенә микъдар."
       },
       "answer": "аз",
-      "explain": "« аз » means: Кечкенә микъдарны белдерүче билгеләүче. Example: Аз вакыт калды.",
+      "explain": "« аз » means: Кечкенә микъдар. Example: Аз вакыт калды.",
       "source": {
         "entry": "tt:az:determiner",
         "repo": "COSYdictionary",
@@ -2338,10 +2338,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Төркемнең бөтен элементларын колачлаучы микъдар билгеләүчесе."
+        "text": "Төркемнең бөтен элементлары."
       },
       "answer": "барлык",
-      "explain": "« барлык » means: Төркемнең бөтен элементларын колачлаучы микъдар билгеләүчесе. Example: Барлык укучылар килде.",
+      "explain": "« барлык » means: Төркемнең бөтен элементлары. Example: Барлык кешеләр килде.",
       "source": {
         "entry": "tt:barlyk:determiner",
         "repo": "COSYdictionary",
@@ -2789,6 +2789,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:beraz:adverb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Аз гына, кечкенә күләмдә."
+      },
+      "answer": "бераз",
+      "explain": "« бераз » means: Аз гына, кечкенә күләмдә. Example: Бераз су эч.",
+      "source": {
+        "entry": "tt:beraz:adverb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/tt/a1/grammar.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%B1%D0%B5%D1%80%D0%B0%D0%B7"
+      },
+      "tags": [
+        "grammar",
+        "adverbs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:berge:adverb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "tt",
@@ -2878,10 +2905,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Билгесез кечкенә санны белдерүче билгеләүче."
+        "text": "Билгесез кечкенә сан."
       },
       "answer": "берничә",
-      "explain": "« берничә » means: Билгесез кечкенә санны белдерүче билгеләүче. Example: Берничә укучы калды.",
+      "explain": "« берничә » means: Билгесез кечкенә сан. Example: Берничә кеше калды.",
       "source": {
         "entry": "tt:bernicha:determiner",
         "repo": "COSYdictionary",
@@ -3487,33 +3514,6 @@
       "tags": [
         "health",
         "body_parts"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "tt:boten:determiner#vocab:recall",
-      "owner": "COSYdictionary",
-      "lang": "tt",
-      "level": "A1",
-      "facet": "word.vocab.recall",
-      "format": "type",
-      "prompt": "Type the word that means this.",
-      "stimulus": {
-        "text": "Бербөтен төркемне колачлаучы микъдар билгеләүчесе."
-      },
-      "answer": "бөтен",
-      "explain": "« бөтен » means: Бербөтен төркемне колачлаучы микъдар билгеләүчесе. Example: Бөтен сыйныф катнашты.",
-      "source": {
-        "entry": "tt:boten:determiner",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/tt/a1/grammar.json"
-      },
-      "links": {
-        "entry": "vocabulary/tt/index.html?word=%D0%B1%D3%A9%D1%82%D0%B5%D0%BD"
-      },
-      "tags": [
-        "grammar",
-        "pronouns"
       ]
     },
     {
@@ -8216,6 +8216,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "tt:kayber:pronoun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Билгеле бер өлеш, барлык түгел."
+      },
+      "answer": "кайбер",
+      "explain": "« кайбер » means: Билгеле бер өлеш, барлык түгел. Example: Кайбер кешеләр килмәде.",
+      "source": {
+        "entry": "tt:kayber:pronoun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/tt/a1/grammar.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D0%BA%D0%B0%D0%B9%D0%B1%D0%B5%D1%80"
+      },
+      "tags": [
+        "grammar",
+        "pronouns"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "tt:kaychan:adverb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "tt",
@@ -10897,10 +10924,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Зур микъдарны белдерүче билгеләүче."
+        "text": "Зур микъдар."
       },
       "answer": "күп",
-      "explain": "« күп » means: Зур микъдарны белдерүче билгеләүче. Example: Күп кеше килде.",
+      "explain": "« күп » means: Зур микъдар. Example: Күп кеше килде.",
       "source": {
         "entry": "tt:kup:determiner",
         "repo": "COSYdictionary",
@@ -15112,7 +15139,7 @@
         "text": "Саннарны тәртип белән әйтү."
       },
       "answer": "санау",
-      "explain": "« санау » means: Саннарны тәртип белән әйтү. Example: Санау балага җиңел.",
+      "explain": "« санау » means: Саннарны тәртип белән әйтү. Example: Санау җиңел.",
       "source": {
         "entry": "tt:sanau:noun",
         "repo": "COSYdictionary",
@@ -22548,6 +22575,33 @@
       },
       "tags": [
         "nature",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "tt:zhitarlek:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "tt",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Кирәкле күләмдә."
+      },
+      "answer": "җитәрлек",
+      "explain": "« җитәрлек » means: Кирәкле күләмдә. Example: Безгә җитәрлек вакыт бар.",
+      "source": {
+        "entry": "tt:zhitarlek:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/tt/a1/grammar.json"
+      },
+      "links": {
+        "entry": "vocabulary/tt/index.html?word=%D2%97%D0%B8%D1%82%D3%99%D1%80%D0%BB%D0%B5%D0%BA"
+      },
+      "tags": [
+        "grammar",
         "general"
       ]
     },
