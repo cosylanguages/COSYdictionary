@@ -4,7 +4,7 @@
   "lang": "cv",
   "facet": "word.number",
   "level": "A1",
-  "count": 245,
+  "count": 258,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -51,6 +51,52 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:adres:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "адрес",
+        "definition": "Кешӗн пурӑнакан е ҫыру илекен вырӑн."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« адрес » has a singular and a plural: « адрессем ». Example: Ку адрес.",
+      "source": {
+        "entry": "cv:adres:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B0%D0%B4%D1%80%D0%B5%D1%81"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -709,6 +755,52 @@
       "tags": [
         "clothing",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:atte-yache:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "атте ячӗ",
+        "definition": "Ят тӑршшӗнчи урта ят."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« атте ячӗ » has a singular and a plural: « атте ячӗсем ». Example: Ку атте ячӗ.",
+      "source": {
+        "entry": "cv:atte-yache:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%B0%D1%82%D1%82%D0%B5%20%D1%8F%D1%87%D3%97"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -2029,6 +2121,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:curalna-kun:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "çуралнӑ кун",
+        "definition": "Кешӗн тӑван кунӗ, уйӑхӗ тата çулӗ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« çуралнӑ кун » has a singular and a plural: « çуралнӑ кунсем ». Example: Ку çуралнӑ кун.",
+      "source": {
+        "entry": "cv:curalna-kun:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%C3%A7%D1%83%D1%80%D0%B0%D0%BB%D0%BD%D3%91%20%D0%BA%D1%83%D0%BD"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:curt:noun#number",
       "owner": "COSYdictionary",
       "lang": "cv",
@@ -2405,6 +2543,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:elektron-pochta-adrese:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "электрон почта адресӗ",
+        "definition": "Электрон ҫыру явас адрес."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« электрон почта адресӗ » has a singular and a plural: « электрон почта адресӗсем ». Example: Ку электрон почта адресӗ.",
+      "source": {
+        "entry": "cv:elektron-pochta-adrese:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%20%D0%BF%D0%BE%D1%87%D1%82%D0%B0%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D3%97"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:elektron-pochta:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "электрон почта",
+        "definition": "Электрон ҫырусем явас системӑ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« электрон почта » has a singular and a plural: « электрон почтсем ». Example: Ку электрон почта.",
+      "source": {
+        "entry": "cv:elektron-pochta:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%20%D0%BF%D0%BE%D1%87%D1%82%D0%B0"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:ene:noun#number",
       "owner": "COSYdictionary",
       "lang": "cv",
@@ -2683,6 +2913,144 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:famili-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фамили",
+        "definition": "Кешӗн ят тӑршшӗнчи ячӗ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фамили » has a singular and a plural: « фамилисем ». Example: Ку фамили.",
+      "source": {
+        "entry": "cv:famili-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:famili-2:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фамили",
+        "definition": "Кешӗн ят тӑршшӗнчи ячӗ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фамили » has a singular and a plural: « фамилисем ». Example: Ку фамили.",
+      "source": {
+        "entry": "cv:famili-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:famili:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фамили",
+        "definition": "Кешӗн ят тӑршшӗнчи ячӗ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фамили » has a singular and a plural: « фамилисем ». Example: Ку фамили.",
+      "source": {
+        "entry": "cv:famili:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -6634,6 +7002,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:pochta-indekse:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "почта индексе",
+        "definition": "Почта ҫыруне явас код."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« почта индексе » has a singular and a plural: « почта индексӗсем ». Example: Ку почта индексе.",
+      "source": {
+        "entry": "cv:pochta-indekse:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D0%BF%D0%BE%D1%87%D1%82%D0%B0%20%D0%B8%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%D0%B5"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:poezd:noun#number",
       "owner": "COSYdictionary",
       "lang": "cv",
@@ -8746,6 +9160,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:tavan-kun:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "тӑван кун",
+        "definition": "Кешӗн тӑван кунӗ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« тӑван кун » has a singular and a plural: « тӑван кунсем ». Example: Ку тӑван кун.",
+      "source": {
+        "entry": "cv:tavan-kun:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%82%D3%91%D0%B2%D0%B0%D0%BD%20%D0%BA%D1%83%D0%BD"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:tavar:noun#number",
       "owner": "COSYdictionary",
       "lang": "cv",
@@ -8840,6 +9300,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "cv:telefon-nomere:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "телефон номерӗ",
+        "definition": "Кешпе калаçма номер."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« телефон номерӗ » has a singular and a plural: « телефон номерӗсем ». Example: Ку телефон номерӗ.",
+      "source": {
+        "entry": "cv:telefon-nomere:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%20%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D3%97"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "cv:telefon:noun#number",
       "owner": "COSYdictionary",
       "lang": "cv",
@@ -8883,6 +9389,52 @@
       "tags": [
         "technology",
         "communication_tech"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:tes:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "тӗс",
+        "definition": "Нисекен тӗсӗ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« тӗс » has a singular and a plural: « тӗсем ». Example: Пӗлӗмре тӗс пысӑк.",
+      "source": {
+        "entry": "cv:tes:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%82%D3%97%D1%81"
+      },
+      "tags": [
+        "colors",
+        "general"
       ]
     },
     {
@@ -9209,6 +9761,52 @@
       "tags": [
         "health",
         "medical_care"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "cv:tulli-yat:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "cv",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "тулли ят",
+        "definition": "Кешӗн тулли ячӗ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« тулли ят » has a singular and a plural: « тулли ятсем ». Example: Ку тулли ят.",
+      "source": {
+        "entry": "cv:tulli-yat:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/cv/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/cv/index.html?word=%D1%82%D1%83%D0%BB%D0%BB%D0%B8%20%D1%8F%D1%82"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -10147,8 +10745,8 @@
         "entry": "vocabulary/cv/index.html?word=%D0%B2%D3%91%D1%85%D3%91%D1%82"
       },
       "tags": [
-        "time",
-        "days_months_seasons"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -10993,8 +11591,8 @@
         "entry": "vocabulary/cv/index.html?word=%D1%8F%D1%82"
       },
       "tags": [
-        "family",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {

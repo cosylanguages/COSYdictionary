@@ -543,8 +543,8 @@
         ]
       }
     },
-    "theme": "technology",
-    "updated": "2026-12-11",
+    "theme": "communication",
+    "updated": "2026-12-27",
     "plural_form": "emails",
     "tags": [
       "spoken"
@@ -554,9 +554,14 @@
     "emoji": "📧",
     "countability": "countable",
     "article": "an",
-    "sub_theme": "general",
+    "sub_theme": "personal_info",
     "pos": "noun",
-    "sense_group": "en:email:noun"
+    "sense_group": "en:email:noun",
+    "sense": "email",
+    "sense_label": "email",
+    "synonym_ids": [
+      "en:email-address:noun"
+    ]
   },
   {
     "id": "en:text:noun",
@@ -1247,8 +1252,8 @@
         ]
       }
     },
-    "theme": "technology",
-    "updated": "2026-12-11",
+    "theme": "communication",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
@@ -1257,10 +1262,15 @@
     "countability": "countable",
     "plural_form": "email addresses",
     "no_antonym": true,
-    "sub_theme": "devices_hardware",
+    "sub_theme": "personal_info",
     "pos": "noun",
     "unit_type": "compound",
-    "sense_group": "en:email-address:noun"
+    "sense_group": "en:email-address:noun",
+    "sense": "email-address",
+    "sense_label": "email address",
+    "synonym_ids": [
+      "en:email:noun"
+    ]
   },
   {
     "id": "en:phone-number:noun",
@@ -1279,8 +1289,8 @@
         ]
       }
     },
-    "theme": "technology",
-    "updated": "2026-12-11",
+    "theme": "communication",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
@@ -1293,10 +1303,12 @@
     "plural_form": "phone numbers",
     "no_antonym": true,
     "article": "a",
-    "sub_theme": "devices_hardware",
+    "sub_theme": "personal_info",
     "pos": "noun",
     "unit_type": "compound",
-    "sense_group": "en:phone-number:noun"
+    "sense_group": "en:phone-number:noun",
+    "sense": "phone-number",
+    "sense_label": "phone number"
   },
   {
     "id": "en:printer:noun",

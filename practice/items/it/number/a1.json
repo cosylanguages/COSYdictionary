@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 672,
+  "count": 679,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6666,6 +6666,147 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:codice-postale:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "codice postale",
+        "transcription": "/codice postale/",
+        "definition": "Un codice per la consegna postale."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« codice postale » has a singular and a plural: « codici postali ». Example: Questo è codice postale.",
+      "source": {
+        "entry": "it:codice-postale:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=codice%20postale"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:cognome-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "cognome",
+        "transcription": "/cognome/",
+        "definition": "Il nome che una famiglia trasmette."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« cognome » has a singular and a plural: « cognomi ». Example: Questo è cognome.",
+      "source": {
+        "entry": "it:cognome-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=cognome"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:cognome-2:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "cognome",
+        "transcription": "/cognome/",
+        "definition": "Il nome che una famiglia trasmette."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« cognome » has a singular and a plural: « cognomi ». Example: Questo è cognome.",
+      "source": {
+        "entry": "it:cognome-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=cognome"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:cognome:noun#number",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -6708,8 +6849,8 @@
         "entry": "vocabulary/it/index.html?word=cognome"
       },
       "tags": [
-        "administration",
-        "personal-data-forms"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -7091,8 +7232,8 @@
         "entry": "vocabulary/it/index.html?word=compleanno"
       },
       "tags": [
-        "activities",
-        "events"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -8428,8 +8569,8 @@
         "entry": "vocabulary/it/index.html?word=data%20di%20nascita"
       },
       "tags": [
-        "administration",
-        "personal-data-forms"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -9295,6 +9436,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:e-mail:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "e-mail",
+        "transcription": "/e-mail/",
+        "definition": "Un sistema per inviare messaggi elettronici."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« e-mail » has the same form in the singular and the plural. Example: Questo è e-mail.",
+      "source": {
+        "entry": "it:e-mail:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=e-mail"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:edicola:noun#number",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -9816,8 +10004,8 @@
         "entry": "vocabulary/it/index.html?word=et%C3%A0"
       },
       "tags": [
-        "administration",
-        "personal-data-forms"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -13412,6 +13600,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:indirizzo-e-mail:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "indirizzo e-mail",
+        "transcription": "/indirizzo e-mail/",
+        "definition": "L’indirizzo per inviare messaggi elettronici."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« indirizzo e-mail » has a singular and a plural: « indirizzi e-mail ». Example: Questo è indirizzo e-mail.",
+      "source": {
+        "entry": "it:indirizzo-e-mail:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=indirizzo%20e-mail"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:indirizzo:noun#number",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -13454,8 +13689,8 @@
         "entry": "vocabulary/it/index.html?word=indirizzo"
       },
       "tags": [
-        "travel",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -17724,6 +17959,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:nome-completo:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "nome completo",
+        "transcription": "/nome completo/",
+        "definition": "Tutte le denominazioni di una persona."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« nome completo » has a singular and a plural: « nomi completi ». Example: Questo è nome completo.",
+      "source": {
+        "entry": "it:nome-completo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=nome%20completo"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:nome:noun#number",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -17766,8 +18048,8 @@
         "entry": "vocabulary/it/index.html?word=nome"
       },
       "tags": [
-        "education",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -18197,8 +18479,8 @@
         "entry": "vocabulary/it/index.html?word=numero%20di%20telefono"
       },
       "tags": [
-        "administration",
-        "personal-data-forms"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -25574,6 +25856,53 @@
       "tags": [
         "housing",
         "chores"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:secondo-nome:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "secondo nome",
+        "transcription": "/secondo nome/",
+        "definition": "Un nome tra il nome e il cognome."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« secondo nome » has a singular and a plural: « secondi nomi ». Example: Questo è secondo nome.",
+      "source": {
+        "entry": "it:secondo-nome:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=secondo%20nome"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {

@@ -4,8 +4,54 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "A1",
-  "count": 531,
+  "count": 539,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:adres-elektronnoy-pochty:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "адрес электронной почты",
+        "definition": "Адрес для электронных сообщений."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« адрес электронной почты » has a singular and a plural: « адреса электронной почты ». Example: Это адрес электронной почты.",
+      "source": {
+        "entry": "ru:adres-elektronnoy-pochty:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B0%D0%B4%D1%80%D0%B5%D1%81%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%BF%D0%BE%D1%87%D1%82%D1%8B"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "ru:adres:noun#number",
@@ -49,8 +95,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%B0%D0%B4%D1%80%D0%B5%D1%81"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -2397,6 +2443,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:data-rozhdeniya:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "дата рождения",
+        "definition": "День, месяц и год рождения."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« дата рождения » has a singular and a plural: « даты рождения ». Example: Это дата рождения.",
+      "source": {
+        "entry": "ru:data-rozhdeniya:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B0%D1%82%D0%B0%20%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:data:noun#number",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -2719,8 +2811,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B5%D0%BD%D1%8C%20%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F"
       },
       "tags": [
-        "time",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -3800,6 +3892,144 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:elektronnaya-pochta-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "электронная почта",
+        "definition": "Система отправки электронных сообщений."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« электронная почта » has a singular and a plural: « электронные почты ». Example: Это электронная почта.",
+      "source": {
+        "entry": "ru:elektronnaya-pochta-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%BE%D1%87%D1%82%D0%B0"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:familiya-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фамилия",
+        "definition": "Семейное имя человека."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фамилия » has a singular and a plural: « фамилии ». Example: Это фамилия.",
+      "source": {
+        "entry": "ru:familiya-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:familiya-2:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фамилия",
+        "definition": "Семейное имя человека."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фамилия » has a singular and a plural: « фамилии ». Example: Это фамилия.",
+      "source": {
+        "entry": "ru:familiya-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:familiya:noun#number",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -3841,8 +4071,8 @@
         "entry": "vocabulary/ru/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -5105,8 +5335,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%B8%D0%BC%D1%8F"
       },
       "tags": [
-        "education",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -11281,8 +11511,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -12597,6 +12827,52 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:otchestvo:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "отчество",
+        "definition": "Имя между именем и фамилией."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« отчество » has a singular and a plural: « отчества ». Example: Это отчество.",
+      "source": {
+        "entry": "ru:otchestvo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BE%D1%82%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -14056,6 +14332,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:pochtovyy-indeks:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "почтовый индекс",
+        "definition": "Код для почтовой доставки."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« почтовый индекс » has a singular and a plural: « почтовые индексы ». Example: Это почтовый индекс.",
+      "source": {
+        "entry": "ru:pochtovyy-indeks:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B8%D0%BD%D0%B4%D0%B5%D0%BA%D1%81"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:podarok:noun#number",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -14707,6 +15029,52 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:polnoe-imya:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "полное имя",
+        "definition": "Все имена человека вместе."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« полное имя » has a singular and a plural: « полные имена ». Example: Это полное имя.",
+      "source": {
+        "entry": "ru:polnoe-imya:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%B5%20%D0%B8%D0%BC%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -23183,8 +23551,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {

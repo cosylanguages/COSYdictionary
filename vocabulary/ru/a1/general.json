@@ -216,7 +216,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "id": "ru:familiya:noun",
     "word": "фамилия",
@@ -236,17 +236,24 @@
         ]
       }
     },
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "animacy": "inanimate",
     "pos": "noun",
-    "sense_group": "ru:фамилия:noun"
+    "sense_group": "ru:фамилия:noun",
+    "sense": "last-name",
+    "sense_label": "фамилия",
+    "synonym_ids": [
+      "ru:familiya-1:noun",
+      "ru:familiya-2:noun"
+    ],
+    "sense_index": 1
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "id": "ru:vozrast:noun",
     "word": "возраст",
@@ -266,17 +273,19 @@
         ]
       }
     },
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "animacy": "inanimate",
     "pos": "noun",
-    "sense_group": "ru:возраст:noun"
+    "sense_group": "ru:возраст:noun",
+    "sense": "age",
+    "sense_label": "возраст"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "id": "ru:nomer-telefona:noun",
     "word": "номер телефона",
@@ -296,18 +305,20 @@
         ]
       }
     },
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "pos": "noun",
     "animacy": "inanimate",
     "unit_type": "compound",
-    "sense_group": "ru:номер-телефона:noun"
+    "sense_group": "ru:номер-телефона:noun",
+    "sense": "phone-number",
+    "sense_label": "номер телефона"
   },
   {
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "id": "ru:adres:noun",
     "word": "адрес",
@@ -327,11 +338,13 @@
         ]
       }
     },
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "animacy": "inanimate",
     "pos": "noun",
-    "sense_group": "ru:адрес:noun"
+    "sense_group": "ru:адрес:noun",
+    "sense": "address",
+    "sense_label": "адрес"
   },
   {
     "language": "ru",

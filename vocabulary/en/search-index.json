@@ -8850,12 +8850,13 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "tags": [
       "spoken",
       "beginner"
     ],
+    "sense_label": "address",
     "transcription": "/əˈdres/",
     "article": "an",
     "plural_form": "addresses",
@@ -12140,11 +12141,12 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "family",
-    "sub_theme": "immediate_family",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "tags": [
       "spoken"
     ],
+    "sense_label": "age",
     "transcription": "/eɪdʒ/",
     "article": "an",
     "plural_form": "ages",
@@ -46560,8 +46562,9 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "time",
-    "sub_theme": "general",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "birthday",
     "transcription": "/ˈbɜːθ.deɪ/",
     "article": "a",
     "plural_form": "birthdays",
@@ -61070,10 +61073,11 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "bye",
     "transcription": "/baɪ/"
   },
   {
@@ -114055,6 +114059,31 @@
     "separable": false
   },
   {
+    "id": "en:date-of-birth-1:noun",
+    "word": "date of birth",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "The day, month and year a person was born."
+        ],
+        "examples": [
+          "This is date of birth."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "date of birth",
+    "transcription": "/date of birth/",
+    "plural_form": "dates of birth",
+    "countability": "countable"
+  },
+  {
     "id": "en:date-of-birth:noun",
     "word": "date of birth",
     "emoji": "🎂",
@@ -136664,6 +136693,7 @@
       "spoken",
       "beginner"
     ],
+    "sense_label": "Don't worry",
     "transcription": "/dəʊnt ˈwʌr.i/"
   },
   {
@@ -148687,11 +148717,12 @@
     "form": "noun",
     "pos": "noun",
     "unit_type": "compound",
-    "theme": "technology",
-    "sub_theme": "devices_hardware",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "tags": [
       "spoken"
     ],
+    "sense_label": "email address",
     "transcription": "/ˈiː.meɪl əˌdres/",
     "plural_form": "email addresses",
     "countability": "countable"
@@ -148714,11 +148745,12 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "technology",
-    "sub_theme": "general",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "tags": [
       "spoken"
     ],
+    "sense_label": "email",
     "transcription": "/ˈiː.meɪl/",
     "article": "an",
     "plural_form": "emails",
@@ -168874,6 +168906,31 @@
     "countability": "countable"
   },
   {
+    "id": "en:family-name:noun",
+    "word": "family name",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "A person’s surname."
+        ],
+        "examples": [
+          "This is family name."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "family name",
+    "transcription": "/family name/",
+    "plural_form": "family names",
+    "countability": "countable"
+  },
+  {
     "id": "en:family-responsibilities:noun",
     "word": "family responsibilities",
     "emoji": "👨‍👩‍👧",
@@ -176413,8 +176470,9 @@
     "form": "noun",
     "pos": "noun",
     "unit_type": "compound",
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "first name",
     "transcription": "/ˈfɜːst neɪm/",
     "article": "a",
     "plural_form": "first names",
@@ -188397,8 +188455,9 @@
     "form": "noun",
     "pos": "noun",
     "unit_type": "compound",
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "full name",
     "transcription": "/fʊl neɪm/",
     "article": "a",
     "plural_form": "full names",
@@ -200317,10 +200376,11 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "good afternoon",
     "transcription": "/ˌɑːf.təˈnuːn/"
   },
   {
@@ -200365,10 +200425,11 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "good evening",
     "transcription": "/ˈiːv.nɪŋ/"
   },
   {
@@ -200495,10 +200556,11 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "good morning",
     "transcription": "/ˈmɔː.nɪŋ/"
   },
   {
@@ -200521,10 +200583,11 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "good night",
     "transcription": "/naɪt/"
   },
   {
@@ -200672,10 +200735,11 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "goodbye",
     "transcription": "/ɡʊdˈbaɪ/"
   },
   {
@@ -210816,7 +210880,31 @@
       "spoken",
       "beginner"
     ],
+    "sense_label": "Have a good day",
     "transcription": "/hæv ə ɡʊd deɪ/"
+  },
+  {
+    "id": "en:have-a-good-evening:phrase",
+    "word": "Have a good evening",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "A wish for a good day or evening."
+        ],
+        "examples": [
+          "Have a good evening."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "Have a good evening",
+    "transcription": "/have a good evening/"
   },
   {
     "id": "en:have-a-good-one:phrase",
@@ -214364,10 +214452,11 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "hello",
     "transcription": "/heˈləʊ/"
   },
   {
@@ -215785,7 +215874,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "hey",
     "transcription": "/heɪ/"
   },
   {
@@ -215808,10 +215898,11 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "hi",
     "transcription": "/haɪ/"
   },
   {
@@ -263444,8 +263535,9 @@
     "form": "noun",
     "pos": "noun",
     "unit_type": "compound",
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "last name",
     "transcription": "/lɑːst neɪm/",
     "article": "a",
     "plural_form": "last names",
@@ -285515,11 +285607,12 @@
       }
     },
     "pos": "adverb",
-    "theme": "grammar",
-    "sub_theme": "general",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "maybe",
     "transcription": "/ˈmeɪ.bi/"
   },
   {
@@ -290535,6 +290628,31 @@
       "upper-intermediate"
     ],
     "transcription": "/ˈmɪd.əl ɡraʊnd/"
+  },
+  {
+    "id": "en:middle-name:noun",
+    "word": "middle name",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "A name placed between a person’s first and last name."
+        ],
+        "examples": [
+          "This is middle name."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "middle name",
+    "transcription": "/middle name/",
+    "plural_form": "middle names",
+    "countability": "countable"
   },
   {
     "id": "en:middle-of-nowhere:phrase",
@@ -307524,11 +307642,12 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken",
       "beginner"
     ],
+    "sense_label": "No problem",
     "transcription": "/nəʊ ˈprɒb.ləm/"
   },
   {
@@ -307877,10 +307996,11 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "no",
     "transcription": "/nəʊ/"
   },
   {
@@ -314409,11 +314529,12 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken",
       "beginner"
     ],
+    "sense_label": "Of course",
     "transcription": "/əv kɔːs/"
   },
   {
@@ -339392,11 +339513,12 @@
     "form": "noun",
     "pos": "noun",
     "unit_type": "compound",
-    "theme": "technology",
-    "sub_theme": "devices_hardware",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "tags": [
       "spoken"
     ],
+    "sense_label": "phone number",
     "transcription": "/ˈfəʊn ˌnʌm.bə/",
     "article": "a",
     "plural_form": "phone numbers",
@@ -344309,10 +344431,11 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "please",
     "transcription": "/pliːz/"
   },
   {
@@ -348996,6 +349119,31 @@
     ],
     "transcription": "/ˈpəʊst.kɑːd/",
     "plural_form": "postcards",
+    "countability": "countable"
+  },
+  {
+    "id": "en:postcode-1:noun",
+    "word": "postcode",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "A code used for postal delivery."
+        ],
+        "examples": [
+          "This is postcode."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "postcode",
+    "transcription": "/postcode/",
+    "plural_form": "postcodes",
     "countability": "countable"
   },
   {
@@ -401421,11 +401569,12 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken",
       "beginner"
     ],
+    "sense_label": "See you later",
     "transcription": "/siː juː ˈleɪ.tə/"
   },
   {
@@ -401448,11 +401597,12 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken",
       "beginner"
     ],
+    "sense_label": "See you soon",
     "transcription": "/siː juː suːn/"
   },
   {
@@ -422209,10 +422359,11 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "sorry",
     "transcription": "/ˈsɒr.i/"
   },
   {
@@ -443009,8 +443160,9 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "surname",
     "transcription": "/ˈsɜː.neɪm/",
     "article": "a",
     "plural_form": "surnames",
@@ -455294,11 +455446,12 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken",
       "beginner"
     ],
+    "sense_label": "Thank you",
     "transcription": "/ˈθæŋk juː/"
   },
   {
@@ -455375,10 +455528,11 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "thanks",
     "transcription": "/θæŋks/"
   },
   {
@@ -455783,6 +455937,7 @@
       "spoken",
       "beginner"
     ],
+    "sense_label": "That's okay",
     "transcription": "/ðæt ˌəʊˈkeɪ/"
   },
   {
@@ -464353,6 +464508,29 @@
     "transcription": "/tə bi ət jɔː wɪts end/"
   },
   {
+    "id": "en:to-be-born-in:phrase",
+    "word": "to be born in",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "A phrase saying a person began life in a place."
+        ],
+        "examples": [
+          "I use the phrase “to be born in”."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "to be born in",
+    "transcription": "/to be born in/"
+  },
+  {
     "id": "en:to-be-evasive:phrase",
     "word": "to be evasive",
     "emoji": "😶",
@@ -464424,6 +464602,29 @@
     "theme": "communication",
     "sub_theme": "general",
     "transcription": "/tə bi ˌfɔːθˈkʌm.ɪŋ/"
+  },
+  {
+    "id": "en:to-be-from:phrase",
+    "word": "to be from ...",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "A phrase stating a person’s place of origin."
+        ],
+        "examples": [
+          "I use the phrase “to be from ...”."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "to be from ...",
+    "transcription": "/to be from .../"
   },
   {
     "id": "en:to-be-honest:phrase",
@@ -464723,6 +464924,29 @@
     "sub_theme": "general",
     "transcription": "/tɪ bi əp tɪ ˈsəmθɪŋ/",
     "transitivity": "intransitive"
+  },
+  {
+    "id": "en:to-be-years-old:phrase",
+    "word": "to be ... years old",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "A phrase stating a person’s age in years."
+        ],
+        "examples": [
+          "I use the phrase “to be ... years old”."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "to be ... years old",
+    "transcription": "/to be ... years old/"
   },
   {
     "id": "en:to-begin-with:phrase",
@@ -509739,10 +509963,11 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken"
     ],
+    "sense_label": "yes",
     "transcription": "/jes/"
   },
   {
@@ -510495,11 +510720,12 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "tags": [
       "spoken",
       "beginner"
     ],
+    "sense_label": "You're welcome",
     "transcription": "/jɔː ˈwel.kəm/"
   },
   {

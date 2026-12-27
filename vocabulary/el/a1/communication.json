@@ -19,13 +19,23 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
-    "no_antonym": true,
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
-    "sense_group": "el:γεια:interjection"
+    "sense_group": "el:γεια:interjection",
+    "sense": "hello",
+    "sense_label": "γεια",
+    "synonym_ids": [
+      "el:geia-1:interjection",
+      "el:ei:interjection"
+    ],
+    "antonym_ids": [
+      "el:antio:interjection",
+      "el:antio-1:interjection"
+    ],
+    "sense_index": 1
   },
   {
     "id": "el:geia-sou:phrase",
@@ -92,8 +102,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -101,12 +111,17 @@
     "related_content": [
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l1-geia-sou-kafes-i-tsai"
     ],
+    "sense": "goodbye",
+    "sense_label": "αντίο",
     "synonym_ids": [
-      "el:geia:interjection"
+      "el:antio-1:interjection"
     ],
     "antonym_ids": [
-      "el:geia-sou:phrase"
-    ]
+      "el:geia:interjection",
+      "el:geia-1:interjection",
+      "el:ei:interjection"
+    ],
+    "sense_index": 1
   },
   {
     "id": "el:parakalo:interjection",
@@ -130,8 +145,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "sense": "please",
     "sense_label": "παρακαλώ",
@@ -167,8 +182,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -177,12 +192,18 @@
     "related_content": [
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l1-geia-sou-kafes-i-tsai"
     ],
+    "unresolved_synonyms": [
+      "ευχαριστώ πολύ"
+    ],
+    "sense": "thank-you",
+    "sense_label": "ευχαριστώ",
+    "synonym_ids": [
+      "el:efcharisto-1:interjection"
+    ],
     "antonym_ids": [
       "el:parakalo-welcome:interjection"
     ],
-    "unresolved_synonyms": [
-      "ευχαριστώ πολύ"
-    ]
+    "sense_index": 1
   },
   {
     "id": "el:parakalo-welcome:interjection",
@@ -206,10 +227,10 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
-    "sense": "welcome",
-    "sense_label": "παρακαλώ (απάντηση)",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "sense": "you-re-welcome",
+    "sense_label": "παρακαλώ",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -220,7 +241,8 @@
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l1-geia-sou-kafes-i-tsai"
     ],
     "antonym_ids": [
-      "el:efcharisto:interjection"
+      "el:efcharisto:interjection",
+      "el:efcharisto-1:interjection"
     ]
   },
   {
@@ -245,18 +267,20 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "el:ναι:interjection",
-    "antonym_ids": [
-      "el:ochi:interjection"
-    ],
     "image": "images/words/greeting-5-yes.png",
     "related_content": [
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l1-geia-sou-kafes-i-tsai"
+    ],
+    "sense": "yes",
+    "sense_label": "ναι",
+    "antonym_ids": [
+      "el:ochi:interjection"
     ]
   },
   {
@@ -281,18 +305,20 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "el:όχι:interjection",
-    "antonym_ids": [
-      "el:nai:interjection"
-    ],
     "image": "images/words/greeting-6-no.png",
     "related_content": [
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l1-geia-sou-kafes-i-tsai"
+    ],
+    "sense": "no",
+    "sense_label": "όχι",
+    "antonym_ids": [
+      "el:nai:interjection"
     ]
   },
   {
@@ -315,13 +341,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "formal",
-    "sense_group": "el:με-συγχωρείτε:interjection"
+    "sense_group": "el:με-συγχωρείτε:interjection",
+    "sense": "excuse-me",
+    "sense_label": "με συγχωρείτε"
   },
   {
     "id": "el:syggnomi:interjection",
@@ -343,8 +371,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "sense": "sorry",
     "sense_label": "συγγνώμη",
@@ -373,13 +401,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "el:καλημέρα:interjection"
+    "sense_group": "el:καλημέρα:interjection",
+    "sense": "good-morning",
+    "sense_label": "καλημέρα"
   },
   {
     "id": "el:kalispera:interjection",
@@ -401,13 +431,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "el:καλησπέρα:interjection"
+    "sense_group": "el:καλησπέρα:interjection",
+    "sense": "good-evening",
+    "sense_label": "καλησπέρα"
   },
   {
     "id": "el:kalynychta:interjection",
@@ -429,13 +461,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "el:καληνύχτα:interjection"
+    "sense_group": "el:καληνύχτα:interjection",
+    "sense": "good-night",
+    "sense_label": "καληνύχτα"
   },
   {
     "id": "el:pos-eisai:phrase",
@@ -655,14 +689,23 @@
     "transliteration": "éi",
     "emoji": "👋",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-13",
-    "no_antonym": true,
+    "updated": "2026-12-27",
     "status": "needs_review",
-    "sense_group": "el:έι:interjection"
+    "sense_group": "el:έι:interjection",
+    "sense": "hey",
+    "sense_label": "έι",
+    "synonym_ids": [
+      "el:geia:interjection",
+      "el:geia-1:interjection"
+    ],
+    "antonym_ids": [
+      "el:antio:interjection",
+      "el:antio-1:interjection"
+    ]
   },
   {
     "id": "el:bravo:interjection",
@@ -744,14 +787,388 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-19",
-    "no_antonym": true,
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "el:κανένα-πρόβλημα:interjection",
     "related_content": [
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l2-poios-einai"
-    ]
+    ],
+    "sense": "no-problem",
+    "sense_label": "κανένα πρόβλημα",
+    "synonym_ids": [
+      "el:min-anisyheis:phrase",
+      "el:entaksei:phrase"
+    ],
+    "no_antonym": true
+  },
+  {
+    "id": "el:geia-1:interjection",
+    "word": "γεια",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια λέξη ή φράση για χαιρετισμό."
+        ],
+        "examples": [
+          "γεια!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "hi",
+    "sense_label": "γεια",
+    "transliteration": "geia",
+    "status": "needs_review",
+    "synonym_ids": [
+      "el:geia:interjection",
+      "el:ei:interjection"
+    ],
+    "antonym_ids": [
+      "el:antio:interjection",
+      "el:antio-1:interjection"
+    ],
+    "sense_group": "el:γεια:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "el:kalo-apogeuma:phrase",
+    "word": "καλό απόγευμα",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια λέξη ή φράση για χαιρετισμό."
+        ],
+        "examples": [
+          "καλό απόγευμα."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-afternoon",
+    "sense_label": "καλό απόγευμα",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "kaló apógevma",
+    "status": "needs_review",
+    "sense_group": "el:καλό-απόγευμα:interjection"
+  },
+  {
+    "id": "el:antio-1:interjection",
+    "word": "αντίο",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια λέξη ή φράση για αποχαιρετισμό."
+        ],
+        "examples": [
+          "αντίο!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "bye",
+    "sense_label": "αντίο",
+    "transliteration": "antío",
+    "status": "needs_review",
+    "synonym_ids": [
+      "el:antio:interjection"
+    ],
+    "antonym_ids": [
+      "el:geia:interjection",
+      "el:geia-1:interjection",
+      "el:ei:interjection"
+    ],
+    "sense_group": "el:αντίο:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "el:ta-leme-syntoma:phrase",
+    "word": "τα λέμε σύντομα",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια λέξη ή φράση για αποχαιρετισμό."
+        ],
+        "examples": [
+          "τα λέμε σύντομα."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-soon",
+    "sense_label": "τα λέμε σύντομα",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "ta leme sýntoma",
+    "status": "needs_review",
+    "sense_group": "el:τα-λέμε-σύντομα:interjection"
+  },
+  {
+    "id": "el:ta-leme-argoter:phrase",
+    "word": "τα λέμε αργότερα",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια λέξη ή φράση για αποχαιρετισμό."
+        ],
+        "examples": [
+          "τα λέμε αργότερα."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-later",
+    "sense_label": "τα λέμε αργότερα",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "ta leme argótera",
+    "status": "needs_review",
+    "sense_group": "el:τα-λέμε-αργότερα:interjection"
+  },
+  {
+    "id": "el:na-eheis-kali-mera:phrase",
+    "word": "να έχεις καλή μέρα",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια ευχή για καλή μέρα ή καλό βράδυ."
+        ],
+        "examples": [
+          "να έχεις καλή μέρα."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-day",
+    "sense_label": "να έχεις καλή μέρα",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "na écheis kalí mera",
+    "status": "needs_review",
+    "sense_group": "el:να-έχεις-καλή-μέρα:interjection"
+  },
+  {
+    "id": "el:na-eheis-kalo-vrad:phrase",
+    "word": "να έχεις καλό βράδυ",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια ευχή για καλή μέρα ή καλό βράδυ."
+        ],
+        "examples": [
+          "να έχεις καλό βράδυ."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-evening",
+    "sense_label": "να έχεις καλό βράδυ",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "na écheis kaló vrády",
+    "status": "needs_review",
+    "sense_group": "el:να-έχεις-καλό-βράδυ:interjection"
+  },
+  {
+    "id": "el:efcharisto-1:interjection",
+    "word": "ευχαριστώ",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια λέξη που εκφράζει ευχαριστία."
+        ],
+        "examples": [
+          "ευχαριστώ!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "thanks",
+    "sense_label": "ευχαριστώ",
+    "transliteration": "efcharistó",
+    "status": "needs_review",
+    "synonym_ids": [
+      "el:efcharisto:interjection"
+    ],
+    "antonym_ids": [
+      "el:parakalo-welcome:interjection"
+    ],
+    "sense_group": "el:ευχαριστώ:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "el:min-anisyheis:phrase",
+    "word": "μην ανησυχείς",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια φράση που λέει ότι δεν υπάρχει πρόβλημα."
+        ],
+        "examples": [
+          "μην ανησυχείς."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "don-t-worry",
+    "sense_label": "μην ανησυχείς",
+    "form": "phrase",
+    "transliteration": "min anisychís",
+    "status": "needs_review",
+    "synonym_ids": [
+      "el:kanena-problema:phrase",
+      "el:entaksei:phrase"
+    ],
+    "sense_group": "el:μην-ανησυχείς:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "el:entaksei:phrase",
+    "word": "εντάξει",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια φράση που λέει ότι δεν υπάρχει πρόβλημα."
+        ],
+        "examples": [
+          "εντάξει."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "that-s-ok",
+    "sense_label": "εντάξει",
+    "form": "phrase",
+    "transliteration": "entáxei",
+    "status": "needs_review",
+    "synonym_ids": [
+      "el:kanena-problema:phrase",
+      "el:min-anisyheis:phrase"
+    ],
+    "sense_group": "el:εντάξει:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "el:fysika:phrase",
+    "word": "φυσικά",
+    "language": "el",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μια λέξη για πλήρη συμφωνία."
+        ],
+        "examples": [
+          "φυσικά."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "of-course",
+    "sense_label": "φυσικά",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "fysiká",
+    "status": "needs_review",
+    "sense_group": "el:φυσικά:interjection"
   }
 ]

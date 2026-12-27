@@ -367,6 +367,10 @@
   ],
   "adiós": [
     {
+      "id": "es:adios-1:interjection",
+      "field": "word"
+    },
+    {
       "id": "es:adios:interjection",
       "field": "word"
     }
@@ -1418,6 +1422,34 @@
   "apartamentos": [
     {
       "id": "es:apartamento:noun",
+      "field": "plural_form"
+    }
+  ],
+  "apellido": [
+    {
+      "id": "es:apellido-1:noun",
+      "field": "word"
+    },
+    {
+      "id": "es:apellido-2:noun",
+      "field": "word"
+    },
+    {
+      "id": "es:apellido:noun",
+      "field": "word"
+    }
+  ],
+  "apellidos": [
+    {
+      "id": "es:apellido-1:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "es:apellido-2:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "es:apellido:noun",
       "field": "plural_form"
     }
   ],
@@ -2923,9 +2955,31 @@
       "field": "plural_form"
     }
   ],
+  "buenas noches": [
+    {
+      "id": "es:buenas-noches-1:phrase",
+      "field": "word"
+    },
+    {
+      "id": "es:buenas-noches:phrase",
+      "field": "word"
+    }
+  ],
+  "buenas tardes": [
+    {
+      "id": "es:buenas-tardes:phrase",
+      "field": "word"
+    }
+  ],
   "bueno": [
     {
       "id": "es:bueno:adjective",
+      "field": "word"
+    }
+  ],
+  "buenos días": [
+    {
+      "id": "es:buenos-dias:phrase",
       "field": "word"
     }
   ],
@@ -5691,6 +5745,10 @@
   ],
   "correo electrónico": [
     {
+      "id": "es:correo-electronico-1:noun",
+      "field": "word"
+    },
+    {
       "id": "es:correo-electronico:noun",
       "field": "word"
     }
@@ -5706,6 +5764,10 @@
     }
   ],
   "correos electrónicos": [
+    {
+      "id": "es:correo-electronico-1:noun",
+      "field": "plural_form"
+    },
     {
       "id": "es:correo-electronico:noun",
       "field": "plural_form"
@@ -6466,6 +6528,18 @@
   "círculos": [
     {
       "id": "es:circulo:noun",
+      "field": "plural_form"
+    }
+  ],
+  "código postal": [
+    {
+      "id": "es:codigo-postal:noun",
+      "field": "word"
+    }
+  ],
+  "códigos postales": [
+    {
+      "id": "es:codigo-postal:noun",
       "field": "plural_form"
     }
   ],
@@ -7521,6 +7595,30 @@
       "field": "plural_form"
     }
   ],
+  "direcciones": [
+    {
+      "id": "es:direccion:noun",
+      "field": "plural_form"
+    }
+  ],
+  "direcciones de correo electrónico": [
+    {
+      "id": "es:direccion-de-correo-electronico:noun",
+      "field": "plural_form"
+    }
+  ],
+  "dirección": [
+    {
+      "id": "es:direccion:noun",
+      "field": "word"
+    }
+  ],
+  "dirección de correo electrónico": [
+    {
+      "id": "es:direccion-de-correo-electronico:noun",
+      "field": "word"
+    }
+  ],
   "director": [
     {
       "id": "es:director:noun",
@@ -7609,6 +7707,12 @@
     {
       "id": "es:disculpa:noun",
       "field": "plural_form"
+    }
+  ],
+  "disculpe": [
+    {
+      "id": "es:disculpe:phrase",
+      "field": "word"
     }
   ],
   "discurso": [
@@ -8117,11 +8221,19 @@
   ],
   "edad": [
     {
+      "id": "es:edad-1:noun",
+      "field": "word"
+    },
+    {
       "id": "es:edad:noun",
       "field": "word"
     }
   ],
   "edades": [
+    {
+      "id": "es:edad-1:noun",
+      "field": "plural_form"
+    },
     {
       "id": "es:edad:noun",
       "field": "plural_form"
@@ -9729,6 +9841,12 @@
       "field": "plural_form"
     }
   ],
+  "está bien": [
+    {
+      "id": "es:esta-bien:phrase",
+      "field": "word"
+    }
+  ],
   "estómago": [
     {
       "id": "es:estomago:noun",
@@ -10029,6 +10147,12 @@
       "field": "plural_form"
     }
   ],
+  "ey": [
+    {
+      "id": "es:ey:interjection",
+      "field": "word"
+    }
+  ],
   "fabricaciones": [
     {
       "id": "es:fabricacion:noun",
@@ -10209,9 +10333,21 @@
       "field": "word"
     }
   ],
+  "fecha de nacimiento": [
+    {
+      "id": "es:fecha-de-nacimiento:noun",
+      "field": "word"
+    }
+  ],
   "fechas": [
     {
       "id": "es:fecha:noun",
+      "field": "plural_form"
+    }
+  ],
+  "fechas de nacimiento": [
+    {
+      "id": "es:fecha-de-nacimiento:noun",
       "field": "plural_form"
     }
   ],
@@ -11125,6 +11261,10 @@
   ],
   "gracias": [
     {
+      "id": "es:gracias-1:interjection",
+      "field": "word"
+    },
+    {
       "id": "es:gracias:interjection",
       "field": "word"
     }
@@ -11645,6 +11785,18 @@
       "field": "word"
     }
   ],
+  "hasta luego": [
+    {
+      "id": "es:hasta-luego:phrase",
+      "field": "word"
+    }
+  ],
+  "hasta pronto": [
+    {
+      "id": "es:hasta-pronto:phrase",
+      "field": "word"
+    }
+  ],
   "helado": [
     {
       "id": "es:helado:adjective",
@@ -11902,6 +12054,10 @@
     }
   ],
   "hola": [
+    {
+      "id": "es:hola-1:interjection",
+      "field": "word"
+    },
     {
       "id": "es:hola:interjection",
       "field": "word"
@@ -15529,6 +15685,12 @@
       "field": "word"
     }
   ],
+  "nacido en": [
+    {
+      "id": "es:nacido-en:phrase",
+      "field": "word"
+    }
+  ],
   "nacional": [
     {
       "id": "es:nacional:adjective",
@@ -15927,6 +16089,12 @@
       "field": "word"
     }
   ],
+  "no te preocupes": [
+    {
+      "id": "es:no-te-preocupes:phrase",
+      "field": "word"
+    }
+  ],
   "no tener pelos en la lengua": [
     {
       "id": "es:no-tener-pelos-en-la-lengua:idiom",
@@ -15963,9 +16131,21 @@
       "field": "word"
     }
   ],
+  "nombre completo": [
+    {
+      "id": "es:nombre-completo:noun",
+      "field": "word"
+    }
+  ],
   "nombres": [
     {
       "id": "es:nombre:noun",
+      "field": "plural_form"
+    }
+  ],
+  "nombres completos": [
+    {
+      "id": "es:nombre-completo:noun",
       "field": "plural_form"
     }
   ],
@@ -16331,9 +16511,21 @@
       "field": "word"
     }
   ],
+  "número de teléfono": [
+    {
+      "id": "es:numero-de-telefono:noun",
+      "field": "word"
+    }
+  ],
   "números": [
     {
       "id": "es:numero:noun",
+      "field": "plural_form"
+    }
+  ],
+  "números de teléfono": [
+    {
+      "id": "es:numero-de-telefono:noun",
       "field": "plural_form"
     }
   ],
@@ -18553,6 +18745,10 @@
   ],
   "por supuesto": [
     {
+      "id": "es:por-supuesto-1:phrase",
+      "field": "word"
+    },
+    {
       "id": "es:por-supuesto:phrase",
       "field": "word"
     }
@@ -19562,6 +19758,18 @@
   "público": [
     {
       "id": "es:publico:adjective",
+      "field": "word"
+    }
+  ],
+  "que tengas un buen día": [
+    {
+      "id": "es:que-tengas-un-buen-dia:phrase",
+      "field": "word"
+    }
+  ],
+  "que tengas una buena noche": [
+    {
+      "id": "es:que-tengas-una-buena-noche:phrase",
       "field": "word"
     }
   ],
@@ -21491,9 +21699,21 @@
       "field": "word"
     }
   ],
+  "segundo nombre": [
+    {
+      "id": "es:segundo-nombre:noun",
+      "field": "word"
+    }
+  ],
   "segundos": [
     {
       "id": "es:segundo:noun",
+      "field": "plural_form"
+    }
+  ],
+  "segundos nombres": [
+    {
+      "id": "es:segundo-nombre:noun",
       "field": "plural_form"
     }
   ],
@@ -21726,6 +21946,12 @@
   "ser capaz de": [
     {
       "id": "es:ser-capaz-de:phrase",
+      "field": "word"
+    }
+  ],
+  "ser de": [
+    {
+      "id": "es:ser-de:phrase",
       "field": "word"
     }
   ],
@@ -22843,6 +23069,12 @@
       "field": "word"
     }
   ],
+  "tal vez": [
+    {
+      "id": "es:tal-vez:adverb",
+      "field": "word"
+    }
+  ],
   "talla": [
     {
       "id": "es:talla:noun",
@@ -23290,6 +23522,12 @@
   "tener": [
     {
       "id": "es:tener:verb",
+      "field": "word"
+    }
+  ],
+  "tener ... años": [
+    {
+      "id": "es:tener-anos:phrase",
       "field": "word"
     }
   ],

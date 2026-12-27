@@ -173,20 +173,24 @@
         "usage_note": "S'emploie comme salutation familière quand on rencontre quelqu'un."
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-13",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👋",
-    "no_antonym": true,
-    "sense": "greeting",
-    "sense_label": "bonjour",
+    "sense": "hi",
+    "sense_label": "salut",
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
     "sense_group": "fr:salut:interjection",
     "sense_index": 1,
     "synonym_ids": [
-      "fr:bonjour:interjection"
+      "fr:bonjour:interjection",
+      "fr:he:interjection"
+    ],
+    "antonym_ids": [
+      "fr:au-revoir:phrase",
+      "fr:salut-farewell:interjection"
     ]
   },
   {
@@ -207,14 +211,13 @@
         "usage_note": "S'emploie comme salut familier quand on quitte quelqu'un."
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-13",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👋",
     "image": "images/words/greeting-2-goodbye.png",
-    "no_antonym": true,
-    "sense": "farewell",
-    "sense_label": "au revoir",
+    "sense": "bye",
+    "sense_label": "salut",
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
@@ -222,6 +225,11 @@
     "sense_index": 2,
     "synonym_ids": [
       "fr:au-revoir:phrase"
+    ],
+    "antonym_ids": [
+      "fr:bonjour:interjection",
+      "fr:salut:interjection",
+      "fr:he:interjection"
     ]
   },
   {
@@ -244,23 +252,27 @@
         ]
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-18",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👋",
     "image": "images/words/greeting-2-goodbye.png",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
     "sense_group": "fr:au-revoir:interjection",
-    "synonym_ids": [
-      "fr:salut-farewell:interjection"
-    ],
     "related_content": [
       "COSYplatform:lesson:general-french-a1:fr-a1-w1-l1-bonjour-cafe-ou-the"
     ],
+    "sense": "goodbye",
+    "sense_label": "au revoir",
+    "synonym_ids": [
+      "fr:salut-farewell:interjection"
+    ],
     "antonym_ids": [
-      "fr:bonjour:interjection"
+      "fr:bonjour:interjection",
+      "fr:salut:interjection",
+      "fr:he:interjection"
     ]
   },
   {
@@ -283,9 +295,9 @@
         ]
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-18",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🙏",
     "no_antonym": true,
     "pos": "interjection",
@@ -295,7 +307,9 @@
     "image": "images/words/greeting-7-please.png",
     "related_content": [
       "COSYplatform:lesson:general-french-a1:fr-a1-w1-l1-bonjour-cafe-ou-the"
-    ]
+    ],
+    "sense": "please",
+    "sense_label": "s’il vous plaît"
   },
   {
     "id": "fr:merci:interjection",
@@ -317,9 +331,9 @@
         "usage_note": "S'emploie pour remercier quelqu'un."
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-18",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🙏",
     "pos": "interjection",
     "unit_type": "word",
@@ -329,9 +343,15 @@
     "related_content": [
       "COSYplatform:lesson:general-french-a1:fr-a1-w1-l1-bonjour-cafe-ou-the"
     ],
+    "sense": "thank-you",
+    "sense_label": "merci",
+    "synonym_ids": [
+      "fr:merci-1:interjection"
+    ],
     "antonym_ids": [
       "fr:de-rien:phrase"
-    ]
+    ],
+    "sense_index": 1
   },
   {
     "id": "fr:de-rien:phrase",
@@ -353,9 +373,9 @@
         ]
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-18",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🤝",
     "pos": "interjection",
     "unit_type": "formula",
@@ -365,8 +385,11 @@
     "related_content": [
       "COSYplatform:lesson:general-french-a1:fr-a1-w1-l1-bonjour-cafe-ou-the"
     ],
+    "sense": "you-re-welcome",
+    "sense_label": "de rien",
     "antonym_ids": [
-      "fr:merci:interjection"
+      "fr:merci:interjection",
+      "fr:merci-1:interjection"
     ]
   },
   {
@@ -389,20 +412,22 @@
         "usage_note": "S'emploie pour exprimer l'accord ou une réponse affirmative."
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-18",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👍",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "fr:oui:interjection",
-    "antonym_ids": [
-      "fr:non:interjection"
-    ],
     "image": "images/words/greeting-5-yes.png",
     "related_content": [
       "COSYplatform:lesson:general-french-a1:fr-a1-w1-l1-bonjour-cafe-ou-the"
+    ],
+    "sense": "yes",
+    "sense_label": "oui",
+    "antonym_ids": [
+      "fr:non:interjection"
     ]
   },
   {
@@ -425,20 +450,22 @@
         "usage_note": "S'emploie pour exprimer le désaccord ou une réponse négative."
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-18",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👎",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "fr:non:interjection",
-    "antonym_ids": [
-      "fr:oui:interjection"
-    ],
     "image": "images/words/greeting-6-no.png",
     "related_content": [
       "COSYplatform:lesson:general-french-a1:fr-a1-w1-l1-bonjour-cafe-ou-the"
+    ],
+    "sense": "no",
+    "sense_label": "non",
+    "antonym_ids": [
+      "fr:oui:interjection"
     ]
   },
   {
@@ -459,15 +486,17 @@
         "usage_note": "S'emploie pour s'excuser ou attirer poliment l'attention."
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-13",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🙋‍♂️",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "fr:excusez-moi:interjection"
+    "sense_group": "fr:excusez-moi:interjection",
+    "sense": "excuse-me",
+    "sense_label": "excusez-moi"
   },
   {
     "id": "fr:desole:interjection",
@@ -487,15 +516,17 @@
         "usage_note": "S'emploie pour s'excuser ou demander pardon."
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-13",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "😔",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "fr:désolé:interjection"
+    "sense_group": "fr:désolé:interjection",
+    "sense": "sorry",
+    "sense_label": "désolé"
   },
   {
     "id": "fr:bonjour:interjection",
@@ -517,27 +548,32 @@
         "usage_note": "S'emploie quand on rencontre quelqu'un."
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-18",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🌅",
     "image": "images/words/greeting-1-hello.png",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "fr:bonjour:interjection",
-    "antonym_ids": [
-      "fr:au-revoir:phrase"
-    ],
-    "synonym_ids": [
-      "fr:salut:interjection"
-    ],
     "related_content": [
       "COSYplatform:lesson:general-french-a1:fr-a1-w1-l1-bonjour-cafe-ou-the"
     ],
     "unresolved_synonyms": [
       "coucou"
-    ]
+    ],
+    "sense": "hello",
+    "sense_label": "bonjour",
+    "synonym_ids": [
+      "fr:salut:interjection",
+      "fr:he:interjection"
+    ],
+    "antonym_ids": [
+      "fr:au-revoir:phrase",
+      "fr:salut-farewell:interjection"
+    ],
+    "sense_index": 1
   },
   {
     "id": "fr:bonsoir:interjection",
@@ -557,17 +593,17 @@
         "usage_note": "S'emploie comme salutation du soir."
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-13",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🌆",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "fr:bonsoir:interjection",
-    "antonym_ids": [
-      "fr:bonjour:interjection"
-    ]
+    "sense": "good-evening",
+    "sense_label": "bonsoir",
+    "no_antonym": true
   },
   {
     "id": "fr:bonne-nuit:phrase",
@@ -587,15 +623,17 @@
         ]
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-11",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🌙",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "fr:bonne-nuit:interjection"
+    "sense_group": "fr:bonne-nuit:interjection",
+    "sense": "good-night",
+    "sense_label": "bonne nuit"
   },
   {
     "id": "fr:comment-allez-vous:phrase",
@@ -1241,8 +1279,8 @@
     "form": "noun",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "Communication",
-    "sub_theme": "Général",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "article": "l'",
     "gender": "feminine",
     "countability": "countable",
@@ -1251,7 +1289,7 @@
     "transcription": "/a.dʁɛs/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1266,7 +1304,9 @@
       "COSYtools:fr-genre:adresse"
     ],
     "pos": "noun",
-    "sense_group": "fr:adresse:noun"
+    "sense_group": "fr:adresse:noun",
+    "sense": "address",
+    "sense_label": "adresse"
   },
   {
     "id": "fr:bureau-de-poste:noun",
@@ -1305,8 +1345,8 @@
     "form": "noun",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "Communication",
-    "sub_theme": "Général",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "article": "le",
     "gender": "masculine",
     "countability": "countable",
@@ -1315,7 +1355,7 @@
     "transcription": "/pʁe.nɔ̃/",
     "no_emoji": true,
     "no_antonym": true,
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1330,7 +1370,9 @@
       "COSYtools:fr-genre:prénom"
     ],
     "pos": "noun",
-    "sense_group": "fr:prénom:noun"
+    "sense_group": "fr:prénom:noun",
+    "sense": "first-name",
+    "sense_label": "prénom"
   },
   {
     "id": "fr:carte-postale:noun",
@@ -1745,14 +1787,23 @@
     },
     "transcription": "/e/",
     "emoji": "👋",
-    "theme": "Communication",
-    "sub_theme": "Général",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "sense_group": "fr:hé:interjection"
+    "updated": "2026-12-27",
+    "sense_group": "fr:hé:interjection",
+    "sense": "hey",
+    "sense_label": "hé",
+    "synonym_ids": [
+      "fr:bonjour:interjection",
+      "fr:salut:interjection"
+    ],
+    "antonym_ids": [
+      "fr:au-revoir:phrase",
+      "fr:salut-farewell:interjection"
+    ]
   },
   {
     "id": "fr:wow:interjection",
@@ -1890,17 +1941,351 @@
         ]
       }
     },
-    "theme": "Communication",
-    "sub_theme": "Salutations",
-    "updated": "2026-12-18",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👌",
-    "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "informal",
     "sense_group": "fr:pas-de-problème:interjection",
     "related_content": [
       "COSYplatform:lesson:general-french-a1:fr-a1-w1-l2-qui-est-ce"
-    ]
+    ],
+    "sense": "no-problem",
+    "sense_label": "pas de problème",
+    "synonym_ids": [
+      "fr:ne-vous-inquietez-pas:phrase",
+      "fr:d-accord-1:phrase"
+    ],
+    "no_antonym": true
+  },
+  {
+    "id": "fr:bonjour-1:phrase",
+    "word": "bonjour",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un mot ou une formule pour saluer."
+        ],
+        "examples": [
+          "bonjour."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-morning",
+    "sense_label": "bonjour",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/bonjour/",
+    "status": "needs_review",
+    "sense_group": "fr:bonjour:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "fr:bon-apres-midi:phrase",
+    "word": "bon après-midi",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un mot ou une formule pour saluer."
+        ],
+        "examples": [
+          "bon après-midi."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-afternoon",
+    "sense_label": "bon après-midi",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/bon après-midi/",
+    "status": "needs_review",
+    "sense_group": "fr:bon-après-midi:interjection"
+  },
+  {
+    "id": "fr:a-bientot-1:phrase",
+    "word": "à bientôt",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un mot ou une formule pour dire adieu."
+        ],
+        "examples": [
+          "à bientôt."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-soon",
+    "sense_label": "à bientôt",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/à bientôt/",
+    "status": "needs_review",
+    "sense_group": "fr:à-bientôt:interjection",
+    "sense_index": 1
+  },
+  {
+    "id": "fr:a-plus-tard:phrase",
+    "word": "à plus tard",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un mot ou une formule pour dire adieu."
+        ],
+        "examples": [
+          "à plus tard."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-later",
+    "sense_label": "à plus tard",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/à plus tard/",
+    "status": "needs_review",
+    "sense_group": "fr:à-plus-tard:interjection"
+  },
+  {
+    "id": "fr:bonne-journee-1:phrase",
+    "word": "bonne journée",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un souhait pour une journée agréable."
+        ],
+        "examples": [
+          "bonne journée."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-day",
+    "sense_label": "bonne journée",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/bonne journée/",
+    "status": "needs_review",
+    "sense_group": "fr:bonne-journée:interjection",
+    "sense_index": 1
+  },
+  {
+    "id": "fr:bonne-soiree:phrase",
+    "word": "bonne soirée",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un souhait pour une soirée agréable."
+        ],
+        "examples": [
+          "bonne soirée."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-evening",
+    "sense_label": "bonne soirée",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/bonne soirée/",
+    "status": "needs_review",
+    "sense_group": "fr:bonne-soirée:interjection"
+  },
+  {
+    "id": "fr:merci-1:interjection",
+    "word": "merci",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un mot qui exprime la reconnaissance."
+        ],
+        "examples": [
+          "merci!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "thanks",
+    "sense_label": "merci",
+    "transcription": "/merci/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "fr:merci:interjection"
+    ],
+    "antonym_ids": [
+      "fr:de-rien:phrase"
+    ],
+    "sense_group": "fr:merci:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "fr:ne-vous-inquietez-pas:phrase",
+    "word": "ne vous inquiétez pas",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Une formule qui indique qu’il n’y a pas de problème."
+        ],
+        "examples": [
+          "ne vous inquiétez pas."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "don-t-worry",
+    "sense_label": "ne vous inquiétez pas",
+    "form": "phrase",
+    "transcription": "/ne vous inquiétez pas/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "fr:pas-de-probleme:phrase",
+      "fr:d-accord-1:phrase"
+    ],
+    "sense_group": "fr:ne-vous-inquiétez-pas:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "fr:d-accord-1:phrase",
+    "word": "d’accord",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Une formule qui indique qu’il n’y a pas de problème."
+        ],
+        "examples": [
+          "d’accord."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "that-s-ok",
+    "sense_label": "d’accord",
+    "form": "phrase",
+    "transcription": "/d’accord/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "fr:pas-de-probleme:phrase",
+      "fr:ne-vous-inquietez-pas:phrase"
+    ],
+    "sense_group": "fr:daccord:interjection",
+    "sense_index": 1,
+    "no_antonym": true
+  },
+  {
+    "id": "fr:bien-sur-1:phrase",
+    "word": "bien sûr",
+    "language": "fr",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un mot pour montrer un accord complet."
+        ],
+        "examples": [
+          "bien sûr."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "of-course",
+    "sense_label": "bien sûr",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/bien sûr/",
+    "status": "needs_review",
+    "sense_group": "fr:bien-sûr:interjection",
+    "sense_index": 1
   }
 ]

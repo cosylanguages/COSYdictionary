@@ -4,8 +4,35 @@
   "lang": "ru",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1232,
+  "count": 1252,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:adres-elektronnoy-pochty:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Адрес для электронных сообщений."
+      },
+      "answer": "адрес электронной почты",
+      "explain": "« адрес электронной почты » means: Адрес для электронных сообщений. Example: Это адрес электронной почты.",
+      "source": {
+        "entry": "ru:adres-elektronnoy-pochty:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B0%D0%B4%D1%80%D0%B5%D1%81%20%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9%20%D0%BF%D0%BE%D1%87%D1%82%D1%8B"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "ru:adres:noun#vocab:recall",
@@ -29,8 +56,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%B0%D0%B4%D1%80%D0%B5%D1%81"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -2487,7 +2514,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -2596,6 +2623,33 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:data-rozhdeniya:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "День, месяц и год рождения."
+      },
+      "answer": "дата рождения",
+      "explain": "« дата рождения » means: День, месяц и год рождения. Example: Это дата рождения.",
+      "source": {
+        "entry": "ru:data-rozhdeniya:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B0%D1%82%D0%B0%20%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -2918,8 +2972,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B5%D0%BD%D1%8C%20%D1%80%D0%BE%D0%B6%D0%B4%D0%B5%D0%BD%D0%B8%D1%8F"
       },
       "tags": [
-        "time",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -3680,6 +3734,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:do-skorogo-1:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Слово или фраза для прощания."
+      },
+      "answer": "до скорого",
+      "explain": "« до скорого » means: Слово или фраза для прощания. Example: до скорого.",
+      "source": {
+        "entry": "ru:do-skorogo-1:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%BE%20%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D0%B3%D0%BE"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:do-svidaniya:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -3702,7 +3783,34 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:do-vstrechi:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Слово или фраза для прощания."
+      },
+      "answer": "до встречи",
+      "explain": "« до встречи » means: Слово или фраза для прощания. Example: до встречи.",
+      "source": {
+        "entry": "ru:do-vstrechi:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%BE%20%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B8"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -3810,7 +3918,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -3837,7 +3945,34 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:dobryy-den:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Слово или фраза для приветствия."
+      },
+      "answer": "добрый день",
+      "explain": "« добрый день » means: Слово или фраза для приветствия. Example: добрый день.",
+      "source": {
+        "entry": "ru:dobryy-den:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%BE%D0%B1%D1%80%D1%8B%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -4836,7 +4971,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -4918,6 +5053,33 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:elektronnaya-pochta-1:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Система отправки электронных сообщений."
+      },
+      "answer": "электронная почта",
+      "explain": "« электронная почта » means: Система отправки электронных сообщений. Example: Это электронная почта.",
+      "source": {
+        "entry": "ru:elektronnaya-pochta-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%BE%D1%87%D1%82%D0%B0"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -5192,6 +5354,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:familiya-1:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Семейное имя человека."
+      },
+      "answer": "фамилия",
+      "explain": "« фамилия » means: Семейное имя человека. Example: Это фамилия.",
+      "source": {
+        "entry": "ru:familiya-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:familiya-2:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Семейное имя человека."
+      },
+      "answer": "фамилия",
+      "explain": "« фамилия » means: Семейное имя человека. Example: Это фамилия.",
+      "source": {
+        "entry": "ru:familiya-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:familiya:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -5213,8 +5429,8 @@
         "entry": "vocabulary/ru/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -6617,8 +6833,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%B8%D0%BC%D1%8F"
       },
       "tags": [
-        "education",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -7239,7 +7455,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -8054,6 +8270,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:khoroshego-dnya-1:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Пожелание приятного дня."
+      },
+      "answer": "хорошего дня",
+      "explain": "« хорошего дня » means: Пожелание приятного дня. Example: хорошего дня.",
+      "source": {
+        "entry": "ru:khoroshego-dnya-1:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B5%D0%B3%D0%BE%20%D0%B4%D0%BD%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:khoroshego-vechera:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Пожелание хорошего дня или вечера."
+      },
+      "answer": "хорошего вечера",
+      "explain": "« хорошего вечера » means: Пожелание хорошего дня или вечера. Example: хорошего вечера.",
+      "source": {
+        "entry": "ru:khoroshego-vechera:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B5%D0%B3%D0%BE%20%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D0%B0"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:khotel-by:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -8617,6 +8887,33 @@
       "tags": [
         "grammar",
         "pronouns"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:konechno:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Слово для полного согласия."
+      },
+      "answer": "конечно",
+      "explain": "« конечно » means: Слово для полного согласия. Example: конечно.",
+      "source": {
+        "entry": "ru:konechno:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BA%D0%BE%D0%BD%D0%B5%D1%87%D0%BD%D0%BE"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -9481,6 +9778,33 @@
       "tags": [
         "housing",
         "home_fixtures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:let:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Фраза, которая называет возраст."
+      },
+      "answer": "... лет",
+      "explain": "« ... лет » means: Фраза, которая называет возраст. Example: Я использую фразу «... лет».",
+      "source": {
+        "entry": "ru:let:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=...%20%D0%BB%D0%B5%D1%82"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -12563,6 +12887,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:ne-volnuytes:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Фраза, которая говорит, что нет проблемы."
+      },
+      "answer": "не волнуйтесь",
+      "explain": "« не волнуйтесь » means: Фраза, которая говорит, что нет проблемы. Example: не волнуйтесь.",
+      "source": {
+        "entry": "ru:ne-volnuytes:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%B5%20%D0%B2%D0%BE%D0%BB%D0%BD%D1%83%D0%B9%D1%82%D0%B5%D1%81%D1%8C"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:ne-za-chto:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -12585,7 +12936,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -13125,7 +13476,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -13152,7 +13503,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -13502,8 +13853,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%20%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -15070,6 +15421,33 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:otchestvo:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Имя между именем и фамилией."
+      },
+      "answer": "отчество",
+      "explain": "« отчество » means: Имя между именем и фамилией. Example: Это отчество.",
+      "source": {
+        "entry": "ru:otchestvo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BE%D1%82%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -16721,6 +17099,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:pochtovyy-indeks:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Код для почтовой доставки."
+      },
+      "answer": "почтовый индекс",
+      "explain": "« почтовый индекс » means: Код для почтовой доставки. Example: Это почтовый индекс.",
+      "source": {
+        "entry": "ru:pochtovyy-indeks:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D1%87%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B8%D0%BD%D0%B4%D0%B5%D0%BA%D1%81"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:pod:preposition#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -17283,7 +17688,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -17662,6 +18067,33 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:polnoe-imya:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Все имена человека вместе."
+      },
+      "answer": "полное имя",
+      "explain": "« полное имя » means: Все имена человека вместе. Example: Это полное имя.",
+      "source": {
+        "entry": "ru:polnoe-imya:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%B5%20%D0%B8%D0%BC%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -19092,7 +19524,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -19956,7 +20388,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -20496,7 +20928,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -21847,6 +22279,33 @@
       "tags": [
         "leisure",
         "entertainment_arts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:rodilsya-v:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Фраза, которая называет место рождения."
+      },
+      "answer": "родился в",
+      "explain": "« родился в » means: Фраза, которая называет место рождения. Example: Я использую фразу «родился в».",
+      "source": {
+        "entry": "ru:rodilsya-v:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%80%D0%BE%D0%B4%D0%B8%D0%BB%D1%81%D1%8F%20%D0%B2"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -25334,6 +25793,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:spasibo-1:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Слово для выражения благодарности."
+      },
+      "answer": "спасибо",
+      "explain": "« спасибо » means: Слово для выражения благодарности. Example: спасибо!",
+      "source": {
+        "entry": "ru:spasibo-1:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D0%BF%D0%B0%D1%81%D0%B8%D0%B1%D0%BE"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:spasibo:interjection#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -25356,7 +25842,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -25464,7 +25950,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -30836,8 +31322,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BE%D0%B7%D1%80%D0%B0%D1%81%D1%82"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -31108,6 +31594,33 @@
       "tags": [
         "grammar",
         "pronouns"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vsyo-v-poryadke:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Фраза, которая говорит, что нет проблемы."
+      },
+      "answer": "всё в порядке",
+      "explain": "« всё в порядке » means: Фраза, которая говорит, что нет проблемы. Example: всё в порядке.",
+      "source": {
+        "entry": "ru:vsyo-v-poryadke:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%81%D1%91%20%D0%B2%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B5"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -31567,6 +32080,33 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:ya-iz:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Фраза, которая называет место происхождения."
+      },
+      "answer": "я из",
+      "explain": "« я из » means: Фраза, которая называет место происхождения. Example: Я использую фразу «я из».",
+      "source": {
+        "entry": "ru:ya-iz:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%8F%20%D0%B8%D0%B7"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -32619,7 +33159,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {

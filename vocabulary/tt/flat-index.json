@@ -1,4 +1,22 @@
 {
+  "... яшьтә": [
+    {
+      "id": "tt:yashta:phrase",
+      "field": "word"
+    }
+  ],
+  "...да туган": [
+    {
+      "id": "tt:da-tugan:phrase",
+      "field": "word"
+    }
+  ],
+  "...дан": [
+    {
+      "id": "tt:dan:postposition",
+      "field": "word"
+    }
+  ],
   "абый": [
     {
       "id": "tt:abyi:noun",
@@ -145,11 +163,19 @@
   ],
   "адрес": [
     {
+      "id": "tt:adres-1:noun",
+      "field": "word"
+    },
+    {
       "id": "tt:adres:noun",
       "field": "word"
     }
   ],
   "адреслар": [
+    {
+      "id": "tt:adres-1:noun",
+      "field": "plural_form"
+    },
     {
       "id": "tt:adres:noun",
       "field": "plural_form"
@@ -989,6 +1015,10 @@
   ],
   "ачык": [
     {
+      "id": "tt:achyk-1:adjective",
+      "field": "word"
+    },
+    {
       "id": "tt:achyk:adjective",
       "field": "word"
     }
@@ -1565,6 +1595,12 @@
       "field": "word"
     }
   ],
+  "бары да яхшы": [
+    {
+      "id": "tt:bary-da-yakhshy:phrase",
+      "field": "word"
+    }
+  ],
   "барыбер": [
     {
       "id": "tt:baryber:adverb",
@@ -1771,6 +1807,12 @@
     {
       "id": "tt:bayan:noun",
       "field": "plural_form"
+    }
+  ],
+  "беж": [
+    {
+      "id": "tt:bej:adjective",
+      "field": "word"
     }
   ],
   "без": [
@@ -2313,6 +2355,12 @@
       "field": "word"
     }
   ],
+  "борчылмагыз": [
+    {
+      "id": "tt:borchylmagyz:phrase",
+      "field": "word"
+    }
+  ],
   "борчылу": [
     {
       "id": "tt:borchylu:verb",
@@ -2783,6 +2831,12 @@
     {
       "id": "tt:balesh:noun",
       "field": "plural_form"
+    }
+  ],
+  "бәлки": [
+    {
+      "id": "tt:balki:adverb",
+      "field": "word"
     }
   ],
   "бәрән": [
@@ -3375,6 +3429,16 @@
     {
       "id": "tt:gasyr:noun",
       "field": "plural_form"
+    }
+  ],
+  "гафу итегез": [
+    {
+      "id": "tt:gafu-itegez-1:phrase",
+      "field": "word"
+    },
+    {
+      "id": "tt:gafu-itegez:interjection",
+      "field": "word"
     }
   ],
   "гафу итү": [
@@ -7479,6 +7543,10 @@
   ],
   "куе": [
     {
+      "id": "tt:kue-1:adjective",
+      "field": "word"
+    },
+    {
       "id": "tt:kue:adjective",
       "field": "word"
     }
@@ -11159,6 +11227,16 @@
       "field": "word"
     }
   ],
+  "почта индексы": [
+    {
+      "id": "tt:pochta-indeksy:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "tt:pochta-indeksy:noun",
+      "field": "word"
+    }
+  ],
   "почталар": [
     {
       "id": "tt:pochta:noun",
@@ -11754,6 +11832,10 @@
     }
   ],
   "рәхмәт": [
+    {
+      "id": "tt:rakhmat-1:interjection",
+      "field": "word"
+    },
     {
       "id": "tt:rakhmat:interjection",
       "field": "word"
@@ -12614,6 +12696,12 @@
     },
     {
       "id": "tt:song:postposition",
+      "field": "word"
+    }
+  ],
+  "соңрак күрешәбез": [
+    {
+      "id": "tt:songrak-kureshabez:phrase",
       "field": "word"
     }
   ],
@@ -13963,6 +14051,18 @@
       "field": "word"
     }
   ],
+  "телефон номерлары": [
+    {
+      "id": "tt:telefon-nomery:noun",
+      "field": "plural_form"
+    }
+  ],
+  "телефон номеры": [
+    {
+      "id": "tt:telefon-nomery:noun",
+      "field": "word"
+    }
+  ],
   "телефоннар": [
     {
       "id": "tt:telefon:noun",
@@ -14138,6 +14238,12 @@
   "тиздән": [
     {
       "id": "tt:tizdan:adverb",
+      "field": "word"
+    }
+  ],
+  "тиздән күрешәбез": [
+    {
+      "id": "tt:tizdan-kureshabez:phrase",
       "field": "word"
     }
   ],
@@ -14527,6 +14633,18 @@
       "field": "word"
     }
   ],
+  "туган көн даталары": [
+    {
+      "id": "tt:tugan-kon-datasy:noun",
+      "field": "plural_form"
+    }
+  ],
+  "туган көн датасы": [
+    {
+      "id": "tt:tugan-kon-datasy:noun",
+      "field": "word"
+    }
+  ],
   "туган көннәр": [
     {
       "id": "tt:tugan-kon:noun",
@@ -14681,6 +14799,18 @@
     {
       "id": "tt:tuly-bulmagan-kon:adjective",
       "field": "word"
+    }
+  ],
+  "тулы исем": [
+    {
+      "id": "tt:tuly-isem:noun",
+      "field": "word"
+    }
+  ],
+  "тулы исемнәр": [
+    {
+      "id": "tt:tuly-isem:noun",
+      "field": "plural_form"
     }
   ],
   "тулы көн": [
@@ -15355,6 +15485,12 @@
       "field": "plural_form"
     }
   ],
+  "төс": [
+    {
+      "id": "tt:tus:noun",
+      "field": "word"
+    }
+  ],
   "төсле": [
     {
       "id": "tt:tosle:adjective",
@@ -15363,6 +15499,12 @@
     {
       "id": "tt:tosle:postposition",
       "field": "word"
+    }
+  ],
+  "төсләр": [
+    {
+      "id": "tt:tus:noun",
+      "field": "plural_form"
     }
   ],
   "төссез": [
@@ -15733,6 +15875,18 @@
       "field": "word"
     }
   ],
+  "урта исем": [
+    {
+      "id": "tt:urta-isem:noun",
+      "field": "word"
+    }
+  ],
+  "урта исемнәр": [
+    {
+      "id": "tt:urta-isem:noun",
+      "field": "plural_form"
+    }
+  ],
   "уру": [
     {
       "id": "tt:uru:verb",
@@ -15958,6 +16112,34 @@
   "файллар": [
     {
       "id": "tt:fayl:noun",
+      "field": "plural_form"
+    }
+  ],
+  "фамилия": [
+    {
+      "id": "tt:familiya-1:noun",
+      "field": "word"
+    },
+    {
+      "id": "tt:familiya-2:noun",
+      "field": "word"
+    },
+    {
+      "id": "tt:familiya:noun",
+      "field": "word"
+    }
+  ],
+  "фамилияләр": [
+    {
+      "id": "tt:familiya-1:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "tt:familiya-2:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "tt:familiya:noun",
       "field": "plural_form"
     }
   ],
@@ -16426,6 +16608,36 @@
   "хәерле иртә": [
     {
       "id": "tt:khaerle-irta:phrase",
+      "field": "word"
+    }
+  ],
+  "хәерле кич": [
+    {
+      "id": "tt:khaerle-kich:phrase",
+      "field": "word"
+    }
+  ],
+  "хәерле кич үтсен": [
+    {
+      "id": "tt:khaerle-kich-utsen:phrase",
+      "field": "word"
+    }
+  ],
+  "хәерле көн": [
+    {
+      "id": "tt:khaerle-kon:phrase",
+      "field": "word"
+    }
+  ],
+  "хәерле көн үтсен": [
+    {
+      "id": "tt:khaerle-kon-utsen:phrase",
+      "field": "word"
+    }
+  ],
+  "хәерле төн": [
+    {
+      "id": "tt:khaerle-ton:phrase",
       "field": "word"
     }
   ],
@@ -17731,6 +17943,12 @@
       "field": "word"
     }
   ],
+  "эй": [
+    {
+      "id": "tt:ey-1:interjection",
+      "field": "word"
+    }
+  ],
   "экономист": [
     {
       "id": "tt:ekonomist:noun",
@@ -17795,6 +18013,30 @@
     {
       "id": "tt:elektron:adjective",
       "field": "word"
+    }
+  ],
+  "электрон почта": [
+    {
+      "id": "tt:elektron-pochta:noun",
+      "field": "word"
+    }
+  ],
+  "электрон почта адреслары": [
+    {
+      "id": "tt:elektron-pochta-adresy:noun",
+      "field": "plural_form"
+    }
+  ],
+  "электрон почта адресы": [
+    {
+      "id": "tt:elektron-pochta-adresy:noun",
+      "field": "word"
+    }
+  ],
+  "электрон почталар": [
+    {
+      "id": "tt:elektron-pochta:noun",
+      "field": "plural_form"
     }
   ],
   "эне": [
@@ -18259,6 +18501,12 @@
       "field": "plural_form"
     }
   ],
+  "якты": [
+    {
+      "id": "tt:yakty:adjective",
+      "field": "word"
+    }
+  ],
   "яктылык": [
     {
       "id": "tt:yaktylyk:noun",
@@ -18607,6 +18855,12 @@
       "field": "word"
     }
   ],
+  "яш": [
+    {
+      "id": "tt:yash:noun",
+      "field": "word"
+    }
+  ],
   "яшел": [
     {
       "id": "tt:yashel:adjective",
@@ -18641,6 +18895,12 @@
     {
       "id": "tt:yash:adjective",
       "field": "word"
+    }
+  ],
+  "яшьләр": [
+    {
+      "id": "tt:yash:noun",
+      "field": "plural_form"
     }
   ],
   "яшәү": [
@@ -19670,6 +19930,12 @@
   "әкрен": [
     {
       "id": "tt:akren:adjective",
+      "field": "word"
+    }
+  ],
+  "әлбәттә": [
+    {
+      "id": "tt:albatta:phrase",
       "field": "word"
     }
   ],

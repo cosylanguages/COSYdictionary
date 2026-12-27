@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 558,
+  "count": 569,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1644,6 +1644,52 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:arithmos-tilefonoy:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "αριθμός τηλεφώνου",
+        "definition": "Ένας αριθμός για τηλεφωνική επικοινωνία."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« αριθμός τηλεφώνου » has a singular and a plural: « αριθμοί τηλεφώνου ». Example: Αυτό είναι αριθμός τηλεφώνου.",
+      "source": {
+        "entry": "el:arithmos-tilefonoy:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%81%CE%B9%CE%B8%CE%BC%CF%8C%CF%82%20%CF%84%CE%B7%CE%BB%CE%B5%CF%86%CF%8E%CE%BD%CE%BF%CF%85"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -4130,6 +4176,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:dieythynsi-ilektronikoy-tachydromeioy:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "διεύθυνση ηλεκτρονικού ταχυδρομείου",
+        "definition": "Η διεύθυνση για ηλεκτρονικά μηνύματα."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« διεύθυνση ηλεκτρονικού ταχυδρομείου » has a singular and a plural: « διευθύνσεις ηλεκτρονικού ταχυδρομείου ». Example: Αυτό είναι διεύθυνση ηλεκτρονικού ταχυδρομείου.",
+      "source": {
+        "entry": "el:dieythynsi-ilektronikoy-tachydromeioy:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7%20%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D%20%CF%84%CE%B1%CF%87%CF%85%CE%B4%CF%81%CE%BF%CE%BC%CE%B5%CE%AF%CE%BF%CF%85"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:dieythynsi:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "διεύθυνση",
+        "definition": "Ο τόπος κατοικίας ή παραλαβής αλληλογραφίας."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« διεύθυνση » has a singular and a plural: « διευθύνσεις ». Example: Αυτό είναι διεύθυνση.",
+      "source": {
+        "entry": "el:dieythynsi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:dikigoros:noun#number",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -5162,6 +5300,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:eponymo-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "επώνυμο",
+        "definition": "Το οικογενειακό όνομα ενός ανθρώπου."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« επώνυμο » has a singular and a plural: « επώνυμα ». Example: Αυτό είναι επώνυμο.",
+      "source": {
+        "entry": "el:eponymo-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CF%8E%CE%BD%CF%85%CE%BC%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:eponymo-2:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "επώνυμο",
+        "definition": "Το οικογενειακό όνομα ενός ανθρώπου."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« επώνυμο » has a singular and a plural: « επώνυμα ». Example: Αυτό είναι επώνυμο.",
+      "source": {
+        "entry": "el:eponymo-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CF%8E%CE%BD%CF%85%CE%BC%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:eponymo:noun#number",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -5202,8 +5432,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CF%8E%CE%BD%CF%85%CE%BC%CE%BF"
       },
       "tags": [
-        "general",
-        "miscellaneous"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -6979,8 +7209,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B5%CE%BD%CE%AD%CE%B8%CE%BB%CE%B9%CE%B1"
       },
       "tags": [
-        "general",
-        "miscellaneous"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -8389,6 +8619,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:ilektroniko-tachydromeio:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ηλεκτρονικό ταχυδρομείο",
+        "definition": "Ένα σύστημα ηλεκτρονικών μηνυμάτων."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ηλεκτρονικό ταχυδρομείο » has a singular and a plural: « ηλεκτρονικά ταχυδρομεία ». Example: Αυτό είναι ηλεκτρονικό ταχυδρομείο.",
+      "source": {
+        "entry": "el:ilektroniko-tachydromeio:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CF%8C%20%CF%84%CE%B1%CF%87%CF%85%CE%B4%CF%81%CE%BF%CE%BC%CE%B5%CE%AF%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ilikia-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ηλικία",
+        "definition": "Ο αριθμός των ετών ζωής ενός ανθρώπου."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ηλικία » has a singular and a plural: « ηλικίες ». Example: Αυτό είναι ηλικία.",
+      "source": {
+        "entry": "el:ilikia-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BB%CE%B9%CE%BA%CE%AF%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:ilikia:noun#number",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -8619,6 +8941,52 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:imerominia-gennisis:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ημερομηνία γέννησης",
+        "definition": "Η ημέρα, ο μήνας και το έτος γέννησης."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ημερομηνία γέννησης » has a singular and a plural: « ημερομηνίες γέννησης ». Example: Αυτό είναι ημερομηνία γέννησης.",
+      "source": {
+        "entry": "el:imerominia-gennisis:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BC%CE%B5%CF%81%CE%BF%CE%BC%CE%B7%CE%BD%CE%AF%CE%B1%20%CE%B3%CE%AD%CE%BD%CE%BD%CE%B7%CF%83%CE%B7%CF%82"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -13251,6 +13619,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:mesaio-onoma:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "μεσαίο όνομα",
+        "definition": "Ένα όνομα ανάμεσα στο όνομα και το επώνυμο."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« μεσαίο όνομα » has a singular and a plural: « μεσαία ονόματα ». Example: Αυτό είναι μεσαίο όνομα.",
+      "source": {
+        "entry": "el:mesaio-onoma:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%B5%CF%83%CE%B1%CE%AF%CE%BF%20%CF%8C%CE%BD%CE%BF%CE%BC%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:mesimeriano:noun#number",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -16191,8 +16605,8 @@
         "entry": "vocabulary/el/index.html?word=%CF%8C%CE%BD%CE%BF%CE%BC%CE%B1"
       },
       "tags": [
-        "education",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -18115,6 +18529,52 @@
       "tags": [
         "health",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:plires-onoma:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "πλήρες όνομα",
+        "definition": "Το όνομα που περιλαμβάνει όλα τα στοιχεία ενός ανθρώπου."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« πλήρες όνομα » has a singular and a plural: « πλήρη ονόματα ». Example: Αυτό είναι πλήρες όνομα.",
+      "source": {
+        "entry": "el:plires-onoma:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%BB%CE%AE%CF%81%CE%B5%CF%82%20%CF%8C%CE%BD%CE%BF%CE%BC%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -22463,6 +22923,52 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:tachydromikos-kodikas:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ταχυδρομικός κώδικας",
+        "definition": "Ένας κώδικας για ταχυδρομική παράδοση."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ταχυδρομικός κώδικας » has a singular and a plural: « ταχυδρομικοί κώδικες ». Example: Αυτό είναι ταχυδρομικός κώδικας.",
+      "source": {
+        "entry": "el:tachydromikos-kodikas:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CE%B1%CF%87%CF%85%CE%B4%CF%81%CE%BF%CE%BC%CE%B9%CE%BA%CF%8C%CF%82%20%CE%BA%CF%8E%CE%B4%CE%B9%CE%BA%CE%B1%CF%82"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {

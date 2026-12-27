@@ -2,9 +2,9 @@
  "version": 1,
  "note": "Antonym and synonym relations compiled from vocabulary/ by scripts/build-relations.cjs. Keys are lower-cased word forms; homographs are merged. Do not edit by hand.",
  "totals": {
-  "words": 12392,
-  "antonyms": 11276,
-  "synonyms": 20277,
+  "words": 12492,
+  "antonyms": 11346,
+  "synonyms": 20478,
   "languages": 14
  },
  "langs": {
@@ -29,7 +29,8 @@
    },
    "асыҡ": {
     "antonyms": [
-     "ҡуйы"
+     "ҡуйы",
+     "ябыҡ"
     ],
     "synonyms": []
    },
@@ -98,6 +99,13 @@
      "алыу"
     ],
     "synonyms": []
+   },
+   "борсолмағыҙ": {
+    "antonyms": [],
+    "synonyms": [
+     "проблема юҡ",
+     "яҡшы"
+    ]
    },
    "борсоулы": {
     "antonyms": [
@@ -267,11 +275,20 @@
     ],
     "synonyms": []
    },
+   "проблема юҡ": {
+    "antonyms": [],
+    "synonyms": [
+     "борсолмағыҙ",
+     "яҡшы"
+    ]
+   },
    "рәхмәт": {
     "antonyms": [
      "рәхмәт түгел"
     ],
-    "synonyms": []
+    "synonyms": [
+     "рәхмәт"
+    ]
    },
    "рәхмәт түгел": {
     "antonyms": [
@@ -293,10 +310,12 @@
    },
    "сәләм": {
     "antonyms": [
-     "һау бул"
+     "һау бул",
+     "һау булығыҙ"
     ],
     "synonyms": [
-     "һаумыһығыҙ"
+     "һаумыһығыҙ",
+     "эй"
     ]
    },
    "тамамлау": {
@@ -401,6 +420,12 @@
     ],
     "synonyms": []
    },
+   "фамилия": {
+    "antonyms": [],
+    "synonyms": [
+     "фамилия"
+    ]
+   },
    "ышаныслы": {
     "antonyms": [
      "ышанысһыҙ"
@@ -413,11 +438,33 @@
     ],
     "synonyms": []
    },
+   "эй": {
+    "antonyms": [
+     "һау бул",
+     "һау булығыҙ"
+    ],
+    "synonyms": [
+     "сәләм",
+     "һаумыһығыҙ"
+    ]
+   },
    "эйе": {
     "antonyms": [
      "юҡ"
     ],
     "synonyms": []
+   },
+   "электрон почта": {
+    "antonyms": [],
+    "synonyms": [
+     "электрон почта адресы"
+    ]
+   },
+   "электрон почта адресы": {
+    "antonyms": [],
+    "synonyms": [
+     "электрон почта"
+    ]
    },
    "эсеү": {
     "antonyms": [
@@ -495,7 +542,10 @@
     "antonyms": [
      "насар"
     ],
-    "synonyms": []
+    "synonyms": [
+     "борсолмағыҙ",
+     "проблема юҡ"
+    ]
    },
    "яңғыҙ": {
     "antonyms": [
@@ -566,9 +616,33 @@
    },
    "һау бул": {
     "antonyms": [
-     "сәләм"
+     "сәләм",
+     "һаумыһығыҙ",
+     "эй"
     ],
-    "synonyms": []
+    "synonyms": [
+     "һау булығыҙ"
+    ]
+   },
+   "һау булығыҙ": {
+    "antonyms": [
+     "сәләм",
+     "һаумыһығыҙ",
+     "эй"
+    ],
+    "synonyms": [
+     "һау бул"
+    ]
+   },
+   "һаумыһығыҙ": {
+    "antonyms": [
+     "һау бул",
+     "һау булығыҙ"
+    ],
+    "synonyms": [
+     "сәләм",
+     "эй"
+    ]
    },
    "һағышлы": {
     "antonyms": [
@@ -625,6 +699,12 @@
      "kounaat"
     ],
     "synonyms": []
+   },
+   "anv-familh": {
+    "antonyms": [],
+    "synonyms": [
+     "anv-familh"
+    ]
    },
    "arc'hant": {
     "antonyms": [
@@ -686,6 +766,12 @@
     ],
     "synonyms": []
    },
+   "chomlec’h postel": {
+    "antonyms": [],
+    "synonyms": [
+     "postel"
+    ]
+   },
    "debriñ": {
     "antonyms": [
      "evañ"
@@ -697,6 +783,8 @@
      "kenavo"
     ],
     "synonyms": [
+     "demat",
+     "eh",
      "salud"
     ]
    },
@@ -771,6 +859,14 @@
      "kregiñ"
     ],
     "synonyms": []
+   },
+   "eh": {
+    "antonyms": [
+     "kenavo"
+    ],
+    "synonyms": [
+     "demat"
+    ]
    },
    "espern": {
     "antonyms": [
@@ -852,9 +948,12 @@
    },
    "kenavo": {
     "antonyms": [
-     "demat"
+     "demat",
+     "eh"
     ],
-    "synonyms": []
+    "synonyms": [
+     "kenavo"
+    ]
    },
    "ker": {
     "antonyms": [
@@ -940,6 +1039,13 @@
     ],
     "synonyms": []
    },
+   "mat eo": {
+    "antonyms": [],
+    "synonyms": [
+     "n'eus ket a broblem",
+     "na vout ket a boaz"
+    ]
+   },
    "merc'h": {
     "antonyms": [
      "mab"
@@ -970,6 +1076,20 @@
     ],
     "synonyms": []
    },
+   "n'eus ket a broblem": {
+    "antonyms": [],
+    "synonyms": [
+     "mat eo",
+     "na vout ket a boaz"
+    ]
+   },
+   "na vout ket a boaz": {
+    "antonyms": [],
+    "synonyms": [
+     "mat eo",
+     "n'eus ket a broblem"
+    ]
+   },
    "nac'hañ": {
     "antonyms": [
      "plijout"
@@ -999,6 +1119,12 @@
      "paotr"
     ],
     "synonyms": []
+   },
+   "postel": {
+    "antonyms": [],
+    "synonyms": [
+     "chomlec’h postel"
+    ]
    },
    "pousañ": {
     "antonyms": [
@@ -1042,6 +1168,12 @@
     ],
     "synonyms": []
    },
+   "sklaer": {
+    "antonyms": [
+     "teñval"
+    ],
+    "synonyms": []
+   },
    "skrivañ": {
     "antonyms": [
      "lenn"
@@ -1066,6 +1198,12 @@
     ],
     "synonyms": []
    },
+   "teñval": {
+    "antonyms": [
+     "sklaer"
+    ],
+    "synonyms": []
+   },
    "tomm": {
     "antonyms": [
      "yen"
@@ -1076,7 +1214,9 @@
     "antonyms": [
      "a galon vat"
     ],
-    "synonyms": []
+    "synonyms": [
+     "trugarez"
+    ]
    },
    "uhel": {
     "antonyms": [
@@ -1279,6 +1419,13 @@
     ],
     "synonyms": []
    },
+   "кӑшкӑрма": {
+    "antonyms": [],
+    "synonyms": [
+     "проблема çук",
+     "ҫапла"
+    ]
+   },
    "кӗске": {
     "antonyms": [
      "вӑрӑм"
@@ -1309,6 +1456,13 @@
     ],
     "synonyms": []
    },
+   "проблема çук": {
+    "antonyms": [],
+    "synonyms": [
+     "кӑшкӑрма",
+     "ҫапла"
+    ]
+   },
    "пушӑ": {
     "antonyms": [
      "тулӑ"
@@ -1337,7 +1491,10 @@
     "antonyms": [
      "сывă пул"
     ],
-    "synonyms": []
+    "synonyms": [
+     "салам",
+     "эй"
+    ]
    },
    "сивӗ": {
     "antonyms": [
@@ -1347,9 +1504,12 @@
    },
    "сывă пул": {
     "antonyms": [
-     "салам"
+     "салам",
+     "эй"
     ],
-    "synonyms": []
+    "synonyms": [
+     "сывă пул"
+    ]
    },
    "сывӑ": {
     "antonyms": [
@@ -1359,17 +1519,12 @@
    },
    "тав": {
     "antonyms": [
-     "тархасшăн"
+     "ҫук мар"
     ],
     "synonyms": [
+     "тав",
      "тавтапуҫ"
     ]
-   },
-   "тархасшăн": {
-    "antonyms": [
-     "тав"
-    ],
-    "synonyms": []
    },
    "таса": {
     "antonyms": [
@@ -1442,6 +1597,12 @@
      "хупӑ"
     ],
     "synonyms": []
+   },
+   "фамили": {
+    "antonyms": [],
+    "synonyms": [
+     "фамили"
+    ]
    },
    "хаклӑ": {
     "antonyms": [
@@ -1582,6 +1743,26 @@
     ],
     "synonyms": []
    },
+   "эй": {
+    "antonyms": [
+     "сывă пул"
+    ],
+    "synonyms": [
+     "салам"
+    ]
+   },
+   "электрон почта": {
+    "antonyms": [],
+    "synonyms": [
+     "электрон почта адресӗ"
+    ]
+   },
+   "электрон почта адресӗ": {
+    "antonyms": [],
+    "synonyms": [
+     "электрон почта"
+    ]
+   },
    "эрне вӗҫӗ": {
     "antonyms": [
      "ӗҫ кунӗ"
@@ -1606,6 +1787,13 @@
     ],
     "synonyms": []
    },
+   "ҫапла": {
+    "antonyms": [],
+    "synonyms": [
+     "кӑшкӑрма",
+     "проблема çук"
+    ]
+   },
    "ҫемҫе": {
     "antonyms": [
      "хытӑ"
@@ -1615,6 +1803,12 @@
    "ҫинҫе": {
     "antonyms": [
      "мӑнтӑр"
+    ],
+    "synonyms": []
+   },
+   "ҫук мар": {
+    "antonyms": [
+     "тав"
     ],
     "synonyms": []
    },
@@ -1738,7 +1932,8 @@
    },
    "auf wiedersehen": {
     "antonyms": [
-     "hallo"
+     "hallo",
+     "hey"
     ],
     "synonyms": [
      "tschüss"
@@ -1884,6 +2079,7 @@
      "bitte"
     ],
     "synonyms": [
+     "danke",
      "danke schön"
     ]
    },
@@ -1904,6 +2100,18 @@
      "hell"
     ],
     "synonyms": []
+   },
+   "e-mail": {
+    "antonyms": [],
+    "synonyms": [
+     "E-Mail-Adresse"
+    ]
+   },
+   "e-mail-adresse": {
+    "antonyms": [],
+    "synonyms": [
+     "E-Mail"
+    ]
    },
    "egoistisch": {
     "antonyms": [
@@ -1975,6 +2183,12 @@
     "synonyms": [
      "informieren",
      "nachfragen"
+    ]
+   },
+   "familienname": {
+    "antonyms": [],
+    "synonyms": [
+     "Nachname"
     ]
    },
    "fasziniert": {
@@ -2122,9 +2336,11 @@
    },
    "hallo": {
     "antonyms": [
-     "Auf Wiedersehen"
+     "Auf Wiedersehen",
+     "tschüss"
     ],
     "synonyms": [
+     "hallo",
      "hey",
      "hi"
     ]
@@ -2141,11 +2357,27 @@
     ],
     "synonyms": []
    },
+   "hey": {
+    "antonyms": [
+     "Auf Wiedersehen",
+     "tschüss"
+    ],
+    "synonyms": [
+     "hallo"
+    ]
+   },
    "ignorieren": {
     "antonyms": [
      "beachten"
     ],
     "synonyms": []
+   },
+   "in ordnung": {
+    "antonyms": [],
+    "synonyms": [
+     "kein Problem",
+     "Keine Sorge"
+    ]
    },
    "interessieren": {
     "antonyms": [
@@ -2200,6 +2432,20 @@
      "verkaufen"
     ],
     "synonyms": []
+   },
+   "kein problem": {
+    "antonyms": [],
+    "synonyms": [
+     "In Ordnung",
+     "Keine Sorge"
+    ]
+   },
+   "keine sorge": {
+    "antonyms": [],
+    "synonyms": [
+     "In Ordnung",
+     "kein Problem"
+    ]
    },
    "klagen": {
     "antonyms": [],
@@ -2292,6 +2538,13 @@
     ],
     "synonyms": []
    },
+   "nachname": {
+    "antonyms": [],
+    "synonyms": [
+     "Familienname",
+     "Nachname"
+    ]
+   },
    "nehmen": {
     "antonyms": [
      "geben"
@@ -2311,9 +2564,7 @@
     "antonyms": [
      "ja"
     ],
-    "synonyms": [
-     "nah"
-    ]
+    "synonyms": []
    },
    "nutzlos": {
     "antonyms": [
@@ -2530,6 +2781,15 @@
      "schwärmen"
     ]
    },
+   "tschüss": {
+    "antonyms": [
+     "hallo",
+     "hey"
+    ],
+    "synonyms": [
+     "Auf Wiedersehen"
+    ]
+   },
    "unabhängig": {
     "antonyms": [
      "abhängig"
@@ -2742,6 +3002,14 @@
     ],
     "synonyms": []
    },
+   "έι": {
+    "antonyms": [
+     "αντίο"
+    ],
+    "synonyms": [
+     "γεια"
+    ]
+   },
    "έρχομαι": {
     "antonyms": [
      "πηγαίνω"
@@ -2868,10 +3136,11 @@
    },
    "αντίο": {
     "antonyms": [
-     "γεια σου"
+     "γεια",
+     "έι"
     ],
     "synonyms": [
-     "γεια"
+     "αντίο"
     ]
    },
    "απαίσιος": {
@@ -2993,6 +3262,15 @@
     ],
     "synonyms": []
    },
+   "γεια": {
+    "antonyms": [
+     "αντίο"
+    ],
+    "synonyms": [
+     "γεια",
+     "έι"
+    ]
+   },
    "γεια σου": {
     "antonyms": [
      "αντίο"
@@ -3097,6 +3375,12 @@
     ],
     "synonyms": []
    },
+   "διεύθυνση ηλεκτρονικού ταχυδρομείου": {
+    "antonyms": [],
+    "synonyms": [
+     "ηλεκτρονικό ταχυδρομείο"
+    ]
+   },
    "δυνατός": {
     "antonyms": [
      "αδύναμος"
@@ -3164,6 +3448,13 @@
     ],
     "synonyms": []
    },
+   "εντάξει": {
+    "antonyms": [],
+    "synonyms": [
+     "κανένα πρόβλημα",
+     "μην ανησυχείς"
+    ]
+   },
    "εντολή εισαγωγής": {
     "antonyms": [],
     "synonyms": [
@@ -3187,6 +3478,12 @@
     "antonyms": [],
     "synonyms": [
      "γνωσιοθεωρητικός"
+    ]
+   },
+   "επώνυμο": {
+    "antonyms": [],
+    "synonyms": [
+     "επώνυμο"
     ]
    },
    "ερμηνευτική": {
@@ -3213,6 +3510,7 @@
      "παρακαλώ"
     ],
     "synonyms": [
+     "ευχαριστώ",
      "ευχαριστώ πολύ"
     ]
    },
@@ -3247,6 +3545,12 @@
     "synonyms": [
      "αρετή",
      "ηθική"
+    ]
+   },
+   "ηλεκτρονικό ταχυδρομείο": {
+    "antonyms": [],
+    "synonyms": [
+     "διεύθυνση ηλεκτρονικού ταχυδρομείου"
     ]
    },
    "ηλεκτρονικό ψάρεμα": {
@@ -3340,6 +3644,13 @@
      "κακός"
     ],
     "synonyms": []
+   },
+   "κανένα πρόβλημα": {
+    "antonyms": [],
+    "synonyms": [
+     "εντάξει",
+     "μην ανησυχείς"
+    ]
    },
    "κατηγορική προσταγή": {
     "antonyms": [
@@ -3508,6 +3819,13 @@
      "κάρτα"
     ],
     "synonyms": []
+   },
+   "μην ανησυχείς": {
+    "antonyms": [],
+    "synonyms": [
+     "εντάξει",
+     "κανένα πρόβλημα"
+    ]
    },
    "μητέρα": {
     "antonyms": [
@@ -13159,6 +13477,7 @@
    "bye": {
     "antonyms": [
      "hello",
+     "hey",
      "hi"
     ],
     "synonyms": [
@@ -24882,6 +25201,13 @@
      "with respect"
     ]
    },
+   "don't worry": {
+    "antonyms": [],
+    "synonyms": [
+     "No problem",
+     "That's okay"
+    ]
+   },
    "donate": {
     "antonyms": [
      "receive",
@@ -26451,6 +26777,18 @@
      "evasive",
      "hard to pin down",
      "slippery"
+    ]
+   },
+   "email": {
+    "antonyms": [],
+    "synonyms": [
+     "email address"
+    ]
+   },
+   "email address": {
+    "antonyms": [],
+    "synonyms": [
+     "email"
     ]
    },
    "emancipate": {
@@ -30309,6 +30647,13 @@
      "closeness diminishes respect"
     ]
    },
+   "family name": {
+    "antonyms": [],
+    "synonyms": [
+     "last name",
+     "surname"
+    ]
+   },
    "family responsibilities": {
     "antonyms": [],
     "synonyms": [
@@ -31209,12 +31554,6 @@
     "synonyms": [
      "initial impact"
     ]
-   },
-   "first name": {
-    "antonyms": [
-     "last name"
-    ],
-    "synonyms": []
    },
    "first-mover advantage": {
     "antonyms": [
@@ -34477,18 +34816,6 @@
     ],
     "synonyms": []
    },
-   "good afternoon": {
-    "antonyms": [
-     "morning"
-    ],
-    "synonyms": []
-   },
-   "good evening": {
-    "antonyms": [
-     "morning"
-    ],
-    "synonyms": []
-   },
    "good idea": {
     "antonyms": [
      "bad idea"
@@ -34507,19 +34834,6 @@
      "luck"
     ]
    },
-   "good morning": {
-    "antonyms": [
-     "evening",
-     "night"
-    ],
-    "synonyms": []
-   },
-   "good night": {
-    "antonyms": [
-     "day"
-    ],
-    "synonyms": []
-   },
    "good-looking": {
     "antonyms": [
      "ugly",
@@ -34529,7 +34843,9 @@
    },
    "goodbye": {
     "antonyms": [
-     "hello"
+     "hello",
+     "hey",
+     "hi"
     ],
     "synonyms": [
      "bye"
@@ -36250,6 +36566,7 @@
    },
    "hello": {
     "antonyms": [
+     "bye",
      "goodbye"
     ],
     "synonyms": [
@@ -36477,9 +36794,13 @@
     ]
    },
    "hey": {
-    "antonyms": [],
+    "antonyms": [
+     "bye",
+     "goodbye"
+    ],
     "synonyms": [
-     "hello"
+     "hello",
+     "hi"
     ]
    },
    "hi": {
@@ -36488,7 +36809,8 @@
      "goodbye"
     ],
     "synonyms": [
-     "hello"
+     "hello",
+     "hey"
     ]
    },
    "hidden": {
@@ -44516,10 +44838,11 @@
     ]
    },
    "last name": {
-    "antonyms": [
-     "first name"
-    ],
-    "synonyms": []
+    "antonyms": [],
+    "synonyms": [
+     "family name",
+     "surname"
+    ]
    },
    "last resort": {
     "antonyms": [],
@@ -50606,10 +50929,11 @@
     ]
    },
    "no problem": {
-    "antonyms": [
-     "yes"
-    ],
-    "synonyms": []
+    "antonyms": [],
+    "synonyms": [
+     "Don't worry",
+     "That's okay"
+    ]
    },
    "no pun intended": {
     "antonyms": [],
@@ -70645,10 +70969,11 @@
     ]
    },
    "surname": {
-    "antonyms": [
-     "first name"
-    ],
-    "synonyms": []
+    "antonyms": [],
+    "synonyms": [
+     "family name",
+     "last name"
+    ]
    },
    "surplus": {
     "antonyms": [
@@ -72519,6 +72844,14 @@
     ],
     "synonyms": []
    },
+   "thanks": {
+    "antonyms": [
+     "You're welcome"
+    ],
+    "synonyms": [
+     "Thank you"
+    ]
+   },
    "that": {
     "antonyms": [
      "this"
@@ -72618,6 +72951,13 @@
      "That's true"
     ],
     "synonyms": []
+   },
+   "that's okay": {
+    "antonyms": [],
+    "synonyms": [
+     "Don't worry",
+     "No problem"
+    ]
    },
    "that's right": {
     "antonyms": [
@@ -81401,9 +81741,7 @@
     "antonyms": [
      "no"
     ],
-    "synonyms": [
-     "yeah"
-    ]
+    "synonyms": []
    },
    "yesterday": {
     "antonyms": [
@@ -81521,7 +81859,8 @@
    },
    "you're welcome": {
     "antonyms": [
-     "Thank you"
+     "Thank you",
+     "thanks"
     ],
     "synonyms": []
    },
@@ -81689,9 +82028,11 @@
    },
    "adiós": {
     "antonyms": [
+     "ey",
      "hola"
     ],
     "synonyms": [
+     "adiós",
      "chao"
     ]
    },
@@ -81706,6 +82047,12 @@
      "bajo"
     ],
     "synonyms": []
+   },
+   "apellido": {
+    "antonyms": [],
+    "synonyms": [
+     "apellido"
+    ]
    },
    "bajo": {
     "antonyms": [
@@ -81791,6 +82138,12 @@
     ],
     "synonyms": []
    },
+   "correo electrónico": {
+    "antonyms": [],
+    "synonyms": [
+     "dirección de correo electrónico"
+    ]
+   },
    "dar": {
     "antonyms": [
      "tomar"
@@ -81826,6 +82179,12 @@
      "fácil"
     ],
     "synonyms": []
+   },
+   "dirección de correo electrónico": {
+    "antonyms": [],
+    "synonyms": [
+     "correo electrónico"
+    ]
    },
    "dormir": {
     "antonyms": [
@@ -81911,6 +82270,21 @@
     ],
     "synonyms": []
    },
+   "está bien": {
+    "antonyms": [],
+    "synonyms": [
+     "no hay problema",
+     "no te preocupes"
+    ]
+   },
+   "ey": {
+    "antonyms": [
+     "adiós"
+    ],
+    "synonyms": [
+     "hola"
+    ]
+   },
    "feliz": {
     "antonyms": [
      "triste"
@@ -81958,6 +82332,7 @@
      "de nada"
     ],
     "synonyms": [
+     "gracias",
      "muchas gracias"
     ]
    },
@@ -82002,7 +82377,9 @@
      "adiós"
     ],
     "synonyms": [
-     "buenas"
+     "buenas",
+     "ey",
+     "hola"
     ]
    },
    "hombre": {
@@ -82130,6 +82507,20 @@
      "estar de acuerdo"
     ],
     "synonyms": []
+   },
+   "no hay problema": {
+    "antonyms": [],
+    "synonyms": [
+     "está bien",
+     "no te preocupes"
+    ]
+   },
+   "no te preocupes": {
+    "antonyms": [],
+    "synonyms": [
+     "está bien",
+     "no hay problema"
+    ]
    },
    "novia": {
     "antonyms": [
@@ -82385,6 +82776,12 @@
     ],
     "synonyms": []
    },
+   "adresse électronique": {
+    "antonyms": [],
+    "synonyms": [
+     "courriel"
+    ]
+   },
    "affamé": {
     "antonyms": [
      "rassasié"
@@ -82537,7 +82934,9 @@
    },
    "au revoir": {
     "antonyms": [
-     "bonjour"
+     "bonjour",
+     "hé",
+     "salut"
     ],
     "synonyms": [
      "salut"
@@ -82644,18 +83043,14 @@
    },
    "bonjour": {
     "antonyms": [
-     "au revoir"
+     "au revoir",
+     "salut"
     ],
     "synonyms": [
      "coucou",
+     "hé",
      "salut"
     ]
-   },
-   "bonsoir": {
-    "antonyms": [
-     "bonjour"
-    ],
-    "synonyms": []
    },
    "briller": {
     "antonyms": [
@@ -82882,6 +83277,12 @@
      "rare"
     ],
     "synonyms": []
+   },
+   "courriel": {
+    "antonyms": [],
+    "synonyms": [
+     "adresse électronique"
+    ]
    },
    "court": {
     "antonyms": [
@@ -83159,6 +83560,13 @@
     "synonyms": [
      "croissance",
      "progression"
+    ]
+   },
+   "d’accord": {
+    "antonyms": [],
+    "synonyms": [
+     "ne vous inquiétez pas",
+     "pas de problème"
     ]
    },
    "effrayé": {
@@ -83569,6 +83977,16 @@
      "fier"
     ],
     "synonyms": []
+   },
+   "hé": {
+    "antonyms": [
+     "au revoir",
+     "salut"
+    ],
+    "synonyms": [
+     "bonjour",
+     "salut"
+    ]
    },
    "ici": {
     "antonyms": [
@@ -83998,7 +84416,9 @@
     "antonyms": [
      "de rien"
     ],
-    "synonyms": []
+    "synonyms": [
+     "merci"
+    ]
    },
    "mesurer": {
     "antonyms": [
@@ -84117,6 +84537,13 @@
     ],
     "synonyms": []
    },
+   "ne vous inquiétez pas": {
+    "antonyms": [],
+    "synonyms": [
+     "d’accord",
+     "pas de problème"
+    ]
+   },
    "nerveux": {
     "antonyms": [
      "calme"
@@ -84134,6 +84561,12 @@
      "blanc"
     ],
     "synonyms": []
+   },
+   "nom de famille": {
+    "antonyms": [],
+    "synonyms": [
+     "nom de famille"
+    ]
    },
    "nommer": {
     "antonyms": [
@@ -84326,6 +84759,13 @@
      "arriver"
     ],
     "synonyms": []
+   },
+   "pas de problème": {
+    "antonyms": [],
+    "synonyms": [
+     "d’accord",
+     "ne vous inquiétez pas"
+    ]
    },
    "patient": {
     "antonyms": [
@@ -84729,10 +85169,16 @@
     "synonyms": []
    },
    "salut": {
-    "antonyms": [],
+    "antonyms": [
+     "au revoir",
+     "bonjour",
+     "hé",
+     "salut"
+    ],
     "synonyms": [
      "au revoir",
-     "bonjour"
+     "bonjour",
+     "hé"
     ]
    },
    "sans": {
@@ -85283,6 +85729,12 @@
    }
   },
   "hy": {
+   "ազգանուն": {
+    "antonyms": [],
+    "synonyms": [
+     "ազգանուն"
+    ]
+   },
    "աղջիկ": {
     "antonyms": [
      "տղա"
@@ -85414,11 +85866,14 @@
      "ցտեսություն"
     ],
     "synonyms": [
+     "բարև",
+     "հեյ",
      "ողջույն"
     ]
    },
    "բաց": {
     "antonyms": [
+     "մուգ",
      "փակ"
     ],
     "synonyms": []
@@ -85519,6 +85974,18 @@
     ],
     "synonyms": []
    },
+   "էլփոստ": {
+    "antonyms": [],
+    "synonyms": [
+     "էլփոստի հասցե"
+    ]
+   },
+   "էլփոստի հասցե": {
+    "antonyms": [],
+    "synonyms": [
+     "էլփոստ"
+    ]
+   },
    "ընկերուհի": {
     "antonyms": [
      "տղա ընկեր"
@@ -85567,6 +86034,13 @@
     ],
     "synonyms": []
    },
+   "լավ է": {
+    "antonyms": [],
+    "synonyms": [
+     "խնդիր չկա",
+     "մի անհանգստացեք"
+    ]
+   },
    "լարված": {
     "antonyms": [
      "հանգիստ"
@@ -85603,6 +86077,13 @@
      "վատնել"
     ],
     "synonyms": []
+   },
+   "խնդիր չկա": {
+    "antonyms": [],
+    "synonyms": [
+     "լավ է",
+     "մի անհանգստացեք"
+    ]
    },
    "խնդրեմ": {
     "antonyms": [
@@ -85750,6 +86231,14 @@
     ],
     "synonyms": []
    },
+   "հեյ": {
+    "antonyms": [
+     "ցտեսություն"
+    ],
+    "synonyms": [
+     "բարև"
+    ]
+   },
    "հեշտ": {
     "antonyms": [
      "դժվար"
@@ -85841,9 +86330,22 @@
     ],
     "synonyms": []
    },
+   "մի անհանգստացեք": {
+    "antonyms": [],
+    "synonyms": [
+     "լավ է",
+     "խնդիր չկա"
+    ]
+   },
    "միասին": {
     "antonyms": [
      "մենակ"
+    ],
+    "synonyms": []
+   },
+   "մուգ": {
+    "antonyms": [
+     "բաց"
     ],
     "synonyms": []
    },
@@ -85870,7 +86372,8 @@
      "խնդրեմ"
     ],
     "synonyms": [
-     "շնորհակալ եմ"
+     "շնորհակալ եմ",
+     "շնորհակալություն"
     ]
    },
    "ոչ": {
@@ -86038,10 +86541,12 @@
    },
    "ցտեսություն": {
     "antonyms": [
-     "բարև"
+     "բարև",
+     "հեյ"
     ],
     "synonyms": [
-     "հաջող"
+     "հաջող",
+     "ցտեսություն"
     ]
    },
    "փակ": {
@@ -86664,7 +87169,8 @@
    },
    "arrivederci": {
     "antonyms": [
-     "ciao"
+     "ciao",
+     "ehi"
     ],
     "synonyms": [
      "ciao"
@@ -86960,20 +87466,6 @@
      "menzogna"
     ]
    },
-   "buonasera": {
-    "antonyms": [
-     "buongiorno"
-    ],
-    "synonyms": []
-   },
-   "buongiorno": {
-    "antonyms": [
-     "buonasera"
-    ],
-    "synonyms": [
-     "ciao"
-    ]
-   },
    "buono": {
     "antonyms": [
      "cattivo"
@@ -87174,11 +87666,14 @@
    },
    "ciao": {
     "antonyms": [
-     "arrivederci"
+     "arrivederci",
+     "ciao",
+     "ehi"
     ],
     "synonyms": [
      "arrivederci",
-     "buongiorno",
+     "ciao",
+     "ehi",
      "salve"
     ]
    },
@@ -87209,6 +87704,12 @@
     "synonyms": [
      "conforme a",
      "conseguente a"
+    ]
+   },
+   "cognome": {
+    "antonyms": [],
+    "synonyms": [
+     "cognome"
     ]
    },
    "coincidere": {
@@ -88317,6 +88818,12 @@
     ],
     "synonyms": []
    },
+   "e-mail": {
+    "antonyms": [],
+    "synonyms": [
+     "indirizzo e-mail"
+    ]
+   },
    "eccitato": {
     "antonyms": [
      "calmo"
@@ -88358,6 +88865,15 @@
     ],
     "synonyms": [
      "individualista"
+    ]
+   },
+   "ehi": {
+    "antonyms": [
+     "arrivederci",
+     "ciao"
+    ],
+    "synonyms": [
+     "ciao"
     ]
    },
    "elegante": {
@@ -89052,7 +89568,7 @@
      "prego"
     ],
     "synonyms": [
-     "grazie mille"
+     "grazie"
     ]
    },
    "guarigione": {
@@ -89412,6 +89928,12 @@
     "synonyms": [
      "autonomo",
      "libero"
+    ]
+   },
+   "indirizzo e-mail": {
+    "antonyms": [],
+    "synonyms": [
+     "e-mail"
     ]
    },
    "indovinare": {
@@ -90311,6 +90833,13 @@
     ],
     "synonyms": []
    },
+   "nessun problema": {
+    "antonyms": [],
+    "synonyms": [
+     "non preoccuparti",
+     "va bene"
+    ]
+   },
    "nessuno": {
     "antonyms": [
      "tutti"
@@ -90347,6 +90876,13 @@
      "piacere"
     ],
     "synonyms": []
+   },
+   "non preoccuparti": {
+    "antonyms": [],
+    "synonyms": [
+     "nessun problema",
+     "va bene"
+    ]
    },
    "non vedere l'ora di": {
     "antonyms": [],
@@ -92858,6 +93394,13 @@
      "pragmatismo"
     ]
    },
+   "va bene": {
+    "antonyms": [],
+    "synonyms": [
+     "nessun problema",
+     "non preoccuparti"
+    ]
+   },
    "vaccino": {
     "antonyms": [],
     "synonyms": [
@@ -93067,14 +93610,29 @@
     ],
     "synonyms": []
    },
+   "არ ინერვიულო": {
+    "antonyms": [],
+    "synonyms": [
+     "არაფერ შუაშია",
+     "პრობლემა არ არის"
+    ]
+   },
    "არა": {
     "antonyms": [
      "დიახ"
     ],
     "synonyms": []
    },
+   "არაფერ შუაშია": {
+    "antonyms": [],
+    "synonyms": [
+     "არ ინერვიულო",
+     "პრობლემა არ არის"
+    ]
+   },
    "არაფრის": {
     "antonyms": [
+     "გმადლობთ",
      "მადლობა"
     ],
     "synonyms": []
@@ -93114,7 +93672,9 @@
      "ნახვამდის"
     ],
     "synonyms": [
-     "სალამი"
+     "გამარჯობა",
+     "სალამი",
+     "ჰეი"
     ]
    },
    "გაღვიძება": {
@@ -93135,11 +93695,25 @@
     ],
     "synonyms": []
    },
+   "გვარი": {
+    "antonyms": [],
+    "synonyms": [
+     "გვარი"
+    ]
+   },
    "გვიან": {
     "antonyms": [
      "ადრე"
     ],
     "synonyms": []
+   },
+   "გმადლობთ": {
+    "antonyms": [
+     "არაფრის"
+    ],
+    "synonyms": [
+     "მადლობა"
+    ]
    },
    "გოგო": {
     "antonyms": [
@@ -93224,6 +93798,18 @@
      "პატარა"
     ],
     "synonyms": []
+   },
+   "ელექტრონული ფოსტა": {
+    "antonyms": [],
+    "synonyms": [
+     "ელფოსტის მისამართი"
+    ]
+   },
+   "ელფოსტის მისამართი": {
+    "antonyms": [],
+    "synonyms": [
+     "ელექტრონული ფოსტა"
+    ]
    },
    "ვაჟიშვილი": {
     "antonyms": [
@@ -93355,9 +93941,12 @@
    },
    "ნახვამდის": {
     "antonyms": [
-     "გამარჯობა"
+     "გამარჯობა",
+     "ჰეი"
     ],
-    "synonyms": []
+    "synonyms": [
+     "ნახვამდის"
+    ]
    },
    "ონლაინ": {
     "antonyms": [
@@ -93370,6 +93959,13 @@
      "დიდი"
     ],
     "synonyms": []
+   },
+   "პრობლემა არ არის": {
+    "antonyms": [],
+    "synonyms": [
+     "არ ინერვიულო",
+     "არაფერ შუაშია"
+    ]
    },
    "რთული": {
     "antonyms": [
@@ -93487,6 +94083,7 @@
    },
    "ღია": {
     "antonyms": [
+     "დაკეტილი",
      "მუქი"
     ],
     "synonyms": []
@@ -93616,15 +94213,31 @@
      "დგომა"
     ],
     "synonyms": []
+   },
+   "ჰეი": {
+    "antonyms": [
+     "ნახვამდის"
+    ],
+    "synonyms": [
+     "გამარჯობა"
+    ]
    }
   },
   "pt": {
    "adeus": {
     "antonyms": [
+     "oi",
      "olá"
     ],
     "synonyms": [
+     "adeus",
      "tchau"
+    ]
+   },
+   "apelido": {
+    "antonyms": [],
+    "synonyms": [
+     "sobrenome"
     ]
    },
    "branco": {
@@ -93693,6 +94306,18 @@
     ],
     "synonyms": []
    },
+   "e-mail": {
+    "antonyms": [],
+    "synonyms": [
+     "endereço de e-mail"
+    ]
+   },
+   "endereço de e-mail": {
+    "antonyms": [],
+    "synonyms": [
+     "e-mail"
+    ]
+   },
    "ensolarado": {
     "antonyms": [
      "chuvoso"
@@ -93710,6 +94335,13 @@
      "marido"
     ],
     "synonyms": []
+   },
+   "está bem": {
+    "antonyms": [],
+    "synonyms": [
+     "não se preocupe",
+     "sem problema"
+    ]
    },
    "filha": {
     "antonyms": [
@@ -93807,12 +94439,28 @@
     ],
     "synonyms": []
    },
+   "não se preocupe": {
+    "antonyms": [],
+    "synonyms": [
+     "está bem",
+     "sem problema"
+    ]
+   },
    "obrigado": {
     "antonyms": [
      "de nada"
     ],
     "synonyms": [
-     "obrigada"
+     "obrigada",
+     "obrigado"
+    ]
+   },
+   "oi": {
+    "antonyms": [
+     "adeus"
+    ],
+    "synonyms": [
+     "olá"
     ]
    },
    "olá": {
@@ -93820,7 +94468,8 @@
      "adeus"
     ],
     "synonyms": [
-     "oi"
+     "oi",
+     "olá"
     ]
    },
    "pai": {
@@ -93841,6 +94490,13 @@
     ],
     "synonyms": []
    },
+   "sem problema": {
+    "antonyms": [],
+    "synonyms": [
+     "está bem",
+     "não se preocupe"
+    ]
+   },
    "sempre": {
     "antonyms": [
      "nunca"
@@ -93852,6 +94508,13 @@
      "não"
     ],
     "synonyms": []
+   },
+   "sobrenome": {
+    "antonyms": [],
+    "synonyms": [
+     "apelido",
+     "sobrenome"
+    ]
    }
   },
   "ru": {
@@ -93875,6 +94538,12 @@
      "клиент"
     ],
     "synonyms": []
+   },
+   "адрес электронной почты": {
+    "antonyms": [],
+    "synonyms": [
+     "электронная почта"
+    ]
    },
    "алгоритм": {
     "antonyms": [],
@@ -94231,6 +94900,13 @@
     ],
     "synonyms": []
    },
+   "всё в порядке": {
+    "antonyms": [],
+    "synonyms": [
+     "не волнуйтесь",
+     "нет проблем"
+    ]
+   },
    "входить": {
     "antonyms": [
      "выходить"
@@ -94581,7 +95257,9 @@
    },
    "до свидания": {
     "antonyms": [
-     "здравствуйте"
+     "здравствуйте",
+     "привет",
+     "эй"
     ],
     "synonyms": [
      "пока"
@@ -94883,10 +95561,12 @@
    },
    "здравствуйте": {
     "antonyms": [
-     "до свидания"
+     "до свидания",
+     "пока"
     ],
     "synonyms": [
-     "привет"
+     "привет",
+     "эй"
     ]
    },
    "злой": {
@@ -95373,6 +96053,19 @@
     ],
     "synonyms": []
    },
+   "не волнуйтесь": {
+    "antonyms": [],
+    "synonyms": [
+     "всё в порядке",
+     "нет проблем"
+    ]
+   },
+   "не за что": {
+    "antonyms": [
+     "спасибо"
+    ],
+    "synonyms": []
+   },
    "не соглашаться": {
     "antonyms": [
      "соглашаться"
@@ -95426,6 +96119,13 @@
      "да"
     ],
     "synonyms": []
+   },
+   "нет проблем": {
+    "antonyms": [],
+    "synonyms": [
+     "всё в порядке",
+     "не волнуйтесь"
+    ]
    },
    "никогда": {
     "antonyms": [
@@ -95832,12 +96532,6 @@
     ],
     "synonyms": []
    },
-   "пожалуйста": {
-    "antonyms": [
-     "спасибо"
-    ],
-    "synonyms": []
-   },
    "пожелать": {
     "antonyms": [
      "отказываться"
@@ -95918,7 +96612,11 @@
     "synonyms": []
    },
    "пока": {
-    "antonyms": [],
+    "antonyms": [
+     "здравствуйте",
+     "привет",
+     "эй"
+    ],
     "synonyms": [
      "до свидания"
     ]
@@ -96314,9 +97012,13 @@
     "synonyms": []
    },
    "привет": {
-    "antonyms": [],
+    "antonyms": [
+     "до свидания",
+     "пока"
+    ],
     "synonyms": [
-     "здравствуйте"
+     "здравствуйте",
+     "эй"
     ]
    },
    "приготовить": {
@@ -96811,10 +97513,11 @@
    },
    "спасибо": {
     "antonyms": [
-     "пожалуйста"
+     "не за что"
     ],
     "synonyms": [
-     "большое спасибо"
+     "большое спасибо",
+     "спасибо"
     ]
    },
    "спать": {
@@ -97155,6 +97858,12 @@
     ],
     "synonyms": []
    },
+   "фамилия": {
+    "antonyms": [],
+    "synonyms": [
+     "фамилия"
+    ]
+   },
    "феномен": {
     "antonyms": [
      "ноумен"
@@ -97335,6 +98044,16 @@
     ],
     "synonyms": []
    },
+   "эй": {
+    "antonyms": [
+     "до свидания",
+     "пока"
+    ],
+    "synonyms": [
+     "здравствуйте",
+     "привет"
+    ]
+   },
    "экзистенциализм": {
     "antonyms": [],
     "synonyms": [
@@ -97346,6 +98065,12 @@
      "тратить"
     ],
     "synonyms": []
+   },
+   "электронная почта": {
+    "antonyms": [],
+    "synonyms": [
+     "адрес электронной почты"
+    ]
    },
    "эмпиризм": {
     "antonyms": [
@@ -97439,7 +98164,8 @@
    },
    "ачык": {
     "antonyms": [
-     "куе"
+     "куе",
+     "ябык"
     ],
     "synonyms": []
    },
@@ -97448,6 +98174,13 @@
      "эчү"
     ],
     "synonyms": []
+   },
+   "бары да яхшы": {
+    "antonyms": [],
+    "synonyms": [
+     "борчылмагыз",
+     "проблем юк"
+    ]
    },
    "батыр": {
     "antonyms": [
@@ -97478,6 +98211,13 @@
      "тыныч"
     ],
     "synonyms": []
+   },
+   "борчылмагыз": {
+    "antonyms": [],
+    "synonyms": [
+     "бары да яхшы",
+     "проблем юк"
+    ]
    },
    "гади": {
     "antonyms": [
@@ -97520,6 +98260,16 @@
      "саклау"
     ],
     "synonyms": []
+   },
+   "исәнмесез": {
+    "antonyms": [
+     "сау бул",
+     "сау булыгыз"
+    ],
+    "synonyms": [
+     "сәлам",
+     "эй"
+    ]
    },
    "йоклау": {
     "antonyms": [
@@ -97631,6 +98381,13 @@
     ],
     "synonyms": []
    },
+   "проблем юк": {
+    "antonyms": [],
+    "synonyms": [
+     "бары да яхшы",
+     "борчылмагыз"
+    ]
+   },
    "пычрак": {
     "antonyms": [
      "таза"
@@ -97641,7 +98398,9 @@
     "antonyms": [
      "рәхмәт түгел"
     ],
-    "synonyms": []
+    "synonyms": [
+     "рәхмәт"
+    ]
    },
    "рәхмәт түгел": {
     "antonyms": [
@@ -97663,9 +98422,23 @@
    },
    "сау бул": {
     "antonyms": [
-     "сәлам"
+     "исәнмесез",
+     "сәлам",
+     "эй"
     ],
-    "synonyms": []
+    "synonyms": [
+     "сау булыгыз"
+    ]
+   },
+   "сау булыгыз": {
+    "antonyms": [
+     "исәнмесез",
+     "сәлам",
+     "эй"
+    ],
+    "synonyms": [
+     "сау бул"
+    ]
    },
    "суык": {
     "antonyms": [
@@ -97675,10 +98448,13 @@
    },
    "сәлам": {
     "antonyms": [
-     "сау бул"
+     "сау бул",
+     "сау булыгыз"
     ],
     "synonyms": [
-     "саумысыз"
+     "исәнмесез",
+     "саумысыз",
+     "эй"
     ]
    },
    "таза": {
@@ -97759,11 +98535,39 @@
     ],
     "synonyms": []
    },
+   "фамилия": {
+    "antonyms": [],
+    "synonyms": [
+     "фамилия"
+    ]
+   },
    "хатын": {
     "antonyms": [
      "ир"
     ],
     "synonyms": []
+   },
+   "эй": {
+    "antonyms": [
+     "сау бул",
+     "сау булыгыз"
+    ],
+    "synonyms": [
+     "исәнмесез",
+     "сәлам"
+    ]
+   },
+   "электрон почта": {
+    "antonyms": [],
+    "synonyms": [
+     "электрон почта адресы"
+    ]
+   },
+   "электрон почта адресы": {
+    "antonyms": [],
+    "synonyms": [
+     "электрон почта"
+    ]
    },
    "эссе": {
     "antonyms": [

@@ -135,6 +135,31 @@
     "countability": "countable"
   },
   {
+    "id": "ru:adres-elektronnoy-pochty:noun",
+    "word": "адрес электронной почты",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Адрес для электронных сообщений."
+        ],
+        "examples": [
+          "Это адрес электронной почты."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "адрес электронной почты",
+    "transliteration": "adres elektronnoy pochty",
+    "plural_form": "адреса электронной почты",
+    "countability": "countable"
+  },
+  {
     "id": "ru:adres:noun",
     "word": "адрес",
     "emoji": "🏠",
@@ -152,8 +177,9 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "адрес",
     "transliteration": "adres",
     "gender": "masculine",
     "plural_form": "адреса",
@@ -7654,7 +7680,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "да",
     "transliteration": "da"
   },
   {
@@ -7938,6 +7965,31 @@
     "sub_theme": "general",
     "transliteration": "dat' zelyonyj svet",
     "transitivity": "intransitive"
+  },
+  {
+    "id": "ru:data-rozhdeniya:noun",
+    "word": "дата рождения",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "День, месяц и год рождения."
+        ],
+        "examples": [
+          "Это дата рождения."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "дата рождения",
+    "transliteration": "data rozhdeniya",
+    "plural_form": "даты рождения",
+    "countability": "countable"
   },
   {
     "id": "ru:data:noun",
@@ -8813,8 +8865,9 @@
     "form": "noun",
     "pos": "noun",
     "unit_type": "compound",
-    "theme": "time",
-    "sub_theme": "general",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "день рождения",
     "transliteration": "den rozhdeniya",
     "gender": "masculine",
     "plural_form": "дни рождения",
@@ -11148,6 +11201,29 @@
     "transliteration": "do sikh por"
   },
   {
+    "id": "ru:do-skorogo-1:phrase",
+    "word": "до скорого",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Слово или фраза для прощания."
+        ],
+        "examples": [
+          "до скорого."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "до скорого",
+    "transliteration": "do skorogo"
+  },
+  {
     "id": "ru:do-skorogo:phrase",
     "word": "до скорого",
     "emoji": "👋",
@@ -11193,7 +11269,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "до свидания",
     "transliteration": "do svidaniya"
   },
   {
@@ -11218,6 +11295,29 @@
     "theme": "grammar",
     "sub_theme": "conjunctions_connectors",
     "transliteration": "do tekh por poka"
+  },
+  {
+    "id": "ru:do-vstrechi:phrase",
+    "word": "до встречи",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Слово или фраза для прощания."
+        ],
+        "examples": [
+          "до встречи."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "до встречи",
+    "transliteration": "do vstrechi"
   },
   {
     "id": "ru:do:preposition",
@@ -11381,7 +11481,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "доброе утро",
     "transliteration": "dobroe utro"
   },
   {
@@ -11433,7 +11534,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "добрый вечер",
     "transliteration": "dobryi vecher"
   },
   {
@@ -11467,6 +11569,29 @@
     "sub_theme": "personality_traits",
     "transliteration": "dobryi",
     "plural_form": "добрые"
+  },
+  {
+    "id": "ru:dobryy-den:phrase",
+    "word": "добрый день",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Слово или фраза для приветствия."
+        ],
+        "examples": [
+          "добрый день."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "добрый день",
+    "transliteration": "dobryy den"
   },
   {
     "id": "ru:doch:noun",
@@ -13907,7 +14032,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "эй",
     "transliteration": "ey"
   },
   {
@@ -14370,6 +14496,31 @@
     "transliteration": "elektrik",
     "gender": "masculine",
     "plural_form": "электрики",
+    "countability": "countable"
+  },
+  {
+    "id": "ru:elektronnaya-pochta-1:noun",
+    "word": "электронная почта",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Система отправки электронных сообщений."
+        ],
+        "examples": [
+          "Это электронная почта."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "электронная почта",
+    "transliteration": "elektronnaya pochta",
+    "plural_form": "электронные почты",
     "countability": "countable"
   },
   {
@@ -15445,6 +15596,56 @@
     "countability": "countable"
   },
   {
+    "id": "ru:familiya-1:noun",
+    "word": "фамилия",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Семейное имя человека."
+        ],
+        "examples": [
+          "Это фамилия."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "фамилия",
+    "transliteration": "familiya",
+    "plural_form": "фамилии",
+    "countability": "countable"
+  },
+  {
+    "id": "ru:familiya-2:noun",
+    "word": "фамилия",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Семейное имя человека."
+        ],
+        "examples": [
+          "Это фамилия."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "фамилия",
+    "transliteration": "familiya",
+    "plural_form": "фамилии",
+    "countability": "countable"
+  },
+  {
     "id": "ru:familiya:noun",
     "word": "фамилия",
     "emoji": "📝",
@@ -15462,8 +15663,9 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "фамилия",
     "transliteration": "familiya",
     "gender": "feminine",
     "plural_form": "фамилии",
@@ -20025,8 +20227,9 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "education",
-    "sub_theme": "general",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "имя",
     "transliteration": "imya",
     "gender": "neuter",
     "plural_form": "имена",
@@ -22075,7 +22278,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "извините",
     "transliteration": "izvinite"
   },
   {
@@ -24723,6 +24927,29 @@
     "plural_form": "холодные"
   },
   {
+    "id": "ru:khoroshego-dnya-1:phrase",
+    "word": "хорошего дня",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Пожелание приятного дня."
+        ],
+        "examples": [
+          "хорошего дня."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "хорошего дня",
+    "transliteration": "khoroshego dnya"
+  },
+  {
     "id": "ru:khoroshego-dnya:phrase",
     "word": "хорошего дня",
     "emoji": "🌅",
@@ -24744,6 +24971,29 @@
     "theme": "communication",
     "sub_theme": "greetings",
     "transliteration": "khoroshego dnya"
+  },
+  {
+    "id": "ru:khoroshego-vechera:phrase",
+    "word": "хорошего вечера",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Пожелание хорошего дня или вечера."
+        ],
+        "examples": [
+          "хорошего вечера."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "хорошего вечера",
+    "transliteration": "khoroshego vechera"
   },
   {
     "id": "ru:khot-prud-prudi:phrase",
@@ -26795,6 +27045,29 @@
     "pos": "adverb",
     "theme": "communication",
     "sub_theme": "social_expressions",
+    "transliteration": "konechno"
+  },
+  {
+    "id": "ru:konechno:phrase",
+    "word": "конечно",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Слово для полного согласия."
+        ],
+        "examples": [
+          "конечно."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "конечно",
     "transliteration": "konechno"
   },
   {
@@ -29725,6 +29998,29 @@
     "gender": "feminine",
     "plural_form": "лестницы",
     "countability": "countable"
+  },
+  {
+    "id": "ru:let:phrase",
+    "word": "... лет",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Фраза, которая называет возраст."
+        ],
+        "examples": [
+          "Я использую фразу «... лет»."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "... лет",
+    "transliteration": "... let"
   },
   {
     "id": "ru:letat:verb",
@@ -38422,6 +38718,29 @@
     "transitivity": "intransitive"
   },
   {
+    "id": "ru:ne-volnuytes:phrase",
+    "word": "не волнуйтесь",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Фраза, которая говорит, что нет проблемы."
+        ],
+        "examples": [
+          "не волнуйтесь."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "не волнуйтесь",
+    "transliteration": "ne volnuytes"
+  },
+  {
     "id": "ru:ne-za-chto:phrase",
     "word": "не за что",
     "emoji": "👌",
@@ -38441,7 +38760,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "не за что",
     "transliteration": "ne za chto"
   },
   {
@@ -40160,7 +40480,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "нет проблем",
     "transliteration": "net problem"
   },
   {
@@ -40187,7 +40508,8 @@
     "unit_type": "word",
     "morphology": {},
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "нет",
     "transliteration": "net"
   },
   {
@@ -41456,8 +41778,9 @@
     "form": "noun",
     "pos": "noun",
     "unit_type": "compound",
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "номер телефона",
     "transliteration": "nomer telefona",
     "gender": "masculine",
     "plural_form": "номера телефона",
@@ -46570,6 +46893,31 @@
     "transliteration": "otchayanie",
     "gender": "neuter",
     "plural_form": "отчаяния",
+    "countability": "countable"
+  },
+  {
+    "id": "ru:otchestvo:noun",
+    "word": "отчество",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Имя между именем и фамилией."
+        ],
+        "examples": [
+          "Это отчество."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "отчество",
+    "transliteration": "otchestvo",
+    "plural_form": "отчества",
     "countability": "countable"
   },
   {
@@ -52730,6 +53078,31 @@
     "countability": "countable"
   },
   {
+    "id": "ru:pochtovyy-indeks:noun",
+    "word": "почтовый индекс",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Код для почтовой доставки."
+        ],
+        "examples": [
+          "Это почтовый индекс."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "почтовый индекс",
+    "transliteration": "pochtovyy indeks",
+    "plural_form": "почтовые индексы",
+    "countability": "countable"
+  },
+  {
     "id": "ru:pochtovyy-yashchik:noun",
     "word": "почтовый ящик",
     "level": "A2",
@@ -54465,8 +54838,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
-    "sense_label": "Прощание",
+    "sub_theme": "social_expressions",
+    "sense_label": "пока",
     "transliteration": "poka"
   },
   {
@@ -55427,6 +55800,31 @@
     "transliteration": "polka",
     "gender": "feminine",
     "plural_form": "полки",
+    "countability": "countable"
+  },
+  {
+    "id": "ru:polnoe-imya:noun",
+    "word": "полное имя",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Все имена человека вместе."
+        ],
+        "examples": [
+          "Это полное имя."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "полное имя",
+    "transliteration": "polnoe imya",
+    "plural_form": "полные имена",
     "countability": "countable"
   },
   {
@@ -59004,7 +59402,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "пожалуйста",
     "transliteration": "pozhaluysta"
   },
   {
@@ -62570,7 +62969,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "привет",
     "transliteration": "privet"
   },
   {
@@ -64338,7 +64738,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "простите",
     "transliteration": "prostite"
   },
   {
@@ -69524,6 +69925,29 @@
     "transliteration": "ritorika",
     "gender": "feminine",
     "countability": "uncountable"
+  },
+  {
+    "id": "ru:rodilsya-v:phrase",
+    "word": "родился в",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Фраза, которая называет место рождения."
+        ],
+        "examples": [
+          "Я использую фразу «родился в»."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "родился в",
+    "transliteration": "rodilsya v"
   },
   {
     "id": "ru:roditel:noun",
@@ -78815,6 +79239,28 @@
     "countability": "countable"
   },
   {
+    "id": "ru:spasibo-1:interjection",
+    "word": "спасибо",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Слово для выражения благодарности."
+        ],
+        "examples": [
+          "спасибо!"
+        ]
+      }
+    },
+    "pos": "interjection",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "спасибо",
+    "transliteration": "spasibo"
+  },
+  {
     "id": "ru:spasibo:interjection",
     "word": "спасибо",
     "emoji": "🙏",
@@ -78837,7 +79283,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "спасибо",
     "transliteration": "spasibo"
   },
   {
@@ -79064,7 +79511,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "спокойной ночи",
     "transliteration": "spokoynoi nochi"
   },
   {
@@ -95278,8 +95726,9 @@
     },
     "form": "noun",
     "pos": "noun",
-    "theme": "general",
-    "sub_theme": "common_things",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "возраст",
     "transliteration": "vozrast",
     "gender": "masculine",
     "plural_form": "возрасты",
@@ -96271,6 +96720,29 @@
     "theme": "grammar",
     "sub_theme": "general",
     "transliteration": "vsyo-taki"
+  },
+  {
+    "id": "ru:vsyo-v-poryadke:phrase",
+    "word": "всё в порядке",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Фраза, которая говорит, что нет проблемы."
+        ],
+        "examples": [
+          "всё в порядке."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "всё в порядке",
+    "transliteration": "vsyo v poryadke"
   },
   {
     "id": "ru:vsyo:determiner",
@@ -98347,6 +98819,29 @@
     "theme": "communication",
     "sub_theme": "general",
     "transliteration": "vzyat slovo"
+  },
+  {
+    "id": "ru:ya-iz:phrase",
+    "word": "я из",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Фраза, которая называет место происхождения."
+        ],
+        "examples": [
+          "Я использую фразу «я из»."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "я из",
+    "transliteration": "ya iz"
   },
   {
     "id": "ru:ya:pronoun",
@@ -102147,7 +102642,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "здравствуйте",
     "transliteration": "zdravstvuyte"
   },
   {

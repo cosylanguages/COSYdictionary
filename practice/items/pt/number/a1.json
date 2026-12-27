@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.number",
   "level": "A1",
-  "count": 463,
+  "count": 475,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1142,8 +1142,8 @@
         "entry": "vocabulary/pt/index.html?word=anivers%C3%A1rio"
       },
       "tags": [
-        "time",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -1331,8 +1331,8 @@
         "entry": "vocabulary/pt/index.html?word=apelido"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -5667,6 +5667,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:codigo-postal:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "código postal",
+        "transcription": "/código postal/",
+        "definition": "Um código para entrega postal."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« código postal » has a singular and a plural: « códigos postais ». Example: Isso é código postal.",
+      "source": {
+        "entry": "pt:codigo-postal:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=c%C3%B3digo%20postal"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:cofre:noun#number",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -6522,6 +6569,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:data-de-nascimento:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "data de nascimento",
+        "transcription": "/data de nascimento/",
+        "definition": "O dia, mês e ano do nascimento."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« data de nascimento » has a singular and a plural: « datas de nascimento ». Example: Isso é data de nascimento.",
+      "source": {
+        "entry": "pt:data-de-nascimento:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=data%20de%20nascimento"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:data:noun#number",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -7095,6 +7189,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:e-mail:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "e-mail",
+        "transcription": "/e-mail/",
+        "definition": "Um sistema para enviar mensagens eletrónicas."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« e-mail » has a singular and a plural: « e-mails ». Example: Isso é e-mail.",
+      "source": {
+        "entry": "pt:e-mail:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=e-mail"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:edredao:noun#number",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -7233,6 +7374,100 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:endereco-de-e-mail:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "endereço de e-mail",
+        "transcription": "/endereço de e-mail/",
+        "definition": "O endereço para enviar mensagens eletrónicas."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« endereço de e-mail » has a singular and a plural: « endereços de e-mail ». Example: Isso é endereço de e-mail.",
+      "source": {
+        "entry": "pt:endereco-de-e-mail:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=endere%C3%A7o%20de%20e-mail"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:endereco:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "endereço",
+        "transcription": "/endereço/",
+        "definition": "O lugar onde uma pessoa vive ou recebe correio."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« endereço » has a singular and a plural: « endereços ». Example: Isso é endereço.",
+      "source": {
+        "entry": "pt:endereco:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=endere%C3%A7o"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -10042,6 +10277,53 @@
       "tags": [
         "travel",
         "vacation_lodging"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:idade:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "idade",
+        "transcription": "/idade/",
+        "definition": "O número de anos que uma pessoa viveu."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« idade » has a singular and a plural: « idades ». Example: Isso é idade.",
+      "source": {
+        "entry": "pt:idade:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=idade"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -14047,6 +14329,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:nome-completo:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "nome completo",
+        "transcription": "/nome completo/",
+        "definition": "Todas as designações de uma pessoa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« nome completo » has a singular and a plural: « nomes completos ». Example: Isso é nome completo.",
+      "source": {
+        "entry": "pt:nome-completo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=nome%20completo"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:nome:noun#number",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -14375,6 +14704,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:numero-de-telefone:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "número de telefone",
+        "transcription": "/número de telefone/",
+        "definition": "Um número para telefonar a uma pessoa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« número de telefone » has a singular and a plural: « números de telefone ». Example: Isso é número de telefone.",
+      "source": {
+        "entry": "pt:numero-de-telefone:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=n%C3%BAmero%20de%20telefone"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -17239,6 +17615,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:primeiro-nome:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "primeiro nome",
+        "transcription": "/primeiro nome/",
+        "definition": "O nome usado antes do apelido."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« primeiro nome » has a singular and a plural: « primeiros nomes ». Example: Isso é primeiro nome.",
+      "source": {
+        "entry": "pt:primeiro-nome:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=primeiro%20nome"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:problema:noun#number",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -19142,6 +19565,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:segundo-nome:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "segundo nome",
+        "transcription": "/segundo nome/",
+        "definition": "Um nome entre o primeiro nome e o apelido."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« segundo nome » has a singular and a plural: « segundos nomes ». Example: Isso é segundo nome.",
+      "source": {
+        "entry": "pt:segundo-nome:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=segundo%20nome"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:segundo:noun#number",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -19519,6 +19989,100 @@
       "tags": [
         "housing",
         "home_fixtures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:sobrenome-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sobrenome",
+        "transcription": "/sobrenome/",
+        "definition": "O apelido de uma pessoa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sobrenome » has a singular and a plural: « sobrenomes ». Example: Isso é sobrenome.",
+      "source": {
+        "entry": "pt:sobrenome-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=sobrenome"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:sobrenome:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sobrenome",
+        "transcription": "/sobrenome/",
+        "definition": "O apelido de uma pessoa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sobrenome » has a singular and a plural: « sobrenomes ». Example: Isso é sobrenome.",
+      "source": {
+        "entry": "pt:sobrenome:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=sobrenome"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {

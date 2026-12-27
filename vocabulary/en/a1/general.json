@@ -73,12 +73,12 @@
         ]
       }
     },
-    "theme": "general",
+    "theme": "communication",
     "tags": [
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "plural_form": "addresses",
     "countability": "countable",
     "transcription": "/əˈdres/",
@@ -88,12 +88,14 @@
     "no_antonym": true,
     "emoji": "🏠",
     "article": "an",
-    "sub_theme": "miscellaneous",
+    "sub_theme": "personal_info",
     "secondary_themes": [
       "navigation"
     ],
     "pos": "noun",
-    "sense_group": "en:address:noun"
+    "sense_group": "en:address:noun",
+    "sense": "address",
+    "sense_label": "address"
   },
   {
     "id": "en:advice:noun",
@@ -601,8 +603,8 @@
         ]
       }
     },
-    "theme": "general",
-    "updated": "2026-12-11",
+    "theme": "communication",
+    "updated": "2026-12-27",
     "transcription": "/ˈfɜːst neɪm/",
     "transcription_variants": {
       "us": "/ˈfɝːst neɪm/"
@@ -611,13 +613,13 @@
     "countability": "countable",
     "plural_form": "first names",
     "article": "a",
-    "sub_theme": "common_things",
+    "sub_theme": "personal_info",
     "pos": "noun",
     "unit_type": "compound",
     "sense_group": "en:first-name:noun",
-    "antonym_ids": [
-      "en:last-name:noun"
-    ]
+    "sense": "first-name",
+    "sense_label": "first name",
+    "no_antonym": true
   },
   {
     "id": "en:full-name:noun",
@@ -636,18 +638,20 @@
         ]
       }
     },
-    "theme": "general",
-    "updated": "2026-12-11",
+    "theme": "communication",
+    "updated": "2026-12-27",
     "transcription": "/fʊl neɪm/",
     "emoji": "🏷️",
     "no_antonym": true,
     "countability": "countable",
     "plural_form": "full names",
     "article": "a",
-    "sub_theme": "common_things",
+    "sub_theme": "personal_info",
     "pos": "noun",
     "unit_type": "compound",
-    "sense_group": "en:full-name:noun"
+    "sense_group": "en:full-name:noun",
+    "sense": "full-name",
+    "sense_label": "full name"
   },
   {
     "id": "en:gift:noun",
@@ -1022,8 +1026,8 @@
         ]
       }
     },
-    "theme": "general",
-    "updated": "2026-12-11",
+    "theme": "communication",
+    "updated": "2026-12-27",
     "transcription": "/lɑːst neɪm/",
     "transcription_variants": {
       "us": "/læst neɪm/"
@@ -1032,12 +1036,16 @@
     "countability": "countable",
     "plural_form": "last names",
     "article": "a",
-    "sub_theme": "common_things",
+    "sub_theme": "personal_info",
     "pos": "noun",
     "unit_type": "compound",
     "sense_group": "en:last-name:noun",
-    "antonym_ids": [
-      "en:first-name:noun"
+    "sense": "last-name",
+    "sense_label": "last name",
+    "no_antonym": true,
+    "synonym_ids": [
+      "en:surname:noun",
+      "en:family-name:noun"
     ]
   },
   {
@@ -2534,8 +2542,8 @@
         ]
       }
     },
-    "theme": "general",
-    "updated": "2026-12-11",
+    "theme": "communication",
+    "updated": "2026-12-27",
     "transcription": "/ˈsɜː.neɪm/",
     "transcription_variants": {
       "us": "/ˈsɝː.neɪm/"
@@ -2544,11 +2552,15 @@
     "countability": "countable",
     "plural_form": "surnames",
     "article": "a",
-    "sub_theme": "common_things",
+    "sub_theme": "personal_info",
     "pos": "noun",
     "sense_group": "en:surname:noun",
-    "antonym_ids": [
-      "en:first-name:noun"
+    "sense": "surname",
+    "sense_label": "surname",
+    "no_antonym": true,
+    "synonym_ids": [
+      "en:last-name:noun",
+      "en:family-name:noun"
     ]
   },
   {

@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.number",
   "level": "A1",
-  "count": 602,
+  "count": 614,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -563,6 +563,52 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:asaki:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ასაკი",
+        "definition": "პირის прожිතი წლების რაოდენობა."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ასაკი » has a singular and a plural: « ასაკები ». Example: ეს არის ასაკი.",
+      "source": {
+        "entry": "ka:asaki:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%A1%E1%83%90%E1%83%99%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -2946,8 +2992,54 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%93%E1%83%90%E1%83%91%E1%83%90%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%93%E1%83%A6%E1%83%94"
       },
       "tags": [
-        "activities",
-        "events"
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:dabadebis-tarighi:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "დაბადების თარიღი",
+        "definition": "დაბადების დღე, თვე და წელი."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« დაბადების თარიღი » has a singular and a plural: « დაბადების თარიღები ». Example: ეს არის დაბადების თარიღი.",
+      "source": {
+        "entry": "ka:dabadebis-tarighi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%93%E1%83%90%E1%83%91%E1%83%90%E1%83%93%E1%83%94%E1%83%91%E1%83%98%E1%83%A1%20%E1%83%97%E1%83%90%E1%83%A0%E1%83%98%E1%83%A6%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -4538,6 +4630,98 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:elektronuli-posta:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ელექტრონული ფოსტა",
+        "definition": "ელექტრონული შეტყობინებების გაგზავნის სისტემა."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ელექტრონული ფოსტა » has a singular and a plural: « ელექტრონული ფოსტები ». Example: ეს არის ელექტრონული ფოსტა.",
+      "source": {
+        "entry": "ka:elektronuli-posta:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%94%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9C%E1%83%A3%E1%83%9A%E1%83%98%20%E1%83%A4%E1%83%9D%E1%83%A1%E1%83%A2%E1%83%90"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:elpostis-misamarti:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ელფოსტის მისამართი",
+        "definition": "ელექტრონული შეტყობინებების მისამართი."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ელფოსტის მისამართი » has a singular and a plural: « ელფოსტის მისამართები ». Example: ეს არის ელფოსტის მისამართი.",
+      "source": {
+        "entry": "ka:elpostis-misamarti:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%94%E1%83%9A%E1%83%A4%E1%83%9D%E1%83%A1%E1%83%A2%E1%83%98%E1%83%A1%20%E1%83%9B%E1%83%98%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -6496,6 +6680,144 @@
       "tags": [
         "sports",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:gvari-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "გვარი",
+        "definition": "ოჯახის საერთო სახელი."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: ეს არის გვარი.",
+      "source": {
+        "entry": "ka:gvari-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%95%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:gvari-2:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "გვარი",
+        "definition": "ოჯახის საერთო სახელი."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: ეს არის გვარი.",
+      "source": {
+        "entry": "ka:gvari-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%95%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:gvari-3:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "გვარი",
+        "definition": "ოჯახის საერთო სახელი."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: ეს არის გვარი.",
+      "source": {
+        "entry": "ka:gvari-3:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%95%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -12540,6 +12862,52 @@
       "tags": [
         "housing",
         "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:misamarti-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "მისამართი",
+        "definition": "ადგილი, სადაც პირი ცხოვრობს ან ფოსტას იღებს."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« მისამართი » has a singular and a plural: « მისამართები ». Example: ეს არის მისამართი.",
+      "source": {
+        "entry": "ka:misamarti-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%98%E1%83%A1%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%97%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -19320,7 +19688,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "personal_info"
       ]
     },
     {
@@ -20066,6 +20434,52 @@
       "tags": [
         "measurement",
         "units_scales"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:saposto-indeksi:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "საფოსტო ინდექსი",
+        "definition": "კოდი საფოსტო доставისთვის."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« საფოსტო ინდექსი » has a singular and a plural: « საფოსტო ინდექსები ». Example: ეს არის საფოსტო ინდექსი.",
+      "source": {
+        "entry": "ka:saposto-indeksi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%90%E1%83%A4%E1%83%9D%E1%83%A1%E1%83%A2%E1%83%9D%20%E1%83%98%E1%83%9C%E1%83%93%E1%83%94%E1%83%A5%E1%83%A1%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -22128,6 +22542,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:shua-sakheli:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "შუა სახელი",
+        "definition": "სახელი პირველი სახელისა და გვარის შორის."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« შუა სახელი » has a singular and a plural: « შუა სახელები ». Example: ეს არის შუა სახელი.",
+      "source": {
+        "entry": "ka:shua-sakheli:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A8%E1%83%A3%E1%83%90%20%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:shuadghe:noun#number",
       "owner": "COSYdictionary",
       "lang": "ka",
@@ -23953,6 +24413,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:sruli-sakheli:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "სრული სახელი",
+        "definition": "პირის ყველა სახელის ერთობლივი ფორმა."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« სრული სახელი » has a singular and a plural: « სრული სახელები ». Example: ეს არის სრული სახელი.",
+      "source": {
+        "entry": "ka:sruli-sakheli:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98%20%E1%83%A1%E1%83%90%E1%83%AE%E1%83%94%E1%83%9A%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:stadioni:noun#number",
       "owner": "COSYdictionary",
       "lang": "ka",
@@ -25025,6 +25531,52 @@
       "tags": [
         "technology",
         "devices_hardware"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:teleponis-nomeri:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ტელეფონის ნომერი",
+        "definition": "ნომერი პირის დარეკვისთვის."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ტელეფონის ნომერი » has a singular and a plural: « ტელეფონის ნომრები ». Example: ეს არის ტელეფონის ნომერი.",
+      "source": {
+        "entry": "ka:teleponis-nomeri:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A2%E1%83%94%E1%83%9A%E1%83%94%E1%83%A4%E1%83%9D%E1%83%9C%E1%83%98%E1%83%A1%20%E1%83%9C%E1%83%9D%E1%83%9B%E1%83%94%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {

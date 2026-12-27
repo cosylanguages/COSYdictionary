@@ -21,8 +21,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -30,6 +30,8 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "yes",
+    "sense_label": "ja",
     "antonym_ids": [
       "de:nein:interjection"
     ]
@@ -56,8 +58,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -65,9 +67,8 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "synonym_ids": [
-      "de:nah:adverb"
-    ],
+    "sense": "no",
+    "sense_label": "nein",
     "antonym_ids": [
       "de:ja:interjection"
     ]
@@ -91,13 +92,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
     "unit_type": "sentence",
-    "sense_group": "de:tut-mir-leid:sentence"
+    "sense_group": "de:tut-mir-leid:sentence",
+    "sense": "sorry",
+    "sense_label": "tut mir leid"
   },
   {
     "id": "de:hallo:interjection",
@@ -120,8 +123,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👋",
     "pos": "interjection",
     "unit_type": "word",
@@ -130,15 +133,20 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "synonym_ids": [
-      "de:hey:interjection"
-    ],
     "unresolved_synonyms": [
       "hi"
     ],
+    "sense": "hello",
+    "sense_label": "hallo",
+    "synonym_ids": [
+      "de:hallo-1:interjection",
+      "de:hey:interjection"
+    ],
     "antonym_ids": [
-      "de:auf-wiedersehen:phrase"
-    ]
+      "de:auf-wiedersehen:phrase",
+      "de:tschuess:interjection"
+    ],
+    "sense_index": 1
   },
   {
     "id": "de:guten-morgen:phrase",
@@ -159,14 +167,16 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🌅",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "de:guten-morgen:interjection"
+    "sense_group": "de:guten-morgen:interjection",
+    "sense": "good-morning",
+    "sense_label": "Guten Morgen"
   },
   {
     "id": "de:guten-tag:phrase",
@@ -187,14 +197,16 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "☀️",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "de:guten-tag:interjection"
+    "sense_group": "de:guten-tag:interjection",
+    "sense": "good-afternoon",
+    "sense_label": "Guten Tag"
   },
   {
     "id": "de:guten-abend:phrase",
@@ -215,14 +227,16 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🌆",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "de:guten-abend:interjection"
+    "sense_group": "de:guten-abend:interjection",
+    "sense": "good-evening",
+    "sense_label": "Guten Abend"
   },
   {
     "id": "de:gute-nacht:phrase",
@@ -243,14 +257,16 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🌙",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "de:gute-nacht:interjection"
+    "sense_group": "de:gute-nacht:interjection",
+    "sense": "good-night",
+    "sense_label": "Gute Nacht"
   },
   {
     "id": "de:auf-wiedersehen:phrase",
@@ -273,8 +289,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👋",
     "pos": "interjection",
     "unit_type": "formula",
@@ -283,11 +299,15 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "goodbye",
+    "sense_label": "Auf Wiedersehen",
     "synonym_ids": [
       "de:tschuess:interjection"
     ],
     "antonym_ids": [
-      "de:hallo:interjection"
+      "de:hallo:interjection",
+      "de:hallo-1:interjection",
+      "de:hey:interjection"
     ]
   },
   {
@@ -311,8 +331,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🙏",
     "pos": "interjection",
     "unit_type": "word",
@@ -321,12 +341,18 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "antonym_ids": [
-      "de:bitte:interjection"
-    ],
     "unresolved_synonyms": [
       "danke schön"
-    ]
+    ],
+    "sense": "thank-you",
+    "sense_label": "danke",
+    "synonym_ids": [
+      "de:danke-1:interjection"
+    ],
+    "antonym_ids": [
+      "de:bitte-1:phrase"
+    ],
+    "sense_index": 1
   },
   {
     "id": "de:bitte:interjection",
@@ -349,8 +375,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🤝",
     "pos": "interjection",
     "unit_type": "word",
@@ -359,9 +385,10 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "antonym_ids": [
-      "de:danke:interjection"
-    ]
+    "sense": "please",
+    "sense_label": "bitte",
+    "no_antonym": true,
+    "sense_index": 1
   },
   {
     "id": "de:tschuess:interjection",
@@ -382,14 +409,23 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👋",
-    "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
-    "sense_group": "de:tschüss:interjection"
+    "sense_group": "de:tschüss:interjection",
+    "sense": "bye",
+    "sense_label": "tschüss",
+    "synonym_ids": [
+      "de:auf-wiedersehen:phrase"
+    ],
+    "antonym_ids": [
+      "de:hallo:interjection",
+      "de:hallo-1:interjection",
+      "de:hey:interjection"
+    ]
   },
   {
     "id": "de:entschuldigung:interjection",
@@ -410,14 +446,16 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🙇",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "de:entschuldigung:interjection"
+    "sense_group": "de:entschuldigung:interjection",
+    "sense": "excuse-me",
+    "sense_label": "Entschuldigung"
   },
   {
     "id": "de:vielen-dank:phrase",
@@ -468,12 +506,14 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "de:bis-bald:interjection"
+    "sense_group": "de:bis-bald:interjection",
+    "sense": "see-you-soon",
+    "sense_label": "Bis bald"
   },
   {
     "id": "de:wie-geht-es-dir:phrase",
@@ -671,13 +711,22 @@
     "transcription": "/hɛɪ/",
     "emoji": "👋",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "sense_group": "de:hey:interjection"
+    "updated": "2026-12-27",
+    "sense_group": "de:hey:interjection",
+    "sense": "hey",
+    "sense_label": "hey",
+    "synonym_ids": [
+      "de:hallo:interjection",
+      "de:hallo-1:interjection"
+    ],
+    "antonym_ids": [
+      "de:auf-wiedersehen:phrase",
+      "de:tschuess:interjection"
+    ]
   },
   {
     "id": "de:wow:interjection",
@@ -789,15 +838,21 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-19",
-    "no_antonym": true,
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "de:kein-problem:interjection",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
-    ]
+    ],
+    "sense": "no-problem",
+    "sense_label": "kein Problem",
+    "synonym_ids": [
+      "de:keine-sorge:phrase",
+      "de:in-ordnung:phrase"
+    ],
+    "no_antonym": true
   },
   {
     "id": "de:freut-mich:phrase",
@@ -830,5 +885,308 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
     ]
+  },
+  {
+    "id": "de:hallo-1:interjection",
+    "word": "hallo",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Wort oder eine Formel zur Begrüßung."
+        ],
+        "examples": [
+          "hallo!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "hi",
+    "sense_label": "hallo",
+    "transcription": "/hallo/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "de:hallo:interjection",
+      "de:hey:interjection"
+    ],
+    "antonym_ids": [
+      "de:auf-wiedersehen:phrase",
+      "de:tschuess:interjection"
+    ],
+    "sense_group": "de:hallo:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "de:bis-spater:phrase",
+    "word": "Bis später",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Wort oder eine Formel zum Abschied."
+        ],
+        "examples": [
+          "Bis später."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-later",
+    "sense_label": "Bis später",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/bis später/",
+    "status": "needs_review",
+    "sense_group": "de:bis-später:interjection"
+  },
+  {
+    "id": "de:einen-schonen-tag:phrase",
+    "word": "Einen schönen Tag",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Wunsch für einen guten Tag oder Abend."
+        ],
+        "examples": [
+          "Einen schönen Tag."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-day",
+    "sense_label": "Einen schönen Tag",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/einen schönen tag/",
+    "status": "needs_review",
+    "sense_group": "de:einen-schönen-tag:interjection"
+  },
+  {
+    "id": "de:einen-schonen-abend:phrase",
+    "word": "Einen schönen Abend",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Wunsch für einen guten Tag oder Abend."
+        ],
+        "examples": [
+          "Einen schönen Abend."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-evening",
+    "sense_label": "Einen schönen Abend",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/einen schönen abend/",
+    "status": "needs_review",
+    "sense_group": "de:einen-schönen-abend:interjection"
+  },
+  {
+    "id": "de:danke-1:interjection",
+    "word": "danke",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Wort, mit dem man Dank sagt."
+        ],
+        "examples": [
+          "danke!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "thanks",
+    "sense_label": "danke",
+    "transcription": "/danke/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "de:danke:interjection"
+    ],
+    "antonym_ids": [
+      "de:bitte-1:phrase"
+    ],
+    "sense_group": "de:danke:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "de:bitte-1:phrase",
+    "word": "bitte",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Wort, mit dem man Dank sagt."
+        ],
+        "examples": [
+          "bitte."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "you-re-welcome",
+    "sense_label": "bitte",
+    "form": "phrase",
+    "transcription": "/bitte/",
+    "status": "needs_review",
+    "antonym_ids": [
+      "de:danke:interjection",
+      "de:danke-1:interjection"
+    ],
+    "sense_group": "de:bitte:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "de:keine-sorge:phrase",
+    "word": "Keine Sorge",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Eine Formulierung, die etwas als kein Problem bezeichnet."
+        ],
+        "examples": [
+          "Keine Sorge."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "don-t-worry",
+    "sense_label": "Keine Sorge",
+    "form": "phrase",
+    "transcription": "/keine sorge/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "de:kein-problem:phrase",
+      "de:in-ordnung:phrase"
+    ],
+    "sense_group": "de:keine-sorge:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "de:in-ordnung:phrase",
+    "word": "In Ordnung",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Eine Formulierung, die etwas als kein Problem bezeichnet."
+        ],
+        "examples": [
+          "In Ordnung."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "that-s-ok",
+    "sense_label": "In Ordnung",
+    "form": "phrase",
+    "transcription": "/in ordnung/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "de:kein-problem:phrase",
+      "de:keine-sorge:phrase"
+    ],
+    "sense_group": "de:in-ordnung:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "de:naturlich:phrase",
+    "word": "natürlich",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Wort für volle Zustimmung."
+        ],
+        "examples": [
+          "natürlich."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "of-course",
+    "sense_label": "natürlich",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/natürlich/",
+    "status": "needs_review",
+    "sense_group": "de:natürlich:interjection"
   }
 ]

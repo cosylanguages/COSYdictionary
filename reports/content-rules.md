@@ -14,34 +14,34 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 58420 |
+| Entries scanned | 58665 |
 | Definitions containing the headword | 0 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 3 |
-| Chuvash Latin substitutions | 24 |
+| Chuvash Latin substitutions | 26 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 3403 |
-| Strings with many unknown words | 15709 |
+| Strings with above-level content words | 3411 |
+| Strings with many unknown words | 15714 |
 | Sentences above the level length limit | 19 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2261 | 0 | 0 | 0 | 0 | 17 | 1250 | 0 |
-| br | 721 | 0 | 0 | 0 | 0 | 0 | 405 | 3 |
-| cv | 801 | 0 | 0 | 24 | 0 | 0 | 9 | 0 |
-| de | 3357 | 0 | 0 | 0 | 0 | 113 | 188 | 6 |
-| el | 3775 | 0 | 3 | 0 | 0 | 55 | 2886 | 0 |
-| en | 18460 | 0 | 0 | 0 | 0 | 2183 | 26 | 5 |
-| es | 2896 | 0 | 0 | 0 | 0 | 112 | 960 | 1 |
-| fr | 7888 | 0 | 0 | 0 | 0 | 273 | 23 | 0 |
-| hy | 1497 | 0 | 0 | 0 | 0 | 6 | 1550 | 0 |
-| it | 4826 | 0 | 0 | 0 | 0 | 462 | 2954 | 4 |
-| ka | 2920 | 0 | 0 | 0 | 0 | 3 | 15 | 0 |
-| pt | 2739 | 0 | 0 | 0 | 0 | 118 | 949 | 0 |
-| ru | 4034 | 0 | 0 | 0 | 0 | 41 | 4490 | 0 |
-| tt | 2245 | 0 | 0 | 0 | 0 | 20 | 4 | 0 |
+| ba | 2282 | 0 | 0 | 0 | 0 | 17 | 1268 | 0 |
+| br | 749 | 0 | 0 | 0 | 0 | 0 | 412 | 3 |
+| cv | 831 | 0 | 0 | 26 | 0 | 0 | 10 | 0 |
+| de | 3370 | 0 | 0 | 0 | 0 | 113 | 188 | 6 |
+| el | 3787 | 0 | 3 | 0 | 0 | 55 | 2876 | 0 |
+| en | 18462 | 0 | 0 | 0 | 0 | 2184 | 26 | 5 |
+| es | 2915 | 0 | 0 | 0 | 0 | 112 | 959 | 1 |
+| fr | 7898 | 0 | 0 | 0 | 0 | 279 | 23 | 0 |
+| hy | 1520 | 0 | 0 | 0 | 0 | 6 | 1558 | 0 |
+| it | 4838 | 0 | 0 | 0 | 0 | 458 | 2949 | 4 |
+| ka | 2935 | 0 | 0 | 0 | 0 | 4 | 15 | 0 |
+| pt | 2764 | 0 | 0 | 0 | 0 | 119 | 951 | 0 |
+| ru | 4049 | 0 | 0 | 0 | 0 | 40 | 4475 | 0 |
+| tt | 2265 | 0 | 0 | 0 | 0 | 24 | 4 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -87,6 +87,8 @@ Chuvash Cyrillic uses `ӑ ӗ ҫ ӳ`. These strings use the Latin lookalikes `ă 
 - `cv:pallashni:phrase (A1, examples)`: Паллашнипе савӑнӑç!
 - `cv:pallashni:phrase (A1, examples)`: Паллашнипе савӑнӑç, Анна!
 - `cv:pallashni:phrase (A1, examples)`: —Ку Анна. —Паллашнипе савӑнӑç!
+- `cv:syva-pul:interjection (A1, examples)`: сывă пул!
+- `cv:tarkhasshan:phrase (A1, examples)`: тархасшăн.
 - `cv:kachcha:noun (A1, definitions)`: юрату хутшӑнӑвӗ пур ҫамрӑк арçын
 - `cv:chei:noun (A1, examples)`: Чей, тархасшăн.
 - `cv:kofe:noun (A1, examples)`: Кофе, тархасшăн.
@@ -121,6 +123,7 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:sayakhat-iteu:verb (A1, definitions)`: Бер урындан икенсе урынға сәфәр ҡылыу. [икенсе:A2, сәфәр:A2]
 - `ba:tanyshtyryu:verb (A1, definitions)`: Яңы кешене икенсе кеше менән таныш итеү. [икенсе:A2, таныш:A2]
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
+- `de:rot:adjective (A1, definitions)`: Wie Blut oder eine Tomate. [blut:A2, tomate:A2]
 - `de:tut-mir-leid:phrase (A1, definitions)`: Ausdruck von Bedauern. [ausdruck:B1, bedauern:B1]
 - `de:bitte:interjection (A1, definitions)`: ein höfliches Wort zum Bitten und als Antwort auf danke [bitten:A2, antwort:A2]
 - `de:dienstag:noun (A1, examples)`: Ich spiele oft am Dienstag Fußball. [spiele:A2, fußball:A2]
@@ -203,7 +206,6 @@ A string is listed when it has at least two content words above the entry level 
 - `de:freuen:verb (A1, definitions)`: Freude bezüglich eines zukünftigen («auf») oder vergangenen/gegenwärtigen Ereignisses («über») empfinden. [freude:A2, ereignisses:B1]
 - `de:interessieren:verb (A1, examples)`: Interessierst du dich für moderne Kunst? [moderne:B1, kunst:A2]
 - `de:interessieren:verb (A1, examples)`: Er interessiert sich sehr für Geschichte. [interessiert:A2, geschichte:A2]
-- `de:kuemmern:verb (A1, definitions)`: Sorge tragen, sich eine Angelegenheit annehmen. [sorge:A2, annehmen:B1]
 
 ### 3.2 Strings with many unknown words
 
@@ -268,7 +270,7 @@ A string is listed when at least three content words are not in the dictionary a
 - `ba:elmak:noun (A1, examples)`: Пальтоны элмәккә элдем. [пальтоны, элмәккә, элдем]
 - `ba:baylawes:noun (A1, definitions)`: Башҡа бәйләй торған туҡыма. [бәйләй, торған, туҡыма]
 - `ba:bilbaw:noun (A1, definitions)`: Билде быуып тора торған туҡыма. [билде, быуып, торған, туҡыма]
-- `ba:rakhmat:interjection (A1, definitions)`: яхшылыҡ өсөн әйтелә торған һүҙ [яхшылыҡ, әйтелә, торған]
+- `ba:tos:noun (A1, definitions)`: Нәмәнең күҙгә күренгән яҡтылыҡ үҙенсәлеге. [нәмәнең, күҙгә, күренгән, яҡтылыҡ, үҙенсәлеге]
 
 ### 3.3 Sentences above the level length limit
 

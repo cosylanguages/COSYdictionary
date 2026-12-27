@@ -233,12 +233,12 @@
     "word": "cognome",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "administration",
-    "sub_theme": "personal-data-forms",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "form": "noun",
     "transcription": "/koˈɲo.me/",
     "emoji": "🪪",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
@@ -258,7 +258,14 @@
       }
     },
     "pos": "noun",
-    "sense_group": "it:cognome:noun"
+    "sense_group": "it:cognome:noun",
+    "sense": "last-name",
+    "sense_label": "cognome",
+    "synonym_ids": [
+      "it:cognome-1:noun",
+      "it:cognome-2:noun"
+    ],
+    "sense_index": 1
   },
   {
     "id": "it:colore:noun",
@@ -295,12 +302,12 @@
     "word": "compleanno",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "activities",
-    "sub_theme": "events",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "form": "noun",
     "transcription": "/kom.pleˈan.no/",
     "emoji": "🎂",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
@@ -320,7 +327,9 @@
       }
     },
     "pos": "noun",
-    "sense_group": "it:compleanno:noun"
+    "sense_group": "it:compleanno:noun",
+    "sense": "birthday",
+    "sense_label": "compleanno"
   },
   {
     "id": "it:computer-portatile:noun",
@@ -422,12 +431,12 @@
     "word": "data di nascita",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "administration",
-    "sub_theme": "personal-data-forms",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "form": "noun",
     "transcription": "/ˈda.ta di ˈnaʃ.ʃi.ta/",
     "emoji": "📅",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "article": "la",
     "gender": "feminine",
     "countability": "countable",
@@ -448,7 +457,9 @@
     },
     "pos": "noun",
     "unit_type": "compound",
-    "sense_group": "it:data-di-nascita:noun"
+    "sense_group": "it:data-di-nascita:noun",
+    "sense": "date-of-birth",
+    "sense_label": "data di nascita"
   },
   {
     "id": "it:entrata:noun",
@@ -486,12 +497,12 @@
     "word": "età",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "administration",
-    "sub_theme": "personal-data-forms",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "form": "noun",
     "transcription": "/eˈta/",
     "emoji": "🎂",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "article": "l'",
     "gender": "feminine",
     "countability": "invariable",
@@ -510,7 +521,9 @@
       }
     },
     "pos": "noun",
-    "sense_group": "it:età:noun"
+    "sense_group": "it:età:noun",
+    "sense": "age",
+    "sense_label": "età"
   },
   {
     "id": "it:fame:noun",
@@ -1146,12 +1159,12 @@
     "word": "numero di telefono",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "administration",
-    "sub_theme": "personal-data-forms",
+    "theme": "communication",
+    "sub_theme": "personal_info",
     "form": "noun",
     "transcription": "/ˈnu.me.ro di teˈlɛ.fo.no/",
     "emoji": "📞",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "article": "il",
     "gender": "masculine",
     "countability": "countable",
@@ -1172,7 +1185,9 @@
     },
     "pos": "noun",
     "unit_type": "compound",
-    "sense_group": "it:numero-di-telefono:noun"
+    "sense_group": "it:numero-di-telefono:noun",
+    "sense": "phone-number",
+    "sense_label": "numero di telefono"
   },
   {
     "id": "it:ombrello:noun",

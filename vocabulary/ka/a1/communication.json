@@ -20,8 +20,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👋",
     "pos": "interjection",
     "unit_type": "word",
@@ -30,12 +30,20 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "antonym_ids": [
-      "ka:nakvamdis:interjection"
-    ],
     "unresolved_synonyms": [
       "სალამი"
-    ]
+    ],
+    "sense": "hello",
+    "sense_label": "გამარჯობა",
+    "synonym_ids": [
+      "ka:gamarjoba-1:interjection",
+      "ka:hei-1:interjection"
+    ],
+    "antonym_ids": [
+      "ka:nakvamdis:interjection",
+      "ka:nakhvamdis:interjection"
+    ],
+    "sense_index": 1
   },
   {
     "id": "ka:nakvamdis:interjection",
@@ -58,8 +66,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "👋",
     "pos": "interjection",
     "unit_type": "word",
@@ -68,9 +76,17 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "goodbye",
+    "sense_label": "ნახვამდის",
+    "synonym_ids": [
+      "ka:nakhvamdis:interjection"
+    ],
     "antonym_ids": [
-      "ka:gamarjoba:interjection"
-    ]
+      "ka:gamarjoba:interjection",
+      "ka:gamarjoba-1:interjection",
+      "ka:hei-1:interjection"
+    ],
+    "sense_index": 1
   },
   {
     "id": "ka:gmadlobt:interjection",
@@ -91,14 +107,21 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🙏",
-    "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "ka:გმადლობთ:interjection"
+    "sense_group": "ka:გმადლობთ:interjection",
+    "sense": "thanks",
+    "sense_label": "გმადლობთ",
+    "synonym_ids": [
+      "ka:madloba:interjection"
+    ],
+    "antonym_ids": [
+      "ka:arapris:interjection"
+    ]
   },
   {
     "id": "ka:dila-mshvidobisa:phrase",
@@ -120,14 +143,16 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "🌅",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "ka:დილა-მშვიდობისა:interjection"
+    "sense_group": "ka:დილა-მშვიდობისა:interjection",
+    "sense": "good-morning",
+    "sense_label": "დილა მშვიდობისა"
   },
   {
     "id": "ka:dgesastsauli:noun",
@@ -206,8 +231,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "courtesy",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "✅",
     "pos": "particle",
     "unit_type": "word",
@@ -216,6 +241,8 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "yes",
+    "sense_label": "დიახ",
     "antonym_ids": [
       "ka:ara:particle"
     ]
@@ -241,8 +268,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "courtesy",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "emoji": "❌",
     "pos": "particle",
     "unit_type": "word",
@@ -251,6 +278,8 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "no",
+    "sense_label": "არა",
     "antonym_ids": [
       "ka:diakh:particle"
     ]
@@ -360,13 +389,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "ka:ბოდიში:interjection"
+    "sense_group": "ka:ბოდიში:interjection",
+    "sense": "sorry",
+    "sense_label": "ბოდიში"
   },
   {
     "id": "ka:gtkhov:interjection",
@@ -387,13 +418,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "ka:გთხოვ:interjection"
+    "sense_group": "ka:გთხოვ:interjection",
+    "sense": "please",
+    "sense_label": "გთხოვ"
   },
   {
     "id": "ka:saghamo-mshvidobisa:phrase",
@@ -415,13 +448,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "greetings",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "ka:საღამო-მშვიდობისა:interjection"
+    "sense_group": "ka:საღამო-მშვიდობისა:interjection",
+    "sense": "good-evening",
+    "sense_label": "საღამო მშვიდობისა"
   },
   {
     "id": "ka:ghame-mshvidobisa:phrase",
@@ -443,13 +478,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "greetings",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "ka:ღამე-მშვიდობისა:interjection"
+    "sense_group": "ka:ღამე-მშვიდობისა:interjection",
+    "sense": "good-night",
+    "sense_label": "ღამე მშვიდობისა"
   },
   {
     "id": "ka:alo:interjection",
@@ -497,13 +534,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "courtesy",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "ka:მაპატიეთ:interjection"
+    "sense_group": "ka:მაპატიეთ:interjection",
+    "sense": "excuse-me",
+    "sense_label": "მაპატიეთ"
   },
   {
     "id": "ka:rogor-khart:phrase",
@@ -775,14 +814,16 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
+    "sub_theme": "personal_info",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "noun",
     "countability": "countable",
     "plural_form": "სახელები",
-    "sense_group": "ka:სახელი:noun"
+    "sense_group": "ka:სახელი:noun",
+    "sense": "first-name",
+    "sense_label": "სახელი"
   },
   {
     "id": "ka:mnisvneloba:noun",
@@ -949,8 +990,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "sense_group": "ka:არაფრის:interjection",
@@ -958,8 +999,11 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "you-re-welcome",
+    "sense_label": "არაფრის",
     "antonym_ids": [
-      "ka:madloba:interjection"
+      "ka:madloba:interjection",
+      "ka:gmadlobt:interjection"
     ]
   },
   {
@@ -984,16 +1028,22 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
-    "no_antonym": true,
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "ka:პრობლემა-არ-არის:interjection",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
     ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense": "no-problem",
+    "sense_label": "პრობლემა არ არის",
+    "synonym_ids": [
+      "ka:ar-inerviulo:phrase",
+      "ka:araper-shuashia:phrase"
+    ],
+    "no_antonym": true
   },
   {
     "id": "ka:sasiamovnoa-gatsnoba:phrase",
@@ -1027,5 +1077,406 @@
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
     ],
     "status": "needs_review"
+  },
+  {
+    "id": "ka:gamarjoba-1:interjection",
+    "word": "გამარჯობა",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "მისალმების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "გამარჯობა!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "hi",
+    "sense_label": "გამარჯობა",
+    "transliteration": "gamarjoba",
+    "status": "needs_review",
+    "synonym_ids": [
+      "ka:gamarjoba:interjection",
+      "ka:hei-1:interjection"
+    ],
+    "antonym_ids": [
+      "ka:nakvamdis:interjection",
+      "ka:nakhvamdis:interjection"
+    ],
+    "sense_group": "ka:გამარჯობა:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "ka:hei-1:interjection",
+    "word": "ჰეი",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "მისალმების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "ჰეი!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "hey",
+    "sense_label": "ჰეი",
+    "transliteration": "hei",
+    "status": "needs_review",
+    "synonym_ids": [
+      "ka:gamarjoba:interjection",
+      "ka:gamarjoba-1:interjection"
+    ],
+    "antonym_ids": [
+      "ka:nakvamdis:interjection",
+      "ka:nakhvamdis:interjection"
+    ],
+    "sense_group": "ka:ჰეი:interjection",
+    "sense_index": 1
+  },
+  {
+    "id": "ka:kargi-dghe:phrase",
+    "word": "კარგი დღე",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "მისალმების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "კარგი დღე."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-afternoon",
+    "sense_label": "კარგი დღე",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "kargi dghe",
+    "status": "needs_review",
+    "sense_group": "ka:კარგი-დღე:interjection"
+  },
+  {
+    "id": "ka:nakhvamdis:interjection",
+    "word": "ნახვამდის",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "დამშვიდობების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "ნახვამდის!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "bye",
+    "sense_label": "ნახვამდის",
+    "transliteration": "nakhvamdis",
+    "status": "needs_review",
+    "synonym_ids": [
+      "ka:nakvamdis:interjection"
+    ],
+    "antonym_ids": [
+      "ka:gamarjoba:interjection",
+      "ka:gamarjoba-1:interjection",
+      "ka:hei-1:interjection"
+    ],
+    "sense_group": "ka:ნახვამდის:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "ka:male-shevkhvdebit:phrase",
+    "word": "მალე შევხვდებით",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "დამშვიდობების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "მალე შევხვდებით."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-soon",
+    "sense_label": "მალე შევხვდებით",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "male shevkhvdebit",
+    "status": "needs_review",
+    "sense_group": "ka:მალე-შევხვდებით:interjection"
+  },
+  {
+    "id": "ka:mogvianebit-shevkhvdebit:phrase",
+    "word": "მოგვიანებით შევხვდებით",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "დამშვიდობების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "მოგვიანებით შევხვდებით."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-later",
+    "sense_label": "მოგვიანებით შევხვდებით",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "mogvianebit shevkhvdebit",
+    "status": "needs_review",
+    "sense_group": "ka:მოგვიანებით-შევხვდებით:interjection"
+  },
+  {
+    "id": "ka:kargi-dghe-gkondes:phrase",
+    "word": "კარგი დღე გქონდეს",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "კარგი დღე ან საღამო გქონდეს."
+        ],
+        "examples": [
+          "კარგი დღე გქონდეს."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-day",
+    "sense_label": "კარგი დღე გქონდეს",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "kargi dghe gkondes",
+    "status": "needs_review",
+    "sense_group": "ka:კარგი-დღე-გქონდეს:interjection"
+  },
+  {
+    "id": "ka:kargi-saghamo-gkondes:phrase",
+    "word": "კარგი საღამო გქონდეს",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "კარგი დღე ან საღამო გქონდეს."
+        ],
+        "examples": [
+          "კარგი საღამო გქონდეს."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-evening",
+    "sense_label": "კარგი საღამო გქონდეს",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "kargi saghamo gkondes",
+    "status": "needs_review",
+    "sense_group": "ka:კარგი-საღამო-გქონდეს:interjection"
+  },
+  {
+    "id": "ka:ar-inerviulo:phrase",
+    "word": "არ ინერვიულო",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის."
+        ],
+        "examples": [
+          "არ ინერვიულო."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "don-t-worry",
+    "sense_label": "არ ინერვიულო",
+    "form": "phrase",
+    "transliteration": "ar inerviulo",
+    "status": "needs_review",
+    "synonym_ids": [
+      "ka:problema-ar-aris:phrase",
+      "ka:araper-shuashia:phrase"
+    ],
+    "sense_group": "ka:არ-ინერვიულო:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "ka:araper-shuashia:phrase",
+    "word": "არაფერ შუაშია",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის."
+        ],
+        "examples": [
+          "არაფერ შუაშია."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "that-s-ok",
+    "sense_label": "არაფერ შუაშია",
+    "form": "phrase",
+    "transliteration": "araper shuashia",
+    "status": "needs_review",
+    "synonym_ids": [
+      "ka:problema-ar-aris:phrase",
+      "ka:ar-inerviulo:phrase"
+    ],
+    "sense_group": "ka:არაფერ-შუაშია:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "ka:shesadzloa:adverb",
+    "word": "შესაძლოა",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "გაურკვევლობის სიტყვა."
+        ],
+        "examples": [
+          "შესაძლოა."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "adverb",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "maybe",
+    "sense_label": "შესაძლოა",
+    "no_antonym": true,
+    "form": "adverb",
+    "transliteration": "shesadzloa",
+    "status": "needs_review",
+    "sense_group": "ka:შესაძლოა:adverb"
+  },
+  {
+    "id": "ka:ra-tkma-unda:phrase",
+    "word": "რა თქმა უნდა",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "სრული შეთანხმების სიტყვა."
+        ],
+        "examples": [
+          "რა თქმა უნდა."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "of-course",
+    "sense_label": "რა თქმა უნდა",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "ra tkma unda",
+    "status": "needs_review",
+    "sense_group": "ka:რა-თქმა-უნდა:interjection"
   }
 ]

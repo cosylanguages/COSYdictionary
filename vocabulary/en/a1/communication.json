@@ -54,7 +54,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
@@ -63,20 +63,22 @@
       "us": "/noʊ/"
     },
     "emoji": "❌",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "en:no:interjection",
-    "antonym_ids": [
-      "en:yes:interjection"
-    ],
     "image": "images/words/greeting-6-no.png",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
     "unresolved_synonyms": [
       "nah"
+    ],
+    "sense": "no",
+    "sense_label": "no",
+    "antonym_ids": [
+      "en:yes:interjection"
     ]
   },
   {
@@ -157,7 +159,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
@@ -167,20 +169,23 @@
     },
     "emoji": "👋",
     "image": "images/words/greeting-1-hello.png",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "en:hello:interjection",
-    "antonym_ids": [
-      "en:goodbye:interjection"
-    ],
-    "synonym_ids": [
-      "en:hey:interjection",
-      "en:hi:interjection"
-    ],
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
+    ],
+    "sense": "hello",
+    "sense_label": "hello",
+    "synonym_ids": [
+      "en:hi:interjection",
+      "en:hey:interjection"
+    ],
+    "antonym_ids": [
+      "en:goodbye:interjection",
+      "en:bye:interjection"
     ]
   },
   {
@@ -201,23 +206,26 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
     "transcription": "/haɪ/",
     "emoji": "👋",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
     "sense_group": "en:hi:interjection",
+    "sense": "hi",
+    "sense_label": "hi",
+    "synonym_ids": [
+      "en:hello:interjection",
+      "en:hey:interjection"
+    ],
     "antonym_ids": [
       "en:goodbye:interjection",
       "en:bye:interjection"
-    ],
-    "synonym_ids": [
-      "en:hello:interjection"
     ]
   },
   {
@@ -240,26 +248,30 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
     "transcription": "/ɡʊdˈbaɪ/",
     "emoji": "👋",
     "image": "images/words/greeting-2-goodbye.png",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "en:goodbye:interjection",
-    "antonym_ids": [
-      "en:hello:interjection"
+    "related_content": [
+      "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "goodbye",
+    "sense_label": "goodbye",
     "synonym_ids": [
       "en:bye:interjection"
     ],
-    "related_content": [
-      "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
+    "antonym_ids": [
+      "en:hello:interjection",
+      "en:hi:interjection",
+      "en:hey:interjection"
     ]
   },
   {
@@ -280,24 +292,27 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
     "transcription": "/baɪ/",
     "emoji": "👋",
     "image": "images/words/greeting-2-goodbye.png",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
     "sense_group": "en:bye:interjection",
-    "antonym_ids": [
-      "en:hello:interjection",
-      "en:hi:interjection"
-    ],
+    "sense": "bye",
+    "sense_label": "bye",
     "synonym_ids": [
       "en:goodbye:interjection"
+    ],
+    "antonym_ids": [
+      "en:hello:interjection",
+      "en:hi:interjection",
+      "en:hey:interjection"
     ]
   },
   {
@@ -318,7 +333,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
@@ -327,15 +342,14 @@
       "us": "/ˈmɔːr.nɪŋ/"
     },
     "emoji": "🌅",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
     "sense_group": "en:good-morning:interjection",
-    "antonym_ids": [
-      "en:evening:noun",
-      "en:night:noun"
-    ]
+    "sense": "good-morning",
+    "sense_label": "good morning",
+    "no_antonym": true
   },
   {
     "id": "en:good-afternoon:phrase",
@@ -355,7 +369,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
@@ -364,14 +378,14 @@
       "us": "/ˌæf.tɚˈnuːn/"
     },
     "emoji": "☀️",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
     "sense_group": "en:good-afternoon:interjection",
-    "antonym_ids": [
-      "en:morning:noun"
-    ]
+    "sense": "good-afternoon",
+    "sense_label": "good afternoon",
+    "no_antonym": true
   },
   {
     "id": "en:good-evening:phrase",
@@ -391,20 +405,20 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
     "transcription": "/ˈiːv.nɪŋ/",
     "emoji": "🌆",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
     "sense_group": "en:good-evening:interjection",
-    "antonym_ids": [
-      "en:morning:noun"
-    ]
+    "sense": "good-evening",
+    "sense_label": "good evening",
+    "no_antonym": true
   },
   {
     "id": "en:good-night:phrase",
@@ -424,20 +438,20 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
     "transcription": "/naɪt/",
     "emoji": "🌙",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
     "sense_group": "en:good-night:interjection",
-    "antonym_ids": [
-      "en:day:noun"
-    ]
+    "sense": "good-night",
+    "sense_label": "good night",
+    "no_antonym": true
   },
   {
     "id": "en:please:interjection",
@@ -459,14 +473,14 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
     "transcription": "/pliːz/",
     "no_antonym": true,
     "emoji": "🙏",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -474,7 +488,9 @@
     "image": "images/words/greeting-7-please.png",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
-    ]
+    ],
+    "sense": "please",
+    "sense_label": "please"
   },
   {
     "id": "en:sorry:interjection",
@@ -494,7 +510,7 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
@@ -504,11 +520,13 @@
     },
     "no_antonym": true,
     "emoji": "🙏",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "en:sorry:interjection"
+    "sense_group": "en:sorry:interjection",
+    "sense": "sorry",
+    "sense_label": "sorry"
   },
   {
     "id": "en:yes:interjection",
@@ -530,26 +548,25 @@
       }
     },
     "theme": "communication",
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
     "transcription": "/jes/",
     "emoji": "✅",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "sense_group": "en:yes:interjection",
-    "antonym_ids": [
-      "en:no:interjection"
-    ],
     "image": "images/words/greeting-5-yes.png",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "synonym_ids": [
-      "en:yeah:interjection"
+    "sense": "yes",
+    "sense_label": "yes",
+    "antonym_ids": [
+      "en:no:interjection"
     ]
   },
   {
@@ -574,15 +591,17 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "transcription": "/siː juː suːn/",
     "no_antonym": true,
     "emoji": "👋",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "en:see-you-soon:interjection"
+    "sense_group": "en:see-you-soon:interjection",
+    "sense": "see-you-soon",
+    "sense_label": "See you soon"
   },
   {
     "id": "en:how-are-you:phrase",
@@ -835,10 +854,10 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "transcription": "/ˈθæŋk juː/",
     "emoji": "🙏",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -847,6 +866,8 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "thank-you",
+    "sense_label": "Thank you",
     "synonym_ids": [
       "en:thanks:interjection"
     ],
@@ -910,13 +931,13 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "transcription": "/jɔː ˈwel.kəm/",
     "transcription_variants": {
       "us": "/jʊr ˈwel.kəm/"
     },
     "emoji": "🤗",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -925,8 +946,11 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "you-re-welcome",
+    "sense_label": "You're welcome",
     "antonym_ids": [
-      "en:thank-you:phrase"
+      "en:thank-you:phrase",
+      "en:thanks:interjection"
     ]
   },
   {
@@ -986,17 +1010,23 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "transcription": "/ðæt ˌəʊˈkeɪ/",
     "transcription_variants": {
       "us": "/ðæt ˌoʊˈkeɪ/"
     },
-    "no_antonym": true,
     "emoji": "👌",
     "sub_theme": "social_expressions",
     "pos": "sentence",
     "unit_type": "sentence",
-    "sense_group": "en:thats-okay:sentence"
+    "sense_group": "en:thats-okay:sentence",
+    "sense": "that-s-ok",
+    "sense_label": "That's okay",
+    "synonym_ids": [
+      "en:no-problem:phrase",
+      "en:don-t-worry:phrase"
+    ],
+    "no_antonym": true
   },
   {
     "id": "en:okay:interjection",
@@ -1126,7 +1156,7 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "transcription": "/hæv ə ɡʊd deɪ/",
     "no_antonym": true,
     "emoji": "☀️",
@@ -1134,7 +1164,9 @@
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "en:have-a-good-day:interjection"
+    "sense_group": "en:have-a-good-day:interjection",
+    "sense": "have-a-good-day",
+    "sense_label": "Have a good day"
   },
   {
     "id": "en:see-you-tomorrow:phrase",
@@ -2619,18 +2651,20 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "transcription": "/əv kɔːs/",
     "transcription_variants": {
       "us": "/əv kɔːrs/"
     },
     "no_antonym": true,
     "emoji": "✅",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "en:of-course:interjection"
+    "sense_group": "en:of-course:interjection",
+    "sense": "of-course",
+    "sense_label": "Of course"
   },
   {
     "id": "en:no-problem:phrase",
@@ -2655,23 +2689,27 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "transcription": "/nəʊ ˈprɒb.ləm/",
     "transcription_variants": {
       "us": "/noʊ ˈprɑː.bləm/"
     },
     "emoji": "👌",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "informal",
     "sense_group": "en:no-problem:interjection",
-    "antonym_ids": [
-      "en:yes:interjection"
-    ],
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
-    ]
+    ],
+    "sense": "no-problem",
+    "sense_label": "No problem",
+    "synonym_ids": [
+      "en:don-t-worry:phrase",
+      "en:that-s-okay:phrase"
+    ],
+    "no_antonym": true
   },
   {
     "id": "en:good-luck:phrase",
@@ -2732,13 +2770,13 @@
       "spoken",
       "beginner"
     ],
-    "updated": "2026-12-11",
+    "updated": "2026-12-27",
     "transcription": "/siː juː ˈleɪ.tə/",
     "transcription_variants": {
       "us": "/siː juː ˈleɪ.t̬ɚ/"
     },
     "emoji": "👋",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -2746,7 +2784,9 @@
     "unresolved_antonyms": [
       "now",
       "sooner"
-    ]
+    ],
+    "sense": "see-you-later",
+    "sense_label": "See you later"
   },
   {
     "id": "en:happy-birthday:phrase",
@@ -2973,14 +3013,13 @@
     "language": "en",
     "level": "A1",
     "theme": "communication",
-    "updated": "2026-12-13",
+    "updated": "2026-12-27",
     "tags": [
       "spoken"
     ],
     "transcription": "/θæŋks/",
-    "no_antonym": true,
     "emoji": "🙏",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
@@ -2999,7 +3038,15 @@
     "collocations": [
       "thanks to"
     ],
-    "sense_group": "en:thanks:interjection"
+    "sense_group": "en:thanks:interjection",
+    "sense": "thanks",
+    "sense_label": "thanks",
+    "synonym_ids": [
+      "en:thank-you:phrase"
+    ],
+    "antonym_ids": [
+      "en:you-re-welcome:phrase"
+    ]
   },
   {
     "id": "en:hug:noun",
@@ -3198,15 +3245,21 @@
     "transcription": "/heɪ/",
     "emoji": "👋",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-13",
-    "no_antonym": true,
+    "updated": "2026-12-27",
     "sense_group": "en:hey:interjection",
+    "sense": "hey",
+    "sense_label": "hey",
     "synonym_ids": [
-      "en:hello:interjection"
+      "en:hello:interjection",
+      "en:hi:interjection"
+    ],
+    "antonym_ids": [
+      "en:goodbye:interjection",
+      "en:bye:interjection"
     ]
   },
   {
@@ -3589,5 +3642,36 @@
     "introduced_at": "A1",
     "pos": "noun",
     "sense_group": "en:thanks:noun"
+  },
+  {
+    "id": "en:have-a-good-evening:phrase",
+    "word": "Have a good evening",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "A wish for a good day or evening."
+        ],
+        "examples": [
+          "Have a good evening."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-evening",
+    "sense_label": "Have a good evening",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/have a good evening/",
+    "status": "needs_review",
+    "sense_group": "en:have-a-good-evening:interjection"
   }
 ]

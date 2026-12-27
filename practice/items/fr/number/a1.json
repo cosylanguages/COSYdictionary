@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A1",
-  "count": 865,
+  "count": 874,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -198,6 +198,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:adresse-electronique:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "adresse électronique",
+        "transcription": "/adresse électronique/",
+        "definition": "L’adresse pour envoyer des messages électroniques."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« adresse électronique » has a singular and a plural: « adresses électroniques ». Example: C’est adresse électronique.",
+      "source": {
+        "entry": "fr:adresse-electronique:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=adresse%20%C3%A9lectronique"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:adresse:noun#number",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -239,8 +286,8 @@
         "entry": "vocabulary/fr/index.html?word=adresse"
       },
       "tags": [
-        "Communication",
-        "Général"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -382,8 +429,8 @@
         "entry": "vocabulary/fr/index.html?word=%C3%A2ge"
       },
       "tags": [
-        "Temps & Calendrier",
-        "Général"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -1144,8 +1191,8 @@
         "entry": "vocabulary/fr/index.html?word=anniversaire"
       },
       "tags": [
-        "Temps & Calendrier",
-        "Général"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -8569,6 +8616,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:code-postal:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "code postal",
+        "transcription": "/code postal/",
+        "definition": "Un code pour la livraison du courrier."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« code postal » has a singular and a plural: « codes postaux ». Example: C’est code postal.",
+      "source": {
+        "entry": "fr:code-postal:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=code%20postal"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:coeur:noun#number",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -9798,8 +9892,8 @@
         "entry": "vocabulary/fr/index.html?word=courriel"
       },
       "tags": [
-        "Technologie & Médias",
-        "Général"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -10659,6 +10753,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:date-de-naissance:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "date de naissance",
+        "transcription": "/date de naissance/",
+        "definition": "Le jour, le mois et l’année de la naissance."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« date de naissance » has a singular and a plural: « dates de naissance ». Example: C’est date de naissance.",
+      "source": {
+        "entry": "fr:date-de-naissance:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=date%20de%20naissance"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:date:noun#number",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -11272,6 +11413,53 @@
       "tags": [
         "Logement & Maison",
         "Meubles"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:deuxieme-prenom:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "deuxième prénom",
+        "transcription": "/deuxième prénom/",
+        "definition": "Un prénom placé entre le prénom et le nom de famille."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« deuxième prénom » has a singular and a plural: « deuxièmes prénoms ». Example: C’est deuxième prénom.",
+      "source": {
+        "entry": "fr:deuxieme-prenom:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=deuxi%C3%A8me%20pr%C3%A9nom"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -24780,6 +24968,194 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:nom-complet:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "nom complet",
+        "transcription": "/nom complet/",
+        "definition": "Toutes les appellations d’une personne."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« nom complet » has a singular and a plural: « noms complets ». Example: C’est nom complet.",
+      "source": {
+        "entry": "fr:nom-complet:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=nom%20complet"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:nom-de-famille-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "nom de famille",
+        "transcription": "/nom de famille/",
+        "definition": "Le nom transmis dans une famille."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« nom de famille » has a singular and a plural: « noms de famille ». Example: C’est nom de famille.",
+      "source": {
+        "entry": "fr:nom-de-famille-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=nom%20de%20famille"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:nom-de-famille-2:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "nom de famille",
+        "transcription": "/nom de famille/",
+        "definition": "Le nom transmis dans une famille."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« nom de famille » has a singular and a plural: « noms de famille ». Example: C’est nom de famille.",
+      "source": {
+        "entry": "fr:nom-de-famille-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=nom%20de%20famille"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:nom-de-famille:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "nom de famille",
+        "transcription": "/nom de famille/",
+        "definition": "Le nom transmis dans une famille."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« nom de famille » has a singular and a plural: « noms de famille ». Example: C’est nom de famille.",
+      "source": {
+        "entry": "fr:nom-de-famille:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=nom%20de%20famille"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:nom:noun#number",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -25252,6 +25628,53 @@
       "tags": [
         "Temps & Calendrier",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:numero-de-telephone:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "numéro de téléphone",
+        "transcription": "/numéro de téléphone/",
+        "definition": "Un numéro pour appeler une personne."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« numéro de téléphone » has a singular and a plural: « numéros de téléphone ». Example: C’est numéro de téléphone.",
+      "source": {
+        "entry": "fr:numero-de-telephone:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=num%C3%A9ro%20de%20t%C3%A9l%C3%A9phone"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -30624,8 +31047,8 @@
         "entry": "vocabulary/fr/index.html?word=pr%C3%A9nom"
       },
       "tags": [
-        "Communication",
-        "Général"
+        "communication",
+        "personal_info"
       ]
     },
     {

@@ -370,6 +370,8 @@
     "language": "tt",
     "level": "A1",
     "introduced_at": "A1",
+    "sense": "thick",
+    "sense_label": "калын, тыгыз",
     "emoji": "🥛",
     "cefr_views": {
       "A1": {
@@ -381,16 +383,15 @@
         ]
       }
     },
-    "theme": "colors",
+    "theme": "descriptors",
     "sub_theme": "general",
     "updated": "2026-12-27",
     "pos": "adjective",
     "unit_type": "word",
     "transliteration": "kue",
     "sense_group": "tt:куе:adjective",
-    "antonym_ids": [
-      "tt:achyk:adjective"
-    ]
+    "no_antonym": true,
+    "sense_index": 1
   },
   {
     "id": "tt:altyn:adjective",
@@ -443,5 +444,147 @@
     "unit_type": "word",
     "transliteration": "komesh",
     "sense_group": "tt:көмеш:adjective"
+  },
+  {
+    "id": "tt:tus:noun",
+    "word": "төс",
+    "language": "tt",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "tus",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Нәрсәнең күренгән төсе."
+        ],
+        "examples": [
+          "Бу төс миңа ошый."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_antonym": true,
+    "no_emoji": true,
+    "countability": "countable",
+    "plural_form": "төсләр",
+    "pos": "noun",
+    "sense_group": "tt:төс:noun"
+  },
+  {
+    "id": "tt:yakty:adjective",
+    "word": "якты",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "emoji": "✨",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Көчле яктылык бирүче."
+        ],
+        "examples": [
+          "Якты кояш."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_antonym": true,
+    "pos": "adjective",
+    "unit_type": "word",
+    "transliteration": "yakty",
+    "sense_group": "tt:якты:adjective"
+  },
+  {
+    "id": "tt:bej:adjective",
+    "word": "беж",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ачык көрән төс."
+        ],
+        "examples": [
+          "Беж күлмәк бик матур."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "adjective",
+    "unit_type": "word",
+    "transliteration": "bej",
+    "sense_group": "tt:беж:adjective"
+  },
+  {
+    "id": "tt:achyk-1:adjective",
+    "word": "ачык",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "sense": "light-color",
+    "sense_label": "ачык төс",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Яктылыкка бай төс."
+        ],
+        "examples": [
+          "Ачык төс бүлмәгә яктыртма бирә."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "adjective",
+    "unit_type": "word",
+    "transliteration": "achyk",
+    "sense_group": "tt:ачык:adjective",
+    "antonym_ids": [
+      "tt:kue-1:adjective"
+    ],
+    "sense_index": 1
+  },
+  {
+    "id": "tt:kue-1:adjective",
+    "word": "куе",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "sense": "dark-color",
+    "sense_label": "куе төс",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Яктылыгы аз төс."
+        ],
+        "examples": [
+          "Куе төс бүлмәгә караңгы күренә."
+        ]
+      }
+    },
+    "theme": "colors",
+    "sub_theme": "general",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "adjective",
+    "unit_type": "word",
+    "transliteration": "kue",
+    "sense_group": "tt:куе:adjective",
+    "antonym_ids": [
+      "tt:achyk-1:adjective"
+    ],
+    "sense_index": 2
   }
 ]

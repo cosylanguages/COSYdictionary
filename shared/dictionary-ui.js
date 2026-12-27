@@ -362,6 +362,7 @@ const TAXONOMY_LOCALIZATIONS = {
       rights: "Droits",
       rooms_spaces: "Pièces et espaces",
       snacks_sweets: "En-cas et sucreries",
+      personal_info: "Informations personnelles",
       social_expressions: "Expressions sociales",
       social_interaction: "Interaction sociale",
       social_structures: "Structures sociales",
@@ -638,6 +639,7 @@ const TAXONOMY_LOCALIZATIONS = {
       body_parts: "Части тела",
       courtesy: "Вежливость",
       greetings: "Приветствия",
+      personal_info: "Личная информация",
       social_expressions: "Социальные выражения",
       physical_appearance: "Внешность",
       quality_condition: "Качество и состояние",
@@ -908,6 +910,7 @@ const TAXONOMY_LOCALIZATIONS = {
       seasons_atmosphere: "Estaciones y atmósfera",
       size_dimension: "Tamaño y dimensiones",
       snacks_sweets: "Aperitivos y dulces",
+      personal_info: "Información personal",
       social_expressions: "Expresiones sociales",
       social_interaction: "Interacción social",
       social_structures: "Estructuras sociales",
@@ -1090,6 +1093,7 @@ const TAXONOMY_LOCALIZATIONS = {
       seasons_atmosphere: "Estações e atmosfera",
       size_dimension: "Tamanho e dimensões",
       snacks_sweets: "Snacks e doces",
+      personal_info: "Informações pessoais",
       social_expressions: "Expressões sociais",
       social_interaction: "Interação social",
       social_structures: "Estruturas sociais",
@@ -1262,6 +1266,7 @@ const TAXONOMY_LOCALIZATIONS = {
       rooms_spaces: "Räume und Bereiche",
       school_subjects: "Schulfächer",
       snacks_sweets: "Snacks und Süßigkeiten",
+      personal_info: "Persönliche Informationen",
       social_expressions: "Soziale Ausdrücke",
       social_interaction: "Soziale Interaktion",
       social_structures: "Soziale Strukturen",
@@ -1441,6 +1446,7 @@ const TAXONOMY_LOCALIZATIONS = {
       quality_condition: "Qualità e condizioni",
       relationships: "Relazioni",
       rooms_spaces: "Stanze e spazi",
+      personal_info: "Informazioni personali",
       social_expressions: "Espressioni sociali",
       social_interaction: "Interazione sociale",
       sports: "Sport",
@@ -1576,6 +1582,7 @@ const TAXONOMY_LOCALIZATIONS = {
       relationships: "Հարաբերություններ",
       rooms_spaces: "Սենյակներ և տարածքներ",
       seasons_atmosphere: "Եղանակներ և մթնոլորտ",
+      personal_info: "Անձնական տվյալներ",
       social_expressions: "Սոցիալական արտահայտություններ",
       social_interaction: "Սոցիալական փոխազդեցություն"
     },
@@ -1795,6 +1802,7 @@ const TAXONOMY_LOCALIZATIONS = {
       relationships: "ურთიერთობები",
       rooms_spaces: "ოთახები და სივრცეები",
       seasons_atmosphere: "სეზონები და ატმოსფერო",
+      personal_info: "პირადი ინფორმაცია",
       social_expressions: "სოციალური გამოთქმები",
       hobbies: "ჰობი",
       events: "ღონისძიებები",
@@ -1997,6 +2005,7 @@ const TAXONOMY_LOCALIZATIONS = {
       pronouns: "Raganvioù",
       quality_condition: "Perzhioù ha stad",
       rooms_spaces: "Kambroù ha lec'hioù",
+      personal_info: "Titouroù personel",
       social_expressions: "Lavarioù sokial",
       social_interaction: "Etregwezhañ sokial",
       stores_shops: "Stalioù",
@@ -2171,6 +2180,7 @@ const TAXONOMY_LOCALIZATIONS = {
       school_subjects: "Σχολικά μαθήματα",
       size_dimension: "Μέγεθος και διαστάσεις",
       snacks_sweets: "Σνακ και γλυκά",
+      personal_info: "Προσωπικές πληροφορίες",
       social_expressions: "Κοινωνικές εκφράσεις",
       social_interaction: "Κοινωνική αλληλεπίδραση",
       social_structures: "Κοινωνικές δομές",
@@ -2276,6 +2286,9 @@ const TAXONOMY_LOCALIZATIONS = {
     subTheme: "Ярты тема",
     theme: "Тема",
     domain: "Өлкә",
+    subThemes: {
+      personal_info: "Шәхси мәғлүмәт"
+    },
     themes: {
       housing: "Торлаҡ һәм өй",
       family: "Ғаилә һәм ҙур туғандар",
@@ -2348,6 +2361,9 @@ const TAXONOMY_LOCALIZATIONS = {
     subTheme: "Подтема",
     theme: "Тема",
     domain: "Сфера",
+    subThemes: {
+      personal_info: "Харпӑр информаци"
+    },
     themes: {
       housing: "Çึрт-çĕр тата кил",
       family: "Çемье тата тăвансем",
@@ -2421,6 +2437,9 @@ const TAXONOMY_LOCALIZATIONS = {
     subTheme: "Ярты тема",
     theme: "Тема",
     domain: "Өлкә",
+    subThemes: {
+      personal_info: "Шәхси мәгълүмат"
+    },
     themes: {
       housing: "Торак һәм өй",
       family: "Гаилә һәм туганнар",

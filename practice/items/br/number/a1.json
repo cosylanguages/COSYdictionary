@@ -4,7 +4,7 @@
   "lang": "br",
   "facet": "word.number",
   "level": "A1",
-  "count": 184,
+  "count": 198,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -244,6 +244,288 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:anv-bihan:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "anv-bihan",
+        "transcription": "/anv-bihan/",
+        "definition": "Kentañ anv ur paotr pe ur plac’h."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« anv-bihan » has a singular and a plural: « anvioù-bihan ». Example: Setu anv-bihan.",
+      "source": {
+        "entry": "br:anv-bihan:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=anv-bihan"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:anv-familh-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "anv-familh",
+        "transcription": "/anv-familh/",
+        "definition": "Anv a vez da unan bennak."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« anv-familh » has a singular and a plural: « anvioù-familh ». Example: Setu anv-familh.",
+      "source": {
+        "entry": "br:anv-familh-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=anv-familh"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:anv-familh-2:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "anv-familh",
+        "transcription": "/anv-familh/",
+        "definition": "Anv a vez da unan bennak."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« anv-familh » has a singular and a plural: « anvioù-familh ». Example: Setu anv-familh.",
+      "source": {
+        "entry": "br:anv-familh-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=anv-familh"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:anv-familh:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "anv-familh",
+        "transcription": "/anv-familh/",
+        "definition": "Anv a vez da unan bennak."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« anv-familh » has a singular and a plural: « anvioù-familh ». Example: Setu anv-familh.",
+      "source": {
+        "entry": "br:anv-familh:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=anv-familh"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:anv-klok:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "anv klok",
+        "transcription": "/anv klok/",
+        "definition": "Holl anvioù un den."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« anv klok » has a singular and a plural: « ennoù klok ». Example: Setu anv klok.",
+      "source": {
+        "entry": "br:anv-klok:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=anv%20klok"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:anv-kreiz:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "anv kreiz",
+        "transcription": "/anv kreiz/",
+        "definition": "Un anv etre anv-bihan hag anv-familh."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« anv kreiz » has a singular and a plural: « ennoù kreiz ». Example: Setu anv kreiz.",
+      "source": {
+        "entry": "br:anv-kreiz:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=anv%20kreiz"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -580,6 +862,53 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:bloaz-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "bloaz",
+        "transcription": "/bloaz/",
+        "definition": "Frazen evit lavaret oad un den."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« bloaz » has a singular and a plural: « bloazioù ». Example: Me a implij ar frazen «bloaz».",
+      "source": {
+        "entry": "br:bloaz-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=bloaz"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -1064,6 +1393,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:chomlec-h-postel:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "chomlec’h postel",
+        "transcription": "/chomlec’h postel/",
+        "definition": "Chomlec’h evit kas posteloù dre ar rouedad."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« chomlec’h postel » has a singular and a plural: « chomlec’hioù postel ». Example: Setu chomlec’h postel.",
+      "source": {
+        "entry": "br:chomlec-h-postel:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=chomlec%E2%80%99h%20postel"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:chomlec-h:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "chomlec’h",
+        "transcription": "/chomlec’h/",
+        "definition": "Lec’h ma vez un den pe ma resev posteloù."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« chomlec’h » has a singular and a plural: « chomlec’hioù ». Example: Setu chomlec’h.",
+      "source": {
+        "entry": "br:chomlec-h:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=chomlec%E2%80%99h"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:chwevrer:noun#number",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -1202,8 +1625,8 @@
         "entry": "vocabulary/br/index.html?word=deiz-ha-bloaz"
       },
       "tags": [
-        "time",
-        "days_months_seasons"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -1252,6 +1675,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:deiziad-ganedigezh:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "deiziad ganedigezh",
+        "transcription": "/deiziad ganedigezh/",
+        "definition": "Deiziad, miz ha bloaz ganedigezh."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« deiziad ganedigezh » has a singular and a plural: « deiziadoù ganedigezh ». Example: Setu deiziad ganedigezh.",
+      "source": {
+        "entry": "br:deiziad-ganedigezh:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=deiziad%20ganedigezh"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -4276,6 +4746,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:kod-post:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "kod post",
+        "transcription": "/kod post/",
+        "definition": "Kod evit kas ur pakad dre ar post."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« kod post » has a singular and a plural: « kodoù post ». Example: Setu kod post.",
+      "source": {
+        "entry": "br:kod-post:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=kod%20post"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:korzenn:noun#number",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -6242,6 +6759,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "br:niver-pellgomz:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "niver pellgomz",
+        "transcription": "/niver pellgomz/",
+        "definition": "Niver evit pellgomz gant un den."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« niver pellgomz » has a singular and a plural: « niveroù pellgomz ». Example: Setu niver pellgomz.",
+      "source": {
+        "entry": "br:niver-pellgomz:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=niver%20pellgomz"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "br:niver:noun#number",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -6333,6 +6897,53 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:oad:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "oad",
+        "transcription": "/oad/",
+        "definition": "Niver bloazioù un den."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« oad » has a singular and a plural: « oadoù ». Example: Setu oad.",
+      "source": {
+        "entry": "br:oad:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=oad"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -6717,6 +7328,53 @@
       "tags": [
         "family",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "br:postel:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "br",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "postel",
+        "transcription": "/postel/",
+        "definition": "Sistem evit kas posteloù dre ar rouedad."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« postel » has a singular and a plural: « posteloù ». Example: Setu postel.",
+      "source": {
+        "entry": "br:postel:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/br/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/br/index.html?word=postel"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {

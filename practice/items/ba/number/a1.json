@@ -4,8 +4,54 @@
   "lang": "ba",
   "facet": "word.number",
   "level": "A1",
-  "count": 487,
+  "count": 499,
   "items": [
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:adres-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "адрес",
+        "definition": "Кешенең йәшәү йәки хат алыу урыны."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« адрес » has a singular and a plural: « адрестар ». Example: Был адрес.",
+      "source": {
+        "entry": "ba:adres-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%B0%D0%B4%D1%80%D0%B5%D1%81"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
     {
       "schema": "cosy.practice.item/1",
       "id": "ba:agas:noun#number",
@@ -1167,6 +1213,52 @@
       "tags": [
         "family",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:atanyng-iseme:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "атаның исеме",
+        "definition": "Исемдең урта өлөшө."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« атаның исеме » has a singular and a plural: « атаның исемдәре ». Example: Был атаның исеме.",
+      "source": {
+        "entry": "ba:atanyng-iseme:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%B0%D1%82%D0%B0%D0%BD%D1%8B%D2%A3%20%D0%B8%D1%81%D0%B5%D0%BC%D0%B5"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -5159,6 +5251,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:elektron-pochta-adresy:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "электрон почта адресы",
+        "definition": "Электрон хәбәр ебәреү өсөн адрес."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« электрон почта адресы » has a singular and a plural: « электрон почта адрестары ». Example: Был электрон почта адресы.",
+      "source": {
+        "entry": "ba:elektron-pochta-adresy:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%20%D0%BF%D0%BE%D1%87%D1%82%D0%B0%20%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D1%8B"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:elektron-pochta:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "электрон почта",
+        "definition": "Электрон хәбәрҙәр ебәреү системаһы."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« электрон почта » has a singular and a plural: « электрон почталар ». Example: Был электрон почта.",
+      "source": {
+        "entry": "ba:elektron-pochta:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%20%D0%BF%D0%BE%D1%87%D1%82%D0%B0"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:elmak:noun#number",
       "owner": "COSYdictionary",
       "lang": "ba",
@@ -5664,6 +5848,144 @@
       "tags": [
         "family",
         "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:familiya-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фамилия",
+        "definition": "Кешенең фамилияһы."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фамилия » has a singular and a plural: « фамилиялар ». Example: Был фамилия.",
+      "source": {
+        "entry": "ba:familiya-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:familiya-2:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фамилия",
+        "definition": "Кешенең фамилияһы."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фамилия » has a singular and a plural: « фамилиялар ». Example: Был фамилия.",
+      "source": {
+        "entry": "ba:familiya-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:familiya:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "фамилия",
+        "definition": "Кешенең фамилияһы."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« фамилия » has a singular and a plural: « фамилиялар ». Example: Был фамилия.",
+      "source": {
+        "entry": "ba:familiya:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -8208,7 +8530,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "personal_info"
       ]
     },
     {
@@ -13086,6 +13408,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:pochta-indeksy:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "почта индексы",
+        "definition": "Почта ебәреү өсөн почта коды."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« почта индексы » has a singular and a plural: « почта индекстары ». Example: Был почта индексы.",
+      "source": {
+        "entry": "ba:pochta-indeksy:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%BF%D0%BE%D1%87%D1%82%D0%B0%20%D0%B8%D0%BD%D0%B4%D0%B5%D0%BA%D1%81%D1%8B"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:poezd:noun#number",
       "owner": "COSYdictionary",
       "lang": "ba",
@@ -17932,6 +18300,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:telefon-nomery:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "телефон номеры",
+        "definition": "Кешегә телефон ҡуйыу өсөн номер."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« телефон номеры » has a singular and a plural: « телефон номерҙары ». Example: Был телефон номеры.",
+      "source": {
+        "entry": "ba:telefon-nomery:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%20%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D1%8B"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:telefon:noun#number",
       "owner": "COSYdictionary",
       "lang": "ba",
@@ -19088,6 +19502,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ba:tuly-isem:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "тулы исем",
+        "definition": "Кешенең тулы исеме."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« тулы исем » has a singular and a plural: « тулы исемдәр ». Example: Был тулы исем.",
+      "source": {
+        "entry": "ba:tuly-isem:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%82%D1%83%D0%BB%D1%8B%20%D0%B8%D1%81%D0%B5%D0%BC"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ba:tun:noun#number",
       "owner": "COSYdictionary",
       "lang": "ba",
@@ -19499,6 +19959,52 @@
       "tags": [
         "body",
         "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:tyughan-kono:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "тыуған көнө",
+        "definition": "Кешенең туған датасы."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« тыуған көнө » has a singular and a plural: « тыуған көндәр ». Example: Был тыуған көнө.",
+      "source": {
+        "entry": "ba:tyughan-kono:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D1%82%D1%8B%D1%83%D2%93%D0%B0%D0%BD%20%D0%BA%D3%A9%D0%BD%D3%A9"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -21212,6 +21718,52 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ba:yash:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ba",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "йәш",
+        "definition": "Кешенең йәштәре."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« йәш » has a singular and a plural: « йәштәр ». Example: Был йәш.",
+      "source": {
+        "entry": "ba:yash:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ba/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ba/index.html?word=%D0%B9%D3%99%D1%88"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {

@@ -33,6 +33,10 @@
     {
       "id": "it:a-dopo:idiom",
       "field": "word"
+    },
+    {
+      "id": "it:a-dopo:phrase",
+      "field": "word"
     }
   ],
   "a lungo termine": [
@@ -66,6 +70,10 @@
     }
   ],
   "a presto": [
+    {
+      "id": "it:a-presto-1:phrase",
+      "field": "word"
+    },
     {
       "id": "it:a-presto:phrase",
       "field": "word"
@@ -3361,6 +3369,12 @@
       "field": "word"
     }
   ],
+  "avere ... anni": [
+    {
+      "id": "it:avere-anni:phrase",
+      "field": "word"
+    }
+  ],
   "avere a che fare con": [
     {
       "id": "it:avere-a-che-fare-con:idiom",
@@ -5219,6 +5233,12 @@
       "field": "word"
     }
   ],
+  "buon pomeriggio": [
+    {
+      "id": "it:buon-pomeriggio:phrase",
+      "field": "word"
+    }
+  ],
   "buon proseguimento": [
     {
       "id": "it:buon-proseguimento:phrase",
@@ -5239,7 +5259,17 @@
   ],
   "buona giornata": [
     {
+      "id": "it:buona-giornata-1:phrase",
+      "field": "word"
+    },
+    {
       "id": "it:buona-giornata:phrase",
+      "field": "word"
+    }
+  ],
+  "buona serata": [
+    {
+      "id": "it:buona-serata:phrase",
       "field": "word"
     }
   ],
@@ -6653,6 +6683,12 @@
       "field": "word"
     }
   ],
+  "certamente": [
+    {
+      "id": "it:certamente:phrase",
+      "field": "word"
+    }
+  ],
   "certificati": [
     {
       "id": "it:certificato:noun",
@@ -7010,6 +7046,10 @@
     }
   ],
   "ciao": [
+    {
+      "id": "it:ciao-1:interjection",
+      "field": "word"
+    },
     {
       "id": "it:ciao-congedo:interjection",
       "field": "word"
@@ -7379,9 +7419,21 @@
       "field": "word"
     }
   ],
+  "codice postale": [
+    {
+      "id": "it:codice-postale:noun",
+      "field": "word"
+    }
+  ],
   "codici": [
     {
       "id": "it:codice:noun",
+      "field": "plural_form"
+    }
+  ],
+  "codici postali": [
+    {
+      "id": "it:codice-postale:noun",
       "field": "plural_form"
     }
   ],
@@ -7435,11 +7487,27 @@
   ],
   "cognome": [
     {
+      "id": "it:cognome-1:noun",
+      "field": "word"
+    },
+    {
+      "id": "it:cognome-2:noun",
+      "field": "word"
+    },
+    {
       "id": "it:cognome:noun",
       "field": "word"
     }
   ],
   "cognomi": [
+    {
+      "id": "it:cognome-1:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "it:cognome-2:noun",
+      "field": "plural_form"
+    },
     {
       "id": "it:cognome:noun",
       "field": "plural_form"
@@ -11771,6 +11839,16 @@
       "field": "word"
     }
   ],
+  "e-mail": [
+    {
+      "id": "it:e-mail:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "it:e-mail:noun",
+      "field": "word"
+    }
+  ],
   "eccellente": [
     {
       "id": "it:eccellente:adjective",
@@ -12656,6 +12734,12 @@
   "essere d'accordo": [
     {
       "id": "it:essere-daccordo:verb",
+      "field": "word"
+    }
+  ],
+  "essere di": [
+    {
+      "id": "it:essere-di:phrase",
       "field": "word"
     }
   ],
@@ -15943,6 +16027,10 @@
   ],
   "grazie": [
     {
+      "id": "it:grazie-1:interjection",
+      "field": "word"
+    },
+    {
       "id": "it:grazie:interjection",
       "field": "word"
     }
@@ -17185,9 +17273,21 @@
       "field": "plural_form"
     }
   ],
+  "indirizzi e-mail": [
+    {
+      "id": "it:indirizzo-e-mail:noun",
+      "field": "plural_form"
+    }
+  ],
   "indirizzo": [
     {
       "id": "it:indirizzo:noun",
+      "field": "word"
+    }
+  ],
+  "indirizzo e-mail": [
+    {
+      "id": "it:indirizzo-e-mail:noun",
       "field": "word"
     }
   ],
@@ -21543,6 +21643,12 @@
       "field": "word"
     }
   ],
+  "nato a": [
+    {
+      "id": "it:nato-a:phrase",
+      "field": "word"
+    }
+  ],
   "naturale": [
     {
       "id": "it:naturale:adjective",
@@ -21925,9 +22031,21 @@
       "field": "word"
     }
   ],
+  "nome completo": [
+    {
+      "id": "it:nome-completo:noun",
+      "field": "word"
+    }
+  ],
   "nomi": [
     {
       "id": "it:nome:noun",
+      "field": "plural_form"
+    }
+  ],
+  "nomi completi": [
+    {
+      "id": "it:nome-completo:noun",
       "field": "plural_form"
     }
   ],
@@ -22022,6 +22140,12 @@
   "non piacere": [
     {
       "id": "it:non-piacere:phrase",
+      "field": "word"
+    }
+  ],
+  "non preoccuparti": [
+    {
+      "id": "it:non-preoccuparti:phrase",
       "field": "word"
     }
   ],
@@ -30661,6 +30785,12 @@
       "field": "plural_form"
     }
   ],
+  "secondi nomi": [
+    {
+      "id": "it:secondo-nome:noun",
+      "field": "plural_form"
+    }
+  ],
   "secondo": [
     {
       "id": "it:secondo:noun",
@@ -30680,6 +30810,12 @@
   "secondo me": [
     {
       "id": "it:secondo-me:adverb",
+      "field": "word"
+    }
+  ],
+  "secondo nome": [
+    {
+      "id": "it:secondo-nome:noun",
       "field": "word"
     }
   ],
@@ -36374,6 +36510,12 @@
   "uva": [
     {
       "id": "it:uva:noun",
+      "field": "word"
+    }
+  ],
+  "va bene": [
+    {
+      "id": "it:va-bene:phrase",
       "field": "word"
     }
   ],

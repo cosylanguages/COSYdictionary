@@ -1,4 +1,10 @@
 {
+  "... jahre alt": [
+    {
+      "id": "de:jahre-alt:phrase",
+      "field": "word"
+    }
+  ],
   "abbezahlen": [
     {
       "id": "de:abbezahlen:verb",
@@ -489,11 +495,19 @@
   ],
   "adresse": [
     {
+      "id": "de:adresse-1:noun",
+      "field": "word"
+    },
+    {
       "id": "de:adresse:noun",
       "field": "word"
     }
   ],
   "adressen": [
+    {
+      "id": "de:adresse-1:noun",
+      "field": "plural_form"
+    },
     {
       "id": "de:adresse:noun",
       "field": "plural_form"
@@ -728,6 +742,16 @@
   "alt": [
     {
       "id": "de:alt:adjective",
+      "field": "word"
+    }
+  ],
+  "alter": [
+    {
+      "id": "de:alter:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "de:alter:noun",
       "field": "word"
     }
   ],
@@ -2380,6 +2404,12 @@
   "aus": [
     {
       "id": "de:aus:preposition",
+      "field": "word"
+    }
+  ],
+  "aus ...": [
+    {
+      "id": "de:aus:phrase",
       "field": "word"
     }
   ],
@@ -4391,6 +4421,12 @@
       "field": "word"
     }
   ],
+  "bis später": [
+    {
+      "id": "de:bis-spater:phrase",
+      "field": "word"
+    }
+  ],
   "bis zu einem gewissen grad": [
     {
       "id": "de:bis-zu-einem-gewissen-grad:phrase",
@@ -4398,6 +4434,10 @@
     }
   ],
   "bitte": [
+    {
+      "id": "de:bitte-1:phrase",
+      "field": "word"
+    },
     {
       "id": "de:bitte:interjection",
       "field": "word"
@@ -5407,6 +5447,10 @@
   ],
   "danke": [
     {
+      "id": "de:danke-1:interjection",
+      "field": "word"
+    },
+    {
       "id": "de:danke:interjection",
       "field": "word"
     }
@@ -6411,6 +6455,18 @@
       "field": "word"
     }
   ],
+  "e-mail-adresse": [
+    {
+      "id": "de:e-mail-adresse:noun",
+      "field": "word"
+    }
+  ],
+  "e-mail-adressen": [
+    {
+      "id": "de:e-mail-adresse:noun",
+      "field": "plural_form"
+    }
+  ],
   "e-mails": [
     {
       "id": "de:e-mail:noun",
@@ -6860,6 +6916,18 @@
   "einen rat geben": [
     {
       "id": "de:einen-rat-geben:phrase",
+      "field": "word"
+    }
+  ],
+  "einen schönen abend": [
+    {
+      "id": "de:einen-schonen-abend:phrase",
+      "field": "word"
+    }
+  ],
+  "einen schönen tag": [
+    {
+      "id": "de:einen-schonen-tag:phrase",
       "field": "word"
     }
   ],
@@ -8450,6 +8518,18 @@
   "familienmitglieder": [
     {
       "id": "de:familienmitglied:noun",
+      "field": "plural_form"
+    }
+  ],
+  "familienname": [
+    {
+      "id": "de:familienname:noun",
+      "field": "word"
+    }
+  ],
+  "familiennamen": [
+    {
+      "id": "de:familienname:noun",
       "field": "plural_form"
     }
   ],
@@ -10073,6 +10153,18 @@
       "field": "plural_form"
     }
   ],
+  "geburtsdaten": [
+    {
+      "id": "de:geburtsdatum:noun",
+      "field": "plural_form"
+    }
+  ],
+  "geburtsdatum": [
+    {
+      "id": "de:geburtsdatum:noun",
+      "field": "word"
+    }
+  ],
   "geburtstag": [
     {
       "id": "de:geburtstag:noun",
@@ -11553,6 +11645,10 @@
   ],
   "hallo": [
     {
+      "id": "de:hallo-1:interjection",
+      "field": "word"
+    },
+    {
       "id": "de:hallo:interjection",
       "field": "word"
     }
@@ -12795,6 +12891,12 @@
       "field": "word"
     }
   ],
+  "in ... geboren": [
+    {
+      "id": "de:in-geboren:phrase",
+      "field": "word"
+    }
+  ],
   "in betracht ziehen": [
     {
       "id": "de:in-betracht-ziehen:phrase",
@@ -12810,6 +12912,12 @@
   "in kontakt bleiben": [
     {
       "id": "de:in-kontakt-bleiben:phrase",
+      "field": "word"
+    }
+  ],
+  "in ordnung": [
+    {
+      "id": "de:in-ordnung:phrase",
       "field": "word"
     }
   ],
@@ -13810,6 +13918,12 @@
   "keine": [
     {
       "id": "de:keine:determiner",
+      "field": "word"
+    }
+  ],
+  "keine sorge": [
+    {
+      "id": "de:keine-sorge:phrase",
       "field": "word"
     }
   ],
@@ -17401,6 +17515,26 @@
       "field": "plural_form"
     }
   ],
+  "nachname": [
+    {
+      "id": "de:nachname-1:noun",
+      "field": "word"
+    },
+    {
+      "id": "de:nachname:noun",
+      "field": "word"
+    }
+  ],
+  "nachnamen": [
+    {
+      "id": "de:nachname-1:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "de:nachname:noun",
+      "field": "plural_form"
+    }
+  ],
   "nachricht": [
     {
       "id": "de:nachricht:noun",
@@ -17552,6 +17686,10 @@
   "natürlich": [
     {
       "id": "de:natuerlich:adverb",
+      "field": "word"
+    },
+    {
+      "id": "de:naturlich:phrase",
       "field": "word"
     }
   ],
@@ -19125,6 +19263,18 @@
     {
       "id": "de:post:noun",
       "field": "word"
+    }
+  ],
+  "postleitzahl": [
+    {
+      "id": "de:postleitzahl:noun",
+      "field": "word"
+    }
+  ],
+  "postleitzahlen": [
+    {
+      "id": "de:postleitzahl:noun",
+      "field": "plural_form"
     }
   ],
   "postulieren": [
@@ -24171,6 +24321,18 @@
       "field": "word"
     }
   ],
+  "telefonnummer": [
+    {
+      "id": "de:telefonnummer:noun",
+      "field": "word"
+    }
+  ],
+  "telefonnummern": [
+    {
+      "id": "de:telefonnummer:noun",
+      "field": "plural_form"
+    }
+  ],
   "teller": [
     {
       "id": "de:teller:noun",
@@ -26351,6 +26513,18 @@
       "field": "word"
     }
   ],
+  "vollständige namen": [
+    {
+      "id": "de:vollstandiger-name:noun",
+      "field": "plural_form"
+    }
+  ],
+  "vollständiger name": [
+    {
+      "id": "de:vollstandiger-name:noun",
+      "field": "word"
+    }
+  ],
   "vollzeit": [
     {
       "id": "de:vollzeit:noun",
@@ -26454,6 +26628,18 @@
   "vormittage": [
     {
       "id": "de:vormittag:noun",
+      "field": "plural_form"
+    }
+  ],
+  "vorname": [
+    {
+      "id": "de:vorname:noun",
+      "field": "word"
+    }
+  ],
+  "vornamen": [
+    {
+      "id": "de:vorname:noun",
       "field": "plural_form"
     }
   ],
@@ -28675,6 +28861,18 @@
     {
       "id": "de:zweite:number",
       "field": "word"
+    }
+  ],
+  "zweitname": [
+    {
+      "id": "de:zweitname:noun",
+      "field": "word"
+    }
+  ],
+  "zweitnamen": [
+    {
+      "id": "de:zweitname:noun",
+      "field": "plural_form"
     }
   ],
   "zweiundachtzig": [

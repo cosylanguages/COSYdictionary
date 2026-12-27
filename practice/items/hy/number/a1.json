@@ -4,7 +4,7 @@
   "lang": "hy",
   "facet": "word.number",
   "level": "A1",
-  "count": 454,
+  "count": 466,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -380,6 +380,52 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:amboghjakan-anoun:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ամբողջական անուն",
+        "definition": "Մարդու ամբողջական անունը."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ամբողջական անուն » has a singular and a plural: « ամբողջական անուններ ». Example: Սա ամբողջական անուն.",
+      "source": {
+        "entry": "hy:amboghjakan-anoun:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%B4%D5%A2%D5%B8%D5%B2%D5%BB%D5%A1%D5%AF%D5%A1%D5%B6%20%D5%A1%D5%B6%D5%B8%D6%82%D5%B6"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -895,8 +941,8 @@
         "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%B6%D5%B8%D6%82%D5%B6"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -2260,6 +2306,144 @@
       "tags": [
         "family",
         "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:azganoun-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ազգանուն",
+        "definition": "Մարդու ազգանունը."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ազգանուն » has a singular and a plural: « ազգանուններ ». Example: Սա ազգանուն.",
+      "source": {
+        "entry": "hy:azganoun-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%A6%D5%A3%D5%A1%D5%B6%D5%B8%D6%82%D5%B6"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:azganoun-2:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ազգանուն",
+        "definition": "Մարդու ազգանունը."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ազգանուն » has a singular and a plural: « ազգանուններ ». Example: Սա ազգանուն.",
+      "source": {
+        "entry": "hy:azganoun-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%A6%D5%A3%D5%A1%D5%B6%D5%B8%D6%82%D5%B6"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:azganoun:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ազգանուն",
+        "definition": "Մարդու ազգանունը."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ազգանուն » has a singular and a plural: « ազգանուններ ». Example: Սա ազգանուն.",
+      "source": {
+        "entry": "hy:azganoun:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A1%D5%A6%D5%A3%D5%A1%D5%B6%D5%B8%D6%82%D5%B6"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -4848,6 +5032,98 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:elpost:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "էլփոստ",
+        "definition": "Էլեկտրոնային հաղորդագրություններ ուղարկելու համակարգ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« էլփոստ » has a singular and a plural: « էլփոստեր ». Example: Սա էլփոստ.",
+      "source": {
+        "entry": "hy:elpost:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A7%D5%AC%D6%83%D5%B8%D5%BD%D5%BF"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:elposti-hastse:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "էլփոստի հասցե",
+        "definition": "Էլեկտրոնային հաղորդագրությունների հասցե."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« էլփոստի հասցե » has a singular and a plural: « էլփոստի հասցեներ ». Example: Սա էլփոստի հասցե.",
+      "source": {
+        "entry": "hy:elposti-hastse:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A7%D5%AC%D6%83%D5%B8%D5%BD%D5%BF%D5%AB%20%D5%B0%D5%A1%D5%BD%D6%81%D5%A5"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:enker:noun#number",
       "owner": "COSYdictionary",
       "lang": "hy",
@@ -6537,6 +6813,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:guyn:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "գույն",
+        "emoji": "🎨",
+        "definition": "Առարկայի տեսանելի երանգը."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« գույն » has a singular and a plural: « գույներ ». Example: Այս պատը գեղեցիկ գույն ունի.",
+      "source": {
+        "entry": "hy:guyn:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%A3%D5%B8%D6%82%D5%B5%D5%B6"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:hac:noun#number",
       "owner": "COSYdictionary",
       "lang": "hy",
@@ -7284,7 +7607,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "personal_info"
       ]
     },
     {
@@ -7707,6 +8030,52 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:herakhosahamar:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "հեռախոսահամար",
+        "definition": "Մարդուն զանգելու համար օգտագործվող թիվ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« հեռախոսահամար » has a singular and a plural: « հեռախոսահամարներ ». Example: Սա հեռախոսահամար.",
+      "source": {
+        "entry": "hy:herakhosahamar:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%B0%D5%A5%D5%BC%D5%A1%D5%AD%D5%B8%D5%BD%D5%A1%D5%B0%D5%A1%D5%B4%D5%A1%D6%80"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -12927,6 +13296,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:mijin-anoun:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "միջին անուն",
+        "definition": "Առաջին և ազգանվան միջև դրվող անուն."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« միջին անուն » has a singular and a plural: « միջին անուններ ». Example: Սա միջին անուն.",
+      "source": {
+        "entry": "hy:mijin-anoun:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%B4%D5%AB%D5%BB%D5%AB%D5%B6%20%D5%A1%D5%B6%D5%B8%D6%82%D5%B6"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:mirg:noun#number",
       "owner": "COSYdictionary",
       "lang": "hy",
@@ -15559,6 +15974,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:postayin-indeqs:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "փոստային ինդեքս",
+        "definition": "Փոստային доставման կոդ."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« փոստային ինդեքս » has a singular and a plural: « փոստային ինդեքսներ ». Example: Սա փոստային ինդեքս.",
+      "source": {
+        "entry": "hy:postayin-indeqs:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D6%83%D5%B8%D5%BD%D5%BF%D5%A1%D5%B5%D5%AB%D5%B6%20%D5%AB%D5%B6%D5%A4%D5%A5%D6%84%D5%BD"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:potorik:noun#number",
       "owner": "COSYdictionary",
       "lang": "hy",
@@ -17250,6 +17711,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:tariq:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "տարիք",
+        "definition": "Մարդու ապրած տարիների թիվը."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« տարիք » has a singular and a plural: « տարիքներ ». Example: Սա տարիք.",
+      "source": {
+        "entry": "hy:tariq:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%BF%D5%A1%D6%80%D5%AB%D6%84"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:tat:noun#number",
       "owner": "COSYdictionary",
       "lang": "hy",
@@ -18706,6 +19213,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "hy:tsnndyan-amsativ:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ծննդյան ամսաթիվ",
+        "definition": "Ծննդյան օրը, ամիսը և տարին."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ծննդյան ամսաթիվ » has a singular and a plural: « ծննդյան ամսաթվեր ». Example: Սա ծննդյան ամսաթիվ.",
+      "source": {
+        "entry": "hy:tsnndyan-amsativ:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%AE%D5%B6%D5%B6%D5%A4%D5%B5%D5%A1%D5%B6%20%D5%A1%D5%B4%D5%BD%D5%A1%D5%A9%D5%AB%D5%BE"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "hy:tsnndyan-or:noun#number",
       "owner": "COSYdictionary",
       "lang": "hy",
@@ -18747,8 +19300,8 @@
         "entry": "vocabulary/hy/index.html?word=%D5%AE%D5%B6%D5%B6%D5%A4%D5%B5%D5%A1%D5%B6%20%D6%85%D6%80"
       },
       "tags": [
-        "time",
-        "days_months_seasons"
+        "communication",
+        "personal_info"
       ]
     },
     {

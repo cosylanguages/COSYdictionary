@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A1",
-  "count": 453,
+  "count": 465,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -104,6 +104,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:adresse-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Adresse",
+        "transcription": "/adresse/",
+        "definition": "Der Ort, an dem jemand lebt oder Post erhält."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Adresse » has a singular and a plural: « Adressen ». Example: Das ist Adresse.",
+      "source": {
+        "entry": "de:adresse-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Adresse"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:aerztin:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -195,6 +242,53 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:alter:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Alter",
+        "transcription": "/alter/",
+        "definition": "Die Anzahl der Lebensjahre einer Person."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« Alter » has the same form in the singular and the plural. Example: Das ist Alter.",
+      "source": {
+        "entry": "de:alter:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Alter"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -4033,6 +4127,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:e-mail-adresse:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "E-Mail-Adresse",
+        "transcription": "/e-mail-adresse/",
+        "definition": "Die Adresse für elektronische Nachrichten."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« E-Mail-Adresse » has a singular and a plural: « E-Mail-Adressen ». Example: Das ist E-Mail-Adresse.",
+      "source": {
+        "entry": "de:e-mail-adresse:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=E-Mail-Adresse"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:e-mail:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -4075,8 +4216,8 @@
         "entry": "vocabulary/de/index.html?word=E-Mail"
       },
       "tags": [
-        "travel",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -5034,6 +5175,53 @@
       "tags": [
         "family",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:familienname:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Familienname",
+        "transcription": "/familienname/",
+        "definition": "Der Name, den eine Familie gemeinsam trägt."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Familienname » has a singular and a plural: « Familiennamen ». Example: Das ist Familienname.",
+      "source": {
+        "entry": "de:familienname:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Familienname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -6713,6 +6901,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:geburtsdatum:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Geburtsdatum",
+        "transcription": "/geburtsdatum/",
+        "definition": "Der Tag, Monat und das Jahr der Geburt."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Geburtsdatum » has a singular and a plural: « Geburtsdaten ». Example: Das ist Geburtsdatum.",
+      "source": {
+        "entry": "de:geburtsdatum:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Geburtsdatum"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:geburtstag:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -6754,8 +6989,8 @@
         "entry": "vocabulary/de/index.html?word=Geburtstag"
       },
       "tags": [
-        "activities",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -12988,6 +13223,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:nachname-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Nachname",
+        "transcription": "/nachname/",
+        "definition": "Der Familienname einer Person."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Nachname » has a singular and a plural: « Nachnamen ». Example: Das ist Nachname.",
+      "source": {
+        "entry": "de:nachname-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Nachname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:nachname:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Nachname",
+        "transcription": "/nachname/",
+        "definition": "Der Familienname einer Person."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Nachname » has a singular and a plural: « Nachnamen ». Example: Das ist Nachname.",
+      "source": {
+        "entry": "de:nachname:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Nachname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:nacht:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -14707,6 +15036,53 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:postleitzahl:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Postleitzahl",
+        "transcription": "/postleitzahl/",
+        "definition": "Eine Nummer für die Postzustellung."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Postleitzahl » has a singular and a plural: « Postleitzahlen ». Example: Das ist Postleitzahl.",
+      "source": {
+        "entry": "de:postleitzahl:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Postleitzahl"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -18779,6 +19155,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:telefonnummer:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Telefonnummer",
+        "transcription": "/telefonnummer/",
+        "definition": "Eine Nummer für einen Anruf."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Telefonnummer » has a singular and a plural: « Telefonnummern ». Example: Das ist Telefonnummer.",
+      "source": {
+        "entry": "de:telefonnummer:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Telefonnummer"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:teller:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -20167,6 +20590,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:vollstandiger-name:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "vollständiger Name",
+        "transcription": "/vollständiger name/",
+        "definition": "Der vollständige Name einer Person."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« vollständiger Name » has a singular and a plural: « vollständige Namen ». Example: Das ist vollständiger Name.",
+      "source": {
+        "entry": "de:vollstandiger-name:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=vollst%C3%A4ndiger%20Name"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:vollzeit:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -20259,6 +20729,53 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:vorname:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Vorname",
+        "transcription": "/vorname/",
+        "definition": "Der erste Name einer Person."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Vorname » has a singular and a plural: « Vornamen ». Example: Das ist Vorname.",
+      "source": {
+        "entry": "de:vorname:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Vorname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -21695,6 +22212,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:zweitname:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Zweitname",
+        "transcription": "/zweitname/",
+        "definition": "Ein Name zwischen Vor- und Nachname."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Zweitname » has a singular and a plural: « Zweitnamen ». Example: Das ist Zweitname.",
+      "source": {
+        "entry": "de:zweitname:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Zweitname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     }
   ]

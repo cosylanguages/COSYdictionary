@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1114,
+  "count": 1138,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -521,6 +521,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:adresse-1:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Der Ort, an dem jemand lebt oder Post erhält."
+      },
+      "answer": "Adresse",
+      "explain": "« Adresse » means: Der Ort, an dem jemand lebt oder Post erhält. Example: Das ist Adresse.",
+      "source": {
+        "entry": "de:adresse-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Adresse"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:aehnlich:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -841,6 +868,33 @@
       "tags": [
         "descriptors",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:alter:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Die Anzahl der Lebensjahre einer Person."
+      },
+      "answer": "Alter",
+      "explain": "« Alter » means: Die Anzahl der Lebensjahre einer Person. Example: Das ist Alter.",
+      "source": {
+        "entry": "de:alter:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Alter"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -1434,7 +1488,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -1624,6 +1678,33 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:aus:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Eine Wendung, die die Herkunft nennt."
+      },
+      "answer": "aus ...",
+      "explain": "« aus ... » means: Eine Wendung, die die Herkunft nennt. Example: Ich benutze die Wendung „aus ...“.",
+      "source": {
+        "entry": "de:aus:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=aus%20..."
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -3383,6 +3464,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:bis-spater:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein Wort oder eine Formel zum Abschied."
+      },
+      "answer": "Bis später",
+      "explain": "« Bis später » means: Ein Wort oder eine Formel zum Abschied. Example: Bis später.",
+      "source": {
+        "entry": "de:bis-spater:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Bis%20sp%C3%A4ter"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:bis:preposition#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -3410,6 +3518,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:bitte-1:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein Wort, mit dem man Dank sagt."
+      },
+      "answer": "bitte",
+      "explain": "« bitte » means: Ein Wort, mit dem man Dank sagt. Example: bitte.",
+      "source": {
+        "entry": "de:bitte-1:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=bitte"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:bitte:interjection#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -3432,7 +3567,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -4463,6 +4598,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:danke-1:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein Wort, mit dem man Dank sagt."
+      },
+      "answer": "danke",
+      "explain": "« danke » means: Ein Wort, mit dem man Dank sagt. Example: danke!",
+      "source": {
+        "entry": "de:danke-1:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=danke"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:danke:interjection#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -4485,7 +4647,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -5840,6 +6002,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:e-mail-adresse:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Die Adresse für elektronische Nachrichten."
+      },
+      "answer": "E-Mail-Adresse",
+      "explain": "« E-Mail-Adresse » means: Die Adresse für elektronische Nachrichten. Example: Das ist E-Mail-Adresse.",
+      "source": {
+        "entry": "de:e-mail-adresse:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=E-Mail-Adresse"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:e-mail:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -5861,8 +6050,8 @@
         "entry": "vocabulary/de/index.html?word=E-Mail"
       },
       "tags": [
-        "travel",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -6160,6 +6349,60 @@
       "tags": [
         "grammar",
         "pronouns"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:einen-schonen-abend:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein Wunsch für einen guten Tag oder Abend."
+      },
+      "answer": "Einen schönen Abend",
+      "explain": "« Einen schönen Abend » means: Ein Wunsch für einen guten Tag oder Abend. Example: Einen schönen Abend.",
+      "source": {
+        "entry": "de:einen-schonen-abend:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Einen%20sch%C3%B6nen%20Abend"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:einen-schonen-tag:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein Wunsch für einen guten Tag oder Abend."
+      },
+      "answer": "Einen schönen Tag",
+      "explain": "« Einen schönen Tag » means: Ein Wunsch für einen guten Tag oder Abend. Example: Einen schönen Tag.",
+      "source": {
+        "entry": "de:einen-schonen-tag:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Einen%20sch%C3%B6nen%20Tag"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -7050,7 +7293,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -7807,6 +8050,33 @@
       "tags": [
         "family",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:familienname:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Der Name, den eine Familie gemeinsam trägt."
+      },
+      "answer": "Familienname",
+      "explain": "« Familienname » means: Der Name, den eine Familie gemeinsam trägt. Example: Das ist Familienname.",
+      "source": {
+        "entry": "de:familienname:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Familienname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -9755,6 +10025,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:geburtsdatum:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Der Tag, Monat und das Jahr der Geburt."
+      },
+      "answer": "Geburtsdatum",
+      "explain": "« Geburtsdatum » means: Der Tag, Monat und das Jahr der Geburt. Example: Das ist Geburtsdatum.",
+      "source": {
+        "entry": "de:geburtsdatum:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Geburtsdatum"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:geburtstag:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -9776,8 +10073,8 @@
         "entry": "vocabulary/de/index.html?word=Geburtstag"
       },
       "tags": [
-        "activities",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -11046,7 +11343,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -11073,7 +11370,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -11100,7 +11397,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -11127,7 +11424,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -11213,6 +11510,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:hallo-1:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein Wort oder eine Formel zur Begrüßung."
+      },
+      "answer": "hallo",
+      "explain": "« hallo » means: Ein Wort oder eine Formel zur Begrüßung. Example: hallo!",
+      "source": {
+        "entry": "de:hallo-1:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=hallo"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:hallo:interjection#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -11235,7 +11559,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -11775,7 +12099,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -12590,6 +12914,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:in-geboren:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Eine Wendung, die den Geburtsort nennt."
+      },
+      "answer": "in ... geboren",
+      "explain": "« in ... geboren » means: Eine Wendung, die den Geburtsort nennt. Example: Ich benutze die Wendung „in ... geboren“.",
+      "source": {
+        "entry": "de:in-geboren:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=in%20...%20geboren"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:in-ordnung:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Eine Formulierung, die etwas als kein Problem bezeichnet."
+      },
+      "answer": "In Ordnung",
+      "explain": "« In Ordnung » means: Eine Formulierung, die etwas als kein Problem bezeichnet. Example: In Ordnung.",
+      "source": {
+        "entry": "de:in-ordnung:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=In%20Ordnung"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:in:preposition#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -13179,7 +13557,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -13261,6 +13639,33 @@
       "tags": [
         "time",
         "time_periods"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:jahre-alt:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Eine Wendung, die das Alter nennt."
+      },
+      "answer": "... Jahre alt",
+      "explain": "« ... Jahre alt » means: Eine Wendung, die das Alter nennt. Example: Ich benutze die Wendung „... Jahre alt“.",
+      "source": {
+        "entry": "de:jahre-alt:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=...%20Jahre%20alt"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -14124,7 +14529,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -14152,6 +14557,33 @@
       "tags": [
         "grammar",
         "pronouns"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:keine-sorge:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Eine Formulierung, die etwas als kein Problem bezeichnet."
+      },
+      "answer": "Keine Sorge",
+      "explain": "« Keine Sorge » means: Eine Formulierung, die etwas als kein Problem bezeichnet. Example: Keine Sorge.",
+      "source": {
+        "entry": "de:keine-sorge:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Keine%20Sorge"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -17369,6 +17801,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:nachname-1:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Der Familienname einer Person."
+      },
+      "answer": "Nachname",
+      "explain": "« Nachname » means: Der Familienname einer Person. Example: Das ist Nachname.",
+      "source": {
+        "entry": "de:nachname-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Nachname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:nachname:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Der Familienname einer Person."
+      },
+      "answer": "Nachname",
+      "explain": "« Nachname » means: Der Familienname einer Person. Example: Das ist Nachname.",
+      "source": {
+        "entry": "de:nachname:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Nachname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:nacht:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -17531,6 +18017,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:naturlich:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein Wort für volle Zustimmung."
+      },
+      "answer": "natürlich",
+      "explain": "« natürlich » means: Ein Wort für volle Zustimmung. Example: natürlich.",
+      "source": {
+        "entry": "de:naturlich:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=nat%C3%BCrlich"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:neben:preposition#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -17607,7 +18120,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -19714,6 +20227,33 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:postleitzahl:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Eine Nummer für die Postzustellung."
+      },
+      "answer": "Postleitzahl",
+      "explain": "« Postleitzahl » means: Eine Nummer für die Postzustellung. Example: Das ist Postleitzahl.",
+      "source": {
+        "entry": "de:postleitzahl:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Postleitzahl"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -24983,6 +25523,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:telefonnummer:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Eine Nummer für einen Anruf."
+      },
+      "answer": "Telefonnummer",
+      "explain": "« Telefonnummer » means: Eine Nummer für einen Anruf. Example: Das ist Telefonnummer.",
+      "source": {
+        "entry": "de:telefonnummer:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Telefonnummer"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:teller:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -25518,7 +26085,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -25707,7 +26274,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -26894,8 +27461,8 @@
         "entry": "vocabulary/de/index.html?word=vielleicht"
       },
       "tags": [
-        "grammar",
-        "adverbs"
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -27278,6 +27845,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:vollstandiger-name:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Der vollständige Name einer Person."
+      },
+      "answer": "vollständiger Name",
+      "explain": "« vollständiger Name » means: Der vollständige Name einer Person. Example: Das ist vollständiger Name.",
+      "source": {
+        "entry": "de:vollstandiger-name:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=vollst%C3%A4ndiger%20Name"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:vollzeit:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -27382,6 +27976,33 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:vorname:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Der erste Name einer Person."
+      },
+      "answer": "Vorname",
+      "explain": "« Vorname » means: Der erste Name einer Person. Example: Das ist Vorname.",
+      "source": {
+        "entry": "de:vorname:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Vorname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -29812,6 +30433,33 @@
       "tags": [
         "numbers",
         "cardinal_numbers"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:zweitname:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein Name zwischen Vor- und Nachname."
+      },
+      "answer": "Zweitname",
+      "explain": "« Zweitname » means: Ein Name zwischen Vor- und Nachname. Example: Das ist Zweitname.",
+      "source": {
+        "entry": "de:zweitname:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Zweitname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {

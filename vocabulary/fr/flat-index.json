@@ -809,9 +809,21 @@
       "field": "word"
     }
   ],
+  "adresse électronique": [
+    {
+      "id": "fr:adresse-electronique:noun",
+      "field": "word"
+    }
+  ],
   "adresses": [
     {
       "id": "fr:adresse:noun",
+      "field": "plural_form"
+    }
+  ],
+  "adresses électroniques": [
+    {
+      "id": "fr:adresse-electronique:noun",
       "field": "plural_form"
     }
   ],
@@ -4369,6 +4381,12 @@
       "field": "word"
     }
   ],
+  "avoir ... ans": [
+    {
+      "id": "fr:avoir-ans:phrase",
+      "field": "word"
+    }
+  ],
   "avoir barre sur quelqu'un": [
     {
       "id": "fr:avoir-barre-sur-quelqu-un:idiom",
@@ -5981,6 +5999,10 @@
   ],
   "bien sûr": [
     {
+      "id": "fr:bien-sur-1:phrase",
+      "field": "word"
+    },
+    {
       "id": "fr:bien-sur:phrase",
       "field": "word"
     }
@@ -6433,6 +6455,12 @@
       "field": "word"
     }
   ],
+  "bon après-midi": [
+    {
+      "id": "fr:bon-apres-midi:phrase",
+      "field": "word"
+    }
+  ],
   "bon courage": [
     {
       "id": "fr:bon-courage:phrase",
@@ -6477,6 +6505,10 @@
   ],
   "bonjour": [
     {
+      "id": "fr:bonjour-1:phrase",
+      "field": "word"
+    },
+    {
       "id": "fr:bonjour:interjection",
       "field": "word"
     }
@@ -6507,6 +6539,10 @@
   ],
   "bonne journée": [
     {
+      "id": "fr:bonne-journee-1:phrase",
+      "field": "word"
+    },
+    {
       "id": "fr:bonne-journee:phrase",
       "field": "word"
     }
@@ -6514,6 +6550,12 @@
   "bonne nuit": [
     {
       "id": "fr:bonne-nuit:phrase",
+      "field": "word"
+    }
+  ],
+  "bonne soirée": [
+    {
+      "id": "fr:bonne-soiree:phrase",
       "field": "word"
     }
   ],
@@ -10685,9 +10727,21 @@
       "field": "word"
     }
   ],
+  "code postal": [
+    {
+      "id": "fr:code-postal:noun",
+      "field": "word"
+    }
+  ],
   "codes": [
     {
       "id": "fr:code:noun",
+      "field": "plural_form"
+    }
+  ],
+  "codes postaux": [
+    {
+      "id": "fr:code-postal:noun",
       "field": "plural_form"
     }
   ],
@@ -14605,6 +14659,12 @@
       "field": "word"
     }
   ],
+  "date de naissance": [
+    {
+      "id": "fr:date-de-naissance:noun",
+      "field": "word"
+    }
+  ],
   "date limite": [
     {
       "id": "fr:date-limite:noun",
@@ -14614,6 +14674,12 @@
   "dates": [
     {
       "id": "fr:date:noun",
+      "field": "plural_form"
+    }
+  ],
+  "dates de naissance": [
+    {
+      "id": "fr:date-de-naissance:noun",
       "field": "plural_form"
     }
   ],
@@ -15105,6 +15171,18 @@
     {
       "id": "fr:deuxieme:number",
       "field": "word"
+    }
+  ],
+  "deuxième prénom": [
+    {
+      "id": "fr:deuxieme-prenom:noun",
+      "field": "word"
+    }
+  ],
+  "deuxièmes prénoms": [
+    {
+      "id": "fr:deuxieme-prenom:noun",
+      "field": "plural_form"
     }
   ],
   "devant": [
@@ -18175,6 +18253,12 @@
     {
       "id": "fr:diner:noun",
       "field": "plural_form"
+    }
+  ],
+  "d’accord": [
+    {
+      "id": "fr:d-accord-1:phrase",
+      "field": "word"
     }
   ],
   "e-mail": [
@@ -32257,6 +32341,10 @@
   ],
   "merci": [
     {
+      "id": "fr:merci-1:interjection",
+      "field": "word"
+    },
+    {
       "id": "fr:merci:interjection",
       "field": "word"
     }
@@ -35153,6 +35241,12 @@
       "field": "word"
     }
   ],
+  "ne vous inquiétez pas": [
+    {
+      "id": "fr:ne-vous-inquietez-pas:phrase",
+      "field": "word"
+    }
+  ],
   "neige": [
     {
       "id": "fr:neige:noun",
@@ -35421,6 +35515,26 @@
       "field": "word"
     }
   ],
+  "nom complet": [
+    {
+      "id": "fr:nom-complet:noun",
+      "field": "word"
+    }
+  ],
+  "nom de famille": [
+    {
+      "id": "fr:nom-de-famille-1:noun",
+      "field": "word"
+    },
+    {
+      "id": "fr:nom-de-famille-2:noun",
+      "field": "word"
+    },
+    {
+      "id": "fr:nom-de-famille:noun",
+      "field": "word"
+    }
+  ],
   "nomade": [
     {
       "id": "fr:nomade:adjective",
@@ -35466,6 +35580,26 @@
   "noms": [
     {
       "id": "fr:nom:noun",
+      "field": "plural_form"
+    }
+  ],
+  "noms complets": [
+    {
+      "id": "fr:nom-complet:noun",
+      "field": "plural_form"
+    }
+  ],
+  "noms de famille": [
+    {
+      "id": "fr:nom-de-famille-1:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "fr:nom-de-famille-2:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "fr:nom-de-famille:noun",
       "field": "plural_form"
     }
   ],
@@ -35901,9 +36035,21 @@
       "field": "word"
     }
   ],
+  "numéro de téléphone": [
+    {
+      "id": "fr:numero-de-telephone:noun",
+      "field": "word"
+    }
+  ],
   "numéros": [
     {
       "id": "fr:numero:noun",
+      "field": "plural_form"
+    }
+  ],
+  "numéros de téléphone": [
+    {
+      "id": "fr:numero-de-telephone:noun",
       "field": "plural_form"
     }
   ],
@@ -35922,6 +36068,12 @@
   "nutritionnel": [
     {
       "id": "fr:nutritionnel:adjective",
+      "field": "word"
+    }
+  ],
+  "né à": [
+    {
+      "id": "fr:ne-a:phrase",
       "field": "word"
     }
   ],
@@ -57399,6 +57551,10 @@
   ],
   "venir de": [
     {
+      "id": "fr:venir-de:phrase",
+      "field": "word"
+    },
+    {
       "id": "fr:venir-de:verb",
       "field": "word"
     }
@@ -58929,6 +59085,10 @@
   ],
   "à bientôt": [
     {
+      "id": "fr:a-bientot-1:phrase",
+      "field": "word"
+    },
+    {
       "id": "fr:a-bientot:phrase",
       "field": "word"
     }
@@ -59050,6 +59210,12 @@
   "à plus": [
     {
       "id": "fr:a-plus:phrase",
+      "field": "word"
+    }
+  ],
+  "à plus tard": [
+    {
+      "id": "fr:a-plus-tard:phrase",
       "field": "word"
     }
   ],

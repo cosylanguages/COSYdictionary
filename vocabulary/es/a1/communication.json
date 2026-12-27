@@ -21,8 +21,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -33,9 +33,17 @@
     "unresolved_synonyms": [
       "chao"
     ],
+    "sense": "goodbye",
+    "sense_label": "adiós",
+    "synonym_ids": [
+      "es:adios-1:interjection"
+    ],
     "antonym_ids": [
-      "es:hola:interjection"
-    ]
+      "es:hola:interjection",
+      "es:hola-1:interjection",
+      "es:ey:interjection"
+    ],
+    "sense_index": 1
   },
   {
     "id": "es:bienvenido:interjection",
@@ -117,8 +125,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -126,12 +134,18 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "unresolved_synonyms": [
+      "muchas gracias"
+    ],
+    "sense": "thank-you",
+    "sense_label": "gracias",
+    "synonym_ids": [
+      "es:gracias-1:interjection"
+    ],
     "antonym_ids": [
       "es:de-nada:phrase"
     ],
-    "unresolved_synonyms": [
-      "muchas gracias"
-    ]
+    "sense_index": 1
   },
   {
     "id": "es:hola:interjection",
@@ -155,8 +169,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -167,9 +181,17 @@
     "unresolved_synonyms": [
       "buenas"
     ],
+    "sense": "hello",
+    "sense_label": "hola",
+    "synonym_ids": [
+      "es:hola-1:interjection",
+      "es:ey:interjection"
+    ],
     "antonym_ids": [
-      "es:adios:interjection"
-    ]
+      "es:adios:interjection",
+      "es:adios-1:interjection"
+    ],
+    "sense_index": 1
   },
   {
     "id": "es:ordenador:noun",
@@ -271,13 +293,15 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
-    "sense_group": "es:perdón:interjection"
+    "sense_group": "es:perdón:interjection",
+    "sense": "sorry",
+    "sense_label": "perdón"
   },
   {
     "id": "es:por-favor:phrase",
@@ -301,8 +325,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -310,7 +334,9 @@
     "sense_group": "es:por-favor:interjection",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
-    ]
+    ],
+    "sense": "please",
+    "sense_label": "por favor"
   },
   {
     "id": "es:regalo:noun",
@@ -600,16 +626,19 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "es:de-nada:interjection",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "you-re-welcome",
+    "sense_label": "de nada",
     "antonym_ids": [
-      "es:gracias:interjection"
+      "es:gracias:interjection",
+      "es:gracias-1:interjection"
     ]
   },
   {
@@ -634,15 +663,21 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-19",
-    "no_antonym": true,
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "es:no-hay-problema:interjection",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
-    ]
+    ],
+    "sense": "no-problem",
+    "sense_label": "no hay problema",
+    "synonym_ids": [
+      "es:no-te-preocupes:phrase",
+      "es:esta-bien:phrase"
+    ],
+    "no_antonym": true
   },
   {
     "id": "es:mucho-gusto:phrase",
@@ -675,5 +710,568 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
     ]
+  },
+  {
+    "id": "es:hola-1:interjection",
+    "word": "hola",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra o frase para saludar."
+        ],
+        "examples": [
+          "hola!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "hi",
+    "sense_label": "hola",
+    "transcription": "/hola/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "es:hola:interjection",
+      "es:ey:interjection"
+    ],
+    "antonym_ids": [
+      "es:adios:interjection",
+      "es:adios-1:interjection"
+    ],
+    "sense_group": "es:hola:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "es:ey:interjection",
+    "word": "ey",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra o frase para saludar."
+        ],
+        "examples": [
+          "ey!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "hey",
+    "sense_label": "ey",
+    "transcription": "/ey/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "es:hola:interjection",
+      "es:hola-1:interjection"
+    ],
+    "antonym_ids": [
+      "es:adios:interjection",
+      "es:adios-1:interjection"
+    ],
+    "sense_group": "es:ey:interjection"
+  },
+  {
+    "id": "es:buenos-dias:phrase",
+    "word": "buenos días",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra o frase para saludar."
+        ],
+        "examples": [
+          "buenos días."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-morning",
+    "sense_label": "buenos días",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/buenos días/",
+    "status": "needs_review",
+    "sense_group": "es:buenos-días:interjection"
+  },
+  {
+    "id": "es:buenas-tardes:phrase",
+    "word": "buenas tardes",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra o frase para saludar."
+        ],
+        "examples": [
+          "buenas tardes."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-afternoon",
+    "sense_label": "buenas tardes",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/buenas tardes/",
+    "status": "needs_review",
+    "sense_group": "es:buenas-tardes:interjection"
+  },
+  {
+    "id": "es:buenas-noches:phrase",
+    "word": "buenas noches",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra o frase para saludar."
+        ],
+        "examples": [
+          "buenas noches."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-evening",
+    "sense_label": "buenas noches",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/buenas noches/",
+    "status": "needs_review",
+    "sense_group": "es:buenas-noches:interjection",
+    "sense_index": 1
+  },
+  {
+    "id": "es:buenas-noches-1:phrase",
+    "word": "buenas noches",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra o frase para saludar."
+        ],
+        "examples": [
+          "buenas noches."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-night",
+    "sense_label": "buenas noches",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/buenas noches/",
+    "status": "needs_review",
+    "sense_group": "es:buenas-noches:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "es:adios-1:interjection",
+    "word": "adiós",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra o frase para despedirse."
+        ],
+        "examples": [
+          "adiós!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "bye",
+    "sense_label": "adiós",
+    "transcription": "/adiós/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "es:adios:interjection"
+    ],
+    "antonym_ids": [
+      "es:hola:interjection",
+      "es:hola-1:interjection",
+      "es:ey:interjection"
+    ],
+    "sense_group": "es:adiós:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "es:hasta-pronto:phrase",
+    "word": "hasta pronto",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra o frase para despedirse."
+        ],
+        "examples": [
+          "hasta pronto."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-soon",
+    "sense_label": "hasta pronto",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/hasta pronto/",
+    "status": "needs_review",
+    "sense_group": "es:hasta-pronto:interjection"
+  },
+  {
+    "id": "es:hasta-luego:phrase",
+    "word": "hasta luego",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra o frase para despedirse."
+        ],
+        "examples": [
+          "hasta luego."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-later",
+    "sense_label": "hasta luego",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/hasta luego/",
+    "status": "needs_review",
+    "sense_group": "es:hasta-luego:interjection"
+  },
+  {
+    "id": "es:que-tengas-un-buen-dia:phrase",
+    "word": "que tengas un buen día",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un deseo de buen día o buena noche."
+        ],
+        "examples": [
+          "que tengas un buen día."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-day",
+    "sense_label": "que tengas un buen día",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/que tengas un buen día/",
+    "status": "needs_review",
+    "sense_group": "es:que-tengas-un-buen-día:interjection"
+  },
+  {
+    "id": "es:que-tengas-una-buena-noche:phrase",
+    "word": "que tengas una buena noche",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un deseo de buen día o buena noche."
+        ],
+        "examples": [
+          "que tengas una buena noche."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-evening",
+    "sense_label": "que tengas una buena noche",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/que tengas una buena noche/",
+    "status": "needs_review",
+    "sense_group": "es:que-tengas-una-buena-noche:interjection"
+  },
+  {
+    "id": "es:gracias-1:interjection",
+    "word": "gracias",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra que expresa agradecimiento."
+        ],
+        "examples": [
+          "gracias!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "thanks",
+    "sense_label": "gracias",
+    "transcription": "/gracias/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "es:gracias:interjection"
+    ],
+    "antonym_ids": [
+      "es:de-nada:phrase"
+    ],
+    "sense_group": "es:gracias:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "es:disculpe:phrase",
+    "word": "disculpe",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra para pedir disculpas."
+        ],
+        "examples": [
+          "disculpe."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "excuse-me",
+    "sense_label": "disculpe",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/disculpe/",
+    "status": "needs_review",
+    "sense_group": "es:disculpe:interjection"
+  },
+  {
+    "id": "es:no-te-preocupes:phrase",
+    "word": "no te preocupes",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una frase que indica que no hay problema."
+        ],
+        "examples": [
+          "no te preocupes."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "don-t-worry",
+    "sense_label": "no te preocupes",
+    "form": "phrase",
+    "transcription": "/no te preocupes/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "es:no-hay-problema:phrase",
+      "es:esta-bien:phrase"
+    ],
+    "sense_group": "es:no-te-preocupes:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "es:esta-bien:phrase",
+    "word": "está bien",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una frase que indica que no hay problema."
+        ],
+        "examples": [
+          "está bien."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "that-s-ok",
+    "sense_label": "está bien",
+    "form": "phrase",
+    "transcription": "/está bien/",
+    "status": "needs_review",
+    "synonym_ids": [
+      "es:no-hay-problema:phrase",
+      "es:no-te-preocupes:phrase"
+    ],
+    "sense_group": "es:está-bien:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "es:tal-vez:adverb",
+    "word": "tal vez",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra para expresar duda."
+        ],
+        "examples": [
+          "tal vez."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "adverb",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "maybe",
+    "sense_label": "tal vez",
+    "no_antonym": true,
+    "form": "adverb",
+    "transcription": "/tal vez/",
+    "status": "needs_review",
+    "sense_group": "es:tal-vez:adverb"
+  },
+  {
+    "id": "es:por-supuesto-1:phrase",
+    "word": "por supuesto",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Una palabra para mostrar acuerdo completo."
+        ],
+        "examples": [
+          "por supuesto."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "of-course",
+    "sense_label": "por supuesto",
+    "no_antonym": true,
+    "form": "phrase",
+    "transcription": "/por supuesto/",
+    "status": "needs_review",
+    "sense_group": "es:por-supuesto:interjection",
+    "sense_index": 1
   }
 ]

@@ -1234,6 +1234,8 @@
     "language": "ba",
     "level": "A1",
     "introduced_at": "A1",
+    "sense": "open",
+    "sense_label": "ябыҡ булмаған",
     "cefr_views": {
       "A1": {
         "definitions": [
@@ -1252,16 +1254,17 @@
         ]
       }
     },
-    "theme": "colors",
-    "sub_theme": "primary_colors",
+    "theme": "descriptors",
+    "sub_theme": "general",
     "updated": "2026-12-27",
     "emoji": "📖",
     "transliteration": "asıq",
     "pos": "adjective",
     "sense_group": "ba:асыҡ:adjective",
     "antonym_ids": [
-      "ba:quyy:adjective"
-    ]
+      "ba:yabyk:adjective"
+    ],
+    "sense_index": 2
   },
   {
     "id": "ba:yabyk:adjective",
@@ -3442,6 +3445,8 @@
     "language": "ba",
     "level": "A1",
     "introduced_at": "A1",
+    "sense": "thick",
+    "sense_label": "шыйыҡ түгел",
     "transliteration": "quyı",
     "cefr_views": {
       "A1": {
@@ -3453,15 +3458,14 @@
         ]
       }
     },
-    "theme": "colors",
-    "sub_theme": "primary_colors",
+    "theme": "descriptors",
+    "sub_theme": "quality_condition",
     "updated": "2026-12-27",
     "no_emoji": true,
     "pos": "adjective",
     "sense_group": "ba:ҡуйы:adjective",
-    "antonym_ids": [
-      "ba:asyk:adjective"
-    ]
+    "no_antonym": true,
+    "sense_index": 2
   },
   {
     "id": "ba:shayan:adjective",

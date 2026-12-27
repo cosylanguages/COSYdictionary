@@ -6,25 +6,25 @@ Each old string is an ID only when it exactly matches an existing entry id; ever
 kept as an unresolved term. Old `synonyms`/`antonyms` keys are removed, empty arrays are omitted,
 and `no_antonym` is removed when an antonym list is present.
 
-- Entries scanned: **58,447**
-- Files changed: **20**
+- Entries scanned: **58,665**
+- Files changed: **1**
 - Synonym items: **0** (0 IDs, 0 unresolved)
-- Antonym items: **50** (0 IDs, 50 unresolved)
-- `no_antonym` removed: **0**
+- Antonym items: **0** (0 IDs, 0 unresolved)
+- `no_antonym` removed: **1**
 
 | Language | Entries | Synonym items | Synonym IDs | Unresolved synonyms | Antonym items | Antonym IDs | Unresolved antonyms | `no_antonym` removed |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2261 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| br | 724 | 0 | 0 | 0 | 2 | 0 | 2 | 0 |
-| cv | 801 | 0 | 0 | 0 | 2 | 0 | 2 | 0 |
-| de | 3361 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| el | 3776 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| en | 18461 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| es | 2898 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| fr | 7888 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| hy | 1497 | 0 | 0 | 0 | 2 | 0 | 2 | 0 |
-| it | 4828 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| ka | 2920 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| pt | 2747 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| ru | 4040 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
-| tt | 2245 | 0 | 0 | 0 | 4 | 0 | 4 | 0 |
+| ba | 2282 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| br | 749 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| cv | 831 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| de | 3370 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| el | 3787 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| en | 18462 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+| es | 2915 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| fr | 7898 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| hy | 1520 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| it | 4838 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ka | 2935 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| pt | 2764 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ru | 4049 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| tt | 2265 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |

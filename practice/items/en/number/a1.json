@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "A1",
-  "count": 926,
+  "count": 930,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -146,8 +146,8 @@
         "entry": "vocabulary/en/index.html?word=address"
       },
       "tags": [
-        "general",
-        "miscellaneous"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -386,8 +386,8 @@
         "entry": "vocabulary/en/index.html?word=age"
       },
       "tags": [
-        "family",
-        "immediate_family"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -2881,8 +2881,8 @@
         "entry": "vocabulary/en/index.html?word=birthday"
       },
       "tags": [
-        "time",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -9988,6 +9988,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:date-of-birth-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "date of birth",
+        "transcription": "/date of birth/",
+        "definition": "The day, month and year a person was born."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« date of birth » has a singular and a plural: « dates of birth ». Example: This is date of birth.",
+      "source": {
+        "entry": "en:date-of-birth-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=date%20of%20birth"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:date:noun#number",
       "owner": "COSYdictionary",
       "lang": "en",
@@ -11756,8 +11803,8 @@
         "entry": "vocabulary/en/index.html?word=email%20address"
       },
       "tags": [
-        "technology",
-        "devices_hardware"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -11804,8 +11851,8 @@
         "entry": "vocabulary/en/index.html?word=email"
       },
       "tags": [
-        "technology",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -12673,6 +12720,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:family-name:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "family name",
+        "transcription": "/family name/",
+        "definition": "A person’s surname."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« family name » has a singular and a plural: « family names ». Example: This is family name.",
+      "source": {
+        "entry": "en:family-name:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=family%20name"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:family:noun#number",
       "owner": "COSYdictionary",
       "lang": "en",
@@ -13480,8 +13574,8 @@
         "entry": "vocabulary/en/index.html?word=first%20name"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -14536,8 +14630,8 @@
         "entry": "vocabulary/en/index.html?word=full%20name"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -20195,8 +20289,8 @@
         "entry": "vocabulary/en/index.html?word=last%20name"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -22979,6 +23073,53 @@
       "tags": [
         "housing",
         "appliances"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:middle-name:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "middle name",
+        "transcription": "/middle name/",
+        "definition": "A name placed between a person’s first and last name."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« middle name » has a singular and a plural: « middle names ». Example: This is middle name.",
+      "source": {
+        "entry": "en:middle-name:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=middle%20name"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -27675,8 +27816,8 @@
         "entry": "vocabulary/en/index.html?word=phone%20number"
       },
       "tags": [
-        "technology",
-        "devices_hardware"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -29165,6 +29306,53 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:postcode-1:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "postcode",
+        "transcription": "/postcode/",
+        "definition": "A code used for postal delivery."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« postcode » has a singular and a plural: « postcodes ». Example: This is postcode.",
+      "source": {
+        "entry": "en:postcode-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=postcode"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -37604,8 +37792,8 @@
         "entry": "vocabulary/en/index.html?word=surname"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {

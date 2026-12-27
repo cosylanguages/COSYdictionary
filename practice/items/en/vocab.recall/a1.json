@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1785,
+  "count": 1792,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -245,8 +245,8 @@
         "entry": "vocabulary/en/index.html?word=address"
       },
       "tags": [
-        "general",
-        "miscellaneous"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -488,8 +488,8 @@
         "entry": "vocabulary/en/index.html?word=age"
       },
       "tags": [
-        "family",
-        "immediate_family"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -3620,8 +3620,8 @@
         "entry": "vocabulary/en/index.html?word=birthday"
       },
       "tags": [
-        "time",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -5268,7 +5268,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -9566,6 +9566,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "en:date-of-birth-1:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "The day, month and year a person was born."
+      },
+      "answer": "date of birth",
+      "explain": "« date of birth » means: The day, month and year a person was born. Example: This is date of birth.",
+      "source": {
+        "entry": "en:date-of-birth-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=date%20of%20birth"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "en:date:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "en",
@@ -11990,8 +12017,8 @@
         "entry": "vocabulary/en/index.html?word=email%20address"
       },
       "tags": [
-        "technology",
-        "devices_hardware"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -12017,8 +12044,8 @@
         "entry": "vocabulary/en/index.html?word=email"
       },
       "tags": [
-        "technology",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -13072,6 +13099,33 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:family-name:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "A person’s surname."
+      },
+      "answer": "family name",
+      "explain": "« family name » means: A person’s surname. Example: This is family name.",
+      "source": {
+        "entry": "en:family-name:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=family%20name"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -14231,8 +14285,8 @@
         "entry": "vocabulary/en/index.html?word=first%20name"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -15797,8 +15851,8 @@
         "entry": "vocabulary/en/index.html?word=full%20name"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -16743,7 +16797,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -16770,7 +16824,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -16797,7 +16851,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -16824,7 +16878,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -16878,7 +16932,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -18390,7 +18444,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -18687,7 +18741,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -18714,7 +18768,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -21791,8 +21845,8 @@
         "entry": "vocabulary/en/index.html?word=last%20name"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -23897,8 +23951,8 @@
         "entry": "vocabulary/en/index.html?word=maybe"
       },
       "tags": [
-        "grammar",
-        "general"
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -24385,6 +24439,33 @@
       "tags": [
         "housing",
         "appliances"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:middle-name:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "A name placed between a person’s first and last name."
+      },
+      "answer": "middle name",
+      "explain": "« middle name » means: A name placed between a person’s first and last name. Example: This is middle name.",
+      "source": {
+        "entry": "en:middle-name:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=middle%20name"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -26787,7 +26868,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -29729,8 +29810,8 @@
         "entry": "vocabulary/en/index.html?word=phone%20number"
       },
       "tags": [
-        "technology",
-        "devices_hardware"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -30513,7 +30594,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -30865,6 +30946,33 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:postcode-1:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "A code used for postal delivery."
+      },
+      "answer": "postcode",
+      "explain": "« postcode » means: A code used for postal delivery. Example: This is postcode.",
+      "source": {
+        "entry": "en:postcode-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=postcode"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -37803,7 +37911,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -39746,8 +39854,8 @@
         "entry": "vocabulary/en/index.html?word=surname"
       },
       "tags": [
-        "general",
-        "common_things"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -41124,7 +41232,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -42583,6 +42691,87 @@
       "tags": [
         "health",
         "conditions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:to-be-born-in:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "A phrase saying a person began life in a place."
+      },
+      "answer": "to be born in",
+      "explain": "« to be born in » means: A phrase saying a person began life in a place. Example: I use the phrase “to be born in”.",
+      "source": {
+        "entry": "en:to-be-born-in:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=to%20be%20born%20in"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:to-be-from:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "A phrase stating a person’s place of origin."
+      },
+      "answer": "to be from ...",
+      "explain": "« to be from ... » means: A phrase stating a person’s place of origin. Example: I use the phrase “to be from ...”.",
+      "source": {
+        "entry": "en:to-be-from:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=to%20be%20from%20..."
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:to-be-years-old:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "A phrase stating a person’s age in years."
+      },
+      "answer": "to be ... years old",
+      "explain": "« to be ... years old » means: A phrase stating a person’s age in years. Example: I use the phrase “to be ... years old”.",
+      "source": {
+        "entry": "en:to-be-years-old:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=to%20be%20...%20years%20old"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -47820,7 +48009,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {

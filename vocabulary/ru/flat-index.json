@@ -1,4 +1,10 @@
 {
+  "... лет": [
+    {
+      "id": "ru:let:phrase",
+      "field": "word"
+    }
+  ],
   "in dubio pro reo": [
     {
       "id": "ru:in-dubio-pro-reo:noun",
@@ -227,9 +233,21 @@
       "field": "word"
     }
   ],
+  "адрес электронной почты": [
+    {
+      "id": "ru:adres-elektronnoy-pochty:noun",
+      "field": "word"
+    }
+  ],
   "адреса": [
     {
       "id": "ru:adres:noun",
+      "field": "plural_form"
+    }
+  ],
+  "адреса электронной почты": [
+    {
+      "id": "ru:adres-elektronnoy-pochty:noun",
       "field": "plural_form"
     }
   ],
@@ -3817,6 +3835,12 @@
       "field": "word"
     }
   ],
+  "всё в порядке": [
+    {
+      "id": "ru:vsyo-v-poryadke:phrase",
+      "field": "word"
+    }
+  ],
   "всё-таки": [
     {
       "id": "ru:vsyo-taki:particle",
@@ -5289,6 +5313,12 @@
       "field": "word"
     }
   ],
+  "дата рождения": [
+    {
+      "id": "ru:data-rozhdeniya:noun",
+      "field": "word"
+    }
+  ],
   "датские": [
     {
       "id": "ru:datskiy:adjective",
@@ -5328,6 +5358,12 @@
   "даты": [
     {
       "id": "ru:data:noun",
+      "field": "plural_form"
+    }
+  ],
+  "даты рождения": [
+    {
+      "id": "ru:data-rozhdeniya:noun",
       "field": "plural_form"
     }
   ],
@@ -6447,6 +6483,12 @@
       "field": "word"
     }
   ],
+  "до встречи": [
+    {
+      "id": "ru:do-vstrechi:phrase",
+      "field": "word"
+    }
+  ],
   "до свидания": [
     {
       "id": "ru:do-svidaniya:phrase",
@@ -6460,6 +6502,10 @@
     }
   ],
   "до скорого": [
+    {
+      "id": "ru:do-skorogo-1:phrase",
+      "field": "word"
+    },
     {
       "id": "ru:do-skorogo:phrase",
       "field": "word"
@@ -6528,6 +6574,12 @@
   "добрый вечер": [
     {
       "id": "ru:dobryi-vecher:phrase",
+      "field": "word"
+    }
+  ],
+  "добрый день": [
+    {
+      "id": "ru:dobryy-den:phrase",
       "field": "word"
     }
   ],
@@ -11229,6 +11281,10 @@
     {
       "id": "ru:konechno:adverb",
       "field": "word"
+    },
+    {
+      "id": "ru:konechno:phrase",
+      "field": "word"
     }
   ],
   "конкурентоспособность": [
@@ -14839,6 +14895,12 @@
       "field": "word"
     }
   ],
+  "не волнуйтесь": [
+    {
+      "id": "ru:ne-volnuytes:phrase",
+      "field": "word"
+    }
+  ],
   "не за горами": [
     {
       "id": "ru:ne-za-gorami:phrase",
@@ -17885,6 +17947,18 @@
       "field": "plural_form"
     }
   ],
+  "отчества": [
+    {
+      "id": "ru:otchestvo:noun",
+      "field": "plural_form"
+    }
+  ],
+  "отчество": [
+    {
+      "id": "ru:otchestvo:noun",
+      "field": "word"
+    }
+  ],
   "отчуждать": [
     {
       "id": "ru:otchuzhdat:verb",
@@ -20475,9 +20549,21 @@
       "field": "plural_form"
     }
   ],
+  "полное имя": [
+    {
+      "id": "ru:polnoe-imya:noun",
+      "field": "word"
+    }
+  ],
   "полные": [
     {
       "id": "ru:polnyi:adjective",
+      "field": "plural_form"
+    }
+  ],
+  "полные имена": [
+    {
+      "id": "ru:polnoe-imya:noun",
       "field": "plural_form"
     }
   ],
@@ -21381,6 +21467,12 @@
       "field": "word"
     }
   ],
+  "почтовые индексы": [
+    {
+      "id": "ru:pochtovyy-indeks:noun",
+      "field": "plural_form"
+    }
+  ],
   "почтовые конверты": [
     {
       "id": "ru:pochtovyi-konvert:noun",
@@ -21397,6 +21489,12 @@
     {
       "id": "ru:pochtovyy-yashchik:noun",
       "field": "plural_form"
+    }
+  ],
+  "почтовый индекс": [
+    {
+      "id": "ru:pochtovyy-indeks:noun",
+      "field": "word"
     }
   ],
   "почтовый конверт": [
@@ -24641,6 +24739,12 @@
       "field": "word"
     }
   ],
+  "родился в": [
+    {
+      "id": "ru:rodilsya-v:phrase",
+      "field": "word"
+    }
+  ],
   "родители": [
     {
       "id": "ru:roditel:noun",
@@ -27258,6 +27362,10 @@
     }
   ],
   "спасибо": [
+    {
+      "id": "ru:spasibo-1:interjection",
+      "field": "word"
+    },
     {
       "id": "ru:spasibo:interjection",
       "field": "word"
@@ -30961,11 +31069,27 @@
   ],
   "фамилии": [
     {
+      "id": "ru:familiya-1:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "ru:familiya-2:noun",
+      "field": "plural_form"
+    },
+    {
       "id": "ru:familiya:noun",
       "field": "plural_form"
     }
   ],
   "фамилия": [
+    {
+      "id": "ru:familiya-1:noun",
+      "field": "word"
+    },
+    {
+      "id": "ru:familiya-2:noun",
+      "field": "word"
+    },
     {
       "id": "ru:familiya:noun",
       "field": "word"
@@ -31553,7 +31677,17 @@
       "field": "word"
     }
   ],
+  "хорошего вечера": [
+    {
+      "id": "ru:khoroshego-vechera:phrase",
+      "field": "word"
+    }
+  ],
   "хорошего дня": [
+    {
+      "id": "ru:khoroshego-dnya-1:phrase",
+      "field": "word"
+    },
     {
       "id": "ru:khoroshego-dnya:phrase",
       "field": "word"
@@ -32871,8 +33005,18 @@
   ],
   "электронная почта": [
     {
+      "id": "ru:elektronnaya-pochta-1:noun",
+      "field": "word"
+    },
+    {
       "id": "ru:elektronnaya-pochta:noun",
       "field": "word"
+    }
+  ],
+  "электронные почты": [
+    {
+      "id": "ru:elektronnaya-pochta-1:noun",
+      "field": "plural_form"
     }
   ],
   "электропроводка": [
@@ -33090,6 +33234,12 @@
   "я": [
     {
       "id": "ru:ya:pronoun",
+      "field": "word"
+    }
+  ],
+  "я из": [
+    {
+      "id": "ru:ya-iz:phrase",
       "field": "word"
     }
   ],

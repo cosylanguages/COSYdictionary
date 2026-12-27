@@ -1829,6 +1829,29 @@
     "transitivity": "intransitive"
   },
   {
+    "id": "ka:ar-inerviulo:phrase",
+    "word": "არ ინერვიულო",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის."
+        ],
+        "examples": [
+          "არ ინერვიულო."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "არ ინერვიულო",
+    "transliteration": "ar inerviulo"
+  },
+  {
     "id": "ka:ar-motsoneba:phrase",
     "word": "არ მოწონება",
     "level": "A1",
@@ -1897,7 +1920,8 @@
     "unit_type": "word",
     "morphology": {},
     "theme": "communication",
-    "sub_theme": "courtesy",
+    "sub_theme": "social_expressions",
+    "sense_label": "არა",
     "transliteration": "ara"
   },
   {
@@ -1942,6 +1966,29 @@
     "transliteration": "aramdgradi"
   },
   {
+    "id": "ka:araper-shuashia:phrase",
+    "word": "არაფერ შუაშია",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის."
+        ],
+        "examples": [
+          "არაფერ შუაშია."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "არაფერ შუაშია",
+    "transliteration": "araper shuashia"
+  },
+  {
     "id": "ka:arapris:interjection",
     "word": "არაფრის",
     "emoji": "🤗",
@@ -1962,7 +2009,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "არაფრის",
     "transliteration": "arapris"
   },
   {
@@ -2473,6 +2521,31 @@
     "valency": [
       "sth"
     ]
+  },
+  {
+    "id": "ka:asaki:noun",
+    "word": "ასაკი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "პირის прожිතი წლების რაოდენობა."
+        ],
+        "examples": [
+          "ეს არის ასაკი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "ასაკი",
+    "transliteration": "asaki",
+    "plural_form": "ასაკები",
+    "countability": "countable"
   },
   {
     "id": "ka:aseuli:noun",
@@ -4304,6 +4377,26 @@
     "countability": "uncountable"
   },
   {
+    "id": "ka:beji:adjective",
+    "word": "ბეჟი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ღია ყავისფერი."
+        ],
+        "examples": [
+          "ბეჟი კაბა ძალიან ლამაზია."
+        ]
+      }
+    },
+    "pos": "adjective",
+    "theme": "colors",
+    "sub_theme": "general",
+    "transliteration": "beji"
+  },
+  {
     "id": "ka:belgia:noun",
     "word": "ბელგია",
     "emoji": "🇧🇪",
@@ -4933,7 +5026,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "ბოდიში",
     "transliteration": "bodishi"
   },
   {
@@ -7045,10 +7139,36 @@
     "form": "noun",
     "pos": "noun",
     "unit_type": "compound",
-    "theme": "activities",
-    "sub_theme": "events",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "დაბადების დღე",
     "transliteration": "dabadebis dghe",
     "plural_form": "დაბადების დღეები",
+    "countability": "countable"
+  },
+  {
+    "id": "ka:dabadebis-tarighi:noun",
+    "word": "დაბადების თარიღი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "დაბადების დღე, თვე და წელი."
+        ],
+        "examples": [
+          "ეს არის დაბადების თარიღი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "დაბადების თარიღი",
+    "transliteration": "dabadebis tarighi",
+    "plural_form": "დაბადების თარიღები",
     "countability": "countable"
   },
   {
@@ -7284,6 +7404,30 @@
     "theme": "emotions",
     "sub_theme": "general",
     "transliteration": "daghlili"
+  },
+  {
+    "id": "ka:daibada:verb",
+    "word": "დაიბადა",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ფრაზა, რომელიც ასახავს დაბადების ადგილს."
+        ],
+        "examples": [
+          "ვიყენებ ფრაზას «დაიბადა»."
+        ]
+      }
+    },
+    "form": "verb",
+    "pos": "verb",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "დაიბადა",
+    "transliteration": "daibada",
+    "transitivity": "intransitive"
   },
   {
     "id": "ka:dajavshna:verb",
@@ -7944,6 +8088,29 @@
     "transliteration": "dana",
     "plural_form": "დანები",
     "countability": "countable"
+  },
+  {
+    "id": "ka:danaa:postposition",
+    "word": "...დანაა",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ფრაზა, რომელიც ასახავს პირის წარმოშობას."
+        ],
+        "examples": [
+          "ვიყენებ ფრაზას «...დანაა»."
+        ]
+      }
+    },
+    "form": "postposition",
+    "pos": "postposition",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "...დანაა",
+    "transliteration": "...danaa"
   },
   {
     "id": "ka:danakva:verb",
@@ -9761,7 +9928,8 @@
     "unit_type": "word",
     "morphology": {},
     "theme": "communication",
-    "sub_theme": "courtesy",
+    "sub_theme": "social_expressions",
+    "sense_label": "დიახ",
     "transliteration": "diakh"
   },
   {
@@ -9988,7 +10156,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "დილა მშვიდობისა",
     "transliteration": "dila mshvidobisa"
   },
   {
@@ -11601,6 +11770,31 @@
     "countability": "countable"
   },
   {
+    "id": "ka:elektronuli-posta:noun",
+    "word": "ელექტრონული ფოსტა",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ელექტრონული შეტყობინებების გაგზავნის სისტემა."
+        ],
+        "examples": [
+          "ეს არის ელექტრონული ფოსტა."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "ელექტრონული ფოსტა",
+    "transliteration": "elektronuli posta",
+    "plural_form": "ელექტრონული ფოსტები",
+    "countability": "countable"
+  },
+  {
     "id": "ka:elektronuli-puli:noun",
     "word": "ელექტრონული ფული",
     "emoji": "📱",
@@ -11669,6 +11863,31 @@
     "sub_theme": "general",
     "transliteration": "elposta",
     "plural_form": "ელფოსტები",
+    "countability": "countable"
+  },
+  {
+    "id": "ka:elpostis-misamarti:noun",
+    "word": "ელფოსტის მისამართი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ელექტრონული შეტყობინებების მისამართი."
+        ],
+        "examples": [
+          "ეს არის ელფოსტის მისამართი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "ელფოსტის მისამართი",
+    "transliteration": "elpostis misamarti",
+    "plural_form": "ელფოსტის მისამართები",
     "countability": "countable"
   },
   {
@@ -12369,6 +12588,33 @@
     "theme": "descriptors",
     "sub_theme": "general",
     "transliteration": "ezoteruli"
+  },
+  {
+    "id": "ka:feradeba:verb",
+    "word": "ფერადება",
+    "emoji": "🎨",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "რაღაცას ფერის მიცემა."
+        ],
+        "examples": [
+          "მხატვარი კედელს ფერადებს."
+        ]
+      }
+    },
+    "form": "verb",
+    "pos": "verb",
+    "unit_type": "word",
+    "theme": "colors",
+    "sub_theme": "general",
+    "transliteration": "feradeba",
+    "transitivity": "transitive",
+    "valency": [
+      "sth"
+    ]
   },
   {
     "id": "ka:gabrazebuli:adjective",
@@ -13083,6 +13329,28 @@
     ]
   },
   {
+    "id": "ka:gamarjoba-1:interjection",
+    "word": "გამარჯობა",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "მისალმების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "გამარჯობა!"
+        ]
+      }
+    },
+    "pos": "interjection",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "გამარჯობა",
+    "transliteration": "gamarjoba"
+  },
+  {
     "id": "ka:gamarjoba:interjection",
     "word": "გამარჯობა",
     "emoji": "👋",
@@ -13104,7 +13372,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "გამარჯობა",
     "transliteration": "gamarjoba"
   },
   {
@@ -16001,7 +16270,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "greetings",
+    "sub_theme": "social_expressions",
+    "sense_label": "ღამე მშვიდობისა",
     "transliteration": "ghame mshvidobisa"
   },
   {
@@ -16624,6 +16894,27 @@
     "countability": "countable"
   },
   {
+    "id": "ka:gia-1:adjective",
+    "word": "ღია",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ნათელი ფერი."
+        ],
+        "examples": [
+          "ღია ლურჯი ფერი ძალიან ლამაზია."
+        ]
+      }
+    },
+    "pos": "adjective",
+    "theme": "colors",
+    "sub_theme": "general",
+    "sense_label": "ღია ფერი",
+    "transliteration": "ghia"
+  },
+  {
     "id": "ka:gia:adjective",
     "word": "ღია",
     "emoji": "📖",
@@ -16648,8 +16939,9 @@
       }
     },
     "pos": "adjective",
-    "theme": "colors",
+    "theme": "descriptors",
     "sub_theme": "general",
+    "sense_label": "არა დაკეტილი",
     "transliteration": "ghia"
   },
   {
@@ -16789,7 +17081,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "გმადლობთ",
     "transliteration": "gmadlobt"
   },
   {
@@ -17115,7 +17408,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "გთხოვ",
     "transliteration": "gtkhov"
   },
   {
@@ -17386,6 +17680,81 @@
     "sub_theme": "temperature_climate",
     "transliteration": "gvalva",
     "plural_form": "გვალვები",
+    "countability": "countable"
+  },
+  {
+    "id": "ka:gvari-1:noun",
+    "word": "გვარი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ოჯახის საერთო სახელი."
+        ],
+        "examples": [
+          "ეს არის გვარი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "გვარი",
+    "transliteration": "gvari",
+    "plural_form": "გვარები",
+    "countability": "countable"
+  },
+  {
+    "id": "ka:gvari-2:noun",
+    "word": "გვარი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ოჯახის საერთო სახელი."
+        ],
+        "examples": [
+          "ეს არის გვარი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "გვარი",
+    "transliteration": "gvari",
+    "plural_form": "გვარები",
+    "countability": "countable"
+  },
+  {
+    "id": "ka:gvari-3:noun",
+    "word": "გვარი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ოჯახის საერთო სახელი."
+        ],
+        "examples": [
+          "ეს არის გვარი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "გვარი",
+    "transliteration": "gvari",
+    "plural_form": "გვარები",
     "countability": "countable"
   },
   {
@@ -17743,6 +18112,28 @@
     "valency": [
       "sth"
     ]
+  },
+  {
+    "id": "ka:hei-1:interjection",
+    "word": "ჰეი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "მისალმების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "ჰეი!"
+        ]
+      }
+    },
+    "pos": "interjection",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "ჰეი",
+    "transliteration": "hei"
   },
   {
     "id": "ka:hei:interjection",
@@ -20409,6 +20800,75 @@
     "transliteration": "kardigani",
     "plural_form": "კარდიგანები",
     "countability": "countable"
+  },
+  {
+    "id": "ka:kargi-dghe-gkondes:phrase",
+    "word": "კარგი დღე გქონდეს",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "კარგი დღე ან საღამო გქონდეს."
+        ],
+        "examples": [
+          "კარგი დღე გქონდეს."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "კარგი დღე გქონდეს",
+    "transliteration": "kargi dghe gkondes"
+  },
+  {
+    "id": "ka:kargi-dghe:phrase",
+    "word": "კარგი დღე",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "მისალმების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "კარგი დღე."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "კარგი დღე",
+    "transliteration": "kargi dghe"
+  },
+  {
+    "id": "ka:kargi-saghamo-gkondes:phrase",
+    "word": "კარგი საღამო გქონდეს",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "კარგი დღე ან საღამო გქონდეს."
+        ],
+        "examples": [
+          "კარგი საღამო გქონდეს."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "კარგი საღამო გქონდეს",
+    "transliteration": "kargi saghamo gkondes"
   },
   {
     "id": "ka:kargi:adjective",
@@ -26162,6 +26622,29 @@
     "countability": "countable"
   },
   {
+    "id": "ka:male-shevkhvdebit:phrase",
+    "word": "მალე შევხვდებით",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "დამშვიდობების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "მალე შევხვდებით."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "მალე შევხვდებით",
+    "transliteration": "male shevkhvdebit"
+  },
+  {
     "id": "ka:male:adverb",
     "word": "მალე",
     "level": "A1",
@@ -26460,7 +26943,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "courtesy",
+    "sub_theme": "social_expressions",
+    "sense_label": "მაპატიეთ",
     "transliteration": "mapatiet"
   },
   {
@@ -29593,6 +30077,31 @@
     "countability": "countable"
   },
   {
+    "id": "ka:misamarti-1:noun",
+    "word": "მისამართი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ადგილი, სადაც პირი ცხოვრობს ან ფოსტას იღებს."
+        ],
+        "examples": [
+          "ეს არის მისამართი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "მისამართი",
+    "transliteration": "misamarti",
+    "plural_form": "მისამართები",
+    "countability": "countable"
+  },
+  {
     "id": "ka:misamarti:noun",
     "word": "მისამართი",
     "emoji": "🏠",
@@ -30781,6 +31290,29 @@
     "sub_theme": "miscellaneous",
     "transliteration": "mogoneba",
     "countability": "countable"
+  },
+  {
+    "id": "ka:mogvianebit-shevkhvdebit:phrase",
+    "word": "მოგვიანებით შევხვდებით",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "დამშვიდობების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "მოგვიანებით შევხვდებით."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "მოგვიანებით შევხვდებით",
+    "transliteration": "mogvianebit shevkhvdebit"
   },
   {
     "id": "ka:mogzauri:noun",
@@ -34765,6 +35297,28 @@
     ]
   },
   {
+    "id": "ka:nakhvamdis:interjection",
+    "word": "ნახვამდის",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "დამშვიდობების სიტყვა ან ფრაზა."
+        ],
+        "examples": [
+          "ნახვამდის!"
+        ]
+      }
+    },
+    "pos": "interjection",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "ნახვამდის",
+    "transliteration": "nakhvamdis"
+  },
+  {
     "id": "ka:naklebi:adjective",
     "word": "ნაკლები",
     "level": "A1",
@@ -34829,7 +35383,8 @@
     "pos": "interjection",
     "unit_type": "word",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "ნახვამდის",
     "transliteration": "nakhvamdis"
   },
   {
@@ -41833,7 +42388,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
+    "sense_label": "პრობლემა არ არის",
     "transliteration": "problema ar aris"
   },
   {
@@ -43422,6 +43978,29 @@
     "theme": "colors",
     "sub_theme": "general",
     "transliteration": "qviteli"
+  },
+  {
+    "id": "ka:ra-tkma-unda:phrase",
+    "word": "რა თქმა უნდა",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "სრული შეთანხმების სიტყვა."
+        ],
+        "examples": [
+          "რა თქმა უნდა."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "interjection",
+    "unit_type": "formula",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "რა თქმა უნდა",
+    "transliteration": "ra tkma unda"
   },
   {
     "id": "ka:ra:pronoun",
@@ -46099,7 +46678,8 @@
     "pos": "interjection",
     "unit_type": "formula",
     "theme": "communication",
-    "sub_theme": "greetings",
+    "sub_theme": "social_expressions",
+    "sense_label": "საღამო მშვიდობისა",
     "transliteration": "saghamo mshvidobisa"
   },
   {
@@ -46589,7 +47169,8 @@
     "form": "noun",
     "pos": "noun",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "personal_info",
+    "sense_label": "სახელი",
     "transliteration": "sakheli",
     "plural_form": "სახელები",
     "countability": "countable"
@@ -50128,6 +50709,31 @@
     "sub_theme": "personal_items",
     "transliteration": "saponi",
     "plural_form": "საპონები",
+    "countability": "countable"
+  },
+  {
+    "id": "ka:saposto-indeksi:noun",
+    "word": "საფოსტო ინდექსი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "კოდი საფოსტო доставისთვის."
+        ],
+        "examples": [
+          "ეს არის საფოსტო ინდექსი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "საფოსტო ინდექსი",
+    "transliteration": "saposto indeksi",
+    "plural_form": "საფოსტო ინდექსები",
     "countability": "countable"
   },
   {
@@ -54096,6 +54702,29 @@
     "countability": "countable"
   },
   {
+    "id": "ka:shesadzloa:adverb",
+    "word": "შესაძლოა",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "გაურკვევლობის სიტყვა."
+        ],
+        "examples": [
+          "შესაძლოა."
+        ]
+      }
+    },
+    "form": "adverb",
+    "pos": "adverb",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "sense_label": "შესაძლოა",
+    "transliteration": "shesadzloa"
+  },
+  {
     "id": "ka:shesakheb:postposition",
     "word": "შესახებ",
     "level": "A2",
@@ -54963,6 +55592,31 @@
     "theme": "general",
     "sub_theme": "miscellaneous",
     "transliteration": "shtambechdaoba",
+    "countability": "countable"
+  },
+  {
+    "id": "ka:shua-sakheli:noun",
+    "word": "შუა სახელი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "სახელი პირველი სახელისა და გვარის შორის."
+        ],
+        "examples": [
+          "ეს არის შუა სახელი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "შუა სახელი",
+    "transliteration": "shua sakheli",
+    "plural_form": "შუა სახელები",
     "countability": "countable"
   },
   {
@@ -58535,6 +59189,31 @@
     "transliteration": "sruli ganakveti"
   },
   {
+    "id": "ka:sruli-sakheli:noun",
+    "word": "სრული სახელი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "პირის ყველა სახელის ერთობლივი ფორმა."
+        ],
+        "examples": [
+          "ეს არის სრული სახელი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "სრული სახელი",
+    "transliteration": "sruli sakheli",
+    "plural_form": "სრული სახელები",
+    "countability": "countable"
+  },
+  {
     "id": "ka:sruliad-logikuri:adjective",
     "word": "სრულიად ლოგიკური",
     "emoji": "🧠",
@@ -60730,6 +61409,31 @@
     "sub_theme": "devices_hardware",
     "transliteration": "teleponi",
     "plural_form": "ტელეფონები",
+    "countability": "countable"
+  },
+  {
+    "id": "ka:teleponis-nomeri:noun",
+    "word": "ტელეფონის ნომერი",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ნომერი პირის დარეკვისთვის."
+        ],
+        "examples": [
+          "ეს არის ტელეფონის ნომერი."
+        ]
+      }
+    },
+    "form": "noun",
+    "pos": "noun",
+    "unit_type": "word",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "ტელეფონის ნომერი",
+    "transliteration": "teleponis nomeri",
+    "plural_form": "ტელეფონის ნომრები",
     "countability": "countable"
   },
   {
@@ -63836,6 +64540,29 @@
     "transliteration": "tskhviri",
     "plural_form": "ცხვირები",
     "countability": "countable"
+  },
+  {
+    "id": "ka:tslisaa:phrase",
+    "word": "... წლისაა",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ფრაზა, რომელიც ასახავს პირის ასაკს."
+        ],
+        "examples": [
+          "ვიყენებ ფრაზას «... წლისაა»."
+        ]
+      }
+    },
+    "form": "phrase",
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "sense_label": "... წლისაა",
+    "transliteration": "... tslisaa"
   },
   {
     "id": "ka:tsliuri:adjective",

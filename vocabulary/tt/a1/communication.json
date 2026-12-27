@@ -18,14 +18,23 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-13",
-    "no_antonym": true,
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
     "transliteration": "isanmesez",
-    "sense_group": "tt:исәнмесез:interjection"
+    "sense_group": "tt:исәнмесез:interjection",
+    "sense": "hello",
+    "sense_label": "исәнмесез",
+    "synonym_ids": [
+      "tt:salam:interjection",
+      "tt:ey-1:interjection"
+    ],
+    "antonym_ids": [
+      "tt:sau-bulygyz:phrase",
+      "tt:sau-bul:phrase"
+    ]
   },
   {
     "id": "tt:sau-bulygyz:phrase",
@@ -46,14 +55,23 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "no_antonym": true,
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
     "transliteration": "sau bulygyz",
-    "sense_group": "tt:сау-булыгыз:interjection"
+    "sense_group": "tt:сау-булыгыз:interjection",
+    "sense": "goodbye",
+    "sense_label": "сау булыгыз",
+    "synonym_ids": [
+      "tt:sau-bul:phrase"
+    ],
+    "antonym_ids": [
+      "tt:isanmesez:interjection",
+      "tt:salam:interjection",
+      "tt:ey-1:interjection"
+    ]
   },
   {
     "id": "tt:rakhmat:noun",
@@ -103,14 +121,16 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
     "transliteration": "khaerle irta",
-    "sense_group": "tt:хәерле-иртә:interjection"
+    "sense_group": "tt:хәерле-иртә:interjection",
+    "sense": "good-morning",
+    "sense_label": "хәерле иртә"
   },
   {
     "id": "tt:dus:noun",
@@ -305,19 +325,25 @@
     },
     "emoji": "🙏",
     "theme": "communication",
-    "sub_theme": "general",
+    "sub_theme": "social_expressions",
     "register": "neutral",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-18",
+    "updated": "2026-12-27",
     "transliteration": "rakhmat",
     "sense_group": "tt:рәхмәт:interjection",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "thank-you",
+    "sense_label": "рәхмәт",
+    "synonym_ids": [
+      "tt:rakhmat-1:interjection"
+    ],
     "antonym_ids": [
       "tt:rakhmat-tugel:phrase"
-    ]
+    ],
+    "sense_index": 1
   },
   {
     "id": "tt:zhavap:noun",
@@ -431,8 +457,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "word",
     "sense_group": "tt:сәлам:interjection",
@@ -440,11 +466,18 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "antonym_ids": [
-      "tt:sau-bul:phrase"
-    ],
     "unresolved_synonyms": [
       "саумысыз"
+    ],
+    "sense": "hi",
+    "sense_label": "сәлам",
+    "synonym_ids": [
+      "tt:isanmesez:interjection",
+      "tt:ey-1:interjection"
+    ],
+    "antonym_ids": [
+      "tt:sau-bulygyz:phrase",
+      "tt:sau-bul:phrase"
     ]
   },
   {
@@ -469,8 +502,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "tt:сау-бул:interjection",
@@ -478,8 +511,15 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "bye",
+    "sense_label": "сау бул",
+    "synonym_ids": [
+      "tt:sau-bulygyz:phrase"
+    ],
     "antonym_ids": [
-      "tt:salam:interjection"
+      "tt:isanmesez:interjection",
+      "tt:salam:interjection",
+      "tt:ey-1:interjection"
     ]
   },
   {
@@ -503,8 +543,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
@@ -512,7 +552,9 @@
     "status": "needs_review",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
-    ]
+    ],
+    "sense": "please",
+    "sense_label": "зинһар"
   },
   {
     "id": "tt:rakhmat-tugel:phrase",
@@ -536,8 +578,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "tt:рәхмәт-түгел:interjection",
@@ -545,8 +587,11 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "you-re-welcome",
+    "sense_label": "рәхмәт түгел",
     "antonym_ids": [
-      "tt:rakhmat:interjection"
+      "tt:rakhmat:interjection",
+      "tt:rakhmat-1:interjection"
     ]
   },
   {
@@ -570,8 +615,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "particle",
     "unit_type": "word",
     "sense_group": "tt:әйе:particle",
@@ -579,6 +624,8 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "yes",
+    "sense_label": "әйе",
     "antonym_ids": [
       "tt:yuk:particle"
     ]
@@ -604,8 +651,8 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "particle",
     "unit_type": "word",
     "sense_group": "tt:юк:particle",
@@ -613,6 +660,8 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
+    "sense": "no",
+    "sense_label": "юк",
     "antonym_ids": [
       "tt:aye:particle"
     ]
@@ -639,16 +688,22 @@
       }
     },
     "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-18",
-    "no_antonym": true,
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "tt:проблем-юк:interjection",
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
     ],
-    "status": "needs_review"
+    "status": "needs_review",
+    "sense": "no-problem",
+    "sense_label": "проблем юк",
+    "synonym_ids": [
+      "tt:borchylmagyz:phrase",
+      "tt:bary-da-yakhshy:phrase"
+    ],
+    "no_antonym": true
   },
   {
     "id": "tt:tanyu:phrase",
@@ -682,5 +737,490 @@
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l2-who-is-it"
     ],
     "status": "needs_review"
+  },
+  {
+    "id": "tt:ey-1:interjection",
+    "word": "эй",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кеше белән очрашканда әйтелә торган сәламләү сүзе."
+        ],
+        "examples": [
+          "эй!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "hey",
+    "sense_label": "эй",
+    "transliteration": "ey",
+    "status": "needs_review",
+    "synonym_ids": [
+      "tt:isanmesez:interjection",
+      "tt:salam:interjection"
+    ],
+    "antonym_ids": [
+      "tt:sau-bulygyz:phrase",
+      "tt:sau-bul:phrase"
+    ],
+    "sense_group": "tt:эй:interjection"
+  },
+  {
+    "id": "tt:khaerle-kon:phrase",
+    "word": "хәерле көн",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кеше белән очрашканда әйтелә торган сәламләү сүзе."
+        ],
+        "examples": [
+          "хәерле көн."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-afternoon",
+    "sense_label": "хәерле көн",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "khaerle kon",
+    "status": "needs_review",
+    "sense_group": "tt:хәерле-көн:interjection"
+  },
+  {
+    "id": "tt:khaerle-kich:phrase",
+    "word": "хәерле кич",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кеше белән очрашканда әйтелә торган сәламләү сүзе."
+        ],
+        "examples": [
+          "хәерле кич."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-evening",
+    "sense_label": "хәерле кич",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "khaerle kich",
+    "status": "needs_review",
+    "sense_group": "tt:хәерле-кич:interjection"
+  },
+  {
+    "id": "tt:khaerle-ton:phrase",
+    "word": "хәерле төн",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кеше белән очрашканда әйтелә торган сәламләү сүзе."
+        ],
+        "examples": [
+          "хәерле төн."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "good-night",
+    "sense_label": "хәерле төн",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "khaerle ton",
+    "status": "needs_review",
+    "sense_group": "tt:хәерле-төн:interjection"
+  },
+  {
+    "id": "tt:tizdan-kureshabez:phrase",
+    "word": "тиздән күрешәбез",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кеше белән саубуллашканда әйтелә торган сүз."
+        ],
+        "examples": [
+          "тиздән күрешәбез."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-soon",
+    "sense_label": "тиздән күрешәбез",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "tizdan kureshabez",
+    "status": "needs_review",
+    "sense_group": "tt:тиздән-күрешәбез:interjection"
+  },
+  {
+    "id": "tt:songrak-kureshabez:phrase",
+    "word": "соңрак күрешәбез",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кеше белән саубуллашканда әйтелә торган сүз."
+        ],
+        "examples": [
+          "соңрак күрешәбез."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "see-you-later",
+    "sense_label": "соңрак күрешәбез",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "songrak kureshabez",
+    "status": "needs_review",
+    "sense_group": "tt:соңрак-күрешәбез:interjection"
+  },
+  {
+    "id": "tt:khaerle-kon-utsen:phrase",
+    "word": "хәерле көн үтсен",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Көнне яки кичне яхшы үткәрүне теләүче сүз."
+        ],
+        "examples": [
+          "хәерле көн үтсен."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-day",
+    "sense_label": "хәерле көн үтсен",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "khaerle kon utsen",
+    "status": "needs_review",
+    "sense_group": "tt:хәерле-көн-үтсен:interjection"
+  },
+  {
+    "id": "tt:khaerle-kich-utsen:phrase",
+    "word": "хәерле кич үтсен",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Көнне яки кичне яхшы үткәрүне теләүче сүз."
+        ],
+        "examples": [
+          "хәерле кич үтсен."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "have-a-good-evening",
+    "sense_label": "хәерле кич үтсен",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "khaerle kich utsen",
+    "status": "needs_review",
+    "sense_group": "tt:хәерле-кич-үтсен:interjection"
+  },
+  {
+    "id": "tt:rakhmat-1:interjection",
+    "word": "рәхмәт",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Яхшылык өчен игътибар белдерүче сүз."
+        ],
+        "examples": [
+          "рәхмәт!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "thanks",
+    "sense_label": "рәхмәт",
+    "transliteration": "rakhmat",
+    "status": "needs_review",
+    "synonym_ids": [
+      "tt:rakhmat:interjection"
+    ],
+    "antonym_ids": [
+      "tt:rakhmat-tugel:phrase"
+    ],
+    "sense_group": "tt:рәхмәт:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "tt:gafu-itegez:interjection",
+    "word": "гафу итегез",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кечерәйтелгән хата өчен үкенешне белдерүче сүз."
+        ],
+        "examples": [
+          "гафу итегез!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "sorry",
+    "sense_label": "гафу итегез",
+    "no_antonym": true,
+    "transliteration": "gafu itegez",
+    "status": "needs_review",
+    "sense_group": "tt:гафу-итегез:interjection",
+    "sense_index": 1
+  },
+  {
+    "id": "tt:gafu-itegez-1:phrase",
+    "word": "гафу итегез",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кечерәйтелгән хата өчен үкенешне белдерүче сүз."
+        ],
+        "examples": [
+          "гафу итегез."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "excuse-me",
+    "sense_label": "гафу итегез",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "gafu itegez",
+    "status": "needs_review",
+    "sense_group": "tt:гафу-итегез:interjection",
+    "sense_index": 2
+  },
+  {
+    "id": "tt:borchylmagyz:phrase",
+    "word": "борчылмагыз",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кайбер хәлдән борчылмауны белдерүче сүз."
+        ],
+        "examples": [
+          "борчылмагыз."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "don-t-worry",
+    "sense_label": "борчылмагыз",
+    "form": "phrase",
+    "transliteration": "borchylmagyz",
+    "status": "needs_review",
+    "synonym_ids": [
+      "tt:problem-yuk:phrase",
+      "tt:bary-da-yakhshy:phrase"
+    ],
+    "sense_group": "tt:борчылмагыз:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "tt:bary-da-yakhshy:phrase",
+    "word": "бары да яхшы",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кайбер хәлдән борчылмауны белдерүче сүз."
+        ],
+        "examples": [
+          "бары да яхшы."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "that-s-ok",
+    "sense_label": "бары да яхшы",
+    "form": "phrase",
+    "transliteration": "bary da yakhshy",
+    "status": "needs_review",
+    "synonym_ids": [
+      "tt:problem-yuk:phrase",
+      "tt:borchylmagyz:phrase"
+    ],
+    "sense_group": "tt:бары-да-яхшы:interjection",
+    "no_antonym": true
+  },
+  {
+    "id": "tt:balki:adverb",
+    "word": "бәлки",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Билгесезлекне белдерүче сүз."
+        ],
+        "examples": [
+          "бәлки."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "adverb",
+    "unit_type": "word",
+    "register": "neutral",
+    "sense": "maybe",
+    "sense_label": "бәлки",
+    "no_antonym": true,
+    "form": "adverb",
+    "transliteration": "balki",
+    "status": "needs_review",
+    "sense_group": "tt:бәлки:adverb"
+  },
+  {
+    "id": "tt:albatta:phrase",
+    "word": "әлбәттә",
+    "language": "tt",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Әйбернең дөрес булуын белдерүче сүз."
+        ],
+        "examples": [
+          "әлбәттә."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense": "of-course",
+    "sense_label": "әлбәттә",
+    "no_antonym": true,
+    "form": "phrase",
+    "transliteration": "albatta",
+    "status": "needs_review",
+    "sense_group": "tt:әлбәттә:interjection"
   }
 ]

@@ -1,4 +1,10 @@
 {
+  "... ετών": [
+    {
+      "id": "el:eton:phrase",
+      "field": "word"
+    }
+  ],
   "άγγελοι": [
     {
       "id": "el:aggelos:noun",
@@ -2893,6 +2899,10 @@
   ],
   "αντίο": [
     {
+      "id": "el:antio-1:interjection",
+      "field": "word"
+    },
+    {
       "id": "el:antio:interjection",
       "field": "word"
     }
@@ -3913,6 +3923,12 @@
       "field": "word"
     }
   ],
+  "από ...": [
+    {
+      "id": "el:apo:phrase",
+      "field": "word"
+    }
+  ],
   "από την άλλη πλευρά": [
     {
       "id": "el:apo-tin-alli-pleyra:adverb",
@@ -4127,6 +4143,12 @@
       "field": "plural_form"
     }
   ],
+  "αριθμοί τηλεφώνου": [
+    {
+      "id": "el:arithmos-tilefonoy:noun",
+      "field": "plural_form"
+    }
+  ],
   "αριθμομηχανές": [
     {
       "id": "el:arithmomichani:noun",
@@ -4142,6 +4164,12 @@
   "αριθμός": [
     {
       "id": "el:arithmos:noun",
+      "field": "word"
+    }
+  ],
+  "αριθμός τηλεφώνου": [
+    {
+      "id": "el:arithmos-tilefonoy:noun",
       "field": "word"
     }
   ],
@@ -6085,6 +6113,10 @@
   ],
   "γεια": [
     {
+      "id": "el:geia-1:interjection",
+      "field": "word"
+    },
+    {
       "id": "el:geia:interjection",
       "field": "word"
     }
@@ -6188,6 +6220,12 @@
   "γεννημένος": [
     {
       "id": "el:gennimenos:adjective",
+      "field": "word"
+    }
+  ],
+  "γεννημένος σε": [
+    {
+      "id": "el:gennimenos-se:phrase",
       "field": "word"
     }
   ],
@@ -8515,6 +8553,16 @@
     {
       "id": "el:diefthynsi:noun",
       "field": "plural_form"
+    },
+    {
+      "id": "el:dieythynsi:noun",
+      "field": "plural_form"
+    }
+  ],
+  "διευθύνσεις ηλεκτρονικού ταχυδρομείου": [
+    {
+      "id": "el:dieythynsi-ilektronikoy-tachydromeioy:noun",
+      "field": "plural_form"
     }
   ],
   "διευθύνω": [
@@ -8532,6 +8580,16 @@
   "διεύθυνση": [
     {
       "id": "el:diefthynsi:noun",
+      "field": "word"
+    },
+    {
+      "id": "el:dieythynsi:noun",
+      "field": "word"
+    }
+  ],
+  "διεύθυνση ηλεκτρονικού ταχυδρομείου": [
+    {
+      "id": "el:dieythynsi-ilektronikoy-tachydromeioy:noun",
       "field": "word"
     }
   ],
@@ -10377,6 +10435,12 @@
       "field": "plural_form"
     }
   ],
+  "εντάξει": [
+    {
+      "id": "el:entaksei:phrase",
+      "field": "word"
+    }
+  ],
   "εντάξεις": [
     {
       "id": "el:entaksi:noun",
@@ -11573,11 +11637,27 @@
   ],
   "επώνυμα": [
     {
+      "id": "el:eponymo-1:noun",
+      "field": "plural_form"
+    },
+    {
+      "id": "el:eponymo-2:noun",
+      "field": "plural_form"
+    },
+    {
       "id": "el:eponymo:noun",
       "field": "plural_form"
     }
   ],
   "επώνυμο": [
+    {
+      "id": "el:eponymo-1:noun",
+      "field": "word"
+    },
+    {
+      "id": "el:eponymo-2:noun",
+      "field": "word"
+    },
     {
       "id": "el:eponymo:noun",
       "field": "word"
@@ -11980,6 +12060,10 @@
     }
   ],
   "ευχαριστώ": [
+    {
+      "id": "el:efcharisto-1:interjection",
+      "field": "word"
+    },
     {
       "id": "el:efcharisto:interjection",
       "field": "word"
@@ -12427,6 +12511,18 @@
       "field": "word"
     }
   ],
+  "ηλεκτρονικά ταχυδρομεία": [
+    {
+      "id": "el:ilektroniko-tachydromeio:noun",
+      "field": "plural_form"
+    }
+  ],
+  "ηλεκτρονικό ταχυδρομείο": [
+    {
+      "id": "el:ilektroniko-tachydromeio:noun",
+      "field": "word"
+    }
+  ],
   "ηλεκτρονικό ψάρεμα": [
     {
       "id": "el:ilektroniko-psarema:noun",
@@ -12441,11 +12537,19 @@
   ],
   "ηλικία": [
     {
+      "id": "el:ilikia-1:noun",
+      "field": "word"
+    },
+    {
       "id": "el:ilikia:noun",
       "field": "word"
     }
   ],
   "ηλικίες": [
+    {
+      "id": "el:ilikia-1:noun",
+      "field": "plural_form"
+    },
     {
       "id": "el:ilikia:noun",
       "field": "plural_form"
@@ -12499,9 +12603,21 @@
       "field": "word"
     }
   ],
+  "ημερομηνία γέννησης": [
+    {
+      "id": "el:imerominia-gennisis:noun",
+      "field": "word"
+    }
+  ],
   "ημερομηνίες": [
     {
       "id": "el:imerominia:noun",
+      "field": "plural_form"
+    }
+  ],
+  "ημερομηνίες γέννησης": [
+    {
+      "id": "el:imerominia-gennisis:noun",
       "field": "plural_form"
     }
   ],
@@ -13993,6 +14109,12 @@
     {
       "id": "el:kalokairi:noun",
       "field": "plural_form"
+    }
+  ],
+  "καλό απόγευμα": [
+    {
+      "id": "el:kalo-apogeuma:phrase",
+      "field": "word"
     }
   ],
   "καλόγεροι": [
@@ -17755,6 +17877,18 @@
       "field": "word"
     }
   ],
+  "μεσαία ονόματα": [
+    {
+      "id": "el:mesaio-onoma:noun",
+      "field": "plural_form"
+    }
+  ],
+  "μεσαίο όνομα": [
+    {
+      "id": "el:mesaio-onoma:noun",
+      "field": "word"
+    }
+  ],
   "μεσημέρι": [
     {
       "id": "el:mesimeri:noun",
@@ -18086,6 +18220,12 @@
   "μην": [
     {
       "id": "el:min:particle",
+      "field": "word"
+    }
+  ],
+  "μην ανησυχείς": [
+    {
+      "id": "el:min-anisyheis:phrase",
       "field": "word"
     }
   ],
@@ -19040,6 +19180,18 @@
   "να": [
     {
       "id": "el:na:particle",
+      "field": "word"
+    }
+  ],
+  "να έχεις καλή μέρα": [
+    {
+      "id": "el:na-eheis-kali-mera:phrase",
+      "field": "word"
+    }
+  ],
+  "να έχεις καλό βράδυ": [
+    {
+      "id": "el:na-eheis-kalo-vrad:phrase",
       "field": "word"
     }
   ],
@@ -22473,6 +22625,18 @@
     {
       "id": "el:plithos:noun",
       "field": "word"
+    }
+  ],
+  "πλήρες όνομα": [
+    {
+      "id": "el:plires-onoma:noun",
+      "field": "word"
+    }
+  ],
+  "πλήρη ονόματα": [
+    {
+      "id": "el:plires-onoma:noun",
+      "field": "plural_form"
     }
   ],
   "πλήρης": [
@@ -27901,6 +28065,18 @@
       "field": "word"
     }
   ],
+  "τα λέμε αργότερα": [
+    {
+      "id": "el:ta-leme-argoter:phrase",
+      "field": "word"
+    }
+  ],
+  "τα λέμε σύντομα": [
+    {
+      "id": "el:ta-leme-syntoma:phrase",
+      "field": "word"
+    }
+  ],
   "τα λέω έξω από τα δόντια": [
     {
       "id": "el:ta-leo-exo-apo-ta-dontia:idiom",
@@ -28066,6 +28242,18 @@
   "ταχυδρομείο": [
     {
       "id": "el:tachydromeio:noun",
+      "field": "word"
+    }
+  ],
+  "ταχυδρομικοί κώδικες": [
+    {
+      "id": "el:tachydromikos-kodikas:noun",
+      "field": "plural_form"
+    }
+  ],
+  "ταχυδρομικός κώδικας": [
+    {
+      "id": "el:tachydromikos-kodikas:noun",
       "field": "word"
     }
   ],
@@ -30480,6 +30668,10 @@
   "φυσικά": [
     {
       "id": "el:fysika:adverb",
+      "field": "word"
+    },
+    {
+      "id": "el:fysika:phrase",
       "field": "word"
     }
   ],

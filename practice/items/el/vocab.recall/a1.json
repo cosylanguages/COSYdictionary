@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1215,
+  "count": 1240,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1736,6 +1736,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:antio-1:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια λέξη ή φράση για αποχαιρετισμό."
+      },
+      "answer": "αντίο",
+      "explain": "« αντίο » means: Μια λέξη ή φράση για αποχαιρετισμό. Example: αντίο!",
+      "source": {
+        "entry": "el:antio-1:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CF%84%CE%AF%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:antio:interjection#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -1758,7 +1785,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -2002,6 +2029,33 @@
       "tags": [
         "grammar",
         "adverbs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:apo:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια φράση που δηλώνει την καταγωγή."
+      },
+      "answer": "από ...",
+      "explain": "« από ... » means: Μια φράση που δηλώνει την καταγωγή. Example: Χρησιμοποιώ τη φράση «από ...».",
+      "source": {
+        "entry": "el:apo:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%80%CF%8C%20..."
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -2488,6 +2542,33 @@
       "tags": [
         "descriptors",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:arithmos-tilefonoy:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ένας αριθμός για τηλεφωνική επικοινωνία."
+      },
+      "answer": "αριθμός τηλεφώνου",
+      "explain": "« αριθμός τηλεφώνου » means: Ένας αριθμός για τηλεφωνική επικοινωνία. Example: Αυτό είναι αριθμός τηλεφώνου.",
+      "source": {
+        "entry": "el:arithmos-tilefonoy:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CF%81%CE%B9%CE%B8%CE%BC%CF%8C%CF%82%20%CF%84%CE%B7%CE%BB%CE%B5%CF%86%CF%8E%CE%BD%CE%BF%CF%85"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -5786,6 +5867,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:dieythynsi-ilektronikoy-tachydromeioy:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Η διεύθυνση για ηλεκτρονικά μηνύματα."
+      },
+      "answer": "διεύθυνση ηλεκτρονικού ταχυδρομείου",
+      "explain": "« διεύθυνση ηλεκτρονικού ταχυδρομείου » means: Η διεύθυνση για ηλεκτρονικά μηνύματα. Example: Αυτό είναι διεύθυνση ηλεκτρονικού ταχυδρομείου.",
+      "source": {
+        "entry": "el:dieythynsi-ilektronikoy-tachydromeioy:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7%20%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D%20%CF%84%CE%B1%CF%87%CF%85%CE%B4%CF%81%CE%BF%CE%BC%CE%B5%CE%AF%CE%BF%CF%85"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:dieythynsi:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ο τόπος κατοικίας ή παραλαβής αλληλογραφίας."
+      },
+      "answer": "διεύθυνση",
+      "explain": "« διεύθυνση » means: Ο τόπος κατοικίας ή παραλαβής αλληλογραφίας. Example: Αυτό είναι διεύθυνση.",
+      "source": {
+        "entry": "el:dieythynsi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:dikigoros:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -6515,6 +6650,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:efcharisto-1:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια λέξη που εκφράζει ευχαριστία."
+      },
+      "answer": "ευχαριστώ",
+      "explain": "« ευχαριστώ » means: Μια λέξη που εκφράζει ευχαριστία. Example: ευχαριστώ!",
+      "source": {
+        "entry": "el:efcharisto-1:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%85%CF%87%CE%B1%CF%81%CE%B9%CF%83%CF%84%CF%8E"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:efcharisto:interjection#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -6537,7 +6699,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -6618,7 +6780,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -8054,6 +8216,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:entaksei:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια φράση που λέει ότι δεν υπάρχει πρόβλημα."
+      },
+      "answer": "εντάξει",
+      "explain": "« εντάξει » means: Μια φράση που λέει ότι δεν υπάρχει πρόβλημα. Example: εντάξει.",
+      "source": {
+        "entry": "el:entaksei:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BD%CF%84%CE%AC%CE%BE%CE%B5%CE%B9"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:enteka:number#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -8405,6 +8594,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:eponymo-1:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Το οικογενειακό όνομα ενός ανθρώπου."
+      },
+      "answer": "επώνυμο",
+      "explain": "« επώνυμο » means: Το οικογενειακό όνομα ενός ανθρώπου. Example: Αυτό είναι επώνυμο.",
+      "source": {
+        "entry": "el:eponymo-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CF%8E%CE%BD%CF%85%CE%BC%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:eponymo-2:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Το οικογενειακό όνομα ενός ανθρώπου."
+      },
+      "answer": "επώνυμο",
+      "explain": "« επώνυμο » means: Το οικογενειακό όνομα ενός ανθρώπου. Example: Αυτό είναι επώνυμο.",
+      "source": {
+        "entry": "el:eponymo-2:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CF%8E%CE%BD%CF%85%CE%BC%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:eponymo:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -8426,8 +8669,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CF%8E%CE%BD%CF%85%CE%BC%CE%BF"
       },
       "tags": [
-        "general",
-        "miscellaneous"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -8860,6 +9103,33 @@
       "tags": [
         "descriptors",
         "quality_condition"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:eton:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια φράση που δηλώνει την ηλικία."
+      },
+      "answer": "... ετών",
+      "explain": "« ... ετών » means: Μια φράση που δηλώνει την ηλικία. Example: Χρησιμοποιώ τη φράση «... ετών».",
+      "source": {
+        "entry": "el:eton:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=...%20%CE%B5%CF%84%CF%8E%CE%BD"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -10700,6 +10970,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:fysika:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια λέξη για πλήρη συμφωνία."
+      },
+      "answer": "φυσικά",
+      "explain": "« φυσικά » means: Μια λέξη για πλήρη συμφωνία. Example: φυσικά.",
+      "source": {
+        "entry": "el:fysika:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%86%CF%85%CF%83%CE%B9%CE%BA%CE%AC"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:gala:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -10835,6 +11132,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:geia-1:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια λέξη ή φράση για χαιρετισμό."
+      },
+      "answer": "γεια",
+      "explain": "« γεια » means: Μια λέξη ή φράση για χαιρετισμό. Example: γεια!",
+      "source": {
+        "entry": "el:geia-1:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B5%CE%B9%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:geia-sou:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -10884,7 +11208,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -10964,8 +11288,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B5%CE%BD%CE%AD%CE%B8%CE%BB%CE%B9%CE%B1"
       },
       "tags": [
-        "general",
-        "miscellaneous"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -10993,6 +11317,33 @@
       "tags": [
         "actions",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:gennimenos-se:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια φράση που δηλώνει τον τόπο γέννησης."
+      },
+      "answer": "γεννημένος σε",
+      "explain": "« γεννημένος σε » means: Μια φράση που δηλώνει τον τόπο γέννησης. Example: Χρησιμοποιώ τη φράση «γεννημένος σε».",
+      "source": {
+        "entry": "el:gennimenos-se:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B5%CE%BD%CE%BD%CE%B7%CE%BC%CE%AD%CE%BD%CE%BF%CF%82%20%CF%83%CE%B5"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -12374,6 +12725,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:ilektroniko-tachydromeio:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ένα σύστημα ηλεκτρονικών μηνυμάτων."
+      },
+      "answer": "ηλεκτρονικό ταχυδρομείο",
+      "explain": "« ηλεκτρονικό ταχυδρομείο » means: Ένα σύστημα ηλεκτρονικών μηνυμάτων. Example: Αυτό είναι ηλεκτρονικό ταχυδρομείο.",
+      "source": {
+        "entry": "el:ilektroniko-tachydromeio:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CF%8C%20%CF%84%CE%B1%CF%87%CF%85%CE%B4%CF%81%CE%BF%CE%BC%CE%B5%CE%AF%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ilikia-1:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ο αριθμός των ετών ζωής ενός ανθρώπου."
+      },
+      "answer": "ηλικία",
+      "explain": "« ηλικία » means: Ο αριθμός των ετών ζωής ενός ανθρώπου. Example: Αυτό είναι ηλικία.",
+      "source": {
+        "entry": "el:ilikia-1:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BB%CE%B9%CE%BA%CE%AF%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:ilikia:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -12536,6 +12941,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:imerominia-gennisis:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Η ημέρα, ο μήνας και το έτος γέννησης."
+      },
+      "answer": "ημερομηνία γέννησης",
+      "explain": "« ημερομηνία γέννησης » means: Η ημέρα, ο μήνας και το έτος γέννησης. Example: Αυτό είναι ημερομηνία γέννησης.",
+      "source": {
+        "entry": "el:imerominia-gennisis:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B7%CE%BC%CE%B5%CF%81%CE%BF%CE%BC%CE%B7%CE%BD%CE%AF%CE%B1%20%CE%B3%CE%AD%CE%BD%CE%BD%CE%B7%CF%83%CE%B7%CF%82"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:imerominia:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -12665,8 +13097,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%AF%CF%83%CF%89%CF%82"
       },
       "tags": [
-        "grammar",
-        "conjunctions_connectors"
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -13098,7 +13530,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -13125,7 +13557,34 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:kalo-apogeuma:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια λέξη ή φράση για χαιρετισμό."
+      },
+      "answer": "καλό απόγευμα",
+      "explain": "« καλό απόγευμα » means: Μια λέξη ή φράση για χαιρετισμό. Example: καλό απόγευμα.",
+      "source": {
+        "entry": "el:kalo-apogeuma:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CE%BB%CF%8C%20%CE%B1%CF%80%CF%8C%CE%B3%CE%B5%CF%85%CE%BC%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -13314,7 +13773,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -13449,7 +13908,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -17283,7 +17742,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -17662,6 +18121,33 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:mesaio-onoma:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ένα όνομα ανάμεσα στο όνομα και το επώνυμο."
+      },
+      "answer": "μεσαίο όνομα",
+      "explain": "« μεσαίο όνομα » means: Ένα όνομα ανάμεσα στο όνομα και το επώνυμο. Example: Αυτό είναι μεσαίο όνομα.",
+      "source": {
+        "entry": "el:mesaio-onoma:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%B5%CF%83%CE%B1%CE%AF%CE%BF%20%CF%8C%CE%BD%CE%BF%CE%BC%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -18337,6 +18823,33 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:min-anisyheis:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια φράση που λέει ότι δεν υπάρχει πρόβλημα."
+      },
+      "answer": "μην ανησυχείς",
+      "explain": "« μην ανησυχείς » means: Μια φράση που λέει ότι δεν υπάρχει πρόβλημα. Example: μην ανησυχείς.",
+      "source": {
+        "entry": "el:min-anisyheis:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CE%B7%CE%BD%20%CE%B1%CE%BD%CE%B7%CF%83%CF%85%CF%87%CE%B5%CE%AF%CF%82"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -19232,6 +19745,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:na-eheis-kali-mera:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια ευχή για καλή μέρα ή καλό βράδυ."
+      },
+      "answer": "να έχεις καλή μέρα",
+      "explain": "« να έχεις καλή μέρα » means: Μια ευχή για καλή μέρα ή καλό βράδυ. Example: να έχεις καλή μέρα.",
+      "source": {
+        "entry": "el:na-eheis-kali-mera:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BD%CE%B1%20%CE%AD%CF%87%CE%B5%CE%B9%CF%82%20%CE%BA%CE%B1%CE%BB%CE%AE%20%CE%BC%CE%AD%CF%81%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:na-eheis-kalo-vrad:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια ευχή για καλή μέρα ή καλό βράδυ."
+      },
+      "answer": "να έχεις καλό βράδυ",
+      "explain": "« να έχεις καλό βράδυ » means: Μια ευχή για καλή μέρα ή καλό βράδυ. Example: να έχεις καλό βράδυ.",
+      "source": {
+        "entry": "el:na-eheis-kalo-vrad:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BD%CE%B1%20%CE%AD%CF%87%CE%B5%CE%B9%CF%82%20%CE%BA%CE%B1%CE%BB%CF%8C%20%CE%B2%CF%81%CE%AC%CE%B4%CF%85"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:na:particle#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -19281,7 +19848,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -19983,7 +20550,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -20900,8 +21467,8 @@
         "entry": "vocabulary/el/index.html?word=%CF%8C%CE%BD%CE%BF%CE%BC%CE%B1"
       },
       "tags": [
-        "education",
-        "general"
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -21792,7 +22359,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -21819,7 +22386,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -23629,6 +24196,33 @@
       "tags": [
         "numbers",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:plires-onoma:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Το όνομα που περιλαμβάνει όλα τα στοιχεία ενός ανθρώπου."
+      },
+      "answer": "πλήρες όνομα",
+      "explain": "« πλήρες όνομα » means: Το όνομα που περιλαμβάνει όλα τα στοιχεία ενός ανθρώπου. Example: Αυτό είναι πλήρες όνομα.",
+      "source": {
+        "entry": "el:plires-onoma:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CE%BB%CE%AE%CF%81%CE%B5%CF%82%20%CF%8C%CE%BD%CE%BF%CE%BC%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -28380,7 +28974,7 @@
       },
       "tags": [
         "communication",
-        "general"
+        "social_expressions"
       ]
     },
     {
@@ -28840,6 +29434,87 @@
       "tags": [
         "grammar",
         "pronouns"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ta-leme-argoter:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια λέξη ή φράση για αποχαιρετισμό."
+      },
+      "answer": "τα λέμε αργότερα",
+      "explain": "« τα λέμε αργότερα » means: Μια λέξη ή φράση για αποχαιρετισμό. Example: τα λέμε αργότερα.",
+      "source": {
+        "entry": "el:ta-leme-argoter:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CE%B1%20%CE%BB%CE%AD%CE%BC%CE%B5%20%CE%B1%CF%81%CE%B3%CF%8C%CF%84%CE%B5%CF%81%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ta-leme-syntoma:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Μια λέξη ή φράση για αποχαιρετισμό."
+      },
+      "answer": "τα λέμε σύντομα",
+      "explain": "« τα λέμε σύντομα » means: Μια λέξη ή φράση για αποχαιρετισμό. Example: τα λέμε σύντομα.",
+      "source": {
+        "entry": "el:ta-leme-syntoma:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CE%B1%20%CE%BB%CE%AD%CE%BC%CE%B5%20%CF%83%CF%8D%CE%BD%CF%84%CE%BF%CE%BC%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:tachydromikos-kodikas:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ένας κώδικας για ταχυδρομική παράδοση."
+      },
+      "answer": "ταχυδρομικός κώδικας",
+      "explain": "« ταχυδρομικός κώδικας » means: Ένας κώδικας για ταχυδρομική παράδοση. Example: Αυτό είναι ταχυδρομικός κώδικας.",
+      "source": {
+        "entry": "el:tachydromikos-kodikas:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CE%B1%CF%87%CF%85%CE%B4%CF%81%CE%BF%CE%BC%CE%B9%CE%BA%CF%8C%CF%82%20%CE%BA%CF%8E%CE%B4%CE%B9%CE%BA%CE%B1%CF%82"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
