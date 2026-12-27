@@ -77,7 +77,7 @@
           "Семейное имя человека."
         ],
         "examples": [
-          "Это фамилия."
+          "Моя фамилия Иванова."
         ]
       }
     },
@@ -112,10 +112,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Семейное имя человека."
+          "Имя, общие для семьи."
         ],
         "examples": [
-          "Это фамилия."
+          "Его фамилия Смирнов."
         ]
       }
     },
@@ -268,43 +268,6 @@
     "sense_group": "ru:я-из:sentence"
   },
   {
-    "id": "ru:elektronnaya-pochta-1:noun",
-    "word": "электронная почта",
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Система отправки электронных сообщений."
-        ],
-        "examples": [
-          "Это электронная почта."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "personal_info",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "noun",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "email",
-    "sense_label": "электронная почта",
-    "no_antonym": true,
-    "status": "needs_review",
-    "form": "noun",
-    "countability": "countable",
-    "plural_form": "электронные почты",
-    "transliteration": "elektronnaya pochta",
-    "synonym_ids": [
-      "ru:adres-elektronnoy-pochty:noun"
-    ],
-    "sense_group": "ru:электронная-почта:noun",
-    "sense_index": 1
-  },
-  {
     "id": "ru:adres-elektronnoy-pochty:noun",
     "word": "адрес электронной почты",
     "language": "ru",
@@ -372,5 +335,38 @@
     "plural_form": "почтовые индексы",
     "transliteration": "pochtovyy indeks",
     "sense_group": "ru:почтовый-индекс:noun"
+  },
+  {
+    "id": "ru:elektronnaya-pochta:noun",
+    "word": "электронная почта",
+    "form": "noun",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "transliteration": "elektronnaya pochta",
+    "gender": "feminine",
+    "countability": "uncountable",
+    "emoji": "📧",
+    "no_antonym": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Система пересылки сообщений через интернет."
+        ],
+        "examples": [
+          "Электронная почта используется для деловой переписки в компании."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-27",
+    "pos": "noun",
+    "animacy": "inanimate",
+    "unit_type": "compound",
+    "sense_group": "ru:электронная-почта:noun",
+    "sense_index": 1,
+    "sense": "email",
+    "sense_label": "электронная почта"
   }
 ]

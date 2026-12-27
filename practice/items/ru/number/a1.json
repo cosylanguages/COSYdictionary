@@ -3892,7 +3892,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "ru:elektronnaya-pochta-1:noun#number",
+      "id": "ru:elektronnaya-pochta:noun#number",
       "owner": "COSYdictionary",
       "lang": "ru",
       "level": "A1",
@@ -3901,7 +3901,8 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "электронная почта",
-        "definition": "Система отправки электронных сообщений."
+        "emoji": "📧",
+        "definition": "Система пересылки сообщений через интернет."
       },
       "options": [
         {
@@ -3921,10 +3922,10 @@
           "label": "Same form in both"
         }
       ],
-      "answer": "both",
-      "explain": "« электронная почта » has a singular and a plural: « электронные почты ». Example: Это электронная почта.",
+      "answer": "singular",
+      "explain": "« электронная почта » is uncountable, so it is used in the singular only. Example: Электронная почта используется для деловой переписки в компании.",
       "source": {
-        "entry": "ru:elektronnaya-pochta-1:noun",
+        "entry": "ru:elektronnaya-pochta:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/ru/a1/personal-info.json"
       },
@@ -3968,7 +3969,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« фамилия » has a singular and a plural: « фамилии ». Example: Это фамилия.",
+      "explain": "« фамилия » has a singular and a plural: « фамилии ». Example: Моя фамилия Иванова.",
       "source": {
         "entry": "ru:familiya-1:noun",
         "repo": "COSYdictionary",
@@ -3993,7 +3994,7 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "фамилия",
-        "definition": "Семейное имя человека."
+        "definition": "Имя, общие для семьи."
       },
       "options": [
         {
@@ -4014,7 +4015,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« фамилия » has a singular and a plural: « фамилии ». Example: Это фамилия.",
+      "explain": "« фамилия » has a singular and a plural: « фамилии ». Example: Его фамилия Смирнов.",
       "source": {
         "entry": "ru:familiya-2:noun",
         "repo": "COSYdictionary",

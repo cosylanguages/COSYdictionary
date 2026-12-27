@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A2",
-  "count": 736,
+  "count": 735,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5895,53 +5895,6 @@
       "tags": [
         "general",
         "miscellaneous"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:diefthynsi:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "διεύθυνση",
-        "emoji": "📍",
-        "definition": "Πού βρίσκεται ένα σπίτι ή ένα μαγαζί."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« διεύθυνση » has a singular and a plural: « διευθύνσεις ». Example: Η διεύθυνση του σπιτιού είναι γραμμένη στο χαρτί.",
-      "source": {
-        "entry": "el:diefthynsi:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a2/communication.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7"
-      },
-      "tags": [
-        "communication",
-        "general"
       ]
     },
     {

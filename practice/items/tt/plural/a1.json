@@ -149,7 +149,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "tt:adres-1:noun#plural",
+      "id": "tt:adres:noun#plural",
       "owner": "COSYdictionary",
       "lang": "tt",
       "level": "A1",
@@ -158,30 +158,31 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "адрес",
-        "definition": "Кешенең яшәү яки почта алу урыны."
+        "emoji": "📍",
+        "definition": "Кешенең яки йортның урнашкан урыны."
       },
       "options": [
         {
-          "value": "төшке ашлар",
-          "label": "төшке ашлар"
-        },
-        {
-          "value": "түшәмнәр",
-          "label": "түшәмнәр"
-        },
-        {
-          "value": "хастаханәләр",
-          "label": "хастаханәләр"
+          "value": "әйберләр",
+          "label": "әйберләр"
         },
         {
           "value": "адреслар",
           "label": "адреслар"
+        },
+        {
+          "value": "пасталар",
+          "label": "пасталар"
+        },
+        {
+          "value": "ноутбуклар",
+          "label": "ноутбуклар"
         }
       ],
       "answer": "адреслар",
-      "explain": "The plural of « адрес » is « адреслар ». Example: Бу адрес.",
+      "explain": "The plural of « адрес » is « адреслар ». Example: Адрес дәфтәрдә язылган.",
       "source": {
-        "entry": "tt:adres-1:noun",
+        "entry": "tt:adres:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/tt/a1/personal-info.json"
       },
@@ -4902,7 +4903,7 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "фамилия",
-        "definition": "Кешенең фамилиясе."
+        "definition": "Кешенең икенче семья исеме."
       },
       "options": [
         {
@@ -4923,7 +4924,7 @@
         }
       ],
       "answer": "фамилияләр",
-      "explain": "The plural of « фамилия » is « фамилияләр ». Example: Бу фамилия.",
+      "explain": "The plural of « фамилия » is « фамилияләр ». Example: Аның икенче исем.",
       "source": {
         "entry": "tt:familiya-1:noun",
         "repo": "COSYdictionary",
@@ -4948,7 +4949,7 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "фамилия",
-        "definition": "Кешенең фамилиясе."
+        "definition": "Бер семьяның уртаҡ исеме."
       },
       "options": [
         {
@@ -4969,7 +4970,7 @@
         }
       ],
       "answer": "фамилияләр",
-      "explain": "The plural of « фамилия » is « фамилияләр ». Example: Бу фамилия.",
+      "explain": "The plural of « фамилия » is « фамилияләр ». Example: Беҙнең семья исем.",
       "source": {
         "entry": "tt:familiya-2:noun",
         "repo": "COSYdictionary",
@@ -4994,7 +4995,7 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "фамилия",
-        "definition": "Кешенең фамилиясе."
+        "definition": "Кешенең төп семья исеме."
       },
       "options": [
         {
@@ -5015,7 +5016,7 @@
         }
       ],
       "answer": "фамилияләр",
-      "explain": "The plural of « фамилия » is « фамилияләр ». Example: Бу фамилия.",
+      "explain": "The plural of « фамилия » is « фамилияләр ». Example: Минем төп исем.",
       "source": {
         "entry": "tt:familiya:noun",
         "repo": "COSYdictionary",

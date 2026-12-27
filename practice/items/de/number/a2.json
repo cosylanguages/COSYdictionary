@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A2",
-  "count": 1022,
+  "count": 1021,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -384,54 +384,6 @@
       },
       "tags": [
         "animals",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:adresse:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "Adresse",
-        "emoji": "📇",
-        "transcription": "/aˈdʁɛsə/",
-        "definition": "Der Ort, wo jemand wohnt."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« Adresse » has a singular and a plural: « Adressen ». Example: Die Adresse steht auf dem Brief.",
-      "source": {
-        "entry": "de:adresse:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/communication.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Adresse"
-      },
-      "tags": [
-        "communication",
         "general"
       ]
     },

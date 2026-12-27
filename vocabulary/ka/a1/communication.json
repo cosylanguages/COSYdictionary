@@ -1087,7 +1087,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "მისალმების სიტყვა ან ფრაზა."
+          "მისალმების სიტყვა შეხვედრისას."
         ],
         "examples": [
           "გამარჯობა!"
@@ -1117,44 +1117,6 @@
     "sense_index": 2
   },
   {
-    "id": "ka:hei-1:interjection",
-    "word": "ჰეი",
-    "language": "ka",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "მისალმების სიტყვა ან ფრაზა."
-        ],
-        "examples": [
-          "ჰეი!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "hey",
-    "sense_label": "ჰეი",
-    "transliteration": "hei",
-    "status": "needs_review",
-    "synonym_ids": [
-      "ka:gamarjoba:interjection",
-      "ka:gamarjoba-1:interjection"
-    ],
-    "antonym_ids": [
-      "ka:nakvamdis:interjection",
-      "ka:nakhvamdis:interjection"
-    ],
-    "sense_group": "ka:ჰეი:interjection",
-    "sense_index": 1
-  },
-  {
     "id": "ka:kargi-dghe:phrase",
     "word": "კარგი დღე",
     "language": "ka",
@@ -1163,10 +1125,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "მისალმების სიტყვა ან ფრაზა."
+          "კარგი დღის მისალმება."
         ],
         "examples": [
-          "კარგი დღე."
+          "კარგი დღე!"
         ]
       }
     },
@@ -1194,7 +1156,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "დამშვიდობების სიტყვა ან ფრაზა."
+          "დამშვიდობების სიტყვა."
         ],
         "examples": [
           "ნახვამდის!"
@@ -1232,10 +1194,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "დამშვიდობების სიტყვა ან ფრაზა."
+          "მალე შეხვედრის მოლოდინი."
         ],
         "examples": [
-          "მალე შევხვდებით."
+          "მალე შევხვდებით!"
         ]
       }
     },
@@ -1294,10 +1256,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "კარგი დღე ან საღამო გქონდეს."
+          "კარგი დღის სურვილი."
         ],
         "examples": [
-          "კარგი დღე გქონდეს."
+          "კარგი დღე გქონდეს!"
         ]
       }
     },
@@ -1325,10 +1287,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "კარგი დღე ან საღამო გქონდეს."
+          "კარგი საღამოს სურვილი."
         ],
         "examples": [
-          "კარგი საღამო გქონდეს."
+          "კარგი საღამო გქონდეს!"
         ]
       }
     },
@@ -1356,10 +1318,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის."
+          "განმუხტვის ფრაზა."
         ],
         "examples": [
-          "არ ინერვიულო."
+          "არ ინერვიულო!"
         ]
       }
     },
@@ -1391,10 +1353,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის."
+          "ყველაფერი კარგად არის."
         ],
         "examples": [
-          "არაფერ შუაშია."
+          "არაფერი შუაშია!"
         ]
       }
     },
@@ -1478,5 +1440,37 @@
     "transliteration": "ra tkma unda",
     "status": "needs_review",
     "sense_group": "ka:რა-თქმა-უნდა:interjection"
+  },
+  {
+    "id": "ka:hei:interjection",
+    "word": "ჰეი",
+    "language": "ka",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "hei",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "გამოიყენება ყურადღების მისაქცევად."
+        ],
+        "examples": [
+          "ჰეი, დამელოდე!"
+        ],
+        "usage_note": "გამოიყენება ყურადღების მისაქცევად."
+      }
+    },
+    "emoji": "👋",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "register": "informal",
+    "pos": "interjection",
+    "unit_type": "word",
+    "updated": "2026-12-27",
+    "no_antonym": true,
+    "status": "needs_review",
+    "sense_group": "ka:ჰეი:interjection",
+    "sense_index": 1,
+    "sense": "hey",
+    "sense_label": "ჰეი"
   }
 ]

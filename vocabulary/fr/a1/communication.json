@@ -1969,10 +1969,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un mot ou une formule pour saluer."
+          "Une formule pour saluer le matin."
         ],
         "examples": [
-          "bonjour."
+          "Bonjour !"
         ]
       }
     },
@@ -2001,10 +2001,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un mot ou une formule pour saluer."
+          "Une formule pour saluer l’après-midi."
         ],
         "examples": [
-          "bon après-midi."
+          "Bon après-midi !"
         ]
       }
     },
@@ -2022,38 +2022,6 @@
     "transcription": "/bon après-midi/",
     "status": "needs_review",
     "sense_group": "fr:bon-après-midi:interjection"
-  },
-  {
-    "id": "fr:a-bientot-1:phrase",
-    "word": "à bientôt",
-    "language": "fr",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Un mot ou une formule pour dire adieu."
-        ],
-        "examples": [
-          "à bientôt."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "see-you-soon",
-    "sense_label": "à bientôt",
-    "no_antonym": true,
-    "form": "phrase",
-    "transcription": "/à bientôt/",
-    "status": "needs_review",
-    "sense_group": "fr:à-bientôt:interjection",
-    "sense_index": 1
   },
   {
     "id": "fr:a-plus-tard:phrase",
@@ -2085,38 +2053,6 @@
     "transcription": "/à plus tard/",
     "status": "needs_review",
     "sense_group": "fr:à-plus-tard:interjection"
-  },
-  {
-    "id": "fr:bonne-journee-1:phrase",
-    "word": "bonne journée",
-    "language": "fr",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Un souhait pour une journée agréable."
-        ],
-        "examples": [
-          "bonne journée."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "have-a-good-day",
-    "sense_label": "bonne journée",
-    "no_antonym": true,
-    "form": "phrase",
-    "transcription": "/bonne journée/",
-    "status": "needs_review",
-    "sense_group": "fr:bonne-journée:interjection",
-    "sense_index": 1
   },
   {
     "id": "fr:bonne-soiree:phrase",
@@ -2194,10 +2130,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Une formule qui indique qu’il n’y a pas de problème."
+          "Une formule pour rassurer quelqu’un."
         ],
         "examples": [
-          "ne vous inquiétez pas."
+          "Ne vous inquiétez pas."
         ]
       }
     },
@@ -2229,10 +2165,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Une formule qui indique qu’il n’y a pas de problème."
+          "Une formule pour accepter."
         ],
         "examples": [
-          "d’accord."
+          "D’accord."
         ]
       }
     },
@@ -2257,35 +2193,96 @@
     "no_antonym": true
   },
   {
-    "id": "fr:bien-sur-1:phrase",
-    "word": "bien sûr",
+    "id": "fr:a-bientot:phrase",
+    "word": "à bientôt",
     "language": "fr",
+    "form": "phrase",
     "level": "A1",
     "introduced_at": "A1",
+    "transcription": "/a.bjɛ̃.to/",
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un mot pour montrer un accord complet."
+          "Formule de prise de congé amicale."
         ],
         "examples": [
-          "bien sûr."
+          "Au revoir et à bientôt la semaine prochaine !"
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
     "updated": "2026-12-27",
-    "no_emoji": true,
+    "emoji": "👋",
+    "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense": "of-course",
-    "sense_label": "bien sûr",
-    "no_antonym": true,
+    "sense_group": "fr:à-bientôt:interjection",
+    "sense_index": 1,
+    "sense": "see-you-soon",
+    "sense_label": "à bientôt"
+  },
+  {
+    "id": "fr:bonne-journee:phrase",
+    "word": "bonne journée",
+    "language": "fr",
     "form": "phrase",
-    "transcription": "/bien sûr/",
-    "status": "needs_review",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/bɔn.ʒuʁ.ne/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Souhait agréable pour le reste du jour."
+        ],
+        "examples": [
+          "Au revoir et passez une très bonne journée !"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "emoji": "☀️",
+    "no_antonym": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense_group": "fr:bonne-journée:interjection",
+    "sense_index": 1,
+    "sense": "have-a-good-day",
+    "sense_label": "bonne journée"
+  },
+  {
+    "id": "fr:bien-sur:phrase",
+    "word": "bien sûr",
+    "language": "fr",
+    "form": "phrase",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/bjɛ̃.syʁ/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Formule d'affirmation forte signifiant évidemment."
+        ],
+        "examples": [
+          "Bien sûr, vous pouvez vous asseoir ici."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "emoji": "👍",
+    "no_antonym": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
     "sense_group": "fr:bien-sûr:interjection",
-    "sense_index": 1
+    "sense_index": 1,
+    "sense": "of-course",
+    "sense_label": "bien sûr"
   }
 ]

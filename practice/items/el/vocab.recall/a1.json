@@ -1744,10 +1744,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια λέξη ή φράση για αποχαιρετισμό."
+        "text": "Μια λέξη για αποχαιρετισμό."
       },
       "answer": "αντίο",
-      "explain": "« αντίο » means: Μια λέξη ή φράση για αποχαιρετισμό. Example: αντίο!",
+      "explain": "« αντίο » means: Μια λέξη για αποχαιρετισμό. Example: Αντίο!",
       "source": {
         "entry": "el:antio-1:interjection",
         "repo": "COSYdictionary",
@@ -5867,6 +5867,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:diefthynsi:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Πού βρίσκεται ένα σπίτι ή ένα μαγαζί."
+      },
+      "answer": "διεύθυνση",
+      "explain": "« διεύθυνση » means: Πού βρίσκεται ένα σπίτι ή ένα μαγαζί. Example: Η διεύθυνση του σπιτιού είναι γραμμένη στο χαρτί.",
+      "source": {
+        "entry": "el:diefthynsi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:dieythynsi-ilektronikoy-tachydromeioy:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -5886,33 +5913,6 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7%20%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D%20%CF%84%CE%B1%CF%87%CF%85%CE%B4%CF%81%CE%BF%CE%BC%CE%B5%CE%AF%CE%BF%CF%85"
-      },
-      "tags": [
-        "communication",
-        "personal_info"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:dieythynsi:noun#vocab:recall",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A1",
-      "facet": "word.vocab.recall",
-      "format": "type",
-      "prompt": "Type the word that means this.",
-      "stimulus": {
-        "text": "Ο τόπος κατοικίας ή παραλαβής αλληλογραφίας."
-      },
-      "answer": "διεύθυνση",
-      "explain": "« διεύθυνση » means: Ο τόπος κατοικίας ή παραλαβής αλληλογραφίας. Example: Αυτό είναι διεύθυνση.",
-      "source": {
-        "entry": "el:dieythynsi:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/personal-info.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7"
       },
       "tags": [
         "communication",
@@ -8224,10 +8224,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια φράση που λέει ότι δεν υπάρχει πρόβλημα."
+        "text": "Μια φράση για αποδοχή."
       },
       "answer": "εντάξει",
-      "explain": "« εντάξει » means: Μια φράση που λέει ότι δεν υπάρχει πρόβλημα. Example: εντάξει.",
+      "explain": "« εντάξει » means: Μια φράση για αποδοχή. Example: Εντάξει!",
       "source": {
         "entry": "el:entaksei:phrase",
         "repo": "COSYdictionary",
@@ -8602,10 +8602,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Το οικογενειακό όνομα ενός ανθρώπου."
+        "text": "Το όνομα που κληροδοτείται από την οικογένεια."
       },
       "answer": "επώνυμο",
-      "explain": "« επώνυμο » means: Το οικογενειακό όνομα ενός ανθρώπου. Example: Αυτό είναι επώνυμο.",
+      "explain": "« επώνυμο » means: Το όνομα που κληροδοτείται από την οικογένεια. Example: Το επώνυμο μου είναι Παπαδάκης.",
       "source": {
         "entry": "el:eponymo-1:noun",
         "repo": "COSYdictionary",
@@ -8629,10 +8629,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Το οικογενειακό όνομα ενός ανθρώπου."
+        "text": "Το επίσημο οικογενειακό όνομα."
       },
       "answer": "επώνυμο",
-      "explain": "« επώνυμο » means: Το οικογενειακό όνομα ενός ανθρώπου. Example: Αυτό είναι επώνυμο.",
+      "explain": "« επώνυμο » means: Το επίσημο οικογενειακό όνομα. Example: Το επώνυμο της είναι Καραλή.",
       "source": {
         "entry": "el:eponymo-2:noun",
         "repo": "COSYdictionary",
@@ -11140,10 +11140,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια λέξη ή φράση για χαιρετισμό."
+        "text": "Ένας χαιρετισμός όταν συναντάμε κάποιον."
       },
       "answer": "γεια",
-      "explain": "« γεια » means: Μια λέξη ή φράση για χαιρετισμό. Example: γεια!",
+      "explain": "« γεια » means: Ένας χαιρετισμός όταν συναντάμε κάποιον. Example: Γεια!",
       "source": {
         "entry": "el:geia-1:interjection",
         "repo": "COSYdictionary",
@@ -13570,10 +13570,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια λέξη ή φράση για χαιρετισμό."
+        "text": "Ένας χαιρετισμός το μεσημέρι."
       },
       "answer": "καλό απόγευμα",
-      "explain": "« καλό απόγευμα » means: Μια λέξη ή φράση για χαιρετισμό. Example: καλό απόγευμα.",
+      "explain": "« καλό απόγευμα » means: Ένας χαιρετισμός το μεσημέρι. Example: Καλό απόγευμα!",
       "source": {
         "entry": "el:kalo-apogeuma:phrase",
         "repo": "COSYdictionary",
@@ -18835,10 +18835,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια φράση που λέει ότι δεν υπάρχει πρόβλημα."
+        "text": "Μια φράση για ηρεμία."
       },
       "answer": "μην ανησυχείς",
-      "explain": "« μην ανησυχείς » means: Μια φράση που λέει ότι δεν υπάρχει πρόβλημα. Example: μην ανησυχείς.",
+      "explain": "« μην ανησυχείς » means: Μια φράση για ηρεμία. Example: Μην ανησυχείς!",
       "source": {
         "entry": "el:min-anisyheis:phrase",
         "repo": "COSYdictionary",
@@ -19753,10 +19753,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια ευχή για καλή μέρα ή καλό βράδυ."
+        "text": "Μια ευχή για καλή ημέρα."
       },
       "answer": "να έχεις καλή μέρα",
-      "explain": "« να έχεις καλή μέρα » means: Μια ευχή για καλή μέρα ή καλό βράδυ. Example: να έχεις καλή μέρα.",
+      "explain": "« να έχεις καλή μέρα » means: Μια ευχή για καλή ημέρα. Example: Να έχεις καλή μέρα!",
       "source": {
         "entry": "el:na-eheis-kali-mera:phrase",
         "repo": "COSYdictionary",
@@ -19780,10 +19780,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια ευχή για καλή μέρα ή καλό βράδυ."
+        "text": "Μια ευχή για καλό βράδυ."
       },
       "answer": "να έχεις καλό βράδυ",
-      "explain": "« να έχεις καλό βράδυ » means: Μια ευχή για καλή μέρα ή καλό βράδυ. Example: να έχεις καλό βράδυ.",
+      "explain": "« να έχεις καλό βράδυ » means: Μια ευχή για καλό βράδυ. Example: Να έχεις καλό βράδυ!",
       "source": {
         "entry": "el:na-eheis-kalo-vrad:phrase",
         "repo": "COSYdictionary",
@@ -29446,10 +29446,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια λέξη ή φράση για αποχαιρετισμό."
+        "text": "Μια φράση για μεταγενέστερη επανασύνδεση."
       },
       "answer": "τα λέμε αργότερα",
-      "explain": "« τα λέμε αργότερα » means: Μια λέξη ή φράση για αποχαιρετισμό. Example: τα λέμε αργότερα.",
+      "explain": "« τα λέμε αργότερα » means: Μια φράση για μεταγενέστερη επανασύνδεση. Example: Τα λέμε αργότερα!",
       "source": {
         "entry": "el:ta-leme-argoter:phrase",
         "repo": "COSYdictionary",
@@ -29473,10 +29473,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια λέξη ή φράση για αποχαιρετισμό."
+        "text": "Μια φράση για σύντομη επανασύνδεση."
       },
       "answer": "τα λέμε σύντομα",
-      "explain": "« τα λέμε σύντομα » means: Μια λέξη ή φράση για αποχαιρετισμό. Example: τα λέμε σύντομα.",
+      "explain": "« τα λέμε σύντομα » means: Μια φράση για σύντομη επανασύνδεση. Example: Τα λέμε σύντομα!",
       "source": {
         "entry": "el:ta-leme-syntoma:phrase",
         "repo": "COSYdictionary",

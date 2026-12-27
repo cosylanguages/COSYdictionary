@@ -196,7 +196,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "tt:adres-1:noun#number",
+      "id": "tt:adres:noun#number",
       "owner": "COSYdictionary",
       "lang": "tt",
       "level": "A1",
@@ -205,7 +205,8 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "адрес",
-        "definition": "Кешенең яшәү яки почта алу урыны."
+        "emoji": "📍",
+        "definition": "Кешенең яки йортның урнашкан урыны."
       },
       "options": [
         {
@@ -226,9 +227,9 @@
         }
       ],
       "answer": "both",
-      "explain": "« адрес » has a singular and a plural: « адреслар ». Example: Бу адрес.",
+      "explain": "« адрес » has a singular and a plural: « адреслар ». Example: Адрес дәфтәрдә язылган.",
       "source": {
-        "entry": "tt:adres-1:noun",
+        "entry": "tt:adres:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/tt/a1/personal-info.json"
       },
@@ -5934,7 +5935,7 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "фамилия",
-        "definition": "Кешенең фамилиясе."
+        "definition": "Кешенең икенче семья исеме."
       },
       "options": [
         {
@@ -5955,7 +5956,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« фамилия » has a singular and a plural: « фамилияләр ». Example: Бу фамилия.",
+      "explain": "« фамилия » has a singular and a plural: « фамилияләр ». Example: Аның икенче исем.",
       "source": {
         "entry": "tt:familiya-1:noun",
         "repo": "COSYdictionary",
@@ -5980,7 +5981,7 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "фамилия",
-        "definition": "Кешенең фамилиясе."
+        "definition": "Бер семьяның уртаҡ исеме."
       },
       "options": [
         {
@@ -6001,7 +6002,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« фамилия » has a singular and a plural: « фамилияләр ». Example: Бу фамилия.",
+      "explain": "« фамилия » has a singular and a plural: « фамилияләр ». Example: Беҙнең семья исем.",
       "source": {
         "entry": "tt:familiya-2:noun",
         "repo": "COSYdictionary",
@@ -6026,7 +6027,7 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "фамилия",
-        "definition": "Кешенең фамилиясе."
+        "definition": "Кешенең төп семья исеме."
       },
       "options": [
         {
@@ -6047,7 +6048,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« фамилия » has a singular and a plural: « фамилияләр ». Example: Бу фамилия.",
+      "explain": "« фамилия » has a singular and a plural: « фамилияләр ». Example: Минем төп исем.",
       "source": {
         "entry": "tt:familiya:noun",
         "repo": "COSYdictionary",

@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "A2",
-  "count": 939,
+  "count": 937,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -10939,54 +10939,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:correo-electronico:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "correo electrónico",
-        "emoji": "📧",
-        "transcription": "/koˈreo elekˈtɾoniko/",
-        "definition": "Servicio de mensajes por internet."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« correo electrónico » has a singular and a plural: « correos electrónicos ». Example: Envié el correo electrónico ayer.",
-      "source": {
-        "entry": "es:correo-electronico:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/technology.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=correo%20electr%C3%B3nico"
-      },
-      "tags": [
-        "technology",
-        "communication_tech"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "es:correos:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -14337,53 +14289,6 @@
       "tags": [
         "nature",
         "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "es:edad:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "edad",
-        "transcription": "/eˈðað/",
-        "definition": "Tiempo vivido por una persona."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« edad » has a singular and a plural: « edades ». Example: La edad mínima es dieciocho.",
-      "source": {
-        "entry": "es:edad:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/general.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=edad"
-      },
-      "tags": [
-        "general",
-        "abstract_concepts"
       ]
     },
     {

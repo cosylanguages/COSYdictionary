@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.number",
   "level": "A1",
-  "count": 614,
+  "count": 615,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6693,7 +6693,7 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "გვარი",
-        "definition": "ოჯახის საერთო სახელი."
+        "definition": "ოჯახის მთავარი სახელი."
       },
       "options": [
         {
@@ -6714,7 +6714,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: ეს არის გვარი.",
+      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: ჩემი გვარი ივანიშვილია.",
       "source": {
         "entry": "ka:gvari-1:noun",
         "repo": "COSYdictionary",
@@ -6739,7 +6739,7 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "გვარი",
-        "definition": "ოჯახის საერთო სახელი."
+        "definition": "კაცის მეორე ოჯახური სახელი."
       },
       "options": [
         {
@@ -6760,7 +6760,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: ეს არის გვარი.",
+      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: მისი გვარი ბერიძეა.",
       "source": {
         "entry": "ka:gvari-2:noun",
         "repo": "COSYdictionary",
@@ -6806,7 +6806,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: ეს არის გვარი.",
+      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: ჩვენი გვარი კაკაბაძეა.",
       "source": {
         "entry": "ka:gvari-3:noun",
         "repo": "COSYdictionary",
@@ -6818,6 +6818,53 @@
       "tags": [
         "communication",
         "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:gvari:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "გვარი",
+        "emoji": "🔀",
+        "definition": "ზმნის კატეგორია, რომელიც მოქმედების მიმართულებას აჩვენებს."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« გვარი » has a singular and a plural: « გვარები ». Example: გვარი ქართულ ზმნაში მნიშვნელოვანია.",
+      "source": {
+        "entry": "ka:gvari:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/grammar.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%95%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "grammar",
+        "general"
       ]
     },
     {
@@ -12866,7 +12913,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "ka:misamarti-1:noun#number",
+      "id": "ka:misamarti:noun#number",
       "owner": "COSYdictionary",
       "lang": "ka",
       "level": "A1",
@@ -12875,7 +12922,8 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "მისამართი",
-        "definition": "ადგილი, სადაც პირი ცხოვრობს ან ფოსტას იღებს."
+        "emoji": "🏠",
+        "definition": "ქუჩისა და სახლის ნომერი, სადაც ადამიანი ცხოვრობს."
       },
       "options": [
         {
@@ -12896,9 +12944,9 @@
         }
       ],
       "answer": "both",
-      "explain": "« მისამართი » has a singular and a plural: « მისამართები ». Example: ეს არის მისამართი.",
+      "explain": "« მისამართი » has a singular and a plural: « მისამართები ». Example: მისამართი კონვერტზე დაწერა.",
       "source": {
-        "entry": "ka:misamarti-1:noun",
+        "entry": "ka:misamarti:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/ka/a1/personal-info.json"
       },

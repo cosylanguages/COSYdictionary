@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "A2",
-  "count": 506,
+  "count": 505,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3694,53 +3694,6 @@
       "tags": [
         "work",
         "professions_jobs"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "ru:elektronnaya-pochta:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "ru",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "электронная почта",
-        "emoji": "📧",
-        "definition": "Система пересылки сообщений через интернет."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "singular",
-      "explain": "« электронная почта » is uncountable, so it is used in the singular only. Example: Электронная почта используется для деловой переписки в компании.",
-      "source": {
-        "entry": "ru:elektronnaya-pochta:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/ru/a2/communication.json"
-      },
-      "links": {
-        "entry": "vocabulary/ru/index.html?word=%D1%8D%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%BF%D0%BE%D1%87%D1%82%D0%B0"
-      },
-      "tags": [
-        "technology",
-        "communication_tech"
       ]
     },
     {

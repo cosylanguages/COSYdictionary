@@ -104,7 +104,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "de:adresse-1:noun#number",
+      "id": "de:adresse:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
       "level": "A1",
@@ -113,8 +113,9 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "Adresse",
-        "transcription": "/adresse/",
-        "definition": "Der Ort, an dem jemand lebt oder Post erhält."
+        "emoji": "📇",
+        "transcription": "/aˈdʁɛsə/",
+        "definition": "Der Ort, wo jemand wohnt."
       },
       "options": [
         {
@@ -135,9 +136,9 @@
         }
       ],
       "answer": "both",
-      "explain": "« Adresse » has a singular and a plural: « Adressen ». Example: Das ist Adresse.",
+      "explain": "« Adresse » has a singular and a plural: « Adressen ». Example: Die Adresse steht auf dem Brief.",
       "source": {
-        "entry": "de:adresse-1:noun",
+        "entry": "de:adresse:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/de/a1/personal-info.json"
       },
@@ -13233,7 +13234,7 @@
       "stimulus": {
         "text": "Nachname",
         "transcription": "/nachname/",
-        "definition": "Der Familienname einer Person."
+        "definition": "Der Name, den eine Familie weitergibt."
       },
       "options": [
         {
@@ -13254,7 +13255,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« Nachname » has a singular and a plural: « Nachnamen ». Example: Das ist Nachname.",
+      "explain": "« Nachname » has a singular and a plural: « Nachnamen ». Example: Ihr Nachname ist Müller.",
       "source": {
         "entry": "de:nachname-1:noun",
         "repo": "COSYdictionary",
@@ -13301,7 +13302,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« Nachname » has a singular and a plural: « Nachnamen ». Example: Das ist Nachname.",
+      "explain": "« Nachname » has a singular and a plural: « Nachnamen ». Example: Das ist mein Nachname.",
       "source": {
         "entry": "de:nachname:noun",
         "repo": "COSYdictionary",

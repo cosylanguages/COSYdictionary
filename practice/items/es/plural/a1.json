@@ -738,7 +738,7 @@
       "stimulus": {
         "text": "apellido",
         "transcription": "/apellido/",
-        "definition": "El nombre que se transmite dentro de una familia."
+        "definition": "El nombre familiar de una persona."
       },
       "options": [
         {
@@ -759,7 +759,7 @@
         }
       ],
       "answer": "apellidos",
-      "explain": "The plural of « apellido » is « apellidos ». Example: Esto es apellido.",
+      "explain": "The plural of « apellido » is « apellidos ». Example: El apellido de Ana es López.",
       "source": {
         "entry": "es:apellido-1:noun",
         "repo": "COSYdictionary",
@@ -785,7 +785,7 @@
       "stimulus": {
         "text": "apellido",
         "transcription": "/apellido/",
-        "definition": "El nombre que se transmite dentro de una familia."
+        "definition": "El nombre compartido por una familia."
       },
       "options": [
         {
@@ -806,7 +806,7 @@
         }
       ],
       "answer": "apellidos",
-      "explain": "The plural of « apellido » is « apellidos ». Example: Esto es apellido.",
+      "explain": "The plural of « apellido » is « apellidos ». Example: Nuestro apellido es Ruiz.",
       "source": {
         "entry": "es:apellido-2:noun",
         "repo": "COSYdictionary",
@@ -853,7 +853,7 @@
         }
       ],
       "answer": "apellidos",
-      "explain": "The plural of « apellido » is « apellidos ». Example: Esto es apellido.",
+      "explain": "The plural of « apellido » is « apellidos ». Example: Mi apellido es García.",
       "source": {
         "entry": "es:apellido:noun",
         "repo": "COSYdictionary",
@@ -4656,7 +4656,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:correo-electronico-1:noun#plural",
+      "id": "es:correo-electronico:noun#plural",
       "owner": "COSYdictionary",
       "lang": "es",
       "level": "A1",
@@ -4665,8 +4665,9 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "correo electrónico",
-        "transcription": "/correo electrónico/",
-        "definition": "Un sistema para enviar mensajes electrónicos."
+        "emoji": "📧",
+        "transcription": "/koˈreo elekˈtɾoniko/",
+        "definition": "Servicio de mensajes por internet."
       },
       "options": [
         {
@@ -4674,22 +4675,22 @@
           "label": "correos electrónicos"
         },
         {
-          "value": "segundos",
-          "label": "segundos"
+          "value": "batidos",
+          "label": "batidos"
         },
         {
-          "value": "veranos",
-          "label": "veranos"
+          "value": "cocinas",
+          "label": "cocinas"
         },
         {
-          "value": "sillas",
-          "label": "sillas"
+          "value": "aviones",
+          "label": "aviones"
         }
       ],
       "answer": "correos electrónicos",
-      "explain": "The plural of « correo electrónico » is « correos electrónicos ». Example: Esto es correo electrónico.",
+      "explain": "The plural of « correo electrónico » is « correos electrónicos ». Example: Envié el correo electrónico ayer.",
       "source": {
-        "entry": "es:correo-electronico-1:noun",
+        "entry": "es:correo-electronico:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/es/a1/personal-info.json"
       },
@@ -5757,7 +5758,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:edad-1:noun#plural",
+      "id": "es:edad:noun#plural",
       "owner": "COSYdictionary",
       "lang": "es",
       "level": "A1",
@@ -5766,31 +5767,31 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "edad",
-        "transcription": "/edad/",
-        "definition": "El número de años que una persona ha vivido."
+        "transcription": "/eˈðað/",
+        "definition": "Tiempo vivido por una persona."
       },
       "options": [
+        {
+          "value": "inviernos",
+          "label": "inviernos"
+        },
+        {
+          "value": "sumas",
+          "label": "sumas"
+        },
         {
           "value": "edades",
           "label": "edades"
         },
         {
-          "value": "narices",
-          "label": "narices"
-        },
-        {
-          "value": "toallas",
-          "label": "toallas"
-        },
-        {
-          "value": "fines de semana",
-          "label": "fines de semana"
+          "value": "rectángulos",
+          "label": "rectángulos"
         }
       ],
       "answer": "edades",
-      "explain": "The plural of « edad » is « edades ». Example: Esto es edad.",
+      "explain": "The plural of « edad » is « edades ». Example: La edad mínima es dieciocho.",
       "source": {
-        "entry": "es:edad-1:noun",
+        "entry": "es:edad:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/es/a1/personal-info.json"
       },

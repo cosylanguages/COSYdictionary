@@ -3521,6 +3521,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:diefthynsi:noun#plural",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "διεύθυνση",
+        "emoji": "📍",
+        "definition": "Πού βρίσκεται ένα σπίτι ή ένα μαγαζί."
+      },
+      "options": [
+        {
+          "value": "διευθύνσεις",
+          "label": "διευθύνσεις"
+        },
+        {
+          "value": "πρόσωπα",
+          "label": "πρόσωπα"
+        },
+        {
+          "value": "γιοι",
+          "label": "γιοι"
+        },
+        {
+          "value": "βιβλία",
+          "label": "βιβλία"
+        }
+      ],
+      "answer": "διευθύνσεις",
+      "explain": "The plural of « διεύθυνση » is « διευθύνσεις ». Example: Η διεύθυνση του σπιτιού είναι γραμμένη στο χαρτί.",
+      "source": {
+        "entry": "el:diefthynsi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:dieythynsi-ilektronikoy-tachydromeioy:noun#plural",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -3559,52 +3606,6 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7%20%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D%20%CF%84%CE%B1%CF%87%CF%85%CE%B4%CF%81%CE%BF%CE%BC%CE%B5%CE%AF%CE%BF%CF%85"
-      },
-      "tags": [
-        "communication",
-        "personal_info"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:dieythynsi:noun#plural",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A1",
-      "facet": "word.plural",
-      "format": "choice",
-      "prompt": "Choose the plural form.",
-      "stimulus": {
-        "text": "διεύθυνση",
-        "definition": "Ο τόπος κατοικίας ή παραλαβής αλληλογραφίας."
-      },
-      "options": [
-        {
-          "value": "ποτήρια",
-          "label": "ποτήρια"
-        },
-        {
-          "value": "νύχτες",
-          "label": "νύχτες"
-        },
-        {
-          "value": "άνεμοι",
-          "label": "άνεμοι"
-        },
-        {
-          "value": "διευθύνσεις",
-          "label": "διευθύνσεις"
-        }
-      ],
-      "answer": "διευθύνσεις",
-      "explain": "The plural of « διεύθυνση » is « διευθύνσεις ». Example: Αυτό είναι διεύθυνση.",
-      "source": {
-        "entry": "el:dieythynsi:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/personal-info.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7"
       },
       "tags": [
         "communication",
@@ -4466,7 +4467,7 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "επώνυμο",
-        "definition": "Το οικογενειακό όνομα ενός ανθρώπου."
+        "definition": "Το όνομα που κληροδοτείται από την οικογένεια."
       },
       "options": [
         {
@@ -4487,7 +4488,7 @@
         }
       ],
       "answer": "επώνυμα",
-      "explain": "The plural of « επώνυμο » is « επώνυμα ». Example: Αυτό είναι επώνυμο.",
+      "explain": "The plural of « επώνυμο » is « επώνυμα ». Example: Το επώνυμο μου είναι Παπαδάκης.",
       "source": {
         "entry": "el:eponymo-1:noun",
         "repo": "COSYdictionary",
@@ -4512,7 +4513,7 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "επώνυμο",
-        "definition": "Το οικογενειακό όνομα ενός ανθρώπου."
+        "definition": "Το επίσημο οικογενειακό όνομα."
       },
       "options": [
         {
@@ -4533,7 +4534,7 @@
         }
       ],
       "answer": "επώνυμα",
-      "explain": "The plural of « επώνυμο » is « επώνυμα ». Example: Αυτό είναι επώνυμο.",
+      "explain": "The plural of « επώνυμο » is « επώνυμα ». Example: Το επώνυμο της είναι Καραλή.",
       "source": {
         "entry": "el:eponymo-2:noun",
         "repo": "COSYdictionary",
@@ -5220,8 +5221,8 @@
           "label": "Σουηδοί"
         },
         {
-          "value": "διευθύνσεις",
-          "label": "διευθύνσεις"
+          "value": "διευθύνσεις ηλεκτρονικού ταχυδρομείου",
+          "label": "διευθύνσεις ηλεκτρονικού ταχυδρομείου"
         },
         {
           "value": "φίλες",
@@ -10414,8 +10415,8 @@
           "label": "λέξεις"
         },
         {
-          "value": "διευθύνσεις ηλεκτρονικού ταχυδρομείου",
-          "label": "διευθύνσεις ηλεκτρονικού ταχυδρομείου"
+          "value": "διευθύνσεις",
+          "label": "διευθύνσεις"
         }
       ],
       "answer": "λέξεις",
@@ -16730,8 +16731,8 @@
           "label": "καταψύκτες"
         },
         {
-          "value": "διευθύνσεις ηλεκτρονικού ταχυδρομείου",
-          "label": "διευθύνσεις ηλεκτρονικού ταχυδρομείου"
+          "value": "διευθύνσεις",
+          "label": "διευθύνσεις"
         }
       ],
       "answer": "ρίζες",

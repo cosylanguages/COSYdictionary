@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "A2",
-  "count": 939,
+  "count": 937,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -10483,52 +10483,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:correo-electronico:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "correo electrónico",
-        "emoji": "📧",
-        "transcription": "/koˈreo elekˈtɾoniko/",
-        "definition": "Servicio de mensajes por internet.",
-        "example": "Envié el correo electrónico ayer."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« correo electrónico » is masculine. Example: Envié el correo electrónico ayer.",
-      "source": {
-        "entry": "es:correo-electronico:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/technology.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=correo%20electr%C3%B3nico",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "technology",
-        "communication_tech"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "es:correos:noun#gender",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -13739,51 +13693,6 @@
       "tags": [
         "nature",
         "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "es:edad:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "edad",
-        "transcription": "/eˈðað/",
-        "definition": "Tiempo vivido por una persona.",
-        "example": "La edad mínima es dieciocho."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« edad » is feminine (la edad). Example: La edad mínima es dieciocho.",
-      "source": {
-        "entry": "es:edad:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/general.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=edad",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "general",
-        "abstract_concepts"
       ]
     },
     {

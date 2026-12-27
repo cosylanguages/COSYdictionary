@@ -9988,7 +9988,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "en:date-of-birth-1:noun#number",
+      "id": "en:date-of-birth:noun#number",
       "owner": "COSYdictionary",
       "lang": "en",
       "level": "A1",
@@ -9997,8 +9997,9 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "date of birth",
-        "transcription": "/date of birth/",
-        "definition": "The day, month and year a person was born."
+        "emoji": "🎂",
+        "transcription": "/ˌdeɪt əv ˈbɜːθ/",
+        "definition": "The day, month, and year when you were born."
       },
       "options": [
         {
@@ -10019,9 +10020,9 @@
         }
       ],
       "answer": "both",
-      "explain": "« date of birth » has a singular and a plural: « dates of birth ». Example: This is date of birth.",
+      "explain": "« date of birth » has a singular and a plural: « dates of birth ». Example: Write your date of birth on the paper.",
       "source": {
-        "entry": "en:date-of-birth-1:noun",
+        "entry": "en:date-of-birth:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/en/a1/personal-info.json"
       },
@@ -29310,7 +29311,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "en:postcode-1:noun#number",
+      "id": "en:postcode:noun#number",
       "owner": "COSYdictionary",
       "lang": "en",
       "level": "A1",
@@ -29319,8 +29320,9 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "postcode",
-        "transcription": "/postcode/",
-        "definition": "A code used for postal delivery."
+        "emoji": "📮",
+        "transcription": "/ˈpəʊst.kəʊd/",
+        "definition": "a group of letters and numbers added to a postal address"
       },
       "options": [
         {
@@ -29341,9 +29343,9 @@
         }
       ],
       "answer": "both",
-      "explain": "« postcode » has a singular and a plural: « postcodes ». Example: This is postcode.",
+      "explain": "« postcode » has a singular and a plural: « postcodes ». Example: Include your new postcode when updating your bank records.",
       "source": {
-        "entry": "en:postcode-1:noun",
+        "entry": "en:postcode:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/en/a1/personal-info.json"
       },

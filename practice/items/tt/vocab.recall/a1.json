@@ -305,7 +305,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "tt:adres-1:noun#vocab:recall",
+      "id": "tt:adres:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "tt",
       "level": "A1",
@@ -313,12 +313,12 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кешенең яшәү яки почта алу урыны."
+        "text": "Кешенең яки йортның урнашкан урыны."
       },
       "answer": "адрес",
-      "explain": "« адрес » means: Кешенең яшәү яки почта алу урыны. Example: Бу адрес.",
+      "explain": "« адрес » means: Кешенең яки йортның урнашкан урыны. Example: Адрес дәфтәрдә язылган.",
       "source": {
-        "entry": "tt:adres-1:noun",
+        "entry": "tt:adres:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/tt/a1/personal-info.json"
       },
@@ -2527,10 +2527,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кайбер хәлдән борчылмауны белдерүче сүз."
+        "text": "Барысы да яхшы булуын белдерү."
       },
       "answer": "бары да яхшы",
-      "explain": "« бары да яхшы » means: Кайбер хәлдән борчылмауны белдерүче сүз. Example: бары да яхшы.",
+      "explain": "« бары да яхшы » means: Барысы да яхшы булуын белдерү. Example: Бары да яхшы!",
       "source": {
         "entry": "tt:bary-da-yakhshy:phrase",
         "repo": "COSYdictionary",
@@ -3580,10 +3580,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кайбер хәлдән борчылмауны белдерүче сүз."
+        "text": "Борчылмауны сорау."
       },
       "answer": "борчылмагыз",
-      "explain": "« борчылмагыз » means: Кайбер хәлдән борчылмауны белдерүче сүз. Example: борчылмагыз.",
+      "explain": "« борчылмагыз » means: Борчылмауны сорау. Example: Борчылмагыз!",
       "source": {
         "entry": "tt:borchylmagyz:phrase",
         "repo": "COSYdictionary",
@@ -5848,10 +5848,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше белән очрашканда әйтелә торган сәламләү сүзе."
+        "text": "Кеше вниманиесе алу өчен сүз."
       },
       "answer": "эй",
-      "explain": "« эй » means: Кеше белән очрашканда әйтелә торган сәламләү сүзе. Example: эй!",
+      "explain": "« эй » means: Кеше вниманиесе алу өчен сүз. Example: Эй!",
       "source": {
         "entry": "tt:ey-1:interjection",
         "repo": "COSYdictionary",
@@ -5902,10 +5902,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кешенең фамилиясе."
+        "text": "Кешенең икенче семья исеме."
       },
       "answer": "фамилия",
-      "explain": "« фамилия » means: Кешенең фамилиясе. Example: Бу фамилия.",
+      "explain": "« фамилия » means: Кешенең икенче семья исеме. Example: Аның икенче исем.",
       "source": {
         "entry": "tt:familiya-1:noun",
         "repo": "COSYdictionary",
@@ -5929,10 +5929,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кешенең фамилиясе."
+        "text": "Бер семьяның уртаҡ исеме."
       },
       "answer": "фамилия",
-      "explain": "« фамилия » means: Кешенең фамилиясе. Example: Бу фамилия.",
+      "explain": "« фамилия » means: Бер семьяның уртаҡ исеме. Example: Беҙнең семья исем.",
       "source": {
         "entry": "tt:familiya-2:noun",
         "repo": "COSYdictionary",
@@ -5956,10 +5956,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кешенең фамилиясе."
+        "text": "Кешенең төп семья исеме."
       },
       "answer": "фамилия",
-      "explain": "« фамилия » means: Кешенең фамилиясе. Example: Бу фамилия.",
+      "explain": "« фамилия » means: Кешенең төп семья исеме. Example: Минем төп исем.",
       "source": {
         "entry": "tt:familiya:noun",
         "repo": "COSYdictionary",
@@ -6253,10 +6253,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кечерәйтелгән хата өчен үкенешне белдерүче сүз."
+        "text": "Кешедән гафу сорау."
       },
       "answer": "гафу итегез",
-      "explain": "« гафу итегез » means: Кечерәйтелгән хата өчен үкенешне белдерүче сүз. Example: гафу итегез.",
+      "explain": "« гафу итегез » means: Кешедән гафу сорау. Example: Гафу итегез.",
       "source": {
         "entry": "tt:gafu-itegez-1:phrase",
         "repo": "COSYdictionary",
@@ -6280,10 +6280,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кечерәйтелгән хата өчен үкенешне белдерүче сүз."
+        "text": "Үкенешне белдерү."
       },
       "answer": "гафу итегез",
-      "explain": "« гафу итегез » means: Кечерәйтелгән хата өчен үкенешне белдерүче сүз. Example: гафу итегез!",
+      "explain": "« гафу итегез » means: Үкенешне белдерү. Example: Гафу итегез!",
       "source": {
         "entry": "tt:gafu-itegez:interjection",
         "repo": "COSYdictionary",
@@ -9115,10 +9115,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Көнне яки кичне яхшы үткәрүне теләүче сүз."
+        "text": "Кич уңышлы үтүен теләү."
       },
       "answer": "хәерле кич үтсен",
-      "explain": "« хәерле кич үтсен » means: Көнне яки кичне яхшы үткәрүне теләүче сүз. Example: хәерле кич үтсен.",
+      "explain": "« хәерле кич үтсен » means: Кич уңышлы үтүен теләү. Example: Хәерле кич үтсен!",
       "source": {
         "entry": "tt:khaerle-kich-utsen:phrase",
         "repo": "COSYdictionary",
@@ -9142,10 +9142,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше белән очрашканда әйтелә торган сәламләү сүзе."
+        "text": "Кичкә сәламләү."
       },
       "answer": "хәерле кич",
-      "explain": "« хәерле кич » means: Кеше белән очрашканда әйтелә торган сәламләү сүзе. Example: хәерле кич.",
+      "explain": "« хәерле кич » means: Кичкә сәламләү. Example: Хәерле кич!",
       "source": {
         "entry": "tt:khaerle-kich:phrase",
         "repo": "COSYdictionary",
@@ -9169,10 +9169,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Көнне яки кичне яхшы үткәрүне теләүче сүз."
+        "text": "Көн уңышлы үтүен теләү."
       },
       "answer": "хәерле көн үтсен",
-      "explain": "« хәерле көн үтсен » means: Көнне яки кичне яхшы үткәрүне теләүче сүз. Example: хәерле көн үтсен.",
+      "explain": "« хәерле көн үтсен » means: Көн уңышлы үтүен теләү. Example: Хәерле көн үтсен!",
       "source": {
         "entry": "tt:khaerle-kon-utsen:phrase",
         "repo": "COSYdictionary",
@@ -9196,10 +9196,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше белән очрашканда әйтелә торган сәламләү сүзе."
+        "text": "Көн уртасында сәламләү."
       },
       "answer": "хәерле көн",
-      "explain": "« хәерле көн » means: Кеше белән очрашканда әйтелә торган сәламләү сүзе. Example: хәерле көн.",
+      "explain": "« хәерле көн » means: Көн уртасында сәламләү. Example: Хәерле көн!",
       "source": {
         "entry": "tt:khaerle-kon:phrase",
         "repo": "COSYdictionary",
@@ -9223,10 +9223,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше белән очрашканда әйтелә торган сәламләү сүзе."
+        "text": "Төнгә сәламләү."
       },
       "answer": "хәерле төн",
-      "explain": "« хәерле төн » means: Кеше белән очрашканда әйтелә торган сәламләү сүзе. Example: хәерле төн.",
+      "explain": "« хәерле төн » means: Төнгә сәламләү. Example: Хәерле төн!",
       "source": {
         "entry": "tt:khaerle-ton:phrase",
         "repo": "COSYdictionary",
@@ -17107,10 +17107,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше белән саубуллашканда әйтелә торган сүз."
+        "text": "Соңрак күрешү теләге."
       },
       "answer": "соңрак күрешәбез",
-      "explain": "« соңрак күрешәбез » means: Кеше белән саубуллашканда әйтелә торган сүз. Example: соңрак күрешәбез.",
+      "explain": "« соңрак күрешәбез » means: Соңрак күрешү теләге. Example: Соңрак күрешәбез!",
       "source": {
         "entry": "tt:songrak-kureshabez:phrase",
         "repo": "COSYdictionary",
@@ -19159,10 +19159,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше белән саубуллашканда әйтелә торган сүз."
+        "text": "Тиздән күрешү теләге."
       },
       "answer": "тиздән күрешәбез",
-      "explain": "« тиздән күрешәбез » means: Кеше белән саубуллашканда әйтелә торган сүз. Example: тиздән күрешәбез.",
+      "explain": "« тиздән күрешәбез » means: Тиздән күрешү теләге. Example: Тиздән күрешәбез!",
       "source": {
         "entry": "tt:tizdan-kureshabez:phrase",
         "repo": "COSYdictionary",

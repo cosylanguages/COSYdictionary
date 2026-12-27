@@ -521,7 +521,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "de:adresse-1:noun#vocab:recall",
+      "id": "de:adresse:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
       "level": "A1",
@@ -529,12 +529,12 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Der Ort, an dem jemand lebt oder Post erhält."
+        "text": "Der Ort, wo jemand wohnt."
       },
       "answer": "Adresse",
-      "explain": "« Adresse » means: Der Ort, an dem jemand lebt oder Post erhält. Example: Das ist Adresse.",
+      "explain": "« Adresse » means: Der Ort, wo jemand wohnt. Example: Die Adresse steht auf dem Brief.",
       "source": {
-        "entry": "de:adresse-1:noun",
+        "entry": "de:adresse:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/de/a1/personal-info.json"
       },
@@ -3526,10 +3526,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ein Wort, mit dem man Dank sagt."
+        "text": "Eine höfliche Bitte."
       },
       "answer": "bitte",
-      "explain": "« bitte » means: Ein Wort, mit dem man Dank sagt. Example: bitte.",
+      "explain": "« bitte » means: Eine höfliche Bitte. Example: Bitte!",
       "source": {
         "entry": "de:bitte-1:phrase",
         "repo": "COSYdictionary",
@@ -4606,10 +4606,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ein Wort, mit dem man Dank sagt."
+        "text": "Ein Wort für Dank."
       },
       "answer": "danke",
-      "explain": "« danke » means: Ein Wort, mit dem man Dank sagt. Example: danke!",
+      "explain": "« danke » means: Ein Wort für Dank. Example: Danke!",
       "source": {
         "entry": "de:danke-1:interjection",
         "repo": "COSYdictionary",
@@ -6361,10 +6361,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ein Wunsch für einen guten Tag oder Abend."
+        "text": "Ein Wunsch für einen guten Abend."
       },
       "answer": "Einen schönen Abend",
-      "explain": "« Einen schönen Abend » means: Ein Wunsch für einen guten Tag oder Abend. Example: Einen schönen Abend.",
+      "explain": "« Einen schönen Abend » means: Ein Wunsch für einen guten Abend. Example: Einen schönen Abend!",
       "source": {
         "entry": "de:einen-schonen-abend:phrase",
         "repo": "COSYdictionary",
@@ -6388,10 +6388,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ein Wunsch für einen guten Tag oder Abend."
+        "text": "Ein Wunsch für einen guten Tag."
       },
       "answer": "Einen schönen Tag",
-      "explain": "« Einen schönen Tag » means: Ein Wunsch für einen guten Tag oder Abend. Example: Einen schönen Tag.",
+      "explain": "« Einen schönen Tag » means: Ein Wunsch für einen guten Tag. Example: Einen schönen Tag!",
       "source": {
         "entry": "de:einen-schonen-tag:phrase",
         "repo": "COSYdictionary",
@@ -12949,10 +12949,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Eine Formulierung, die etwas als kein Problem bezeichnet."
+        "text": "Eine Zustimmung zum Zustand."
       },
       "answer": "In Ordnung",
-      "explain": "« In Ordnung » means: Eine Formulierung, die etwas als kein Problem bezeichnet. Example: In Ordnung.",
+      "explain": "« In Ordnung » means: Eine Zustimmung zum Zustand. Example: In Ordnung.",
       "source": {
         "entry": "de:in-ordnung:phrase",
         "repo": "COSYdictionary",
@@ -14569,10 +14569,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Eine Formulierung, die etwas als kein Problem bezeichnet."
+        "text": "Eine beruhigende Antwort."
       },
       "answer": "Keine Sorge",
-      "explain": "« Keine Sorge » means: Eine Formulierung, die etwas als kein Problem bezeichnet. Example: Keine Sorge.",
+      "explain": "« Keine Sorge » means: Eine beruhigende Antwort. Example: Keine Sorge!",
       "source": {
         "entry": "de:keine-sorge:phrase",
         "repo": "COSYdictionary",
@@ -17809,10 +17809,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Der Familienname einer Person."
+        "text": "Der Name, den eine Familie weitergibt."
       },
       "answer": "Nachname",
-      "explain": "« Nachname » means: Der Familienname einer Person. Example: Das ist Nachname.",
+      "explain": "« Nachname » means: Der Name, den eine Familie weitergibt. Example: Ihr Nachname ist Müller.",
       "source": {
         "entry": "de:nachname-1:noun",
         "repo": "COSYdictionary",
@@ -17839,7 +17839,7 @@
         "text": "Der Familienname einer Person."
       },
       "answer": "Nachname",
-      "explain": "« Nachname » means: Der Familienname einer Person. Example: Das ist Nachname.",
+      "explain": "« Nachname » means: Der Familienname einer Person. Example: Das ist mein Nachname.",
       "source": {
         "entry": "de:nachname:noun",
         "repo": "COSYdictionary",

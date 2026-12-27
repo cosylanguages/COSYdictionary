@@ -74,10 +74,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Кешенең фамилияһы."
+          "Кешенең төп семья аты."
         ],
         "examples": [
-          "Был фамилия."
+          "Минең төп ата."
         ]
       }
     },
@@ -112,10 +112,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Кешенең фамилияһы."
+          "Кешенең икенсе семья аты."
         ],
         "examples": [
-          "Был фамилия."
+          "Уның икенсе ата."
         ]
       }
     },
@@ -150,10 +150,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Кешенең фамилияһы."
+          "Бер семьяның уртаҡ атаһы."
         ],
         "examples": [
-          "Был фамилия."
+          "Беҙҙең семья ата."
         ]
       }
     },
@@ -444,40 +444,6 @@
     "sense_group": "ba:электрон-почта-адресы:noun"
   },
   {
-    "id": "ba:adres-1:noun",
-    "word": "адрес",
-    "language": "ba",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Кешенең йәшәү йәки хат алыу урыны."
-        ],
-        "examples": [
-          "Был адрес."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "personal_info",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "noun",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "address",
-    "sense_label": "адрес",
-    "no_antonym": true,
-    "status": "needs_review",
-    "form": "noun",
-    "countability": "countable",
-    "plural_form": "адрестар",
-    "transliteration": "adres",
-    "sense_group": "ba:адрес:noun",
-    "sense_index": 1
-  },
-  {
     "id": "ba:pochta-indeksy:noun",
     "word": "почта индексы",
     "language": "ba",
@@ -509,5 +475,36 @@
     "plural_form": "почта индекстары",
     "transliteration": "pochta indeksy",
     "sense_group": "ba:почта-индексы:noun"
+  },
+  {
+    "id": "ba:adres:noun",
+    "word": "адрес",
+    "language": "ba",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "adres",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Кешенең йәки йорттоң урыны."
+        ],
+        "examples": [
+          "Уның адресын яҙып ал."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "updated": "2026-12-27",
+    "no_antonym": true,
+    "countability": "countable",
+    "plural_form": "адрестар",
+    "emoji": "📍",
+    "pos": "noun",
+    "sense_group": "ba:адрес:noun",
+    "sense_index": 1,
+    "sense": "address",
+    "sense_label": "adres"
   }
 ]

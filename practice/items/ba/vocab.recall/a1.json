@@ -8,7 +8,7 @@
   "items": [
     {
       "schema": "cosy.practice.item/1",
-      "id": "ba:adres-1:noun#vocab:recall",
+      "id": "ba:adres:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ba",
       "level": "A1",
@@ -16,12 +16,12 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кешенең йәшәү йәки хат алыу урыны."
+        "text": "Кешенең йәки йорттоң урыны."
       },
       "answer": "адрес",
-      "explain": "« адрес » means: Кешенең йәшәү йәки хат алыу урыны. Example: Был адрес.",
+      "explain": "« адрес » means: Кешенең йәки йорттоң урыны. Example: Уның адресын яҙып ал.",
       "source": {
-        "entry": "ba:adres-1:noun",
+        "entry": "ba:adres:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/ba/a1/personal-info.json"
       },
@@ -4147,10 +4147,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ҡайбер хәлдән борсолмауҙы белдереүсе һүҙ."
+        "text": "Борсолмауҙы һорау."
       },
       "answer": "борсолмағыҙ",
-      "explain": "« борсолмағыҙ » means: Ҡайбер хәлдән борсолмауҙы белдереүсе һүҙ. Example: борсолмағыҙ.",
+      "explain": "« борсолмағыҙ » means: Борсолмауҙы һорау. Example: Борсолмағыҙ.",
       "source": {
         "entry": "ba:borsolmaghyz:phrase",
         "repo": "COSYdictionary",
@@ -6955,10 +6955,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кешенең фамилияһы."
+        "text": "Кешенең икенсе семья аты."
       },
       "answer": "фамилия",
-      "explain": "« фамилия » means: Кешенең фамилияһы. Example: Был фамилия.",
+      "explain": "« фамилия » means: Кешенең икенсе семья аты. Example: Уның икенсе ата.",
       "source": {
         "entry": "ba:familiya-1:noun",
         "repo": "COSYdictionary",
@@ -6982,10 +6982,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кешенең фамилияһы."
+        "text": "Бер семьяның уртаҡ атаһы."
       },
       "answer": "фамилия",
-      "explain": "« фамилия » means: Кешенең фамилияһы. Example: Был фамилия.",
+      "explain": "« фамилия » means: Бер семьяның уртаҡ атаһы. Example: Беҙҙең семья ата.",
       "source": {
         "entry": "ba:familiya-2:noun",
         "repo": "COSYdictionary",
@@ -7009,10 +7009,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кешенең фамилияһы."
+        "text": "Кешенең төп семья аты."
       },
       "answer": "фамилия",
-      "explain": "« фамилия » means: Кешенең фамилияһы. Example: Был фамилия.",
+      "explain": "« фамилия » means: Кешенең төп семья аты. Example: Минең төп ата.",
       "source": {
         "entry": "ba:familiya:noun",
         "repo": "COSYdictionary",
@@ -7306,10 +7306,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кечерәйтелгән хата өсөн үкенеүҙе белдереүсе һүҙ."
+        "text": "Кешенән ғәфү һорау."
       },
       "answer": "ғәфү итегеҙ",
-      "explain": "« ғәфү итегеҙ » means: Кечерәйтелгән хата өсөн үкенеүҙе белдереүсе һүҙ. Example: ғәфү итегеҙ.",
+      "explain": "« ғәфү итегеҙ » means: Кешенән ғәфү һорау. Example: Ғәфү итегеҙ.",
       "source": {
         "entry": "ba:ghafu-itegez-1:phrase",
         "repo": "COSYdictionary",
@@ -7333,10 +7333,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кечерәйтелгән хата өсөн үкенеүҙе белдереүсе һүҙ."
+        "text": "Үкенеүҙе белдереү."
       },
       "answer": "ғәфү итегеҙ",
-      "explain": "« ғәфү итегеҙ » means: Кечерәйтелгән хата өсөн үкенеүҙе белдереүсе һүҙ. Example: ғәфү итегеҙ!",
+      "explain": "« ғәфү итегеҙ » means: Үкенеүҙе белдереү. Example: Ғәфү итегеҙ!",
       "source": {
         "entry": "ba:ghafu-itegez:interjection",
         "repo": "COSYdictionary",
@@ -9169,10 +9169,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше менән саубуллашҡанса әйтелә торған һүҙ."
+        "text": "Киләсә күрешеүгә теләү."
       },
       "answer": "һуңыраҡ күрешәбез",
-      "explain": "« һуңыраҡ күрешәбез » means: Кеше менән саубуллашҡанса әйтелә торған һүҙ. Example: һуңыраҡ күрешәбез.",
+      "explain": "« һуңыраҡ күрешәбез » means: Киләсә күрешеүгә теләү. Example: Һуңыраҡ күрешәбез.",
       "source": {
         "entry": "ba:hungyraq-kureshabez:phrase",
         "repo": "COSYdictionary",
@@ -11842,10 +11842,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Көндөң йәки кистең яҡшы булыуын теләүсе һүҙ."
+        "text": "Кис уңышлы үтеүен теләү."
       },
       "answer": "хәйерле кис үтһүн",
-      "explain": "« хәйерле кис үтһүн » means: Көндөң йәки кистең яҡшы булыуын теләүсе һүҙ. Example: хәйерле кис үтһүн.",
+      "explain": "« хәйерле кис үтһүн » means: Кис уңышлы үтеүен теләү. Example: Хәйерле кис үтһүн.",
       "source": {
         "entry": "ba:khayerle-kis-uthun:phrase",
         "repo": "COSYdictionary",
@@ -11869,10 +11869,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше менән осрашҡанса әйтелә торған сәламләү һүҙ."
+        "text": "Кискә сәламләү."
       },
       "answer": "хәйерле кис",
-      "explain": "« хәйерле кис » means: Кеше менән осрашҡанса әйтелә торған сәламләү һүҙ. Example: хәйерле кис.",
+      "explain": "« хәйерле кис » means: Кискә сәламләү. Example: Хәйерле кис.",
       "source": {
         "entry": "ba:khayerle-kis:phrase",
         "repo": "COSYdictionary",
@@ -11896,10 +11896,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Көндөң йәки кистең яҡшы булыуын теләүсе һүҙ."
+        "text": "Көн уңышлы үтеүен теләү."
       },
       "answer": "хәйерле көн үтһүн",
-      "explain": "« хәйерле көн үтһүн » means: Көндөң йәки кистең яҡшы булыуын теләүсе һүҙ. Example: хәйерле көн үтһүн.",
+      "explain": "« хәйерле көн үтһүн » means: Көн уңышлы үтеүен теләү. Example: Хәйерле көн үтһүн.",
       "source": {
         "entry": "ba:khayerle-kon-uthun:phrase",
         "repo": "COSYdictionary",
@@ -11923,10 +11923,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше менән осрашҡанса әйтелә торған сәламләү һүҙ."
+        "text": "Көндө уртаһы сығышы."
       },
       "answer": "хәйерле көн",
-      "explain": "« хәйерле көн » means: Кеше менән осрашҡанса әйтелә торған сәламләү һүҙ. Example: хәйерле көн.",
+      "explain": "« хәйерле көн » means: Көндө уртаһы сығышы. Example: Хәйерле көн.",
       "source": {
         "entry": "ba:khayerle-kon:phrase",
         "repo": "COSYdictionary",
@@ -11950,10 +11950,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше менән осрашҡанса әйтелә торған сәламләү һүҙ."
+        "text": "Төнгә сәламләү."
       },
       "answer": "хәйерле төн",
-      "explain": "« хәйерле төн » means: Кеше менән осрашҡанса әйтелә торған сәламләү һүҙ. Example: хәйерле төн.",
+      "explain": "« хәйерле төн » means: Төнгә сәламләү. Example: Хәйерле төн.",
       "source": {
         "entry": "ba:khayerle-ton:phrase",
         "repo": "COSYdictionary",
@@ -21238,10 +21238,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Кеше менән саубуллашҡанса әйтелә торған һүҙ."
+        "text": "Тиҙҙән күрешеүгә теләү."
       },
       "answer": "тиҙҙән күрешәбез",
-      "explain": "« тиҙҙән күрешәбез » means: Кеше менән саубуллашҡанса әйтелә торған һүҙ. Example: тиҙҙән күрешәбез.",
+      "explain": "« тиҙҙән күрешәбез » means: Тиҙҙән күрешеүгә теләү. Example: Тиҙҙән күрешәбез.",
       "source": {
         "entry": "ba:tizzan-kureshabez:phrase",
         "repo": "COSYdictionary",
@@ -25261,10 +25261,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ҡайбер хәлдән борсолмауҙы белдереүсе һүҙ."
+        "text": "Бөтөнесе яҡшы булыуын белдереү."
       },
       "answer": "яҡшы",
-      "explain": "« яҡшы » means: Ҡайбер хәлдән борсолмауҙы белдереүсе һүҙ. Example: яҡшы.",
+      "explain": "« яҡшы » means: Бөтөнесе яҡшы булыуын белдереү. Example: Яҡшы.",
       "source": {
         "entry": "ba:yaqshy:phrase",
         "repo": "COSYdictionary",
@@ -25550,7 +25550,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "ba:yaty-1:adjective#vocab:recall",
+      "id": "ba:yaty:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ba",
       "level": "A1",
@@ -25558,12 +25558,12 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Яҡтылыҡҡа бай төҫ."
+        "text": "Яҡтылыҡ һибә торған, ҙур өмөттәр биреүсе."
       },
       "answer": "яҡты",
-      "explain": "« яҡты » means: Яҡтылыҡҡа бай төҫ. Example: Яҡты төҫ бүлмәгә яҡтылыҡ бирә.",
+      "explain": "« яҡты » means: Яҡтылыҡ һибә торған, ҙур өмөттәр биреүсе. Example: Яҡты фекер тәҡдим ителде.",
       "source": {
-        "entry": "ba:yaty-1:adjective",
+        "entry": "ba:yaty:adjective",
         "repo": "COSYdictionary",
         "path": "vocabulary/ba/a1/colors.json"
       },

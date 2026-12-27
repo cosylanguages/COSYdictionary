@@ -19,7 +19,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Verbs (and verb idioms) missing `transitivity` | 508 |
 | Russian nouns at A1-B2 missing `animacy` | 34 |
 | Entries with `sense` but no `sense_label` | 0 |
-| Polysemy groups with inconsistent `sense_group`/`sense_index` | 1 |
+| Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
 | Idioms/proverbs/interjections/formulas missing `register` | 38 |
 | Invalid `gender` values | 0 |
@@ -41,7 +41,7 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | fr | 7910 | 0 | 8 | 46 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 30 | 0 |
 | hy | 1534 | 0 | 7 | 1 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 14 | 0 |
 | it | 4848 | 0 | 5 | 70 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 30 | 0 |
-| ka | 2950 | 0 | 6 | 4 | 0 | 0 | 1 | 0 | 4 | 0 | 0 | 17 | 0 |
+| ka | 2950 | 0 | 6 | 4 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 17 | 0 |
 | pt | 2779 | 0 | 20 | 87 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 20 | 0 |
 | ru | 4060 | 0 | 5 | 58 | 34 | 0 | 0 | 0 | 1 | 0 | 0 | 20 | 0 |
 | tt | 2280 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 12 | 0 |
@@ -220,7 +220,7 @@ None.
 
 ### 8. Polysemy groups with inconsistent `sense_group` / `sense_index`
 
-- `group:ka:გვარი:noun`: ka:gvari-1:noun, ka:gvari-2:noun, ka:gvari-3:noun, ka:gvari:noun (missing on ka:gvari:noun)
+None.
 
 ### 9. `number_type` missing on numbers
 
@@ -283,8 +283,7 @@ None.
 
 1. Fill `transitivity` for the 508 verb(s) listed above.
 2. Fill `animacy` for the 34 Russian noun(s) at A1-B2 listed above.
-3. Fill `sense_label` and `sense_group`/`sense_index` for the polysemy groups listed above.
-4. Fill `register` for the 38 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
+3. Fill `register` for the 38 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

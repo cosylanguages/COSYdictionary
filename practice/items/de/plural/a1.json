@@ -56,7 +56,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "de:adresse-1:noun#plural",
+      "id": "de:adresse:noun#plural",
       "owner": "COSYdictionary",
       "lang": "de",
       "level": "A1",
@@ -65,8 +65,9 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "Adresse",
-        "transcription": "/adresse/",
-        "definition": "Der Ort, an dem jemand lebt oder Post erhält."
+        "emoji": "📇",
+        "transcription": "/aˈdʁɛsə/",
+        "definition": "Der Ort, wo jemand wohnt."
       },
       "options": [
         {
@@ -74,22 +75,22 @@
           "label": "Adressen"
         },
         {
-          "value": "Herbste",
-          "label": "Herbste"
+          "value": "Januare",
+          "label": "Januare"
         },
         {
-          "value": "Norwegerinnen",
-          "label": "Norwegerinnen"
+          "value": "Ingenieurinnen",
+          "label": "Ingenieurinnen"
         },
         {
-          "value": "Fragen",
-          "label": "Fragen"
+          "value": "Australierinnen",
+          "label": "Australierinnen"
         }
       ],
       "answer": "Adressen",
-      "explain": "The plural of « Adresse » is « Adressen ». Example: Das ist Adresse.",
+      "explain": "The plural of « Adresse » is « Adressen ». Example: Die Adresse steht auf dem Brief.",
       "source": {
-        "entry": "de:adresse-1:noun",
+        "entry": "de:adresse:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/de/a1/personal-info.json"
       },
@@ -9643,7 +9644,7 @@
       "stimulus": {
         "text": "Nachname",
         "transcription": "/nachname/",
-        "definition": "Der Familienname einer Person."
+        "definition": "Der Name, den eine Familie weitergibt."
       },
       "options": [
         {
@@ -9664,7 +9665,7 @@
         }
       ],
       "answer": "Nachnamen",
-      "explain": "The plural of « Nachname » is « Nachnamen ». Example: Das ist Nachname.",
+      "explain": "The plural of « Nachname » is « Nachnamen ». Example: Ihr Nachname ist Müller.",
       "source": {
         "entry": "de:nachname-1:noun",
         "repo": "COSYdictionary",
@@ -9711,7 +9712,7 @@
         }
       ],
       "answer": "Nachnamen",
-      "explain": "The plural of « Nachname » is « Nachnamen ». Example: Das ist Nachname.",
+      "explain": "The plural of « Nachname » is « Nachnamen ». Example: Das ist mein Nachname.",
       "source": {
         "entry": "de:nachname:noun",
         "repo": "COSYdictionary",

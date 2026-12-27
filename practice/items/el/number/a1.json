@@ -4176,6 +4176,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:diefthynsi:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "διεύθυνση",
+        "emoji": "📍",
+        "definition": "Πού βρίσκεται ένα σπίτι ή ένα μαγαζί."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« διεύθυνση » has a singular and a plural: « διευθύνσεις ». Example: Η διεύθυνση του σπιτιού είναι γραμμένη στο χαρτί.",
+      "source": {
+        "entry": "el:diefthynsi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:dieythynsi-ilektronikoy-tachydromeioy:noun#number",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -4214,52 +4261,6 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7%20%CE%B7%CE%BB%CE%B5%CE%BA%CF%84%CF%81%CE%BF%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D%20%CF%84%CE%B1%CF%87%CF%85%CE%B4%CF%81%CE%BF%CE%BC%CE%B5%CE%AF%CE%BF%CF%85"
-      },
-      "tags": [
-        "communication",
-        "personal_info"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:dieythynsi:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A1",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "διεύθυνση",
-        "definition": "Ο τόπος κατοικίας ή παραλαβής αλληλογραφίας."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« διεύθυνση » has a singular and a plural: « διευθύνσεις ». Example: Αυτό είναι διεύθυνση.",
-      "source": {
-        "entry": "el:dieythynsi:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/personal-info.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7"
       },
       "tags": [
         "communication",
@@ -5309,7 +5310,7 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "επώνυμο",
-        "definition": "Το οικογενειακό όνομα ενός ανθρώπου."
+        "definition": "Το όνομα που κληροδοτείται από την οικογένεια."
       },
       "options": [
         {
@@ -5330,7 +5331,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« επώνυμο » has a singular and a plural: « επώνυμα ». Example: Αυτό είναι επώνυμο.",
+      "explain": "« επώνυμο » has a singular and a plural: « επώνυμα ». Example: Το επώνυμο μου είναι Παπαδάκης.",
       "source": {
         "entry": "el:eponymo-1:noun",
         "repo": "COSYdictionary",
@@ -5355,7 +5356,7 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "επώνυμο",
-        "definition": "Το οικογενειακό όνομα ενός ανθρώπου."
+        "definition": "Το επίσημο οικογενειακό όνομα."
       },
       "options": [
         {
@@ -5376,7 +5377,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« επώνυμο » has a singular and a plural: « επώνυμα ». Example: Αυτό είναι επώνυμο.",
+      "explain": "« επώνυμο » has a singular and a plural: « επώνυμα ». Example: Το επώνυμο της είναι Καραλή.",
       "source": {
         "entry": "el:eponymo-2:noun",
         "repo": "COSYdictionary",

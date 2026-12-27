@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A2",
-  "count": 1008,
+  "count": 1007,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -368,52 +368,6 @@
       },
       "tags": [
         "animals",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:adresse:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "Adresse",
-        "emoji": "📇",
-        "transcription": "/aˈdʁɛsə/",
-        "definition": "Der Ort, wo jemand wohnt.",
-        "example": "Die Adresse steht auf dem Brief."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "neuter",
-          "label": "Neuter"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« Adresse » is feminine. Example: Die Adresse steht auf dem Brief.",
-      "source": {
-        "entry": "de:adresse:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/communication.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Adresse",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
-      },
-      "tags": [
-        "communication",
         "general"
       ]
     },

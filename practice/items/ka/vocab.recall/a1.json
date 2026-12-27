@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1109,
+  "count": 1110,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -691,10 +691,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის."
+        "text": "განმუხტვის ფრაზა."
       },
       "answer": "არ ინერვიულო",
-      "explain": "« არ ინერვიულო » means: ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის. Example: არ ინერვიულო.",
+      "explain": "« არ ინერვიულო » means: განმუხტვის ფრაზა. Example: არ ინერვიულო!",
       "source": {
         "entry": "ka:ar-inerviulo:phrase",
         "repo": "COSYdictionary",
@@ -826,10 +826,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის."
+        "text": "ყველაფერი კარგად არის."
       },
       "answer": "არაფერ შუაშია",
-      "explain": "« არაფერ შუაშია » means: ფრაზა, რომელიც ამბობს, რომ პრობლემა არ არის. Example: არაფერ შუაშია.",
+      "explain": "« არაფერ შუაშია » means: ყველაფერი კარგად არის. Example: არაფერი შუაშია!",
       "source": {
         "entry": "ka:araper-shuashia:phrase",
         "repo": "COSYdictionary",
@@ -6253,10 +6253,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "მისალმების სიტყვა ან ფრაზა."
+        "text": "მისალმების სიტყვა შეხვედრისას."
       },
       "answer": "გამარჯობა",
-      "explain": "« გამარჯობა » means: მისალმების სიტყვა ან ფრაზა. Example: გამარჯობა!",
+      "explain": "« გამარჯობა » means: მისალმების სიტყვა შეხვედრისას. Example: გამარჯობა!",
       "source": {
         "entry": "ka:gamarjoba-1:interjection",
         "repo": "COSYdictionary",
@@ -8116,10 +8116,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ოჯახის საერთო სახელი."
+        "text": "ოჯახის მთავარი სახელი."
       },
       "answer": "გვარი",
-      "explain": "« გვარი » means: ოჯახის საერთო სახელი. Example: ეს არის გვარი.",
+      "explain": "« გვარი » means: ოჯახის მთავარი სახელი. Example: ჩემი გვარი ივანიშვილია.",
       "source": {
         "entry": "ka:gvari-1:noun",
         "repo": "COSYdictionary",
@@ -8143,10 +8143,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ოჯახის საერთო სახელი."
+        "text": "კაცის მეორე ოჯახური სახელი."
       },
       "answer": "გვარი",
-      "explain": "« გვარი » means: ოჯახის საერთო სახელი. Example: ეს არის გვარი.",
+      "explain": "« გვარი » means: კაცის მეორე ოჯახური სახელი. Example: მისი გვარი ბერიძეა.",
       "source": {
         "entry": "ka:gvari-2:noun",
         "repo": "COSYdictionary",
@@ -8173,7 +8173,7 @@
         "text": "ოჯახის საერთო სახელი."
       },
       "answer": "გვარი",
-      "explain": "« გვარი » means: ოჯახის საერთო სახელი. Example: ეს არის გვარი.",
+      "explain": "« გვარი » means: ოჯახის საერთო სახელი. Example: ჩვენი გვარი კაკაბაძეა.",
       "source": {
         "entry": "ka:gvari-3:noun",
         "repo": "COSYdictionary",
@@ -8185,6 +8185,33 @@
       "tags": [
         "communication",
         "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:gvari:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "ზმნის კატეგორია, რომელიც მოქმედების მიმართულებას აჩვენებს."
+      },
+      "answer": "გვარი",
+      "explain": "« გვარი » means: ზმნის კატეგორია, რომელიც მოქმედების მიმართულებას აჩვენებს. Example: გვარი ქართულ ზმნაში მნიშვნელოვანია.",
+      "source": {
+        "entry": "ka:gvari:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/grammar.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%95%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "grammar",
+        "general"
       ]
     },
     {
@@ -8351,7 +8378,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "ka:hei-1:interjection#vocab:recall",
+      "id": "ka:hei:interjection#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ka",
       "level": "A1",
@@ -8359,12 +8386,12 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "მისალმების სიტყვა ან ფრაზა."
+        "text": "გამოიყენება ყურადღების მისაქცევად."
       },
       "answer": "ჰეი",
-      "explain": "« ჰეი » means: მისალმების სიტყვა ან ფრაზა. Example: ჰეი!",
+      "explain": "« ჰეი » means: გამოიყენება ყურადღების მისაქცევად. Example: ჰეი, დამელოდე!",
       "source": {
-        "entry": "ka:hei-1:interjection",
+        "entry": "ka:hei:interjection",
         "repo": "COSYdictionary",
         "path": "vocabulary/ka/a1/communication.json"
       },
@@ -9601,10 +9628,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "კარგი დღე ან საღამო გქონდეს."
+        "text": "კარგი დღის სურვილი."
       },
       "answer": "კარგი დღე გქონდეს",
-      "explain": "« კარგი დღე გქონდეს » means: კარგი დღე ან საღამო გქონდეს. Example: კარგი დღე გქონდეს.",
+      "explain": "« კარგი დღე გქონდეს » means: კარგი დღის სურვილი. Example: კარგი დღე გქონდეს!",
       "source": {
         "entry": "ka:kargi-dghe-gkondes:phrase",
         "repo": "COSYdictionary",
@@ -9628,10 +9655,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "მისალმების სიტყვა ან ფრაზა."
+        "text": "კარგი დღის მისალმება."
       },
       "answer": "კარგი დღე",
-      "explain": "« კარგი დღე » means: მისალმების სიტყვა ან ფრაზა. Example: კარგი დღე.",
+      "explain": "« კარგი დღე » means: კარგი დღის მისალმება. Example: კარგი დღე!",
       "source": {
         "entry": "ka:kargi-dghe:phrase",
         "repo": "COSYdictionary",
@@ -9655,10 +9682,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "კარგი დღე ან საღამო გქონდეს."
+        "text": "კარგი საღამოს სურვილი."
       },
       "answer": "კარგი საღამო გქონდეს",
-      "explain": "« კარგი საღამო გქონდეს » means: კარგი დღე ან საღამო გქონდეს. Example: კარგი საღამო გქონდეს.",
+      "explain": "« კარგი საღამო გქონდეს » means: კარგი საღამოს სურვილი. Example: კარგი საღამო გქონდეს!",
       "source": {
         "entry": "ka:kargi-saghamo-gkondes:phrase",
         "repo": "COSYdictionary",
@@ -12409,10 +12436,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "დამშვიდობების სიტყვა ან ფრაზა."
+        "text": "მალე შეხვედრის მოლოდინი."
       },
       "answer": "მალე შევხვდებით",
-      "explain": "« მალე შევხვდებით » means: დამშვიდობების სიტყვა ან ფრაზა. Example: მალე შევხვდებით.",
+      "explain": "« მალე შევხვდებით » means: მალე შეხვედრის მოლოდინი. Example: მალე შევხვდებით!",
       "source": {
         "entry": "ka:male-shevkhvdebit:phrase",
         "repo": "COSYdictionary",
@@ -13805,7 +13832,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "ka:misamarti-1:noun#vocab:recall",
+      "id": "ka:misamarti:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ka",
       "level": "A1",
@@ -13813,12 +13840,12 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ადგილი, სადაც პირი ცხოვრობს ან ფოსტას იღებს."
+        "text": "ქუჩისა და სახლის ნომერი, სადაც ადამიანი ცხოვრობს."
       },
       "answer": "მისამართი",
-      "explain": "« მისამართი » means: ადგილი, სადაც პირი ცხოვრობს ან ფოსტას იღებს. Example: ეს არის მისამართი.",
+      "explain": "« მისამართი » means: ქუჩისა და სახლის ნომერი, სადაც ადამიანი ცხოვრობს. Example: მისამართი კონვერტზე დაწერა.",
       "source": {
-        "entry": "ka:misamarti-1:noun",
+        "entry": "ka:misamarti:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/ka/a1/personal-info.json"
       },
@@ -16324,10 +16351,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "დამშვიდობების სიტყვა ან ფრაზა."
+        "text": "დამშვიდობების სიტყვა."
       },
       "answer": "ნახვამდის",
-      "explain": "« ნახვამდის » means: დამშვიდობების სიტყვა ან ფრაზა. Example: ნახვამდის!",
+      "explain": "« ნახვამდის » means: დამშვიდობების სიტყვა. Example: ნახვამდის!",
       "source": {
         "entry": "ka:nakhvamdis:interjection",
         "repo": "COSYdictionary",

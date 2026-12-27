@@ -8404,7 +8404,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "en:date-of-birth-1:noun#plural",
+      "id": "en:date-of-birth:noun#plural",
       "owner": "COSYdictionary",
       "lang": "en",
       "level": "A1",
@@ -8413,31 +8413,32 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "date of birth",
-        "transcription": "/date of birth/",
-        "definition": "The day, month and year a person was born."
+        "emoji": "🎂",
+        "transcription": "/ˌdeɪt əv ˈbɜːθ/",
+        "definition": "The day, month, and year when you were born."
       },
       "options": [
         {
-          "value": "nurses",
-          "label": "nurses"
+          "value": "actors",
+          "label": "actors"
         },
         {
-          "value": "lighters",
-          "label": "lighters"
-        },
-        {
-          "value": "brooms",
-          "label": "brooms"
+          "value": "Irishmen",
+          "label": "Irishmen"
         },
         {
           "value": "dates of birth",
           "label": "dates of birth"
+        },
+        {
+          "value": "tables",
+          "label": "tables"
         }
       ],
       "answer": "dates of birth",
-      "explain": "The plural of « date of birth » is « dates of birth ». Example: This is date of birth.",
+      "explain": "The plural of « date of birth » is « dates of birth ». Example: Write your date of birth on the paper.",
       "source": {
-        "entry": "en:date-of-birth-1:noun",
+        "entry": "en:date-of-birth:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/en/a1/personal-info.json"
       },
@@ -23025,7 +23026,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "en:postcode-1:noun#plural",
+      "id": "en:postcode:noun#plural",
       "owner": "COSYdictionary",
       "lang": "en",
       "level": "A1",
@@ -23034,31 +23035,32 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "postcode",
-        "transcription": "/postcode/",
-        "definition": "A code used for postal delivery."
+        "emoji": "📮",
+        "transcription": "/ˈpəʊst.kəʊd/",
+        "definition": "a group of letters and numbers added to a postal address"
       },
       "options": [
+        {
+          "value": "songs",
+          "label": "songs"
+        },
+        {
+          "value": "granddaughters",
+          "label": "granddaughters"
+        },
         {
           "value": "postcodes",
           "label": "postcodes"
         },
         {
-          "value": "starts",
-          "label": "starts"
-        },
-        {
-          "value": "saws",
-          "label": "saws"
-        },
-        {
-          "value": "actresses",
-          "label": "actresses"
+          "value": "pencils",
+          "label": "pencils"
         }
       ],
       "answer": "postcodes",
-      "explain": "The plural of « postcode » is « postcodes ». Example: This is postcode.",
+      "explain": "The plural of « postcode » is « postcodes ». Example: Include your new postcode when updating your bank records.",
       "source": {
-        "entry": "en:postcode-1:noun",
+        "entry": "en:postcode:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/en/a1/personal-info.json"
       },

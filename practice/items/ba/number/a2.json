@@ -4,7 +4,7 @@
   "lang": "ba",
   "facet": "word.number",
   "level": "A2",
-  "count": 884,
+  "count": 883,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -50,53 +50,6 @@
       "tags": [
         "technology",
         "devices_hardware"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "ba:adres:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "ba",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "адрес",
-        "emoji": "📍",
-        "definition": "Кешенең йәки йорттоң урыны."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« адрес » has a singular and a plural: « адрестар ». Example: Уның адресын яҙып ал.",
-      "source": {
-        "entry": "ba:adres:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/ba/a2/general.json"
-      },
-      "links": {
-        "entry": "vocabulary/ba/index.html?word=%D0%B0%D0%B4%D1%80%D0%B5%D1%81"
-      },
-      "tags": [
-        "communication",
-        "general"
       ]
     },
     {

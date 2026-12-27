@@ -74,10 +74,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Το οικογενειακό όνομα ενός ανθρώπου."
+          "Το όνομα που κληροδοτείται από την οικογένεια."
         ],
         "examples": [
-          "Αυτό είναι επώνυμο."
+          "Το επώνυμο μου είναι Παπαδάκης."
         ]
       }
     },
@@ -112,10 +112,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Το οικογενειακό όνομα ενός ανθρώπου."
+          "Το επίσημο οικογενειακό όνομα."
         ],
         "examples": [
-          "Αυτό είναι επώνυμο."
+          "Το επώνυμο της είναι Καραλή."
         ]
       }
     },
@@ -407,40 +407,6 @@
     "sense_group": "el:διεύθυνση-ηλεκτρονικού-ταχυδρομείου:noun"
   },
   {
-    "id": "el:dieythynsi:noun",
-    "word": "διεύθυνση",
-    "language": "el",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ο τόπος κατοικίας ή παραλαβής αλληλογραφίας."
-        ],
-        "examples": [
-          "Αυτό είναι διεύθυνση."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "personal_info",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "noun",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "address",
-    "sense_label": "διεύθυνση",
-    "no_antonym": true,
-    "status": "needs_review",
-    "form": "noun",
-    "countability": "countable",
-    "plural_form": "διευθύνσεις",
-    "transliteration": "dieythynsi",
-    "sense_group": "el:διεύθυνση:noun",
-    "sense_index": 1
-  },
-  {
     "id": "el:tachydromikos-kodikas:noun",
     "word": "ταχυδρομικός κώδικας",
     "language": "el",
@@ -472,5 +438,38 @@
     "plural_form": "ταχυδρομικοί κώδικες",
     "transliteration": "tachydromikos kodikas",
     "sense_group": "el:ταχυδρομικός-κώδικας:noun"
+  },
+  {
+    "id": "el:diefthynsi:noun",
+    "word": "διεύθυνση",
+    "language": "el",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "dieúthynsi",
+    "emoji": "📍",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Πού βρίσκεται ένα σπίτι ή ένα μαγαζί."
+        ],
+        "examples": [
+          "Η διεύθυνση του σπιτιού είναι γραμμένη στο χαρτί."
+        ]
+      }
+    },
+    "theme": "communication",
+    "updated": "2026-12-27",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "η",
+    "gender": "feminine",
+    "plural_form": "διευθύνσεις",
+    "sub_theme": "personal_info",
+    "pos": "noun",
+    "sense_group": "el:διεύθυνση:noun",
+    "sense_index": 1,
+    "sense": "address",
+    "sense_label": "διεύθυνση"
   }
 ]

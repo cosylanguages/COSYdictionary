@@ -74,10 +74,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ოჯახის საერთო სახელი."
+          "ოჯახის მთავარი სახელი."
         ],
         "examples": [
-          "ეს არის გვარი."
+          "ჩემი გვარი ივანიშვილია."
         ]
       }
     },
@@ -112,10 +112,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ოჯახის საერთო სახელი."
+          "კაცის მეორე ოჯახური სახელი."
         ],
         "examples": [
-          "ეს არის გვარი."
+          "მისი გვარი ბერიძეა."
         ]
       }
     },
@@ -153,7 +153,7 @@
           "ოჯახის საერთო სახელი."
         ],
         "examples": [
-          "ეს არის გვარი."
+          "ჩვენი გვარი კაკაბაძეა."
         ]
       }
     },
@@ -445,40 +445,6 @@
     "sense_group": "ka:ელფოსტის-მისამართი:noun"
   },
   {
-    "id": "ka:misamarti-1:noun",
-    "word": "მისამართი",
-    "language": "ka",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "ადგილი, სადაც პირი ცხოვრობს ან ფოსტას იღებს."
-        ],
-        "examples": [
-          "ეს არის მისამართი."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "personal_info",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "noun",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "address",
-    "sense_label": "მისამართი",
-    "no_antonym": true,
-    "status": "needs_review",
-    "form": "noun",
-    "countability": "countable",
-    "plural_form": "მისამართები",
-    "transliteration": "misamarti",
-    "sense_group": "ka:მისამართი:noun",
-    "sense_index": 1
-  },
-  {
     "id": "ka:saposto-indeksi:noun",
     "word": "საფოსტო ინდექსი",
     "language": "ka",
@@ -510,5 +476,36 @@
     "plural_form": "საფოსტო ინდექსები",
     "transliteration": "saposto indeksi",
     "sense_group": "ka:საფოსტო-ინდექსი:noun"
+  },
+  {
+    "id": "ka:misamarti:noun",
+    "word": "მისამართი",
+    "language": "ka",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "misamarti",
+    "emoji": "🏠",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ქუჩისა და სახლის ნომერი, სადაც ადამიანი ცხოვრობს."
+        ],
+        "examples": [
+          "მისამართი კონვერტზე დაწერა."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "updated": "2026-12-27",
+    "no_antonym": true,
+    "pos": "noun",
+    "countability": "countable",
+    "plural_form": "მისამართები",
+    "sense_group": "ka:მისამართი:noun",
+    "sense_index": 1,
+    "sense": "address",
+    "sense_label": "მისამართი"
   }
 ]

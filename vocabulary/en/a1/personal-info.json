@@ -70,40 +70,6 @@
     "sense_group": "en:family-name:noun"
   },
   {
-    "id": "en:date-of-birth-1:noun",
-    "word": "date of birth",
-    "language": "en",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "The day, month and year a person was born."
-        ],
-        "examples": [
-          "This is date of birth."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "personal_info",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "noun",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "date-of-birth",
-    "sense_label": "date of birth",
-    "no_antonym": true,
-    "status": "needs_review",
-    "form": "noun",
-    "countability": "countable",
-    "plural_form": "dates of birth",
-    "transcription": "/date of birth/",
-    "sense_group": "en:date-of-birth:noun",
-    "sense_index": 1
-  },
-  {
     "id": "en:to-be-born-in:phrase",
     "word": "to be born in",
     "language": "en",
@@ -197,37 +163,86 @@
     "sense_group": "en:to-be-from:sentence"
   },
   {
-    "id": "en:postcode-1:noun",
-    "word": "postcode",
+    "id": "en:date-of-birth:noun",
+    "word": "date of birth",
     "language": "en",
+    "form": "noun",
     "level": "A1",
     "introduced_at": "A1",
     "cefr_views": {
       "A1": {
         "definitions": [
-          "A code used for postal delivery."
+          "The day, month, and year when you were born."
         ],
         "examples": [
-          "This is postcode."
+          "Write your date of birth on the paper."
         ]
       }
     },
     "theme": "communication",
-    "sub_theme": "personal_info",
+    "tags": [
+      "spoken",
+      "elementary"
+    ],
     "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "noun",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "postcode",
-    "sense_label": "postcode",
+    "plural_form": "dates of birth",
+    "transcription": "/ˌdeɪt əv ˈbɜːθ/",
+    "transcription_variants": {
+      "us": "/ˌdeɪt əv ˈbɝːθ/"
+    },
+    "emoji": "🎂",
+    "countability": "countable",
     "no_antonym": true,
-    "status": "needs_review",
+    "sub_theme": "personal_info",
+    "pos": "noun",
+    "unit_type": "compound",
+    "sense_group": "en:date-of-birth:noun",
+    "sense_index": 1,
+    "sense": "date-of-birth",
+    "sense_label": "date of birth"
+  },
+  {
+    "id": "en:postcode:noun",
+    "word": "postcode",
+    "language": "en",
     "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "a group of letters and numbers added to a postal address"
+        ],
+        "examples": [
+          "Include your new postcode when updating your bank records."
+        ]
+      }
+    },
+    "theme": "communication",
+    "updated": "2026-12-27",
+    "transcription": "/ˈpəʊst.kəʊd/",
+    "transcription_variants": {
+      "us": "/ˈpoʊst.koʊd/"
+    },
+    "emoji": "📮",
+    "no_antonym": true,
     "countability": "countable",
     "plural_form": "postcodes",
-    "transcription": "/postcode/",
+    "sub_theme": "personal_info",
+    "region": [
+      "UK"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "en:zip-code:noun"
+    ],
+    "regional_notes": {
+      "US": "In the US, the usual word is “zip code”."
+    },
+    "pos": "noun",
     "sense_group": "en:postcode:noun",
-    "sense_index": 1
+    "sense_index": 1,
+    "sense": "postcode",
+    "sense_label": "postcode"
   }
 ]

@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.plural",
   "level": "A1",
-  "count": 454,
+  "count": 455,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4555,7 +4555,7 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "გვარი",
-        "definition": "ოჯახის საერთო სახელი."
+        "definition": "ოჯახის მთავარი სახელი."
       },
       "options": [
         {
@@ -4576,7 +4576,7 @@
         }
       ],
       "answer": "გვარები",
-      "explain": "The plural of « გვარი » is « გვარები ». Example: ეს არის გვარი.",
+      "explain": "The plural of « გვარი » is « გვარები ». Example: ჩემი გვარი ივანიშვილია.",
       "source": {
         "entry": "ka:gvari-1:noun",
         "repo": "COSYdictionary",
@@ -4601,7 +4601,7 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "გვარი",
-        "definition": "ოჯახის საერთო სახელი."
+        "definition": "კაცის მეორე ოჯახური სახელი."
       },
       "options": [
         {
@@ -4622,7 +4622,7 @@
         }
       ],
       "answer": "გვარები",
-      "explain": "The plural of « გვარი » is « გვარები ». Example: ეს არის გვარი.",
+      "explain": "The plural of « გვარი » is « გვარები ». Example: მისი გვარი ბერიძეა.",
       "source": {
         "entry": "ka:gvari-2:noun",
         "repo": "COSYdictionary",
@@ -4668,7 +4668,7 @@
         }
       ],
       "answer": "გვარები",
-      "explain": "The plural of « გვარი » is « გვარები ». Example: ეს არის გვარი.",
+      "explain": "The plural of « გვარი » is « გვარები ». Example: ჩვენი გვარი კაკაბაძეა.",
       "source": {
         "entry": "ka:gvari-3:noun",
         "repo": "COSYdictionary",
@@ -4680,6 +4680,53 @@
       "tags": [
         "communication",
         "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:gvari:noun#plural",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.plural",
+      "format": "choice",
+      "prompt": "Choose the plural form.",
+      "stimulus": {
+        "text": "გვარი",
+        "emoji": "🔀",
+        "definition": "ზმნის კატეგორია, რომელიც მოქმედების მიმართულებას აჩვენებს."
+      },
+      "options": [
+        {
+          "value": "კვირები",
+          "label": "კვირები"
+        },
+        {
+          "value": "თემები",
+          "label": "თემები"
+        },
+        {
+          "value": "გვარები",
+          "label": "გვარები"
+        },
+        {
+          "value": "სტუდენტები",
+          "label": "სტუდენტები"
+        }
+      ],
+      "answer": "გვარები",
+      "explain": "The plural of « გვარი » is « გვარები ». Example: გვარი ქართულ ზმნაში მნიშვნელოვანია.",
+      "source": {
+        "entry": "ka:gvari:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/grammar.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%95%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "grammar",
+        "general"
       ]
     },
     {
@@ -9276,7 +9323,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "ka:misamarti-1:noun#plural",
+      "id": "ka:misamarti:noun#plural",
       "owner": "COSYdictionary",
       "lang": "ka",
       "level": "A1",
@@ -9285,30 +9332,31 @@
       "prompt": "Choose the plural form.",
       "stimulus": {
         "text": "მისამართი",
-        "definition": "ადგილი, სადაც პირი ცხოვრობს ან ფოსტას იღებს."
+        "emoji": "🏠",
+        "definition": "ქუჩისა და სახლის ნომერი, სადაც ადამიანი ცხოვრობს."
       },
       "options": [
         {
-          "value": "სიცრუეები",
-          "label": "სიცრუეები"
-        },
-        {
-          "value": "ნივთიერებები",
-          "label": "ნივთიერებები"
-        },
-        {
-          "value": "აუდიტორიები",
-          "label": "აუდიტორიები"
+          "value": "მწერები",
+          "label": "მწერები"
         },
         {
           "value": "მისამართები",
           "label": "მისამართები"
+        },
+        {
+          "value": "ღრუბლები",
+          "label": "ღრუბლები"
+        },
+        {
+          "value": "ბანკები",
+          "label": "ბანკები"
         }
       ],
       "answer": "მისამართები",
-      "explain": "The plural of « მისამართი » is « მისამართები ». Example: ეს არის მისამართი.",
+      "explain": "The plural of « მისამართი » is « მისამართები ». Example: მისამართი კონვერტზე დაწერა.",
       "source": {
-        "entry": "ka:misamarti-1:noun",
+        "entry": "ka:misamarti:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/ka/a1/personal-info.json"
       },

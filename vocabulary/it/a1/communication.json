@@ -1491,10 +1491,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una parola o una frase usata per congedarsi."
+          "Una parola usata per salutare."
         ],
         "examples": [
-          "ciao!"
+          "Ciao!"
         ]
       }
     },
@@ -1521,38 +1521,6 @@
     "sense_index": 3
   },
   {
-    "id": "it:a-presto-1:phrase",
-    "word": "a presto",
-    "language": "it",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Una parola o una frase usata per congedarsi."
-        ],
-        "examples": [
-          "a presto."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "see-you-soon",
-    "sense_label": "a presto",
-    "no_antonym": true,
-    "form": "phrase",
-    "transcription": "/a presto/",
-    "status": "needs_review",
-    "sense_group": "it:a-presto:interjection",
-    "sense_index": 1
-  },
-  {
     "id": "it:a-dopo:phrase",
     "word": "a dopo",
     "language": "it",
@@ -1561,10 +1529,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una parola o una frase usata per congedarsi."
+          "Una frase usata per congedarsi."
         ],
         "examples": [
-          "a dopo."
+          "A dopo!"
         ]
       }
     },
@@ -1582,38 +1550,6 @@
     "transcription": "/a dopo/",
     "status": "needs_review",
     "sense_group": "it:a-dopo:interjection",
-    "sense_index": 1
-  },
-  {
-    "id": "it:buona-giornata-1:phrase",
-    "word": "buona giornata",
-    "language": "it",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Un augurio per una giornata piacevole."
-        ],
-        "examples": [
-          "buona giornata."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "have-a-good-day",
-    "sense_label": "buona giornata",
-    "no_antonym": true,
-    "form": "phrase",
-    "transcription": "/buona giornata/",
-    "status": "needs_review",
-    "sense_group": "it:buona-giornata:interjection",
     "sense_index": 1
   },
   {
@@ -1692,10 +1628,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una frase che dice che non c’è alcun problema."
+          "Una frase per tranquillizzare qualcuno."
         ],
         "examples": [
-          "non preoccuparti."
+          "Non preoccuparti!"
         ]
       }
     },
@@ -1727,10 +1663,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una frase che dice che non c’è alcun problema."
+          "Una frase per accettare."
         ],
         "examples": [
-          "va bene."
+          "Va bene!"
         ]
       }
     },
@@ -1783,5 +1719,67 @@
     "transcription": "/certamente/",
     "status": "needs_review",
     "sense_group": "it:certamente:interjection"
+  },
+  {
+    "id": "it:a-presto:phrase",
+    "word": "a presto",
+    "language": "it",
+    "form": "phrase",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Saluto affettuoso con l'auspicio di rivedersi in breve tempo."
+        ],
+        "examples": [
+          "A presto! Ci sentiamo al telefono nei prossimi giorni."
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "transcription": "/a ˈprɛs.to/",
+    "emoji": "👋",
+    "no_antonym": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense_group": "it:a-presto:interjection",
+    "sense_index": 1,
+    "sense": "see-you-soon",
+    "sense_label": "a presto"
+  },
+  {
+    "id": "it:buona-giornata:phrase",
+    "word": "buona giornata",
+    "language": "it",
+    "form": "phrase",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Augurio cortese rivolto la mattina ad una persona."
+        ],
+        "examples": [
+          "Arrivederci e buona giornata a lei e famiglia!"
+        ]
+      }
+    },
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "updated": "2026-12-27",
+    "transcription": "/ˈbwɔː.na dʒorˈnaː.ta/",
+    "emoji": "🌅",
+    "no_antonym": true,
+    "pos": "interjection",
+    "unit_type": "formula",
+    "register": "neutral",
+    "sense_group": "it:buona-giornata:interjection",
+    "sense_index": 1,
+    "sense": "have-a-good-day",
+    "sense_label": "buona giornata"
   }
 ]

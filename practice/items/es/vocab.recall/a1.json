@@ -286,10 +286,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra o frase para despedirse."
+        "text": "Una palabra usada al despedirse."
       },
       "answer": "adiós",
-      "explain": "« adiós » means: Una palabra o frase para despedirse. Example: adiós!",
+      "explain": "« adiós » means: Una palabra usada al despedirse. Example: ¡Adiós!",
       "source": {
         "entry": "es:adios-1:interjection",
         "repo": "COSYdictionary",
@@ -1096,10 +1096,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "El nombre que se transmite dentro de una familia."
+        "text": "El nombre familiar de una persona."
       },
       "answer": "apellido",
-      "explain": "« apellido » means: El nombre que se transmite dentro de una familia. Example: Esto es apellido.",
+      "explain": "« apellido » means: El nombre familiar de una persona. Example: El apellido de Ana es López.",
       "source": {
         "entry": "es:apellido-1:noun",
         "repo": "COSYdictionary",
@@ -1123,10 +1123,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "El nombre que se transmite dentro de una familia."
+        "text": "El nombre compartido por una familia."
       },
       "answer": "apellido",
-      "explain": "« apellido » means: El nombre que se transmite dentro de una familia. Example: Esto es apellido.",
+      "explain": "« apellido » means: El nombre compartido por una familia. Example: Nuestro apellido es Ruiz.",
       "source": {
         "entry": "es:apellido-2:noun",
         "repo": "COSYdictionary",
@@ -1153,7 +1153,7 @@
         "text": "El nombre que se transmite dentro de una familia."
       },
       "answer": "apellido",
-      "explain": "« apellido » means: El nombre que se transmite dentro de una familia. Example: Esto es apellido.",
+      "explain": "« apellido » means: El nombre que se transmite dentro de una familia. Example: Mi apellido es García.",
       "source": {
         "entry": "es:apellido:noun",
         "repo": "COSYdictionary",
@@ -2743,10 +2743,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra o frase para saludar."
+        "text": "Una despedida usada al acostarse."
       },
       "answer": "buenas noches",
-      "explain": "« buenas noches » means: Una palabra o frase para saludar. Example: buenas noches.",
+      "explain": "« buenas noches » means: Una despedida usada al acostarse. Example: Buenas noches, hasta mañana.",
       "source": {
         "entry": "es:buenas-noches-1:phrase",
         "repo": "COSYdictionary",
@@ -2770,10 +2770,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra o frase para saludar."
+        "text": "Un saludo usado por la noche."
       },
       "answer": "buenas noches",
-      "explain": "« buenas noches » means: Una palabra o frase para saludar. Example: buenas noches.",
+      "explain": "« buenas noches » means: Un saludo usado por la noche. Example: Buenas noches.",
       "source": {
         "entry": "es:buenas-noches:phrase",
         "repo": "COSYdictionary",
@@ -2797,10 +2797,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra o frase para saludar."
+        "text": "Un saludo usado por la tarde."
       },
       "answer": "buenas tardes",
-      "explain": "« buenas tardes » means: Una palabra o frase para saludar. Example: buenas tardes.",
+      "explain": "« buenas tardes » means: Un saludo usado por la tarde. Example: Buenas tardes.",
       "source": {
         "entry": "es:buenas-tardes:phrase",
         "repo": "COSYdictionary",
@@ -2878,10 +2878,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra o frase para saludar."
+        "text": "Un saludo usado por la mañana."
       },
       "answer": "buenos días",
-      "explain": "« buenos días » means: Una palabra o frase para saludar. Example: buenos días.",
+      "explain": "« buenos días » means: Un saludo usado por la mañana. Example: Buenos días.",
       "source": {
         "entry": "es:buenos-dias:phrase",
         "repo": "COSYdictionary",
@@ -5624,7 +5624,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:correo-electronico-1:noun#vocab:recall",
+      "id": "es:correo-electronico:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
       "level": "A1",
@@ -5632,12 +5632,12 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un sistema para enviar mensajes electrónicos."
+        "text": "Servicio de mensajes por internet."
       },
       "answer": "correo electrónico",
-      "explain": "« correo electrónico » means: Un sistema para enviar mensajes electrónicos. Example: Esto es correo electrónico.",
+      "explain": "« correo electrónico » means: Servicio de mensajes por internet. Example: Envié el correo electrónico ayer.",
       "source": {
-        "entry": "es:correo-electronico-1:noun",
+        "entry": "es:correo-electronico:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/es/a1/personal-info.json"
       },
@@ -7865,7 +7865,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:edad-1:noun#vocab:recall",
+      "id": "es:edad:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
       "level": "A1",
@@ -7873,12 +7873,12 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "El número de años que una persona ha vivido."
+        "text": "Tiempo vivido por una persona."
       },
       "answer": "edad",
-      "explain": "« edad » means: El número de años que una persona ha vivido. Example: Esto es edad.",
+      "explain": "« edad » means: Tiempo vivido por una persona. Example: La edad mínima es dieciocho.",
       "source": {
-        "entry": "es:edad-1:noun",
+        "entry": "es:edad:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/es/a1/personal-info.json"
       },
@@ -9061,10 +9061,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una frase que indica que no hay problema."
+        "text": "Una frase para aceptar algo."
       },
       "answer": "está bien",
-      "explain": "« está bien » means: Una frase que indica que no hay problema. Example: está bien.",
+      "explain": "« está bien » means: Una frase para aceptar algo. Example: Está bien.",
       "source": {
         "entry": "es:esta-bien:phrase",
         "repo": "COSYdictionary",
@@ -9655,10 +9655,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra o frase para saludar."
+        "text": "Una palabra usada para llamar la atención."
       },
       "answer": "ey",
-      "explain": "« ey » means: Una palabra o frase para saludar. Example: ey!",
+      "explain": "« ey » means: Una palabra usada para llamar la atención. Example: ¡Ey!",
       "source": {
         "entry": "es:ey:interjection",
         "repo": "COSYdictionary",
@@ -11464,10 +11464,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra o frase para despedirse."
+        "text": "Una despedida para verse más tarde."
       },
       "answer": "hasta luego",
-      "explain": "« hasta luego » means: Una palabra o frase para despedirse. Example: hasta luego.",
+      "explain": "« hasta luego » means: Una despedida para verse más tarde. Example: Hasta luego.",
       "source": {
         "entry": "es:hasta-luego:phrase",
         "repo": "COSYdictionary",
@@ -11491,10 +11491,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra o frase para despedirse."
+        "text": "Una despedida para verse pronto."
       },
       "answer": "hasta pronto",
-      "explain": "« hasta pronto » means: Una palabra o frase para despedirse. Example: hasta pronto.",
+      "explain": "« hasta pronto » means: Una despedida para verse pronto. Example: Hasta pronto.",
       "source": {
         "entry": "es:hasta-pronto:phrase",
         "repo": "COSYdictionary",
@@ -11734,10 +11734,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra o frase para saludar."
+        "text": "Una palabra usada al encontrarse."
       },
       "answer": "hola",
-      "explain": "« hola » means: Una palabra o frase para saludar. Example: hola!",
+      "explain": "« hola » means: Una palabra usada al encontrarse. Example: ¡Hola!",
       "source": {
         "entry": "es:hola-1:interjection",
         "repo": "COSYdictionary",
@@ -16243,10 +16243,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una frase que indica que no hay problema."
+        "text": "Una frase para tranquilizar a alguien."
       },
       "answer": "no te preocupes",
-      "explain": "« no te preocupes » means: Una frase que indica que no hay problema. Example: no te preocupes.",
+      "explain": "« no te preocupes » means: Una frase para tranquilizar a alguien. Example: No te preocupes.",
       "source": {
         "entry": "es:no-te-preocupes:phrase",
         "repo": "COSYdictionary",
@@ -20015,7 +20015,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:por-supuesto-1:phrase#vocab:recall",
+      "id": "es:por-supuesto:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
       "level": "A1",
@@ -20023,12 +20023,12 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una palabra para mostrar acuerdo completo."
+        "text": "Expresa acuerdo o confirma algo con seguridad."
       },
       "answer": "por supuesto",
-      "explain": "« por supuesto » means: Una palabra para mostrar acuerdo completo. Example: por supuesto.",
+      "explain": "« por supuesto » means: Expresa acuerdo o confirma algo con seguridad. Example: Por supuesto que te ayudaré.",
       "source": {
-        "entry": "es:por-supuesto-1:phrase",
+        "entry": "es:por-supuesto:phrase",
         "repo": "COSYdictionary",
         "path": "vocabulary/es/a1/communication.json"
       },
@@ -20617,10 +20617,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un deseo de buen día o buena noche."
+        "text": "Un deseo para una buena jornada."
       },
       "answer": "que tengas un buen día",
-      "explain": "« que tengas un buen día » means: Un deseo de buen día o buena noche. Example: que tengas un buen día.",
+      "explain": "« que tengas un buen día » means: Un deseo para una buena jornada. Example: Que tengas un buen día.",
       "source": {
         "entry": "es:que-tengas-un-buen-dia:phrase",
         "repo": "COSYdictionary",
@@ -20644,10 +20644,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un deseo de buen día o buena noche."
+        "text": "Un deseo para una buena noche."
       },
       "answer": "que tengas una buena noche",
-      "explain": "« que tengas una buena noche » means: Un deseo de buen día o buena noche. Example: que tengas una buena noche.",
+      "explain": "« que tengas una buena noche » means: Un deseo para una buena noche. Example: Que tengas una buena noche.",
       "source": {
         "entry": "es:que-tengas-una-buena-noche:phrase",
         "repo": "COSYdictionary",

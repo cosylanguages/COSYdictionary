@@ -930,7 +930,7 @@
       "stimulus": {
         "text": "apellido",
         "transcription": "/apellido/",
-        "definition": "El nombre que se transmite dentro de una familia."
+        "definition": "El nombre familiar de una persona."
       },
       "options": [
         {
@@ -951,7 +951,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« apellido » has a singular and a plural: « apellidos ». Example: Esto es apellido.",
+      "explain": "« apellido » has a singular and a plural: « apellidos ». Example: El apellido de Ana es López.",
       "source": {
         "entry": "es:apellido-1:noun",
         "repo": "COSYdictionary",
@@ -977,7 +977,7 @@
       "stimulus": {
         "text": "apellido",
         "transcription": "/apellido/",
-        "definition": "El nombre que se transmite dentro de una familia."
+        "definition": "El nombre compartido por una familia."
       },
       "options": [
         {
@@ -998,7 +998,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« apellido » has a singular and a plural: « apellidos ». Example: Esto es apellido.",
+      "explain": "« apellido » has a singular and a plural: « apellidos ». Example: Nuestro apellido es Ruiz.",
       "source": {
         "entry": "es:apellido-2:noun",
         "repo": "COSYdictionary",
@@ -1045,7 +1045,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« apellido » has a singular and a plural: « apellidos ». Example: Esto es apellido.",
+      "explain": "« apellido » has a singular and a plural: « apellidos ». Example: Mi apellido es García.",
       "source": {
         "entry": "es:apellido:noun",
         "repo": "COSYdictionary",
@@ -5232,7 +5232,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:correo-electronico-1:noun#number",
+      "id": "es:correo-electronico:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
       "level": "A1",
@@ -5241,8 +5241,9 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "correo electrónico",
-        "transcription": "/correo electrónico/",
-        "definition": "Un sistema para enviar mensajes electrónicos."
+        "emoji": "📧",
+        "transcription": "/koˈreo elekˈtɾoniko/",
+        "definition": "Servicio de mensajes por internet."
       },
       "options": [
         {
@@ -5263,9 +5264,9 @@
         }
       ],
       "answer": "both",
-      "explain": "« correo electrónico » has a singular and a plural: « correos electrónicos ». Example: Esto es correo electrónico.",
+      "explain": "« correo electrónico » has a singular and a plural: « correos electrónicos ». Example: Envié el correo electrónico ayer.",
       "source": {
-        "entry": "es:correo-electronico-1:noun",
+        "entry": "es:correo-electronico:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/es/a1/personal-info.json"
       },
@@ -6477,7 +6478,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:edad-1:noun#number",
+      "id": "es:edad:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
       "level": "A1",
@@ -6486,8 +6487,8 @@
       "prompt": "Which number does this noun have?",
       "stimulus": {
         "text": "edad",
-        "transcription": "/edad/",
-        "definition": "El número de años que una persona ha vivido."
+        "transcription": "/eˈðað/",
+        "definition": "Tiempo vivido por una persona."
       },
       "options": [
         {
@@ -6508,9 +6509,9 @@
         }
       ],
       "answer": "both",
-      "explain": "« edad » has a singular and a plural: « edades ». Example: Esto es edad.",
+      "explain": "« edad » has a singular and a plural: « edades ». Example: La edad mínima es dieciocho.",
       "source": {
-        "entry": "es:edad-1:noun",
+        "entry": "es:edad:noun",
         "repo": "COSYdictionary",
         "path": "vocabulary/es/a1/personal-info.json"
       },
