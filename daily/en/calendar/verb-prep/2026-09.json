@@ -182,19 +182,22 @@
     },
     "2026-09-03": {
       "A1": {
-        "id": "en:wash:verb",
-        "word": "wash",
+        "id": "en:take-off:verb",
+        "word": "take off",
         "level": "A1",
-        "definition": "to clean using water soap",
-        "example": "He washed with warm water.",
-        "transcription": "/wɒʃ/",
-        "emoji": "🧼",
-        "preposition": "with",
+        "definition": "to remove clothing from body",
+        "example": "The flight took off on schedule.",
+        "transcription": "/teɪk ɒf/",
+        "emoji": "🎽",
+        "preposition": "off",
         "prepositions": [
-          "with"
+          "off"
         ],
-        "pattern": "wash [hands/face] with [soap/water]",
-        "common_mistake": "❌ Wash hands by soap. ➔ ✅ Wash hands with soap.",
+        "pattern": "take off (plane/success - VI) / take off [clothing] (VT separable)",
+        "common_mistake": "❌ Take off to your shoes. ➔ ✅ Take off your shoes.",
+        "antonyms": [
+          "put on"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -356,19 +359,22 @@
     },
     "2026-09-05": {
       "A1": {
-        "id": "en:shave:verb",
-        "word": "shave",
+        "id": "en:turn-off:verb",
+        "word": "turn off",
         "level": "A1",
-        "definition": "to remove beard hair with razor",
-        "example": "Shave with care.",
-        "transcription": "/ʃeɪv/",
-        "emoji": "🪒",
-        "preposition": "with",
+        "definition": "to stop light or device",
+        "example": "Don't forget to turn off the computer before leaving.",
+        "transcription": "/tɜːn ɒf/",
+        "emoji": "🔴",
+        "preposition": "off",
         "prepositions": [
-          "with"
+          "off"
         ],
-        "pattern": "shave [face/legs] with [razor]",
-        "common_mistake": "❌ Shave by razor. ➔ ✅ Shave with a razor.",
+        "pattern": "turn off [device / light] OR turn [it] off",
+        "common_mistake": "❌ Turn off it before bedtime. ➔ ✅ Turn it off before bedtime.",
+        "antonyms": [
+          "turn on"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -614,19 +620,26 @@
     },
     "2026-09-08": {
       "A1": {
-        "id": "en:email:verb",
-        "word": "email",
+        "id": "en:make:verb",
+        "word": "make",
         "level": "A1",
-        "definition": "to send a message electronically using a computer or phone",
-        "example": "Please email the office if you have any questions.",
-        "transcription": "/ˈiː.meɪl/",
-        "emoji": "📧",
+        "definition": "to create or build something",
+        "example": "She made a cake for her brother.",
+        "transcription": "/meɪk/",
+        "emoji": "🛠️",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "of",
+          "from",
+          "for"
         ],
-        "pattern": "email [someone] (direct object)",
-        "common_mistake": "❌ Please email to me the file. ➔ ✅ Please email me the file.",
+        "pattern": "make [something] / make [something] of/from/for [someone]",
+        "common_mistake": "❌ She made to a cake. ➔ ✅ She made a cake.",
+        "antonyms": [
+          "destroy",
+          "unmake"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -869,25 +882,19 @@
     },
     "2026-09-11": {
       "A1": {
-        "id": "en:work:verb",
-        "word": "work",
+        "id": "en:need:verb",
+        "word": "need",
         "level": "A1",
-        "definition": "to perform a job or physical effort",
-        "example": "She works for a multinational IT company.",
-        "transcription": "/wɜːk/",
-        "emoji": "💼",
-        "preposition": "for",
+        "definition": "to require something important",
+        "example": "I need a glass of water.",
+        "transcription": "/niːd/",
+        "emoji": "🆘",
+        "preposition": "none",
         "prepositions": [
-          "for",
-          "at",
-          "in"
+          "none"
         ],
-        "pattern": "work for [company] / work at [location] / work in [field]",
-        "common_mistake": "❌ I work to Google. ➔ ✅ I work for Google.",
-        "antonyms": [
-          "rest",
-          "play"
-        ],
+        "pattern": "need [something / to do]",
+        "common_mistake": "❌ I need to a glass of water. ➔ ✅ I need a glass of water.",
         "slot_level": "A1",
         "review": false
       },
@@ -1869,19 +1876,19 @@
     },
     "2026-09-22": {
       "A1": {
-        "id": "en:visit:verb",
-        "word": "visit",
+        "id": "en:do:verb",
+        "word": "do",
         "level": "A1",
-        "definition": "to go to see a person or place",
-        "example": "We visited our grandparents last weekend.",
-        "transcription": "/ˈvɪz.ɪt/",
-        "emoji": "🏖️",
+        "definition": "to perform an action or task",
+        "example": "I do my homework every day.",
+        "transcription": "/də/",
+        "emoji": "⚙️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "visit [a place / person] (direct object)",
-        "common_mistake": "❌ I visited to London. ➔ ✅ I visited London. (OR: I went on a visit to London.)",
+        "pattern": "do [action/homework]",
+        "common_mistake": "❌ Make your homework. ➔ ✅ Do your homework.",
         "slot_level": "A1",
         "review": false
       },
@@ -2503,21 +2510,22 @@
     },
     "2026-09-29": {
       "A1": {
-        "id": "en:worry:verb",
-        "word": "worry",
+        "id": "en:repair:verb",
+        "word": "repair",
         "level": "A1",
-        "definition": "to feel anxious about problems",
-        "example": "Don't worry about the future.",
-        "transcription": "/ˈwʌr.i/",
-        "emoji": "😟",
-        "preposition": "about",
+        "definition": "to fix something that is broken",
+        "example": "He repaired his bicycle.",
+        "transcription": "/rɪˈpeə/",
+        "emoji": "🛠️",
+        "preposition": "none",
         "prepositions": [
-          "about"
+          "none"
         ],
-        "pattern": "worry about [someone / something]",
-        "common_mistake": "❌ Don't worry for this. ➔ ✅ Don't worry about this.",
+        "pattern": "repair [object]",
+        "common_mistake": "❌ Repair to the bike. ➔ ✅ Repair the bike.",
         "antonyms": [
-          "relax"
+          "damage",
+          "break"
         ],
         "slot_level": "A1",
         "review": false

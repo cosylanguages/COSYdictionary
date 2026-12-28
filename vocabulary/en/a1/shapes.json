@@ -1,5 +1,89 @@
 [
   {
+    "id": "en:round:adjective",
+    "word": "round",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "shaped like a circle"
+        ],
+        "examples": [
+          "The ball is completely round."
+        ]
+      },
+      "A2": {
+        "definitions": [
+          "shaped like a circle"
+        ],
+        "examples": [
+          "The ball is completely round."
+        ]
+      }
+    },
+    "theme": "descriptors",
+    "updated": "2026-12-28",
+    "transcription": "/raʊnd/",
+    "emoji": "🟢",
+    "morphology": {
+      "comparative": "rounder",
+      "superlative": "roundest"
+    },
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:round:adjective",
+    "antonym_ids": [
+      "en:square:adjective"
+    ]
+  },
+  {
+    "id": "en:square:adjective",
+    "word": "square",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "shaped with four equal sides"
+        ],
+        "examples": [
+          "He bought a square table."
+        ]
+      },
+      "A2": {
+        "definitions": [
+          "shaped with four equal sides"
+        ],
+        "examples": [
+          "He bought a square table."
+        ]
+      }
+    },
+    "theme": "descriptors",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/skweə/",
+    "transcription_variants": {
+      "us": "/skwer/"
+    },
+    "emoji": "⏹️",
+    "morphology": {
+      "comparative": "squarer",
+      "superlative": "squarest"
+    },
+    "sub_theme": "general",
+    "pos": "adjective",
+    "sense_group": "en:square:adjective",
+    "antonym_ids": [
+      "en:round:adjective"
+    ]
+  },
+  {
     "id": "en:line:noun",
     "word": "line",
     "language": "en",
@@ -17,7 +101,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "plural_form": "lines",
     "tags": [
       "spoken"
@@ -63,7 +147,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "plural_form": "circles",
     "tags": [
       "spoken"
@@ -79,44 +163,6 @@
     "sub_theme": "general",
     "pos": "noun",
     "sense_group": "en:circle:noun"
-  },
-  {
-    "id": "en:plastic:noun",
-    "word": "plastic",
-    "language": "en",
-    "form": "noun",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "a light strong artificial material"
-        ],
-        "examples": [
-          "Water bottles are made of plastic."
-        ]
-      },
-      "A2": {
-        "definitions": [
-          "a light strong artificial material"
-        ],
-        "examples": [
-          "Water bottles are made of plastic."
-        ]
-      }
-    },
-    "theme": "shapes",
-    "updated": "2026-12-11",
-    "tags": [
-      "spoken"
-    ],
-    "transcription": "/ˈplæs.tɪk/",
-    "no_antonym": true,
-    "emoji": "🥤",
-    "countability": "uncountable",
-    "sub_theme": "general",
-    "pos": "noun",
-    "sense_group": "en:plastic:noun"
   },
   {
     "id": "en:round:noun",
@@ -144,7 +190,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "plural_form": "rounds",
     "transcription": "/raʊnd/",
     "emoji": "🟢",
@@ -183,7 +229,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "plural_form": "squares",
     "tags": [
       "spoken"
@@ -203,46 +249,6 @@
     ]
   },
   {
-    "id": "en:weight:noun",
-    "word": "weight",
-    "language": "en",
-    "form": "noun",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "how heavy a thing is"
-        ],
-        "examples": [
-          "Check the weight of box."
-        ]
-      },
-      "A2": {
-        "definitions": [
-          "how heavy a thing is"
-        ],
-        "examples": [
-          "Check the weight of box."
-        ]
-      }
-    },
-    "theme": "shapes",
-    "updated": "2026-12-11",
-    "plural_form": "weights",
-    "tags": [
-      "spoken"
-    ],
-    "transcription": "/weɪt/",
-    "no_antonym": true,
-    "emoji": "🏋️",
-    "countability": "countable",
-    "article": "a",
-    "sub_theme": "general",
-    "pos": "noun",
-    "sense_group": "en:weight:noun"
-  },
-  {
     "id": "en:triangle:noun",
     "word": "triangle",
     "language": "en",
@@ -260,7 +266,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "plural_form": "triangles",
     "transcription": "/ˈtraɪ.æŋ.ɡəl/",
     "no_antonym": true,
@@ -289,7 +295,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "plural_form": "rectangles",
     "transcription": "/ˈrek.tæŋ.ɡəl/",
     "no_antonym": true,
@@ -318,7 +324,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "plural_form": "ovals",
     "transcription": "/ˈəʊ.vəl/",
     "transcription_variants": {
@@ -331,172 +337,6 @@
     "sub_theme": "general",
     "pos": "noun",
     "sense_group": "en:oval:noun"
-  },
-  {
-    "id": "en:metal:noun",
-    "word": "metal",
-    "language": "en",
-    "form": "noun",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "a hard shiny material like iron"
-        ],
-        "examples": [
-          "Keys are made of metal."
-        ]
-      },
-      "A2": {
-        "definitions": [
-          "a hard shiny material like iron"
-        ],
-        "examples": [
-          "Keys are made of metal."
-        ]
-      }
-    },
-    "theme": "shapes",
-    "updated": "2026-12-11",
-    "transcription": "/ˈmet.əl/",
-    "transcription_variants": {
-      "us": "/ˈmet̬.əl/"
-    },
-    "no_antonym": true,
-    "emoji": "🪙",
-    "countability": "uncountable",
-    "sub_theme": "general",
-    "pos": "noun",
-    "sense_group": "en:metal:noun"
-  },
-  {
-    "id": "en:cotton:noun",
-    "word": "cotton",
-    "language": "en",
-    "form": "noun",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "a soft white cloth fiber from plant"
-        ],
-        "examples": [
-          "She wears a cotton t-shirt."
-        ]
-      },
-      "B1": {
-        "definitions": [
-          "a soft white cloth fiber from plant"
-        ],
-        "examples": [
-          "She wears a cotton t-shirt."
-        ]
-      }
-    },
-    "theme": "shapes",
-    "updated": "2026-12-11",
-    "transcription": "/ˈkɒt.ən/",
-    "transcription_variants": {
-      "us": "/ˈkɑː.tən/"
-    },
-    "no_antonym": true,
-    "emoji": "👕",
-    "countability": "uncountable",
-    "sub_theme": "general",
-    "pos": "noun",
-    "sense_group": "en:cotton:noun"
-  },
-  {
-    "id": "en:wool:noun",
-    "word": "wool",
-    "language": "en",
-    "form": "noun",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "soft thick hair from sheep cloth"
-        ],
-        "examples": [
-          "Wear a wool sweater in winter."
-        ]
-      },
-      "B1": {
-        "definitions": [
-          "soft thick hair from sheep cloth"
-        ],
-        "examples": [
-          "Wear a wool sweater in winter."
-        ]
-      }
-    },
-    "theme": "shapes",
-    "updated": "2026-12-11",
-    "transcription": "/wʊl/",
-    "no_antonym": true,
-    "emoji": "🧶",
-    "countability": "uncountable",
-    "sub_theme": "general",
-    "pos": "noun",
-    "sense_group": "en:wool:noun"
-  },
-  {
-    "id": "en:leather:noun",
-    "word": "leather",
-    "language": "en",
-    "form": "noun",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "animal skin treated for making shoes"
-        ],
-        "examples": [
-          "He wears brown leather boots.",
-          "He wore a stylish black leather jacket.",
-          "She bought a genuine leather handbag."
-        ]
-      },
-      "A2": {
-        "definitions": [
-          "animal skin treated for making shoes"
-        ],
-        "examples": [
-          "He wears brown leather boots.",
-          "He wore a stylish black leather jacket.",
-          "She bought a genuine leather handbag."
-        ]
-      },
-      "B1": {
-        "definitions": [
-          "animal skin treated for making shoes"
-        ],
-        "examples": [
-          "He wears brown leather boots.",
-          "He wore a stylish black leather jacket.",
-          "She bought a genuine leather handbag."
-        ]
-      }
-    },
-    "theme": "shapes",
-    "updated": "2026-12-11",
-    "transcription": "/ˈleð.ə/",
-    "transcription_variants": {
-      "us": "/ˈleð.ɚ/"
-    },
-    "no_antonym": true,
-    "emoji": "👞",
-    "countability": "uncountable",
-    "sub_theme": "general",
-    "pos": "noun",
-    "sense_group": "en:leather:noun",
-    "unresolved_synonyms": [
-      "animal hide"
-    ]
   },
   {
     "id": "en:shape:noun",
@@ -524,7 +364,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "plural_form": "shapes",
     "tags": [
       "spoken"
@@ -578,7 +418,7 @@
       }
     },
     "theme": "shapes",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "plural_form": "giants",
     "transcription": "/ˈdʒaɪ.ənt/",
     "emoji": "🧌",

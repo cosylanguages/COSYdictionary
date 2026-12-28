@@ -5,19 +5,24 @@
   "days": {
     "2027-12-01": {
       "A1": {
-        "id": "en:have:verb",
-        "word": "have",
+        "id": "en:talk:verb",
+        "word": "talk",
         "level": "A1",
-        "definition": "to possess or hold something",
-        "example": "I have a new book.",
-        "transcription": "/hæv/",
-        "emoji": "🤲",
-        "preposition": "none",
+        "definition": "to speak words to someone or have a conversation",
+        "example": "I need to talk to my manager about my schedule.",
+        "transcription": "/tɔːk/",
+        "emoji": "💬",
+        "preposition": "to",
         "prepositions": [
-          "none"
+          "to",
+          "with",
+          "about"
         ],
-        "pattern": "have [something]",
-        "common_mistake": "❌ I have to a car. ➔ ✅ I have a car.",
+        "pattern": "talk to/with [someone] / talk about [topic]",
+        "common_mistake": "❌ We talked the problem. ➔ ✅ We talked about the problem.",
+        "antonyms": [
+          "listen"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -92,22 +97,19 @@
     },
     "2027-12-02": {
       "A1": {
-        "id": "en:dress:verb",
-        "word": "dress",
+        "id": "en:look:verb",
+        "word": "look",
         "level": "A1",
-        "definition": "to put on clothes on body",
-        "example": "She was dressed in white.",
-        "transcription": "/dres/",
-        "emoji": "👗",
-        "preposition": "in",
+        "definition": "to direct your eyes at something",
+        "example": "Look at that big dog over there!",
+        "transcription": "/lʊk/",
+        "emoji": "👀",
+        "preposition": "at",
         "prepositions": [
-          "in"
+          "at"
         ],
-        "pattern": "dress in [clothes]",
-        "common_mistake": "❌ Get dressed by fast. ➔ ✅ Get dressed quickly.",
-        "antonyms": [
-          "undress"
-        ],
+        "pattern": "look at [person / object]",
+        "common_mistake": "❌ Look to the board! ➔ ✅ Look at the board!",
         "slot_level": "A1",
         "review": false
       },
@@ -185,20 +187,22 @@
     },
     "2027-12-03": {
       "A1": {
-        "id": "en:eat:verb",
-        "word": "eat",
+        "id": "en:get:verb",
+        "word": "get",
         "level": "A1",
-        "definition": "to put food in your mouth and swallow it",
-        "example": "I eat lunch at 1 PM.",
-        "transcription": "/iːt/",
-        "emoji": "🍽️",
-        "preposition": "at",
+        "definition": "to receive or obtain something",
+        "example": "How do you get to the train station?",
+        "transcription": "/ɡet/",
+        "emoji": "🤲",
+        "preposition": "to",
         "prepositions": [
-          "at",
-          "with"
+          "to"
         ],
-        "pattern": "eat at [place] / eat with [someone]",
-        "common_mistake": "❌ Eat to a restaurant. ➔ ✅ Eat at a restaurant.",
+        "pattern": "get to [place]",
+        "common_mistake": "❌ How do I get in the office? ➔ ✅ How do I get to the office?",
+        "antonyms": [
+          "give"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -270,22 +274,21 @@
     },
     "2027-12-04": {
       "A1": {
-        "id": "en:like:verb",
-        "word": "like",
+        "id": "en:marry:verb",
+        "word": "marry",
         "level": "A1",
-        "definition": "to find a person or thing pleasant",
-        "example": "I like chocolate ice cream.",
-        "transcription": "/laɪk/",
-        "emoji": "❤️",
+        "definition": "to become husband and wife",
+        "example": "Will you marry me?",
+        "transcription": "/ˈmær.i/",
+        "emoji": "💍",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "like [someone / something]",
-        "common_mistake": "❌ I like to chocolate ice cream. ➔ ✅ I like chocolate ice cream.",
+        "pattern": "marry [someone] (direct object)",
+        "common_mistake": "❌ He married with a lawyer. ➔ ✅ He married a lawyer.",
         "antonyms": [
-          "dislike",
-          "hate"
+          "divorce"
         ],
         "slot_level": "A1",
         "review": false
@@ -352,22 +355,20 @@
     },
     "2027-12-05": {
       "A1": {
-        "id": "en:close:verb",
-        "word": "close",
+        "id": "en:pay:verb",
+        "word": "pay",
         "level": "A1",
-        "definition": "to shut a door or window",
-        "example": "Close the door behind you.",
-        "transcription": "/kləʊz/",
-        "emoji": "🔒",
-        "preposition": "none",
+        "definition": "to give money for goods",
+        "example": "How much did you pay for that jacket?",
+        "transcription": "/peɪ/",
+        "emoji": "💳",
+        "preposition": "for",
         "prepositions": [
-          "none"
+          "for",
+          "to"
         ],
-        "pattern": "close [door/window]",
-        "common_mistake": "❌ Close to the door. ➔ ✅ Close the door.",
-        "antonyms": [
-          "open"
-        ],
+        "pattern": "pay [money / bill] (VT) / pay for [item] (VI)",
+        "common_mistake": "❌ Pay the coffee. ➔ ✅ Pay for the coffee.",
         "slot_level": "A1",
         "review": false
       },
@@ -438,25 +439,19 @@
     },
     "2027-12-06": {
       "A1": {
-        "id": "en:work:verb",
-        "word": "work",
+        "id": "en:do:verb",
+        "word": "do",
         "level": "A1",
-        "definition": "to perform a job or physical effort",
-        "example": "She works for a multinational IT company.",
-        "transcription": "/wɜːk/",
-        "emoji": "💼",
-        "preposition": "for",
+        "definition": "to perform an action or task",
+        "example": "I do my homework every day.",
+        "transcription": "/də/",
+        "emoji": "⚙️",
+        "preposition": "none",
         "prepositions": [
-          "for",
-          "at",
-          "in"
+          "none"
         ],
-        "pattern": "work for [company] / work at [location] / work in [field]",
-        "common_mistake": "❌ I work to Google. ➔ ✅ I work for Google.",
-        "antonyms": [
-          "rest",
-          "play"
-        ],
+        "pattern": "do [action/homework]",
+        "common_mistake": "❌ Make your homework. ➔ ✅ Do your homework.",
         "slot_level": "A1",
         "review": false
       },
@@ -523,21 +518,22 @@
     },
     "2027-12-07": {
       "A1": {
-        "id": "en:love:verb",
-        "word": "love",
+        "id": "en:take:verb",
+        "word": "take",
         "level": "A1",
-        "definition": "to feel strong deep affection",
-        "example": "I love my family.",
-        "transcription": "/lʌv/",
-        "emoji": "❤️",
-        "preposition": "none",
+        "definition": "to reach for and hold something",
+        "example": "He took the money from the table.",
+        "transcription": "/teɪk/",
+        "emoji": "🤲",
+        "preposition": "from",
         "prepositions": [
-          "none"
+          "from",
+          "to"
         ],
-        "pattern": "love [someone / something]",
-        "common_mistake": "❌ I love to my family. ➔ ✅ I love my family.",
+        "pattern": "take [something] from [place]",
+        "common_mistake": "❌ Take money at table. ➔ ✅ Take money from the table.",
         "antonyms": [
-          "hate"
+          "give"
         ],
         "slot_level": "A1",
         "review": false
@@ -602,21 +598,21 @@
     },
     "2027-12-08": {
       "A1": {
-        "id": "en:know:verb",
-        "word": "know",
+        "id": "en:remember:verb",
+        "word": "remember",
         "level": "A1",
-        "definition": "to hold facts in mind",
-        "example": "Do you know about the new project?",
-        "transcription": "/nəʊ/",
+        "definition": "to keep something in your mind",
+        "example": "Remember about the meeting.",
+        "transcription": "/rɪˈmem.bə/",
         "emoji": "💡",
         "preposition": "about",
         "prepositions": [
           "about"
         ],
-        "pattern": "know / know about [something]",
-        "common_mistake": "❌ I know about the answer. ➔ ✅ I know the answer.",
+        "pattern": "remember [something / about something]",
+        "common_mistake": "❌ I remember about your name. ➔ ✅ I remember your name.",
         "antonyms": [
-          "ignore"
+          "forget"
         ],
         "slot_level": "A1",
         "review": false
@@ -691,19 +687,23 @@
     },
     "2027-12-09": {
       "A1": {
-        "id": "en:phone:verb",
-        "word": "phone",
+        "id": "en:hate:verb",
+        "word": "hate",
         "level": "A1",
-        "definition": "to call someone using a telephone",
-        "example": "I will phone you when I arrive at the station.",
-        "transcription": "/fəʊn/",
-        "emoji": "📞",
+        "definition": "to dislike something very strongly",
+        "example": "I hate getting up early.",
+        "transcription": "/heɪt/",
+        "emoji": "💔",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "phone [someone] (direct object)",
-        "common_mistake": "❌ I will phone to you tonight. ➔ ✅ I will phone you tonight.",
+        "pattern": "hate [someone / something]",
+        "common_mistake": "❌ I hate to early mornings. ➔ ✅ I hate early mornings.",
+        "antonyms": [
+          "love",
+          "like"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -771,20 +771,19 @@
     },
     "2027-12-10": {
       "A1": {
-        "id": "en:choose:verb",
-        "word": "choose",
+        "id": "en:have:verb",
+        "word": "have",
         "level": "A1",
-        "definition": "to select from options",
-        "example": "Choose between option A and B.",
-        "transcription": "/tʃuːz/",
-        "emoji": "👉",
-        "preposition": "between",
+        "definition": "to possess or hold something",
+        "example": "I have a new book.",
+        "transcription": "/hæv/",
+        "emoji": "🤲",
+        "preposition": "none",
         "prepositions": [
-          "between",
-          "from"
+          "none"
         ],
-        "pattern": "choose between / from [options]",
-        "common_mistake": "❌ Choose between many options. ➔ ✅ Choose from many options.",
+        "pattern": "have [something]",
+        "common_mistake": "❌ I have to a car. ➔ ✅ I have a car.",
         "slot_level": "A1",
         "review": false
       },
@@ -842,19 +841,23 @@
     },
     "2027-12-11": {
       "A1": {
-        "id": "en:need:verb",
-        "word": "need",
+        "id": "en:like:verb",
+        "word": "like",
         "level": "A1",
-        "definition": "to require something important",
-        "example": "I need a glass of water.",
-        "transcription": "/niːd/",
-        "emoji": "🆘",
+        "definition": "to find a person or thing pleasant",
+        "example": "I like chocolate ice cream.",
+        "transcription": "/laɪk/",
+        "emoji": "❤️",
         "preposition": "none",
         "prepositions": [
           "none"
         ],
-        "pattern": "need [something / to do]",
-        "common_mistake": "❌ I need to a glass of water. ➔ ✅ I need a glass of water.",
+        "pattern": "like [someone / something]",
+        "common_mistake": "❌ I like to chocolate ice cream. ➔ ✅ I like chocolate ice cream.",
+        "antonyms": [
+          "dislike",
+          "hate"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -925,22 +928,21 @@
     },
     "2027-12-12": {
       "A1": {
-        "id": "en:go:verb",
-        "word": "go",
+        "id": "en:close:verb",
+        "word": "close",
         "level": "A1",
-        "definition": "to move away from speaker",
-        "example": "I go to school by bus every morning.",
-        "transcription": "/ɡəʊ/",
-        "emoji": "🚶➡️",
-        "preposition": "to",
+        "definition": "to shut a door or window",
+        "example": "Close the door behind you.",
+        "transcription": "/kləʊz/",
+        "emoji": "🔒",
+        "preposition": "none",
         "prepositions": [
-          "to"
+          "none"
         ],
-        "pattern": "go to [place]",
-        "common_mistake": "❌ I go at school every day. ➔ ✅ I go to school every day.",
+        "pattern": "close [door/window]",
+        "common_mistake": "❌ Close to the door. ➔ ✅ Close the door.",
         "antonyms": [
-          "come",
-          "stop"
+          "open"
         ],
         "slot_level": "A1",
         "review": false
@@ -1005,21 +1007,21 @@
     },
     "2027-12-13": {
       "A1": {
-        "id": "en:listen:verb",
-        "word": "listen",
+        "id": "en:love:verb",
+        "word": "love",
         "level": "A1",
-        "definition": "to pay attention to sounds",
-        "example": "I love listening to jazz music in the evening.",
-        "transcription": "/ˈlɪs.ən/",
-        "emoji": "👂",
-        "preposition": "to",
+        "definition": "to feel strong deep affection",
+        "example": "I love my family.",
+        "transcription": "/lʌv/",
+        "emoji": "❤️",
+        "preposition": "none",
         "prepositions": [
-          "to"
+          "none"
         ],
-        "pattern": "listen to [someone / something]",
-        "common_mistake": "❌ Listen me! ➔ ✅ Listen to me!",
+        "pattern": "love [someone / something]",
+        "common_mistake": "❌ I love to my family. ➔ ✅ I love my family.",
         "antonyms": [
-          "speak"
+          "hate"
         ],
         "slot_level": "A1",
         "review": false
@@ -1085,20 +1087,22 @@
     },
     "2027-12-14": {
       "A1": {
-        "id": "en:be:verb",
-        "word": "be",
+        "id": "en:know:verb",
+        "word": "know",
         "level": "A1",
-        "definition": "to exist or have a state",
-        "example": "I am at home.",
-        "transcription": "/bi/",
-        "emoji": "👤",
-        "preposition": "at",
+        "definition": "to hold facts in mind",
+        "example": "Do you know about the new project?",
+        "transcription": "/nəʊ/",
+        "emoji": "💡",
+        "preposition": "about",
         "prepositions": [
-          "at",
-          "in"
+          "about"
         ],
-        "pattern": "be + at/in + place",
-        "common_mistake": "Incorrect usage ➔ Correct: I am at home.",
+        "pattern": "know / know about [something]",
+        "common_mistake": "❌ I know about the answer. ➔ ✅ I know the answer.",
+        "antonyms": [
+          "ignore"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1166,21 +1170,20 @@
     },
     "2027-12-15": {
       "A1": {
-        "id": "en:hear:verb",
-        "word": "hear",
+        "id": "en:choose:verb",
+        "word": "choose",
         "level": "A1",
-        "definition": "to perceive sound with ears",
-        "example": "I hear music in the distance.",
-        "transcription": "/hɪə/",
-        "emoji": "👂",
-        "preposition": "none",
+        "definition": "to select from options",
+        "example": "Choose between option A and B.",
+        "transcription": "/tʃuːz/",
+        "emoji": "👉",
+        "preposition": "between",
         "prepositions": [
-          "none",
-          "about",
+          "between",
           "from"
         ],
-        "pattern": "hear [something] / hear about/from [someone]",
-        "common_mistake": "❌ I hear to the noise. ➔ ✅ I hear the noise.",
+        "pattern": "choose between / from [options]",
+        "common_mistake": "❌ Choose between many options. ➔ ✅ Choose from many options.",
         "slot_level": "A1",
         "review": false
       },
@@ -1249,19 +1252,19 @@
     },
     "2027-12-16": {
       "A1": {
-        "id": "en:take-care-of:verb",
-        "word": "take care of",
+        "id": "en:need:verb",
+        "word": "need",
         "level": "A1",
-        "definition": "looking after family member",
-        "example": "She takes care of her elderly parents.",
-        "transcription": "/teɪk keə r əv/",
-        "emoji": "🤗",
-        "preposition": "of",
+        "definition": "to require something important",
+        "example": "I need a glass of water.",
+        "transcription": "/niːd/",
+        "emoji": "🆘",
+        "preposition": "none",
         "prepositions": [
-          "of"
+          "none"
         ],
-        "pattern": "take care of [someone / something]",
-        "common_mistake": "❌ Take care for him. ➔ ✅ Take care of him.",
+        "pattern": "need [something / to do]",
+        "common_mistake": "❌ I need to a glass of water. ➔ ✅ I need a glass of water.",
         "slot_level": "A1",
         "review": false
       },
@@ -1327,23 +1330,22 @@
     },
     "2027-12-17": {
       "A1": {
-        "id": "en:start:verb",
-        "word": "start",
+        "id": "en:go:verb",
+        "word": "go",
         "level": "A1",
-        "definition": "to begin doing something or begin an activity",
-        "example": "We start with a warm-up.",
-        "transcription": "/stɑːt/",
-        "emoji": "▶️",
-        "preposition": "with",
+        "definition": "to move away from speaker",
+        "example": "I go to school by bus every morning.",
+        "transcription": "/ɡəʊ/",
+        "emoji": "🚶➡️",
+        "preposition": "to",
         "prepositions": [
-          "with",
-          "by"
+          "to"
         ],
-        "pattern": "start [work] with/by [action]",
-        "common_mistake": "❌ Start for reading. ➔ ✅ Start reading.",
+        "pattern": "go to [place]",
+        "common_mistake": "❌ I go at school every day. ➔ ✅ I go to school every day.",
         "antonyms": [
-          "stop",
-          "finish"
+          "come",
+          "stop"
         ],
         "slot_level": "A1",
         "review": false
@@ -1411,19 +1413,22 @@
     },
     "2027-12-18": {
       "A1": {
-        "id": "en:wash:verb",
-        "word": "wash",
+        "id": "en:listen:verb",
+        "word": "listen",
         "level": "A1",
-        "definition": "to clean using water soap",
-        "example": "He washed with warm water.",
-        "transcription": "/wɒʃ/",
-        "emoji": "🧼",
-        "preposition": "with",
+        "definition": "to pay attention to sounds",
+        "example": "I love listening to jazz music in the evening.",
+        "transcription": "/ˈlɪs.ən/",
+        "emoji": "👂",
+        "preposition": "to",
         "prepositions": [
-          "with"
+          "to"
         ],
-        "pattern": "wash [hands/face] with [soap/water]",
-        "common_mistake": "❌ Wash hands by soap. ➔ ✅ Wash hands with soap.",
+        "pattern": "listen to [someone / something]",
+        "common_mistake": "❌ Listen me! ➔ ✅ Listen to me!",
+        "antonyms": [
+          "speak"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1489,22 +1494,20 @@
     },
     "2027-12-19": {
       "A1": {
-        "id": "en:laugh:verb",
-        "word": "laugh",
+        "id": "en:be:verb",
+        "word": "be",
         "level": "A1",
-        "definition": "to make happy sounds with your voice when amused",
-        "example": "Everyone laughed at his hilarious joke.",
-        "transcription": "/lɑːf/",
-        "emoji": "😂",
+        "definition": "to exist or have a state",
+        "example": "I am at home.",
+        "transcription": "/bi/",
+        "emoji": "👤",
         "preposition": "at",
         "prepositions": [
-          "at"
+          "at",
+          "in"
         ],
-        "pattern": "laugh at [someone / joke / situation]",
-        "common_mistake": "❌ Don't laugh on him. ➔ ✅ Don't laugh at him.",
-        "antonyms": [
-          "cry"
-        ],
+        "pattern": "be + at/in + place",
+        "common_mistake": "Incorrect usage ➔ Correct: I am at home.",
         "slot_level": "A1",
         "review": false
       },
@@ -1576,22 +1579,21 @@
     },
     "2027-12-20": {
       "A1": {
-        "id": "en:borrow:verb",
-        "word": "borrow",
+        "id": "en:hear:verb",
+        "word": "hear",
         "level": "A1",
-        "definition": "to use something belonging to another person",
-        "example": "Can I borrow a pen from you?",
-        "transcription": "/ˈbɒr.əʊ/",
-        "emoji": "🤲",
-        "preposition": "from",
+        "definition": "to perceive sound with ears",
+        "example": "I hear music in the distance.",
+        "transcription": "/hɪə/",
+        "emoji": "👂",
+        "preposition": "none",
         "prepositions": [
+          "none",
+          "about",
           "from"
         ],
-        "pattern": "borrow [something] from [someone]",
-        "common_mistake": "❌ Can I borrow money to you? ➔ ✅ Can I borrow money from you?",
-        "antonyms": [
-          "lend"
-        ],
+        "pattern": "hear [something] / hear about/from [someone]",
+        "common_mistake": "❌ I hear to the noise. ➔ ✅ I hear the noise.",
         "slot_level": "A1",
         "review": false
       },
@@ -1658,23 +1660,19 @@
     },
     "2027-12-21": {
       "A1": {
-        "id": "en:answer:verb",
-        "word": "answer",
+        "id": "en:take-care-of:verb",
+        "word": "take care of",
         "level": "A1",
-        "definition": "to reply to a question",
-        "example": "Please answer the phone.",
-        "transcription": "/ˈɑːn.sə/",
-        "emoji": "💬",
-        "preposition": "none",
+        "definition": "looking after family member",
+        "example": "She takes care of her elderly parents.",
+        "transcription": "/teɪk keə r əv/",
+        "emoji": "🤗",
+        "preposition": "of",
         "prepositions": [
-          "none",
-          "to"
+          "of"
         ],
-        "pattern": "answer [a question / person / door] (direct object)",
-        "common_mistake": "❌ She answered to my email. ➔ ✅ She answered my email. (OR: She sent an answer to my email.)",
-        "antonyms": [
-          "ask"
-        ],
+        "pattern": "take care of [someone / something]",
+        "common_mistake": "❌ Take care for him. ➔ ✅ Take care of him.",
         "slot_level": "A1",
         "review": false
       },
@@ -1740,21 +1738,21 @@
     },
     "2027-12-22": {
       "A1": {
-        "id": "en:turn-off:verb",
-        "word": "turn off",
+        "id": "en:borrow:verb",
+        "word": "borrow",
         "level": "A1",
-        "definition": "to stop light or device",
-        "example": "Don't forget to turn off the computer before leaving.",
-        "transcription": "/tɜːn ɒf/",
-        "emoji": "🔴",
-        "preposition": "off",
+        "definition": "to use something belonging to another person",
+        "example": "Can I borrow a pen from you?",
+        "transcription": "/ˈbɒr.əʊ/",
+        "emoji": "🤲",
+        "preposition": "from",
         "prepositions": [
-          "off"
+          "from"
         ],
-        "pattern": "turn off [device / light] OR turn [it] off",
-        "common_mistake": "❌ Turn off it before bedtime. ➔ ✅ Turn it off before bedtime.",
+        "pattern": "borrow [something] from [someone]",
+        "common_mistake": "❌ Can I borrow money to you? ➔ ✅ Can I borrow money from you?",
         "antonyms": [
-          "turn on"
+          "lend"
         ],
         "slot_level": "A1",
         "review": false
@@ -1818,25 +1816,22 @@
     },
     "2027-12-23": {
       "A1": {
-        "id": "en:make:verb",
-        "word": "make",
+        "id": "en:answer:verb",
+        "word": "answer",
         "level": "A1",
-        "definition": "to create or build something",
-        "example": "She made a cake for her brother.",
-        "transcription": "/meɪk/",
-        "emoji": "🛠️",
+        "definition": "to reply to a question",
+        "example": "Please answer the phone.",
+        "transcription": "/ˈɑːn.sə/",
+        "emoji": "💬",
         "preposition": "none",
         "prepositions": [
           "none",
-          "of",
-          "from",
-          "for"
+          "to"
         ],
-        "pattern": "make [something] / make [something] of/from/for [someone]",
-        "common_mistake": "❌ She made to a cake. ➔ ✅ She made a cake.",
+        "pattern": "answer [a question / person / door] (direct object)",
+        "common_mistake": "❌ She answered to my email. ➔ ✅ She answered my email. (OR: She sent an answer to my email.)",
         "antonyms": [
-          "destroy",
-          "unmake"
+          "ask"
         ],
         "slot_level": "A1",
         "review": false
@@ -1895,20 +1890,22 @@
     },
     "2027-12-24": {
       "A1": {
-        "id": "en:tell:verb",
-        "word": "tell",
+        "id": "en:turn-off:verb",
+        "word": "turn off",
         "level": "A1",
-        "definition": "to speak information to person",
-        "example": "Tell me a story before bed.",
-        "transcription": "/tel/",
-        "emoji": "💬",
-        "preposition": "none",
+        "definition": "to stop light or device",
+        "example": "Don't forget to turn off the computer before leaving.",
+        "transcription": "/tɜːn ɒf/",
+        "emoji": "🔴",
+        "preposition": "off",
         "prepositions": [
-          "none",
-          "about"
+          "off"
         ],
-        "pattern": "tell [someone] [something] / tell [someone] about [something]",
-        "common_mistake": "❌ She told to me the truth. ➔ ✅ She told me the truth.",
+        "pattern": "turn off [device / light] OR turn [it] off",
+        "common_mistake": "❌ Turn off it before bedtime. ➔ ✅ Turn it off before bedtime.",
+        "antonyms": [
+          "turn on"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1978,21 +1975,25 @@
     },
     "2027-12-25": {
       "A1": {
-        "id": "en:smile:verb",
-        "word": "smile",
+        "id": "en:make:verb",
+        "word": "make",
         "level": "A1",
-        "definition": "to make a happy face with your mouth",
-        "example": "The baby smiled at her mother.",
-        "transcription": "/smaɪl/",
-        "emoji": "😊",
-        "preposition": "at",
+        "definition": "to create or build something",
+        "example": "She made a cake for her brother.",
+        "transcription": "/meɪk/",
+        "emoji": "🛠️",
+        "preposition": "none",
         "prepositions": [
-          "at"
+          "none",
+          "of",
+          "from",
+          "for"
         ],
-        "pattern": "smile at [someone]",
-        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
+        "pattern": "make [something] / make [something] of/from/for [someone]",
+        "common_mistake": "❌ She made to a cake. ➔ ✅ She made a cake.",
         "antonyms": [
-          "frown"
+          "destroy",
+          "unmake"
         ],
         "slot_level": "A1",
         "review": false
@@ -2049,20 +2050,20 @@
     },
     "2027-12-26": {
       "A1": {
-        "id": "en:say:verb",
-        "word": "say",
+        "id": "en:tell:verb",
+        "word": "tell",
         "level": "A1",
-        "definition": "to express words with voice",
-        "example": "He said hello to everyone.",
-        "transcription": "/seɪ/",
+        "definition": "to speak information to person",
+        "example": "Tell me a story before bed.",
+        "transcription": "/tel/",
         "emoji": "💬",
         "preposition": "none",
         "prepositions": [
           "none",
-          "to"
+          "about"
         ],
-        "pattern": "say [something] to [someone]",
-        "common_mistake": "❌ He said me the news. ➔ ✅ He said the news to me. (or: He told me the news.)",
+        "pattern": "tell [someone] [something] / tell [someone] about [something]",
+        "common_mistake": "❌ She told to me the truth. ➔ ✅ She told me the truth.",
         "slot_level": "A1",
         "review": false
       },
@@ -2122,19 +2123,20 @@
     },
     "2027-12-27": {
       "A1": {
-        "id": "en:see:verb",
-        "word": "see",
+        "id": "en:say:verb",
+        "word": "say",
         "level": "A1",
-        "definition": "to notice things with eyes",
-        "example": "I see a rainbow in the sky.",
-        "transcription": "/siː/",
-        "emoji": "👀",
+        "definition": "to express words with voice",
+        "example": "He said hello to everyone.",
+        "transcription": "/seɪ/",
+        "emoji": "💬",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "to"
         ],
-        "pattern": "see [someone / something]",
-        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
+        "pattern": "say [something] to [someone]",
+        "common_mistake": "❌ He said me the news. ➔ ✅ He said the news to me. (or: He told me the news.)",
         "slot_level": "A1",
         "review": false
       },
@@ -2194,20 +2196,19 @@
     },
     "2027-12-28": {
       "A1": {
-        "id": "en:watch:verb",
-        "word": "watch",
+        "id": "en:see:verb",
+        "word": "see",
         "level": "A1",
-        "definition": "to look at something for a period of time",
-        "example": "We watch movies on Friday nights.",
-        "transcription": "/wɒtʃ/",
-        "emoji": "📺",
+        "definition": "to notice things with eyes",
+        "example": "I see a rainbow in the sky.",
+        "transcription": "/siː/",
+        "emoji": "👀",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "for"
+          "none"
         ],
-        "pattern": "watch [someone / something]",
-        "common_mistake": "❌ I watch to TV every evening. ➔ ✅ I watch TV every evening.",
+        "pattern": "see [someone / something]",
+        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
         "slot_level": "A1",
         "review": false
       },

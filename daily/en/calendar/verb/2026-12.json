@@ -204,16 +204,13 @@
     },
     "2026-12-05": {
       "A1": {
-        "id": "en:stand:verb",
-        "word": "stand",
+        "id": "en:ride:verb",
+        "word": "ride",
         "level": "A1",
-        "definition": "to be upright on feet",
-        "example": "Please stand near the window.",
-        "transcription": "/stænd/",
-        "emoji": "🧍",
-        "antonyms": [
-          "sit"
-        ],
+        "definition": "to sit on and control a bicycle or horse",
+        "example": "I ride my bicycle to school every day.",
+        "transcription": "/raɪd/",
+        "emoji": "🚲",
         "slot_level": "A1",
         "review": false
       },
@@ -241,6 +238,8 @@
           "destroy"
         ],
         "synonyms": [
+          "restore",
+          "renovate",
           "reconstruct"
         ],
         "derivatives": [
@@ -366,13 +365,16 @@
     },
     "2026-12-08": {
       "A1": {
-        "id": "en:fly:verb",
-        "word": "fly",
+        "id": "en:know:verb",
+        "word": "know",
         "level": "A1",
-        "definition": "to move through air using wings",
-        "example": "Birds fly high in blue sky.",
-        "transcription": "/flaɪ/",
-        "emoji": "✈️",
+        "definition": "to hold facts in mind",
+        "example": "I know the right answer.",
+        "transcription": "/nəʊ/",
+        "emoji": "💡",
+        "antonyms": [
+          "ignore"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -409,15 +411,16 @@
     },
     "2026-12-09": {
       "A1": {
-        "id": "en:sleep:verb",
-        "word": "sleep",
+        "id": "en:give:verb",
+        "word": "give",
         "level": "A1",
-        "definition": "to rest your body and mind with your eyes closed at night",
-        "example": "Sleep eight hours every night.",
-        "transcription": "/sliːp/",
-        "emoji": "😴",
+        "definition": "to hand over to someone",
+        "example": "Give me your red bag.",
+        "transcription": "/ɡɪv/",
+        "emoji": "🎁",
         "antonyms": [
-          "wake up"
+          "take",
+          "get"
         ],
         "slot_level": "A1",
         "review": false
@@ -572,13 +575,13 @@
     },
     "2026-12-12": {
       "A1": {
-        "id": "en:eat:verb",
-        "word": "eat",
+        "id": "en:have:verb",
+        "word": "have",
         "level": "A1",
-        "definition": "to put food in your mouth and swallow it",
-        "example": "We eat bread with butter for breakfast.",
-        "transcription": "/iːt/",
-        "emoji": "🍽️",
+        "definition": "to possess or hold something",
+        "example": "They have two cats at home.",
+        "transcription": "/hæv/",
+        "emoji": "🤲",
         "slot_level": "A1",
         "review": false
       },
@@ -1185,6 +1188,7 @@
           "withhold"
         ],
         "synonyms": [
+          "air",
           "transmit",
           "televise"
         ],
@@ -1263,16 +1267,16 @@
     },
     "2026-12-24": {
       "A1": {
-        "id": "en:leave:verb",
-        "word": "leave",
+        "id": "en:keep:verb",
+        "word": "keep",
         "level": "A1",
-        "definition": "to go away from place",
-        "example": "We leave house at eight.",
-        "transcription": "/liːv/",
-        "emoji": "🛫",
+        "definition": "to continue holding or preserving",
+        "example": "Keep your room clean always.",
+        "transcription": "/kiːp/",
+        "emoji": "🔒",
         "antonyms": [
-          "arrive",
-          "stay"
+          "give away",
+          "discard"
         ],
         "slot_level": "A1",
         "review": false
@@ -1355,13 +1359,13 @@
     },
     "2026-12-26": {
       "A1": {
-        "id": "en:cost:verb",
-        "word": "cost",
+        "id": "en:pay:verb",
+        "word": "pay",
         "level": "A1",
-        "definition": "to require payment of price",
-        "example": "The coat costs twenty pounds.",
-        "transcription": "/kɒst/",
-        "emoji": "🏷️",
+        "definition": "to give money for goods",
+        "example": "Pay cash for green apples.",
+        "transcription": "/peɪ/",
+        "emoji": "💳",
         "slot_level": "A1",
         "review": false
       },
@@ -1440,16 +1444,13 @@
     },
     "2026-12-28": {
       "A1": {
-        "id": "en:forgive:verb",
-        "word": "forgive",
+        "id": "en:shave:verb",
+        "word": "shave",
         "level": "A1",
-        "definition": "to stop feeling angry at someone",
-        "example": "Forgive your friend for the mistake.",
-        "transcription": "/fəˈɡɪv/",
-        "emoji": "🤝",
-        "antonyms": [
-          "blame"
-        ],
+        "definition": "to remove beard hair with razor",
+        "example": "He shaves his face every morning.",
+        "transcription": "/ʃeɪv/",
+        "emoji": "🪒",
         "slot_level": "A1",
         "review": false
       },
@@ -1474,28 +1475,30 @@
         "review": false
       },
       "B2": {
-        "id": "en:rebind:verb",
-        "word": "rebind",
+        "id": "en:sublet:verb",
+        "word": "sublet",
         "level": "B2",
-        "definition": "To bind again or bounce back.",
-        "example": "Prices rebound after drop.",
+        "definition": "to lease a property to a subtenant while holding a primary tenancy lease",
+        "example": "Check your tenancy lease agreement before deciding to sublet your apartment for the summer.",
+        "transcription": "/ˌsʌbˈlet/",
+        "emoji": "🏠",
+        "synonyms": [
+          "sublease",
+          "re-lease"
+        ],
         "slot_level": "B2",
         "review": false
       }
     },
     "2026-12-29": {
       "A1": {
-        "id": "en:hide:verb",
-        "word": "hide",
+        "id": "en:eat:verb",
+        "word": "eat",
         "level": "A1",
-        "definition": "to put something out of sight",
-        "example": "Cats hide under the bed when scared.",
-        "transcription": "/haɪd/",
-        "emoji": "🫣",
-        "antonyms": [
-          "show",
-          "reveal"
-        ],
+        "definition": "to put food in your mouth and swallow it",
+        "example": "We eat bread with butter for breakfast.",
+        "transcription": "/iːt/",
+        "emoji": "🍽️",
         "slot_level": "A1",
         "review": false
       },
@@ -1523,28 +1526,26 @@
         "review": false
       },
       "B2": {
-        "id": "en:remake:verb",
-        "word": "remake",
+        "id": "en:rebind:verb",
+        "word": "rebind",
         "level": "B2",
-        "definition": "To make again or differently.",
-        "example": "Studio remakes classic film version.",
-        "transcription": "/ˌɹiːˈmeɪk/",
+        "definition": "To bind again or bounce back.",
+        "example": "Prices rebound after drop.",
         "slot_level": "B2",
         "review": false
       }
     },
     "2026-12-30": {
       "A1": {
-        "id": "en:break:verb",
-        "word": "break",
+        "id": "en:wake:verb",
+        "word": "wake",
         "level": "A1",
-        "definition": "to separate into pieces by force",
-        "example": "Do not break glass cup.",
-        "transcription": "/breɪk/",
-        "emoji": "🔨",
+        "definition": "to become awake from sleep",
+        "example": "Wake early for school.",
+        "transcription": "/weɪk/",
+        "emoji": "👁️",
         "antonyms": [
-          "fix",
-          "repair"
+          "sleep"
         ],
         "slot_level": "A1",
         "review": false
@@ -1571,25 +1572,25 @@
         "review": false
       },
       "B2": {
-        "id": "en:misspend:verb",
-        "word": "misspend",
+        "id": "en:remake:verb",
+        "word": "remake",
         "level": "B2",
-        "definition": "To spend wastefully or foolishly.",
-        "example": "He misspends money on gambling.",
-        "transcription": "/ˌmɪsˈspend/",
+        "definition": "To make again or differently.",
+        "example": "Studio remakes classic film version.",
+        "transcription": "/ˌɹiːˈmeɪk/",
         "slot_level": "B2",
         "review": false
       }
     },
     "2026-12-31": {
       "A1": {
-        "id": "en:fit:verb",
-        "word": "fit",
+        "id": "en:read:verb",
+        "word": "read",
         "level": "A1",
-        "definition": "to be the correct shape and size for someone",
-        "example": "These shoes fit my feet perfectly.",
-        "transcription": "/fɪt/",
-        "emoji": "👕",
+        "definition": "to look at written words and understand them",
+        "example": "I read a book every evening in bed.",
+        "transcription": "/riːd/",
+        "emoji": "📖",
         "slot_level": "A1",
         "review": false
       },
@@ -1618,11 +1619,12 @@
         "review": false
       },
       "B2": {
-        "id": "en:forswear:verb",
-        "word": "forswear",
+        "id": "en:misspend:verb",
+        "word": "misspend",
         "level": "B2",
-        "definition": "To formally renounce or give up.",
-        "example": "He forswears alcohol for good.",
+        "definition": "To spend wastefully or foolishly.",
+        "example": "He misspends money on gambling.",
+        "transcription": "/ˌmɪsˈspend/",
         "slot_level": "B2",
         "review": false
       }

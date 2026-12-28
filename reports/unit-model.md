@@ -8,23 +8,23 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 58845 |
-| Entries with `pos` | 58845 |
+| Entries scanned | 58888 |
+| Entries with `pos` | 58888 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 18955 |
-| Multiword entries missing `unit_type` | 118 |
+| Entries with `unit_type` | 18981 |
+| Multiword entries missing `unit_type` | 125 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
 | Verbs (and verb idioms) missing `transitivity` | 508 |
 | Russian nouns at A1-B2 missing `animacy` | 33 |
 | Entries with `sense` but no `sense_label` | 0 |
-| Polysemy groups with inconsistent `sense_group`/`sense_index` | 4 |
+| Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
 | Numbers missing `number_type` | 0 |
-| Idioms/proverbs/interjections/formulas missing `register` | 38 |
+| Idioms/proverbs/interjections/formulas missing `register` | 76 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
-| Interjections | 266 |
+| Interjections | 274 |
 | Proverbs | 0 |
 
 ## By language
@@ -32,36 +32,36 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 2295 | 0 | 15 | 1 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 12 | 0 |
-| br | 765 | 0 | 5 | 1 | 0 | 0 | 1 | 0 | 4 | 0 | 0 | 13 | 0 |
+| br | 765 | 0 | 5 | 1 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 13 | 0 |
 | cv | 845 | 0 | 16 | 9 | 0 | 0 | 0 | 0 | 5 | 0 | 0 | 11 | 0 |
-| de | 3386 | 0 | 3 | 86 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 19 | 0 |
-| el | 3802 | 0 | 9 | 54 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 26 | 0 |
-| en | 18468 | 0 | 0 | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 |
-| es | 2930 | 0 | 6 | 80 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 20 | 0 |
-| fr | 7909 | 0 | 8 | 46 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 30 | 0 |
+| de | 3395 | 0 | 4 | 86 | 0 | 0 | 0 | 0 | 10 | 0 | 0 | 19 | 0 |
+| el | 3813 | 0 | 10 | 54 | 0 | 0 | 0 | 0 | 8 | 0 | 0 | 28 | 0 |
+| en | 18461 | 0 | 0 | 11 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 24 | 0 |
+| es | 2937 | 0 | 6 | 80 | 0 | 0 | 0 | 0 | 9 | 0 | 0 | 23 | 0 |
+| fr | 7912 | 0 | 9 | 46 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 30 | 0 |
 | hy | 1533 | 0 | 7 | 1 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 13 | 0 |
-| it | 4847 | 0 | 5 | 70 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 30 | 0 |
+| it | 4852 | 0 | 6 | 70 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 31 | 0 |
 | ka | 2948 | 0 | 6 | 4 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 16 | 0 |
-| pt | 2781 | 0 | 20 | 87 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 20 | 0 |
-| ru | 4057 | 0 | 5 | 58 | 33 | 0 | 0 | 0 | 1 | 0 | 0 | 20 | 0 |
+| pt | 2789 | 0 | 22 | 87 | 0 | 0 | 0 | 0 | 7 | 0 | 0 | 22 | 0 |
+| ru | 4064 | 0 | 6 | 58 | 33 | 0 | 0 | 0 | 6 | 0 | 0 | 20 | 0 |
 | tt | 2279 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 12 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 28648 |
-| verb | 8792 |
+| noun | 28654 |
+| verb | 8793 |
 | adjective | 8699 |
 | idiom | 3657 |
-| phrase | 3185 |
+| phrase | 3212 |
 | numeral | 1806 |
-| adverb | 1192 |
+| adverb | 1193 |
 | determiner | 673 |
 | phrasal_verb | 571 |
 | pronoun | 363 |
 | preposition | 297 |
-| interjection | 266 |
+| interjection | 274 |
 | particle | 229 |
 | clause | 164 |
 | conjunction | 155 |
@@ -114,9 +114,9 @@ None.
 - `cv:cer-kayake:noun` (noun, A2)
 - `cv:irterekh-tarakan:noun` (noun, A2)
 - `de:heute-abend:phrase` (phrase, A1)
+- `de:zweiter-vorname:noun` (undefined, A1)
 - `de:schwer-fassbar:adjective` (undefined, B2)
 - `de:sich-verschlechtern:verb` (verb, B2)
-- `el:dekatos-tritos:number` (undefined, A2)
 
 ### 3. `pos` / `form` mismatch on single tokens
 
@@ -219,10 +219,7 @@ None.
 
 ### 8. Polysemy groups with inconsistent `sense_group` / `sense_index`
 
-- `br|bloaz|noun`: br:bloaz-1:noun, br:bloaz:noun (missing on br:bloaz:noun)
-- `el|ηλικία|noun`: el:ilikia-1:noun, el:ilikia:noun (missing on el:ilikia:noun)
-- `group:fr:daccord:interjection`: fr:d-accord-1:phrase, fr:d-accord:phrase (missing on fr:d-accord:phrase)
-- `group:it:a-dopo:interjection`: it:a-dopo:phrase, it:a-dopo:idiom (missing on it:a-dopo:idiom)
+None.
 
 ### 9. `number_type` missing on numbers
 
@@ -247,27 +244,29 @@ None.
 - `cv:pallashni:phrase` (phrase, A1)
 - `de:kein-problem:phrase` (phrase, A1)
 - `de:freut-mich:phrase` (phrase, A1)
+- `de:schoenen-tag-noch:phrase` (phrase, A1)
+- `de:schoenen-abend-noch:phrase` (phrase, A1)
+- `de:gern-geschehen:phrase` (phrase, A1)
+- `de:entschuldigen-sie:phrase` (phrase, A1)
+- `de:schon-gut:phrase` (phrase, A1)
+- `de:geboren-sein:phrase` (phrase, A1)
+- `de:jahre-alt-sein:phrase` (phrase, A1)
+- `de:kommen-aus:phrase` (phrase, A1)
 - `el:kanena-problema:phrase` (phrase, A1)
+- `el:chairete:interjection` (undefined, A1)
+- `el:kali-sas-mera:phrase` (phrase, A1)
+- `el:kalo-vrady:phrase` (phrase, A1)
+- `el:efcharisto-poly:phrase` (phrase, A1)
+- `el:tipota:interjection` (undefined, A1)
+- `el:eimai-chronon:phrase` (phrase, A1)
+- `el:eimai-apo:phrase` (phrase, A1)
+- `en:dont-worry:phrase` (phrase, A1)
+- `en:thats-ok:phrase` (phrase, A1)
 - `es:de-nada:phrase` (phrase, A1)
 - `es:no-hay-problema:phrase` (phrase, A1)
 - `es:mucho-gusto:phrase` (phrase, A1)
-- `hy:khndrem:interjection` (undefined, A1)
-- `hy:khndir-chka:phrase` (phrase, A1)
-- `hy:urakh-em-tsanotanal:phrase` (phrase, A1)
-- `ka:gtkhovt:interjection` (undefined, A1)
-- `ka:arapris:interjection` (undefined, A1)
-- `ka:problema-ar-aris:phrase` (phrase, A1)
-- `ka:sasiamovnoa-gatsnoba:phrase` (phrase, A1)
-- `pt:de-nada:phrase` (phrase, A1)
-- `pt:sem-problema:phrase` (phrase, A1)
-- `pt:prazer-em-conhecer:phrase` (phrase, A1)
-- `ru:net-problem:phrase` (phrase, A1)
-- `tt:salam:interjection` (undefined, A1)
-- `tt:sau-bul:phrase` (phrase, A1)
-- `tt:zinhar:interjection` (undefined, A1)
-- `tt:rakhmat-tugel:phrase` (phrase, A1)
-- `tt:problem-yuk:phrase` (phrase, A1)
-- `tt:tanyu:phrase` (phrase, A1)
+- `es:buenas:interjection` (undefined, A1)
+- `es:chao:interjection` (undefined, A1)
 
 ### 11. Invalid `gender` values
 
@@ -285,8 +284,7 @@ None.
 
 1. Fill `transitivity` for the 508 verb(s) listed above.
 2. Fill `animacy` for the 33 Russian noun(s) at A1-B2 listed above.
-3. Fill `sense_label` and `sense_group`/`sense_index` for the polysemy groups listed above.
-4. Fill `register` for the 38 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
+3. Fill `register` for the 76 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 
