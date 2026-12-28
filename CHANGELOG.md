@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Breton A1 additional cleanup: moved 7 existing question-word entries from the pronoun and adverb buckets into `question-words.json`, and kept the 14 determiner entries and other grammar entries in `additional.json` for separate review.
 - Bashkir A1 additional cleanup: moved 10 existing question-word and pronoun entries into `question-words.json` and the `pronouns/` folders, and kept the 19 determiners and other grammar entries in `additional.json` for separate review.
 - French A1 additional cleanup: moved 58 unambiguous question-word and pronoun entries into `question-words.json` and the `pronouns/` folders, kept relative pronouns and non-pronoun grammar entries in `additional.json`, and made the A1 audit recurse through nested theme folders.
 - A1 theme structure (other languages): reorganized 15,443 entries across 13 languages into the proposed main-theme folders and sub-theme files, moved 204 ordinal entries from A2 to A1, and kept 2,774 unmatched entries in each language's `additional.json` for review. No entries were added or removed.
