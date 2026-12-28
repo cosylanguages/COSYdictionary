@@ -3,14 +3,14 @@
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
   "entries": 58845,
-  "findings": 13,
-  "entries_with_findings": 13,
+  "findings": 11,
+  "entries_with_findings": 11,
   "findings_share": 0,
   "baseline": {
     "total": 0,
     "generated": "2026-12-10"
   },
-  "new": 13,
+  "new": 11,
   "resolved": 0,
   "rules": [
     {
@@ -154,8 +154,8 @@
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 6,
-      "new": 6
+      "findings": 4,
+      "new": 4
     },
     {
       "code": "template-example",
@@ -184,21 +184,19 @@
         "cv:sapla:phrase"
       ],
       "new": 7,
-      "share": 53.8
+      "share": 63.6
     },
     {
       "code": "definition-contains-word",
-      "findings": 6,
+      "findings": 4,
       "examples": [
         "ba:yaqshy:phrase",
-        "br:noz-vat:phrase",
         "br:ken-ar-c-hoazh:phrase",
         "br:ken-al-loar:phrase",
-        "cv:salam-1:interjection",
-        "de:bitte-1:phrase"
+        "cv:salam-1:interjection"
       ],
-      "new": 6,
-      "share": 46.2
+      "new": 4,
+      "share": 36.4
     }
   ],
   "by_language": [
@@ -210,27 +208,21 @@
     },
     {
       "code": "br",
-      "findings": 3,
+      "findings": 2,
       "entries": 765,
-      "share": 0.4
+      "share": 0.3
     },
     {
       "code": "cv",
       "findings": 8,
       "entries": 845,
       "share": 0.9
-    },
-    {
-      "code": "de",
-      "findings": 1,
-      "entries": 3386,
-      "share": 0
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 13,
+      "findings": 11,
       "entries": 17156,
       "share": 0.1
     }
@@ -243,23 +235,13 @@
     },
     {
       "code": "definition-contains-word",
-      "subject": "br:noz-vat:phrase",
-      "detail": "definition contains 'noz vat' at A1"
+      "subject": "br:ken-ar-c-hoazh:phrase",
+      "detail": "definition contains 'ken ar c’hoazh' at A1"
     },
     {
       "code": "definition-contains-word",
       "subject": "cv:salam-1:interjection",
       "detail": "definition contains 'салам' at A1"
-    },
-    {
-      "code": "definition-contains-word",
-      "subject": "de:bitte-1:phrase",
-      "detail": "definition contains 'bitte' at A1"
-    },
-    {
-      "code": "definition-contains-word",
-      "subject": "br:ken-ar-c-hoazh:phrase",
-      "detail": "definition contains 'ken ar c’hoazh' at A1"
     },
     {
       "code": "definition-contains-word",
