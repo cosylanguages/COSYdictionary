@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1246,
+  "count": 1252,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2581,10 +2581,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ένας αριθμός για τηλεφωνική επικοινωνία."
+        "text": "Τα ψηφία για να καλέσουμε κάποιον."
       },
       "answer": "αριθμός τηλεφώνου",
-      "explain": "« αριθμός τηλεφώνου » means: Ένας αριθμός για τηλεφωνική επικοινωνία. Example: Αυτό είναι αριθμός τηλεφώνου.",
+      "explain": "« αριθμός τηλεφώνου » means: Τα ψηφία για να καλέσουμε κάποιον. Example: Ποιος είναι ο αριθμός τηλεφώνου σας;",
       "source": {
         "entry": "el:arithmos-tilefonoy:noun",
         "repo": "COSYdictionary",
@@ -5921,6 +5921,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:diefthynsi-email:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Οι λέξεις με @ για να γράψουμε σε κάποιον στο διαδίκτυο."
+      },
+      "answer": "διεύθυνση email",
+      "explain": "« διεύθυνση email » means: Οι λέξεις με @ για να γράψουμε σε κάποιον στο διαδίκτυο. Example: Η διεύθυνση email μου είναι εδώ.",
+      "source": {
+        "entry": "el:diefthynsi-email:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%B5%CF%8D%CE%B8%CF%85%CE%BD%CF%83%CE%B7%20email"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:diefthynsi:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -5929,10 +5956,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Πού βρίσκεται ένα σπίτι ή ένα μαγαζί."
+        "text": "Η οδός, ο αριθμός και η πόλη όπου μένουμε."
       },
       "answer": "διεύθυνση",
-      "explain": "« διεύθυνση » means: Πού βρίσκεται ένα σπίτι ή ένα μαγαζί. Example: Η διεύθυνση του σπιτιού είναι γραμμένη στο χαρτί.",
+      "explain": "« διεύθυνση » means: Η οδός, ο αριθμός και η πόλη όπου μένουμε. Example: Ποια είναι η διεύθυνση σας;",
       "source": {
         "entry": "el:diefthynsi:noun",
         "repo": "COSYdictionary",
@@ -7217,6 +7244,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:eimai-apo:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Έχω μια πόλη ή χώρα ως πατρίδα."
+      },
+      "answer": "είμαι από",
+      "explain": "« είμαι από » means: Έχω μια πόλη ή χώρα ως πατρίδα. Example: Είμαι από την Πάτρα.",
+      "source": {
+        "entry": "el:eimai-apo:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%AF%CE%BC%CE%B1%CE%B9%20%CE%B1%CF%80%CF%8C"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:eimai-chronon:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Λέξεις για να πούμε πόσα χρόνια έχουμε."
+      },
+      "answer": "είμαι ... χρονών",
+      "explain": "« είμαι ... χρονών » means: Λέξεις για να πούμε πόσα χρόνια έχουμε. Example: Είμαι είκοσι χρονών.",
+      "source": {
+        "entry": "el:eimai-chronon:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%AF%CE%BC%CE%B1%CE%B9%20...%20%CF%87%CF%81%CE%BF%CE%BD%CF%8E%CE%BD"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:eimai:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -7780,6 +7861,33 @@
       "tags": [
         "actions",
         "daily_routines"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:email:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ένα μήνυμα με υπολογιστή ή κινητό."
+      },
+      "answer": "email",
+      "explain": "« email » means: Ένα μήνυμα με υπολογιστή ή κινητό. Example: Σας έστειλα ένα email.",
+      "source": {
+        "entry": "el:email:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=email"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -8648,6 +8756,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:epitheto:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Η καθημερινή λέξη για αυτό που έχει όλη η οικογένεια."
+      },
+      "answer": "επίθετο",
+      "explain": "« επίθετο » means: Η καθημερινή λέξη για αυτό που έχει όλη η οικογένεια. Example: Ποιο είναι το επίθετο σας;",
+      "source": {
+        "entry": "el:epitheto:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CE%AF%CE%B8%CE%B5%CF%84%CE%BF"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:epochi:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -8737,10 +8872,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Το οικογενειακό όνομα που κληρονομείται από τους γονείς."
+        "text": "Αυτό που έχει όλη η οικογένεια."
       },
       "answer": "επώνυμο",
-      "explain": "« επώνυμο » means: Το οικογενειακό όνομα που κληρονομείται από τους γονείς. Example: Το επώνυμό μου είναι δύσκολο στην προφορά.",
+      "explain": "« επώνυμο » means: Αυτό που έχει όλη η οικογένεια. Example: Το επώνυμο μου είναι Παππάς.",
       "source": {
         "entry": "el:eponymo:noun",
         "repo": "COSYdictionary",
@@ -11356,10 +11491,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Η ετήσια επέτειος της ημέρας γέννησης ενός ατόμου."
+        "text": "Η μέρα κάθε χρόνο που μεγαλώνουμε ένα έτος."
       },
       "answer": "γενέθλια",
-      "explain": "« γενέθλια » means: Η ετήσια επέτειος της ημέρας γέννησης ενός ατόμου. Example: Γιορτάζουμε τα γενέθλιά της το Σάββατο.",
+      "explain": "« γενέθλια » means: Η μέρα κάθε χρόνο που μεγαλώνουμε ένα έτος. Example: Τα γενέθλια μου είναι τον Μάιο.",
       "source": {
         "entry": "el:genethlia:noun",
         "repo": "COSYdictionary",
@@ -11383,10 +11518,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Έρχομαι στη ζωή."
+        "text": "Έρχομαι στον κόσμο."
       },
       "answer": "γεννιέμαι",
-      "explain": "« γεννιέμαι » means: Έρχομαι στη ζωή. Example: Γεννήθηκα στην Αθήνα.",
+      "explain": "« γεννιέμαι » means: Έρχομαι στον κόσμο. Example: Δεν διαλέγω πού γεννιέμαι.",
       "source": {
         "entry": "el:genniemai:verb",
         "repo": "COSYdictionary",
@@ -12841,10 +12976,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ο αριθμός των ετών ζωής ενός ανθρώπου."
+        "text": "Τα χρόνια ενός ανθρώπου."
       },
       "answer": "ηλικία",
-      "explain": "« ηλικία » means: Ο αριθμός των ετών ζωής ενός ανθρώπου. Example: Αυτό είναι ηλικία.",
+      "explain": "« ηλικία » means: Τα χρόνια ενός ανθρώπου. Example: Γράψτε την ηλικία σας.",
       "source": {
         "entry": "el:ilikia-1:noun",
         "repo": "COSYdictionary",
@@ -13030,10 +13165,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Η ημέρα, ο μήνας και το έτος γέννησης."
+        "text": "Η ημέρα, ο μήνας και το έτος που ερχόμαστε στον κόσμο."
       },
       "answer": "ημερομηνία γέννησης",
-      "explain": "« ημερομηνία γέννησης » means: Η ημέρα, ο μήνας και το έτος γέννησης. Example: Αυτό είναι ημερομηνία γέννησης.",
+      "explain": "« ημερομηνία γέννησης » means: Η ημέρα, ο μήνας και το έτος που ερχόμαστε στον κόσμο. Example: Ποια είναι η ημερομηνία γέννησης σας;",
       "source": {
         "entry": "el:imerominia-gennisis:noun",
         "repo": "COSYdictionary",
@@ -18268,10 +18403,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ένα όνομα ανάμεσα στο όνομα και το επώνυμο."
+        "text": "Το δεύτερο όνομα ενός ανθρώπου."
       },
       "answer": "μεσαίο όνομα",
-      "explain": "« μεσαίο όνομα » means: Ένα όνομα ανάμεσα στο όνομα και το επώνυμο. Example: Αυτό είναι μεσαίο όνομα.",
+      "explain": "« μεσαίο όνομα » means: Το δεύτερο όνομα ενός ανθρώπου. Example: Το μεσαίο όνομα μου είναι Μαρία.",
       "source": {
         "entry": "el:mesaio-onoma:noun",
         "repo": "COSYdictionary",
@@ -21589,10 +21724,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "λέξη με την οποία προσδιορίζεται κάποιος"
+        "text": "Έτσι σας φωνάζουν οι φίλοι."
       },
       "answer": "όνομα",
-      "explain": "« όνομα » means: λέξη με την οποία προσδιορίζεται κάποιος Example: Το όνομά μου είναι Γιώργος.",
+      "explain": "« όνομα » means: Έτσι σας φωνάζουν οι φίλοι. Example: Το όνομα μου είναι Άννα.",
       "source": {
         "entry": "el:onoma:noun",
         "repo": "COSYdictionary",
@@ -21600,6 +21735,33 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CF%8C%CE%BD%CE%BF%CE%BC%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:onomateponymo:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Όλα τα ονόματά σας μαζί."
+      },
+      "answer": "ονοματεπώνυμο",
+      "explain": "« ονοματεπώνυμο » means: Όλα τα ονόματά σας μαζί. Example: Γράψτε το ονοματεπώνυμο σας.",
+      "source": {
+        "entry": "el:onomateponymo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BF%CE%BD%CE%BF%CE%BC%CE%B1%CF%84%CE%B5%CF%80%CF%8E%CE%BD%CF%85%CE%BC%CE%BF"
       },
       "tags": [
         "communication",
@@ -29635,10 +29797,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ένας κώδικας για ταχυδρομική παράδοση."
+        "text": "Αριθμοί που βοηθούν το ταχυδρομείο να βρει μια οδό."
       },
       "answer": "ταχυδρομικός κώδικας",
-      "explain": "« ταχυδρομικός κώδικας » means: Ένας κώδικας για ταχυδρομική παράδοση. Example: Αυτό είναι ταχυδρομικός κώδικας.",
+      "explain": "« ταχυδρομικός κώδικας » means: Αριθμοί που βοηθούν το ταχυδρομείο να βρει μια οδό. Example: Ποιος είναι ο ταχυδρομικός κώδικας;",
       "source": {
         "entry": "el:tachydromikos-kodikas:noun",
         "repo": "COSYdictionary",

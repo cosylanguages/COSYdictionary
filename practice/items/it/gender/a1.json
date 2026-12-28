@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A1",
-  "count": 672,
+  "count": 673,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6399,8 +6399,8 @@
         "text": "cognome",
         "emoji": "🪪",
         "transcription": "/koˈɲo.me/",
-        "definition": "Nome di famiglia.",
-        "example": "Scrivi il cognome qui."
+        "definition": "La parola che hai in comune con la tua famiglia.",
+        "example": "Qual è il suo cognome?"
       },
       "options": [
         {
@@ -6417,7 +6417,7 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« cognome » is masculine. Example: Scrivi il cognome qui.",
+      "explain": "« cognome » is masculine. Example: Qual è il suo cognome?",
       "source": {
         "entry": "it:cognome:noun",
         "repo": "COSYdictionary",
@@ -6766,8 +6766,8 @@
         "text": "compleanno",
         "emoji": "🎂",
         "transcription": "/kom.pleˈan.no/",
-        "definition": "Giorno della nascita.",
-        "example": "Il mio compleanno è in maggio."
+        "definition": "Il giorno di ogni anno in cui hai un anno in più.",
+        "example": "Il mio compleanno è a maggio."
       },
       "options": [
         {
@@ -6784,7 +6784,7 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« compleanno » is masculine. Example: Il mio compleanno è in maggio.",
+      "explain": "« compleanno » is masculine. Example: Il mio compleanno è a maggio.",
       "source": {
         "entry": "it:compleanno:noun",
         "repo": "COSYdictionary",
@@ -8047,8 +8047,8 @@
         "text": "data di nascita",
         "emoji": "📅",
         "transcription": "/ˈda.ta di ˈnaʃ.ʃi.ta/",
-        "definition": "Giorno in cui si è nati.",
-        "example": "La data di nascita è sul documento."
+        "definition": "Il giorno, il mese e l’anno in cui arrivi al mondo.",
+        "example": "Qual è la sua data di nascita?"
       },
       "options": [
         {
@@ -8065,7 +8065,7 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« data di nascita » is feminine (la data di nascita). Example: La data di nascita è sul documento.",
+      "explain": "« data di nascita » is feminine (la data di nascita). Example: Qual è la sua data di nascita?",
       "source": {
         "entry": "it:data-di-nascita:noun",
         "repo": "COSYdictionary",
@@ -9091,6 +9091,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:email:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "email",
+        "emoji": "📧",
+        "transcription": "/iˈmel/",
+        "definition": "Un messaggio che mandi con il computer o il telefono.",
+        "example": "Ti ho mandato una email."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« email » is feminine (l'email). Example: Ti ho mandato una email.",
+      "source": {
+        "entry": "it:email:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=email",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "technology",
+        "communication_tech"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:entrata:noun#gender",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -9377,8 +9423,8 @@
         "text": "età",
         "emoji": "🎂",
         "transcription": "/eˈta/",
-        "definition": "Anni di vita.",
-        "example": "Scrivo la mia età sul modulo."
+        "definition": "Gli anni di una persona.",
+        "example": "Scriva la sua età qui."
       },
       "options": [
         {
@@ -9395,7 +9441,7 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« età » is feminine (l'età). Example: Scrivo la mia età sul modulo.",
+      "explain": "« età » is feminine (l'età). Example: Scriva la sua età qui.",
       "source": {
         "entry": "it:eta:noun",
         "repo": "COSYdictionary",
@@ -12863,8 +12909,8 @@
         "text": "indirizzo",
         "emoji": "✨",
         "transcription": "/indiˈrittso/",
-        "definition": "Il luogo dove qualcuno vive.",
-        "example": "Qual è il tuo indirizzo?"
+        "definition": "La via, il numero e la città dove vivi.",
+        "example": "Qual è il suo indirizzo?"
       },
       "options": [
         {
@@ -12881,7 +12927,7 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« indirizzo » is masculine (l'indirizzo). Example: Qual è il tuo indirizzo?",
+      "explain": "« indirizzo » is masculine (l'indirizzo). Example: Qual è il suo indirizzo?",
       "source": {
         "entry": "it:indirizzo:noun",
         "repo": "COSYdictionary",
@@ -16995,8 +17041,8 @@
         "text": "nome",
         "emoji": "🏷️",
         "transcription": "/ˈnoː.me/",
-        "definition": "Parola con cui si identifica una persona o cosa.",
-        "example": "Il mio nome è Marco e vengo dall'Italia."
+        "definition": "La parola con cui ti chiamano gli amici.",
+        "example": "Il mio nome è Anna."
       },
       "options": [
         {
@@ -17013,7 +17059,7 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« nome » is masculine. Example: Il mio nome è Marco e vengo dall'Italia.",
+      "explain": "« nome » is masculine. Example: Il mio nome è Anna.",
       "source": {
         "entry": "it:nome:noun",
         "repo": "COSYdictionary",
@@ -17408,8 +17454,8 @@
         "text": "numero di telefono",
         "emoji": "📞",
         "transcription": "/ˈnu.me.ro di teˈlɛ.fo.no/",
-        "definition": "Serie di cifre per chiamare.",
-        "example": "Il mio numero di telefono è nuovo."
+        "definition": "Le cifre per chiamare una persona.",
+        "example": "Qual è il suo numero di telefono?"
       },
       "options": [
         {
@@ -17426,7 +17472,7 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« numero di telefono » is masculine. Example: Il mio numero di telefono è nuovo.",
+      "explain": "« numero di telefono » is masculine. Example: Qual è il suo numero di telefono?",
       "source": {
         "entry": "it:numero-di-telefono:noun",
         "repo": "COSYdictionary",

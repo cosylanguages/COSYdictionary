@@ -8,16 +8,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Toutes les appellations d’une personne."
+          "Tous vos prénoms et votre nom ensemble."
         ],
         "examples": [
-          "C’est nom complet."
+          "Écrivez votre nom complet."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -41,16 +41,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un prénom placé entre le prénom et le nom de famille."
+          "Le prénom après le premier."
         ],
         "examples": [
-          "C’est deuxième prénom."
+          "Mon deuxième prénom est Louis."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -188,16 +188,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Le jour, le mois et l’année de la naissance."
+          "Le jour, le mois et l’année où on arrive au monde."
         ],
         "examples": [
-          "C’est date de naissance."
+          "Quelle est votre date de naissance ?"
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -252,16 +252,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Une formule indiquant l’âge d’une personne."
+          "Des mots pour dire combien d’années on a."
         ],
         "examples": [
-          "J’utilise la formule « avoir ... ans »."
+          "Elle a vingt ans."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "sentence",
     "unit_type": "sentence",
@@ -283,16 +283,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Une formule indiquant l’origine d’une personne."
+          "Avoir une ville ou un pays d’origine."
         ],
         "examples": [
-          "J’utilise la formule « venir de »."
+          "Je suis content de venir de Lyon."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "sentence",
     "unit_type": "sentence",
@@ -314,16 +314,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un numéro pour appeler une personne."
+          "Les chiffres pour appeler une personne."
         ],
         "examples": [
-          "C’est numéro de téléphone."
+          "Quel est votre numéro de téléphone ?"
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -383,16 +383,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un code pour la livraison du courrier."
+          "Des chiffres qui aident la poste à trouver une rue."
         ],
         "examples": [
-          "C’est code postal."
+          "Écrivez votre code postal."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -406,5 +406,103 @@
     "plural_form": "codes postaux",
     "transcription": "/code postal/",
     "sense_group": "fr:code-postal:noun"
+  },
+  {
+    "id": "fr:etre-ne:phrase",
+    "word": "être né",
+    "language": "fr",
+    "pos": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Arriver au monde."
+        ],
+        "examples": [
+          "Il dit être né à Paris."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "fr:etre-ne:phrase",
+    "form": "phrase",
+    "unit_type": "formula",
+    "transcription": "/ɛtʁ ne/"
+  },
+  {
+    "id": "fr:adresse-e-mail:noun",
+    "word": "adresse e-mail",
+    "language": "fr",
+    "pos": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Les mots avec @ pour écrire à quelqu’un en ligne."
+        ],
+        "examples": [
+          "Mon adresse e-mail est ici."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "fr:adresse-e-mail:noun",
+    "transcription": "/a.dʁɛs i.mɛl/",
+    "synonym_ids": [
+      "fr:e-mail:noun"
+    ]
+  },
+  {
+    "id": "fr:e-mail:noun",
+    "word": "e-mail",
+    "language": "fr",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/i.mɛl/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un message envoyé avec un ordinateur ou un téléphone."
+        ],
+        "examples": [
+          "J’ai envoyé un e-mail."
+        ]
+      }
+    },
+    "theme": "Communication",
+    "sub_theme": "Salutations",
+    "updated": "2026-12-28",
+    "emoji": "📧",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "l'",
+    "gender": "masculine",
+    "plural_form": "e-mails",
+    "region": [
+      "FR"
+    ],
+    "variant_type": "lexical",
+    "regional_equivalents": [
+      "fr:courriel-electronique:noun"
+    ],
+    "regional_notes": {
+      "QC": "Au Québec, le mot courant est « courriel »."
+    },
+    "pos": "noun",
+    "sense_group": "fr:e-mail:noun",
+    "synonym_ids": [
+      "fr:adresse-e-mail:noun"
+    ]
   }
 ]

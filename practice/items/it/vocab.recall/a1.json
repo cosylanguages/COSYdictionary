@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1438,
+  "count": 1441,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3148,10 +3148,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una frase che indica l’età di una persona."
+        "text": "Parole per dire quanti anni ha una persona."
       },
       "answer": "avere ... anni",
-      "explain": "« avere ... anni » means: Una frase che indica l’età di una persona. Example: Uso la frase «avere ... anni».",
+      "explain": "« avere ... anni » means: Parole per dire quanti anni ha una persona. Example: Ho venti anni.",
       "source": {
         "entry": "it:avere-anni:phrase",
         "repo": "COSYdictionary",
@@ -7846,10 +7846,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un codice per la consegna postale."
+        "text": "Cifre che aiutano la posta a trovare una via."
       },
       "answer": "codice postale",
-      "explain": "« codice postale » means: Un codice per la consegna postale. Example: Questo è codice postale.",
+      "explain": "« codice postale » means: Cifre che aiutano la posta a trovare una via. Example: Scriva il codice postale.",
       "source": {
         "entry": "it:codice-postale:noun",
         "repo": "COSYdictionary",
@@ -7927,10 +7927,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Nome di famiglia."
+        "text": "La parola che hai in comune con la tua famiglia."
       },
       "answer": "cognome",
-      "explain": "« cognome » means: Nome di famiglia. Example: Scrivi il cognome qui.",
+      "explain": "« cognome » means: La parola che hai in comune con la tua famiglia. Example: Qual è il suo cognome?",
       "source": {
         "entry": "it:cognome:noun",
         "repo": "COSYdictionary",
@@ -8359,10 +8359,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Giorno della nascita."
+        "text": "Il giorno di ogni anno in cui hai un anno in più."
       },
       "answer": "compleanno",
-      "explain": "« compleanno » means: Giorno della nascita. Example: Il mio compleanno è in maggio.",
+      "explain": "« compleanno » means: Il giorno di ogni anno in cui hai un anno in più. Example: Il mio compleanno è a maggio.",
       "source": {
         "entry": "it:compleanno:noun",
         "repo": "COSYdictionary",
@@ -9817,10 +9817,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Giorno in cui si è nati."
+        "text": "Il giorno, il mese e l’anno in cui arrivi al mondo."
       },
       "answer": "data di nascita",
-      "explain": "« data di nascita » means: Giorno in cui si è nati. Example: La data di nascita è sul documento.",
+      "explain": "« data di nascita » means: Il giorno, il mese e l’anno in cui arrivi al mondo. Example: Qual è la sua data di nascita?",
       "source": {
         "entry": "it:data-di-nascita:noun",
         "repo": "COSYdictionary",
@@ -11915,6 +11915,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:email:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Un messaggio che mandi con il computer o il telefono."
+      },
+      "answer": "email",
+      "explain": "« email » means: Un messaggio che mandi con il computer o il telefono. Example: Ti ho mandato una email.",
+      "source": {
+        "entry": "it:email:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=email"
+      },
+      "tags": [
+        "technology",
+        "communication_tech"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:emozionante:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -12220,10 +12247,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una frase che indica l’origine di una persona."
+        "text": "Avere una città o un paese di origine."
       },
       "answer": "essere di",
-      "explain": "« essere di » means: Una frase che indica l’origine di una persona. Example: Uso la frase «essere di».",
+      "explain": "« essere di » means: Avere una città o un paese di origine. Example: Mi piace essere di Roma.",
       "source": {
         "entry": "it:essere-di:phrase",
         "repo": "COSYdictionary",
@@ -12231,6 +12258,33 @@
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=essere%20di"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:essere-nato:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Arrivare al mondo."
+      },
+      "answer": "essere nato",
+      "explain": "« essere nato » means: Arrivare al mondo. Example: Dice di essere nato a Roma.",
+      "source": {
+        "entry": "it:essere-nato:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=essere%20nato"
       },
       "tags": [
         "communication",
@@ -12328,10 +12382,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Anni di vita."
+        "text": "Gli anni di una persona."
       },
       "answer": "età",
-      "explain": "« età » means: Anni di vita. Example: Scrivo la mia età sul modulo.",
+      "explain": "« età » means: Gli anni di una persona. Example: Scriva la sua età qui.",
       "source": {
         "entry": "it:eta:noun",
         "repo": "COSYdictionary",
@@ -16127,6 +16181,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:indirizzo-email:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Le parole con @ per scrivere a qualcuno in rete."
+      },
+      "answer": "indirizzo email",
+      "explain": "« indirizzo email » means: Le parole con @ per scrivere a qualcuno in rete. Example: Il mio indirizzo email è questo.",
+      "source": {
+        "entry": "it:indirizzo-email:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=indirizzo%20email"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:indirizzo:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -16135,10 +16216,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Il luogo dove qualcuno vive."
+        "text": "La via, il numero e la città dove vivi."
       },
       "answer": "indirizzo",
-      "explain": "« indirizzo » means: Il luogo dove qualcuno vive. Example: Qual è il tuo indirizzo?",
+      "explain": "« indirizzo » means: La via, il numero e la città dove vivi. Example: Qual è il suo indirizzo?",
       "source": {
         "entry": "it:indirizzo:noun",
         "repo": "COSYdictionary",
@@ -20833,10 +20914,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Tutte le denominazioni di una persona."
+        "text": "Tutti i tuoi nomi e il cognome insieme."
       },
       "answer": "nome completo",
-      "explain": "« nome completo » means: Tutte le denominazioni di una persona. Example: Questo è nome completo.",
+      "explain": "« nome completo » means: Tutti i tuoi nomi e il cognome insieme. Example: Scriva il suo nome completo.",
       "source": {
         "entry": "it:nome-completo:noun",
         "repo": "COSYdictionary",
@@ -20860,10 +20941,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Parola con cui si identifica una persona o cosa."
+        "text": "La parola con cui ti chiamano gli amici."
       },
       "answer": "nome",
-      "explain": "« nome » means: Parola con cui si identifica una persona o cosa. Example: Il mio nome è Marco e vengo dall'Italia.",
+      "explain": "« nome » means: La parola con cui ti chiamano gli amici. Example: Il mio nome è Anna.",
       "source": {
         "entry": "it:nome:noun",
         "repo": "COSYdictionary",
@@ -21832,10 +21913,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Serie di cifre per chiamare."
+        "text": "Le cifre per chiamare una persona."
       },
       "answer": "numero di telefono",
-      "explain": "« numero di telefono » means: Serie di cifre per chiamare. Example: Il mio numero di telefono è nuovo.",
+      "explain": "« numero di telefono » means: Le cifre per chiamare una persona. Example: Qual è il suo numero di telefono?",
       "source": {
         "entry": "it:numero-di-telefono:noun",
         "repo": "COSYdictionary",
@@ -30256,10 +30337,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un nome tra il nome e il cognome."
+        "text": "Il nome che viene dopo il primo."
       },
       "answer": "secondo nome",
-      "explain": "« secondo nome » means: Un nome tra il nome e il cognome. Example: Questo è secondo nome.",
+      "explain": "« secondo nome » means: Il nome che viene dopo il primo. Example: Il mio secondo nome è Luca.",
       "source": {
         "entry": "it:secondo-nome:noun",
         "repo": "COSYdictionary",

@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A2",
-  "count": 459,
+  "count": 458,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -8053,54 +8053,6 @@
       "tags": [
         "politics",
         "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:email:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "email",
-        "emoji": "📧",
-        "transcription": "/iˈmel/",
-        "definition": "Messaggio di posta elettronica inviato via rete informatica."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "invariable",
-      "explain": "« email » has the same form in the singular and the plural. Example: Ti invio un'email con tutti i dettagli del contratto.",
-      "source": {
-        "entry": "it:email:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/a2/communication.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=email"
-      },
-      "tags": [
-        "technology",
-        "communication_tech"
       ]
     },
     {

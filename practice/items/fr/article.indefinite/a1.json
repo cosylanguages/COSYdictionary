@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.indefinite",
   "level": "A1",
-  "count": 736,
+  "count": 737,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -176,7 +176,7 @@
       "stimulus": {
         "text": "___ adresse",
         "transcription": "/a.dʁɛs/",
-        "definition": "Endroit où l'on habite."
+        "definition": "La rue, le numéro et la ville où on habite."
       },
       "options": [
         {
@@ -189,7 +189,7 @@
         }
       ],
       "answer": "une",
-      "explain": "« adresse » is feminine, so « une adresse ». Example: J'écris mon adresse sur le formulaire.",
+      "explain": "« adresse » is feminine, so « une adresse ». Example: Quelle est votre adresse ?",
       "source": {
         "entry": "fr:adresse:noun",
         "repo": "COSYdictionary",
@@ -255,7 +255,7 @@
       "stimulus": {
         "text": "___ âge",
         "transcription": "/ɑʒ/",
-        "definition": "Durée de la vie d'un être."
+        "definition": "Le nombre d’années d’une personne."
       },
       "options": [
         {
@@ -268,7 +268,7 @@
         }
       ],
       "answer": "un",
-      "explain": "« âge » is masculine, so « un âge ». Example: Il connaît l'âge de son grand-père.",
+      "explain": "« âge » is masculine, so « un âge ». Example: Écrivez votre âge ici.",
       "source": {
         "entry": "fr:age:noun",
         "repo": "COSYdictionary",
@@ -809,7 +809,7 @@
       "stimulus": {
         "text": "___ anniversaire",
         "transcription": "/a.ni.vɛʁ.sɛʁ/",
-        "definition": "Jour où l'on fête sa naissance."
+        "definition": "Le jour, chaque année, où on a un an de plus."
       },
       "options": [
         {
@@ -8863,6 +8863,46 @@
       "tags": [
         "Santé & Corps",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:e-mail:noun#article:indefinite",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ e-mail",
+        "emoji": "📧",
+        "transcription": "/i.mɛl/",
+        "definition": "Un message envoyé avec un ordinateur ou un téléphone."
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« e-mail » is masculine, so « un e-mail ». Example: J’ai envoyé un e-mail.",
+      "source": {
+        "entry": "fr:e-mail:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=e-mail"
+      },
+      "tags": [
+        "Communication",
+        "Salutations"
       ]
     },
     {
@@ -21736,7 +21776,7 @@
       "stimulus": {
         "text": "___ prénom",
         "transcription": "/pʁe.nɔ̃/",
-        "definition": "Un nom donné à la naissance."
+        "definition": "Le nom que vos amis et votre famille utilisent."
       },
       "options": [
         {
@@ -21749,7 +21789,7 @@
         }
       ],
       "answer": "un",
-      "explain": "« prénom » is masculine, so « un prénom ». Example: Mon prénom est court.",
+      "explain": "« prénom » is masculine, so « un prénom ». Example: Mon prénom est Anna.",
       "source": {
         "entry": "fr:prenom:noun",
         "repo": "COSYdictionary",

@@ -8,16 +8,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Tutte le denominazioni di una persona."
+          "Tutti i tuoi nomi e il cognome insieme."
         ],
         "examples": [
-          "Questo è nome completo."
+          "Scriva il suo nome completo."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -41,16 +41,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un nome tra il nome e il cognome."
+          "Il nome che viene dopo il primo."
         ],
         "examples": [
-          "Questo è secondo nome."
+          "Il mio secondo nome è Luca."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -181,16 +181,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una frase che indica l’età di una persona."
+          "Parole per dire quanti anni ha una persona."
         ],
         "examples": [
-          "Uso la frase «avere ... anni»."
+          "Ho venti anni."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "sentence",
     "unit_type": "sentence",
@@ -212,16 +212,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una frase che indica l’origine di una persona."
+          "Avere una città o un paese di origine."
         ],
         "examples": [
-          "Uso la frase «essere di»."
+          "Mi piace essere di Roma."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "sentence",
     "unit_type": "sentence",
@@ -315,16 +315,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un codice per la consegna postale."
+          "Cifre che aiutano la posta a trovare una via."
         ],
         "examples": [
-          "Questo è codice postale."
+          "Scriva il codice postale."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -338,5 +338,92 @@
     "plural_form": "codici postali",
     "transcription": "/codice postale/",
     "sense_group": "it:codice-postale:noun"
+  },
+  {
+    "id": "it:essere-nato:phrase",
+    "word": "essere nato",
+    "language": "it",
+    "pos": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Arrivare al mondo."
+        ],
+        "examples": [
+          "Dice di essere nato a Roma."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "it:essere-nato:phrase",
+    "form": "phrase",
+    "unit_type": "formula",
+    "transcription": "/ˈɛs.se.re ˈna.to/"
+  },
+  {
+    "id": "it:indirizzo-email:noun",
+    "word": "indirizzo email",
+    "language": "it",
+    "pos": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Le parole con @ per scrivere a qualcuno in rete."
+        ],
+        "examples": [
+          "Il mio indirizzo email è questo."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "it:indirizzo-email:noun",
+    "transcription": "/in.diˈrit.tso ˈi.mɛil/",
+    "synonym_ids": [
+      "it:email:noun"
+    ]
+  },
+  {
+    "id": "it:email:noun",
+    "word": "email",
+    "language": "it",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un messaggio che mandi con il computer o il telefono."
+        ],
+        "examples": [
+          "Ti ho mandato una email."
+        ]
+      }
+    },
+    "theme": "technology",
+    "sub_theme": "communication_tech",
+    "updated": "2026-12-28",
+    "transcription": "/iˈmel/",
+    "emoji": "📧",
+    "no_antonym": true,
+    "article": "l'",
+    "gender": "feminine",
+    "countability": "invariable",
+    "pos": "noun",
+    "sense_group": "it:email:noun",
+    "synonym_ids": [
+      "it:indirizzo-email:noun"
+    ]
   }
 ]

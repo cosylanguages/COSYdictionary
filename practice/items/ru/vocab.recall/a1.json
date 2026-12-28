@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1255,
+  "count": 1259,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -16,10 +16,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Адрес для электронных сообщений."
+        "text": "Слова со знаком @, чтобы писать человеку в интернете."
       },
       "answer": "адрес электронной почты",
-      "explain": "« адрес электронной почты » means: Адрес для электронных сообщений. Example: Это адрес электронной почты.",
+      "explain": "« адрес электронной почты » means: Слова со знаком @, чтобы писать человеку в интернете. Example: Вот мой адрес электронной почты.",
       "source": {
         "entry": "ru:adres-elektronnoy-pochty:noun",
         "repo": "COSYdictionary",
@@ -43,10 +43,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Место, где человек живёт или работает."
+        "text": "Улица, дом и город, где вы живёте."
       },
       "answer": "адрес",
-      "explain": "« адрес » means: Место, где человек живёт или работает. Example: Напишите адрес на конверте.",
+      "explain": "« адрес » means: Улица, дом и город, где вы живёте. Example: Какой у вас адрес?",
       "source": {
         "entry": "ru:adres:noun",
         "repo": "COSYdictionary",
@@ -1925,6 +1925,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:byt-iz:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Иметь родной город или страну."
+      },
+      "answer": "быть из",
+      "explain": "« быть из » means: Иметь родной город или страну. Example: Приятно быть из маленького города.",
+      "source": {
+        "entry": "ru:byt-iz:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D1%8B%D1%82%D1%8C%20%D0%B8%D0%B7"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:byt:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -2662,10 +2689,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "День, месяц и год рождения."
+        "text": "День, месяц и год, когда человек появился на свет."
       },
       "answer": "дата рождения",
-      "explain": "« дата рождения » means: День, месяц и год рождения. Example: Это дата рождения.",
+      "explain": "« дата рождения » means: День, месяц и год, когда человек появился на свет. Example: Какая у вас дата рождения?",
       "source": {
         "entry": "ru:data-rozhdeniya:noun",
         "repo": "COSYdictionary",
@@ -2986,10 +3013,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Дата, когда человек родился."
+        "text": "День каждый год, когда вам на год больше."
       },
       "answer": "день рождения",
-      "explain": "« день рождения » means: Дата, когда человек родился. Example: Мой день рождения в мае.",
+      "explain": "« день рождения » means: День каждый год, когда вам на год больше. Example: Мой день рождения в мае.",
       "source": {
         "entry": "ru:den-rozhdeniya:noun",
         "repo": "COSYdictionary",
@@ -5119,10 +5146,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Система пересылки сообщений через интернет."
+        "text": "Письмо с компьютера или телефона."
       },
       "answer": "электронная почта",
-      "explain": "« электронная почта » means: Система пересылки сообщений через интернет. Example: Электронная почта используется для деловой переписки в компании.",
+      "explain": "« электронная почта » means: Письмо с компьютера или телефона. Example: Моя электронная почта здесь.",
       "source": {
         "entry": "ru:elektronnaya-pochta:noun",
         "repo": "COSYdictionary",
@@ -5470,10 +5497,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Официальное имя семьи человека."
+        "text": "Это общее у всей семьи, после вашего личного."
       },
       "answer": "фамилия",
-      "explain": "« фамилия » means: Официальное имя семьи человека. Example: Напишите вашу фамилию здесь.",
+      "explain": "« фамилия » means: Это общее у всей семьи, после вашего личного. Example: Ваша фамилия?",
       "source": {
         "entry": "ru:familiya:noun",
         "repo": "COSYdictionary",
@@ -6874,10 +6901,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Личное название человека при рождении."
+        "text": "Так вас называют друзья."
       },
       "answer": "имя",
-      "explain": "« имя » means: Личное название человека при рождении. Example: Моё имя Иван, а как тебя зовут?",
+      "explain": "« имя » means: Так вас называют друзья. Example: Моё имя Анна.",
       "source": {
         "entry": "ru:imya:noun",
         "repo": "COSYdictionary",
@@ -11321,6 +11348,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:mne-let:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Слова, чтобы сказать свой возраст."
+      },
+      "answer": "мне ... лет",
+      "explain": "« мне ... лет » means: Слова, чтобы сказать свой возраст. Example: Мне двадцать лет.",
+      "source": {
+        "entry": "ru:mne-let:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BC%D0%BD%D0%B5%20...%20%D0%BB%D0%B5%D1%82"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:mneniye:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -13894,10 +13948,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Цифры, по которым звонят человеку."
+        "text": "Цифры, чтобы позвонить человеку."
       },
       "answer": "номер телефона",
-      "explain": "« номер телефона » means: Цифры, по которым звонят человеку. Example: Дайте, пожалуйста, ваш номер телефона.",
+      "explain": "« номер телефона » means: Цифры, чтобы позвонить человеку. Example: Какой у вас номер телефона?",
       "source": {
         "entry": "ru:nomer-telefona:noun",
         "repo": "COSYdictionary",
@@ -17161,10 +17215,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Код для почтовой доставки."
+        "text": "Цифры, которые помогают почте найти улицу."
       },
       "answer": "почтовый индекс",
-      "explain": "« почтовый индекс » means: Код для почтовой доставки. Example: Это почтовый индекс.",
+      "explain": "« почтовый индекс » means: Цифры, которые помогают почте найти улицу. Example: Напишите почтовый индекс.",
       "source": {
         "entry": "ru:pochtovyy-indeks:noun",
         "repo": "COSYdictionary",
@@ -18133,10 +18187,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Все имена человека вместе."
+        "text": "Имя, отчество и фамилия вместе."
       },
       "answer": "полное имя",
-      "explain": "« полное имя » means: Все имена человека вместе. Example: Это полное имя.",
+      "explain": "« полное имя » means: Имя, отчество и фамилия вместе. Example: Напишите ваше полное имя.",
       "source": {
         "entry": "ru:polnoe-imya:noun",
         "repo": "COSYdictionary",
@@ -22387,6 +22441,33 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:roditsya:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Появиться на свет."
+      },
+      "answer": "родиться",
+      "explain": "« родиться » means: Появиться на свет. Example: Ребёнок должен родиться в мае.",
+      "source": {
+        "entry": "ru:roditsya:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%80%D0%BE%D0%B4%D0%B8%D1%82%D1%8C%D1%81%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -31390,10 +31471,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Количество лет человека."
+        "text": "Число лет человека."
       },
       "answer": "возраст",
-      "explain": "« возраст » means: Количество лет человека. Example: Какой у вас возраст?",
+      "explain": "« возраст » means: Число лет человека. Example: Напишите ваш возраст.",
       "source": {
         "entry": "ru:vozrast:noun",
         "repo": "COSYdictionary",
@@ -31783,6 +31864,33 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vtoroe-imya:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Имя после первого."
+      },
+      "answer": "второе имя",
+      "explain": "« второе имя » means: Имя после первого. Example: Моё второе имя Роза.",
+      "source": {
+        "entry": "ru:vtoroe-imya:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B5%20%D0%B8%D0%BC%D1%8F"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {

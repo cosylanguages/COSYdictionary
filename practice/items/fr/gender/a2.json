@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A2",
-  "count": 775,
+  "count": 774,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -11779,52 +11779,6 @@
       "tags": [
         "Vocabulaire général",
         "Divers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:e-mail:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "e-mail",
-        "emoji": "📧",
-        "transcription": "/i.mɛl/",
-        "definition": "Message électronique envoyé par le réseau.",
-        "example": "Envoyez-moi un e-mail avec les détails."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« e-mail » is masculine (l'e-mail). Example: Envoyez-moi un e-mail avec les détails.",
-      "source": {
-        "entry": "fr:e-mail:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/communication.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=e-mail",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
-      },
-      "tags": [
-        "Communication",
-        "Salutations"
       ]
     },
     {

@@ -30,6 +30,7 @@ const QUANTITIES = require('../shared/audit/quantity-set.json');
 const COLOURS = require('../shared/audit/colour-set.json');
 
 const SOCIAL = require('../shared/audit/social-set.json');
+const PERSONAL = require('../shared/audit/personal-set.json');
 
 /** An explicit, ordered id list shown as one deck. */
 function buildList(lang, config, category, label) {
@@ -321,6 +322,8 @@ function main() {
       if (colours) data.categories.push(colours);
       const social = buildList(lang, SOCIAL, 'social', 'Social language');
       if (social) data.categories.push(social);
+      const personal = buildList(lang, PERSONAL, 'personal', 'Personal information');
+      if (personal) data.categories.push(personal);
       files.set(path.join(OUT_DIR, `${lang}.json`), `${JSON.stringify(data, null, 2)}\n`);
       entry.languages[lang] = {
         file: `${lang}.json`,

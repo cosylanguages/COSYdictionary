@@ -8,16 +8,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Все имена человека вместе."
+          "Имя, отчество и фамилия вместе."
         ],
         "examples": [
-          "Это полное имя."
+          "Напишите ваше полное имя."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -150,16 +150,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "День, месяц и год рождения."
+          "День, месяц и год, когда человек появился на свет."
         ],
         "examples": [
-          "Это дата рождения."
+          "Какая у вас дата рождения?"
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -276,16 +276,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Адрес для электронных сообщений."
+          "Слова со знаком @, чтобы писать человеку в интернете."
         ],
         "examples": [
-          "Это адрес электронной почты."
+          "Вот мой адрес электронной почты."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -312,16 +312,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Код для почтовой доставки."
+          "Цифры, которые помогают почте найти улицу."
         ],
         "examples": [
-          "Это почтовый индекс."
+          "Напишите почтовый индекс."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "personal_info",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "noun",
     "unit_type": "word",
@@ -350,23 +350,130 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Система пересылки сообщений через интернет."
+          "Письмо с компьютера или телефона."
         ],
         "examples": [
-          "Электронная почта используется для деловой переписки в компании."
+          "Моя электронная почта здесь."
         ]
       }
     },
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "noun",
     "animacy": "inanimate",
     "unit_type": "compound",
     "sense_group": "ru:электронная-почта:noun",
     "sense_index": 1,
     "sense": "email",
-    "sense_label": "электронная почта"
+    "sense_label": "электронная почта",
+    "synonym_ids": [
+      "ru:adres-elektronnoy-pochty:noun"
+    ]
+  },
+  {
+    "id": "ru:vtoroe-imya:noun",
+    "word": "второе имя",
+    "language": "ru",
+    "pos": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Имя после первого."
+        ],
+        "examples": [
+          "Моё второе имя Роза."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "ru:vtoroe-imya:noun",
+    "transliteration": "vtoroe-imya"
+  },
+  {
+    "id": "ru:roditsya:verb",
+    "word": "родиться",
+    "language": "ru",
+    "pos": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Появиться на свет."
+        ],
+        "examples": [
+          "Ребёнок должен родиться в мае."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "ru:roditsya:verb",
+    "transliteration": "roditsya"
+  },
+  {
+    "id": "ru:mne-let:phrase",
+    "word": "мне ... лет",
+    "language": "ru",
+    "pos": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Слова, чтобы сказать свой возраст."
+        ],
+        "examples": [
+          "Мне двадцать лет."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "ru:mne-let:phrase",
+    "form": "phrase",
+    "unit_type": "formula",
+    "transliteration": "mne-let"
+  },
+  {
+    "id": "ru:byt-iz:phrase",
+    "word": "быть из",
+    "language": "ru",
+    "pos": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "personal_info",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Иметь родной город или страну."
+        ],
+        "examples": [
+          "Приятно быть из маленького города."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "ru:byt-iz:phrase",
+    "form": "phrase",
+    "unit_type": "formula",
+    "transliteration": "byt-iz"
   }
 ]

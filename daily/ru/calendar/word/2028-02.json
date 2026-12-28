@@ -5,13 +5,15 @@
   "days": {
     "2028-02-01": {
       "A1": {
-        "id": "ru:turok:noun",
-        "word": "турок",
-        "pos": "noun",
-        "definition": "Мужчина из Турции.",
-        "example": "Турок пьёт чай.",
-        "gender": "masculine",
-        "emoji": "🇹🇷"
+        "id": "ru:bystryi:adjective",
+        "word": "быстрый",
+        "pos": "adjective",
+        "definition": "Двигающийся с высокой скоростью.",
+        "example": "Быстрый красный поезд едет по рельсам.",
+        "emoji": "⚡",
+        "antonyms": [
+          "медленный"
+        ]
       },
       "A2": {
         "id": "ru:veterinar:noun",
@@ -64,15 +66,13 @@
     },
     "2028-02-02": {
       "A1": {
-        "id": "ru:bystryi:adjective",
-        "word": "быстрый",
-        "pos": "adjective",
-        "definition": "Двигающийся с высокой скоростью.",
-        "example": "Быстрый красный поезд едет по рельсам.",
-        "emoji": "⚡",
-        "antonyms": [
-          "медленный"
-        ]
+        "id": "ru:samolyot:noun",
+        "word": "самолёт",
+        "pos": "noun",
+        "definition": "Воздушный транспорт с крыльями и мотором.",
+        "example": "Белый самолёт летит высоко в небе.",
+        "gender": "masculine",
+        "emoji": "✈️"
       },
       "A2": {
         "id": "ru:nezdorovyi:adjective",
@@ -550,15 +550,13 @@
     },
     "2028-02-10": {
       "A1": {
-        "id": "ru:uzhe:adverb",
-        "word": "уже",
-        "pos": "adverb",
-        "definition": "К наступившему моменту времени, ранее.",
-        "example": "Урок уже начался в нашей школе.",
-        "emoji": "⏰",
-        "antonyms": [
-          "ещё не"
-        ]
+        "id": "ru:kontsert:noun",
+        "word": "концерт",
+        "pos": "noun",
+        "definition": "Публичное исполнение музыкальных произведений артистами.",
+        "example": "Мы купили билеты на музыкальный концерт в субботу.",
+        "gender": "masculine",
+        "emoji": "🎵"
       },
       "A2": {
         "id": "ru:moroz:noun",
@@ -800,13 +798,13 @@
     },
     "2028-02-14": {
       "A1": {
-        "id": "ru:samolyot:noun",
-        "word": "самолёт",
+        "id": "ru:vilka:noun",
+        "word": "вилка",
         "pos": "noun",
-        "definition": "Воздушный транспорт с крыльями и мотором.",
-        "example": "Белый самолёт летит высоко в небе.",
-        "gender": "masculine",
-        "emoji": "✈️"
+        "definition": "Столовый прибор с зубцами для накалывания еды.",
+        "example": "Рядом с тарелкой лежит железная вилка.",
+        "gender": "feminine",
+        "emoji": "🍴"
       },
       "A2": {
         "id": "ru:dlitelnost:noun",
@@ -1285,13 +1283,13 @@
     },
     "2028-02-22": {
       "A1": {
-        "id": "ru:vilka:noun",
-        "word": "вилка",
+        "id": "ru:velosport:noun",
+        "word": "велоспорт",
         "pos": "noun",
-        "definition": "Столовый прибор с зубцами для накалывания еды.",
-        "example": "Рядом с тарелкой лежит железная вилка.",
-        "gender": "feminine",
-        "emoji": "🍴"
+        "definition": "Быстрая езда на велосипеде.",
+        "example": "Велоспорт интересен многим людям.",
+        "gender": "masculine",
+        "emoji": "🚴"
       },
       "A2": {
         "id": "ru:fotograf:noun",
@@ -1348,13 +1346,16 @@
     },
     "2028-02-23": {
       "A1": {
-        "id": "ru:kontsert:noun",
-        "word": "концерт",
-        "pos": "noun",
-        "definition": "Публичное исполнение музыкальных произведений артистами.",
-        "example": "Мы купили билеты на музыкальный концерт в субботу.",
-        "gender": "masculine",
-        "emoji": "🎵"
+        "id": "ru:pozje:adverb",
+        "word": "позже",
+        "pos": "adverb",
+        "definition": "Спустя некоторое время, не сразу.",
+        "example": "Я позвоню тебе немного позже сегодня.",
+        "emoji": "⏳",
+        "antonyms": [
+          "раньше",
+          "сейчас"
+        ]
       },
       "A2": {
         "id": "ru:lyubopytnyi:adjective",
@@ -1408,13 +1409,12 @@
     },
     "2028-02-24": {
       "A1": {
-        "id": "ru:velosport:noun",
-        "word": "велоспорт",
-        "pos": "noun",
-        "definition": "Быстрая езда на велосипеде.",
-        "example": "Велоспорт интересен многим людям.",
-        "gender": "masculine",
-        "emoji": "🚴"
+        "id": "ru:kholodno:adverb",
+        "word": "холодно",
+        "pos": "adverb",
+        "definition": "О низкой температуре.",
+        "example": "Зимой в России очень холодно.",
+        "emoji": "🥶"
       },
       "A2": {
         "id": "ru:burya:noun",
@@ -1473,16 +1473,13 @@
     },
     "2028-02-25": {
       "A1": {
-        "id": "ru:pozje:adverb",
-        "word": "позже",
-        "pos": "adverb",
-        "definition": "Спустя некоторое время, не сразу.",
-        "example": "Я позвоню тебе немного позже сегодня.",
-        "emoji": "⏳",
-        "antonyms": [
-          "раньше",
-          "сейчас"
-        ]
+        "id": "ru:botinki:noun",
+        "word": "ботинки",
+        "pos": "noun",
+        "definition": "Обувь для улицы.",
+        "example": "Эти ботинки очень удобные.",
+        "gender": "plural",
+        "emoji": "👞"
       },
       "A2": {
         "id": "ru:match:noun",
@@ -1532,12 +1529,13 @@
     },
     "2028-02-26": {
       "A1": {
-        "id": "ru:kholodno:adverb",
-        "word": "холодно",
-        "pos": "adverb",
-        "definition": "О низкой температуре.",
-        "example": "Зимой в России очень холодно.",
-        "emoji": "🥶"
+        "id": "ru:pozharnyi:noun",
+        "word": "пожарный",
+        "pos": "noun",
+        "definition": "Служащий специальной службы, который тушит огонь и спасает людей.",
+        "example": "Храбрый пожарный быстро потушил огонь в старом доме.",
+        "gender": "masculine",
+        "emoji": "🧑‍🚒"
       },
       "A2": {
         "id": "ru:period:noun",
@@ -1593,13 +1591,15 @@
     },
     "2028-02-27": {
       "A1": {
-        "id": "ru:botinki:noun",
-        "word": "ботинки",
-        "pos": "noun",
-        "definition": "Обувь для улицы.",
-        "example": "Эти ботинки очень удобные.",
-        "gender": "plural",
-        "emoji": "👞"
+        "id": "ru:gryaznyi:adjective",
+        "word": "грязный",
+        "pos": "adjective",
+        "definition": "Испачканный грязью или пылью, немытый.",
+        "example": "Мальчик снял свою грязную старую обувь.",
+        "emoji": "🪰",
+        "antonyms": [
+          "чистый"
+        ]
       },
       "A2": {
         "id": "ru:elegantnyi:adjective",
@@ -1655,13 +1655,12 @@
     },
     "2028-02-28": {
       "A1": {
-        "id": "ru:pozharnyi:noun",
-        "word": "пожарный",
-        "pos": "noun",
-        "definition": "Служащий специальной службы, который тушит огонь и спасает людей.",
-        "example": "Храбрый пожарный быстро потушил огонь в старом доме.",
-        "gender": "masculine",
-        "emoji": "🧑‍🚒"
+        "id": "ru:zdorovyi:adjective",
+        "word": "здоровый",
+        "pos": "adjective",
+        "definition": "Небольной; полезный для здоровья.",
+        "example": "Здоровый образ жизни важен.",
+        "emoji": "🍎"
       },
       "A2": {
         "id": "ru:uverennyi:adjective",
@@ -1723,15 +1722,13 @@
     },
     "2028-02-29": {
       "A1": {
-        "id": "ru:gryaznyi:adjective",
-        "word": "грязный",
-        "pos": "adjective",
-        "definition": "Испачканный грязью или пылью, немытый.",
-        "example": "Мальчик снял свою грязную старую обувь.",
-        "emoji": "🪰",
-        "antonyms": [
-          "чистый"
-        ]
+        "id": "ru:avgust:noun",
+        "word": "август",
+        "pos": "noun",
+        "definition": "месяц после июля и перед сентябрём",
+        "example": "Август — последний летний месяц.",
+        "gender": "masculine",
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "ru:dolina:noun",

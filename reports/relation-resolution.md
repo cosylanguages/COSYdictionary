@@ -6,9 +6,9 @@ A term resolves only when its normalized headword matches exactly one entry in t
 or exactly one entry with the same part of speech. Ambiguous terms and terms with no matching entry
 stay in `unresolved_synonyms` / `unresolved_antonyms` rather than being linked to a guess.
 
-- Entries scanned: **58,875**
+- Entries scanned: **58,897**
 - Files changed: **0**
-- Current synonym IDs: **9,922**
+- Current synonym IDs: **9,936**
 - Current antonym IDs: **8,178**
 - Resolved this run: **0** (0 synonyms, 0 antonyms; 0 inflected forms, 0 phrase heads)
 - Still unresolved synonyms: **10,776**
@@ -16,25 +16,25 @@ stay in `unresolved_synonyms` / `unresolved_antonyms` rather than being linked t
 - Ambiguous terms: **345**
 - Terms with no matching entry: **13,853**
 - Self-references skipped: **0**
-- Entries without synonyms: **49,671**
-- Entries without antonyms: **50,759**
-- Entries without either: **45,970**
+- Entries without synonyms: **49,683**
+- Entries without antonyms: **50,781**
+- Entries without either: **45,982**
 
 | Language | Entries | Synonym IDs now | Antonym IDs now | Unresolved synonyms | Unresolved antonyms | Ambiguous | Missing | Self |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | ba | 2295 | 24 | 112 | 0 | 0 | 0 | 0 | 0 |
 | br | 765 | 24 | 102 | 1 | 0 | 0 | 1 | 0 |
 | cv | 845 | 26 | 111 | 1 | 0 | 0 | 1 | 0 |
-| de | 3391 | 82 | 173 | 5 | 2 | 0 | 7 | 0 |
-| el | 3807 | 41 | 220 | 54 | 0 | 0 | 54 | 0 |
+| de | 3395 | 82 | 173 | 5 | 2 | 0 | 7 | 0 |
+| el | 3813 | 45 | 220 | 54 | 0 | 0 | 54 | 0 |
 | en | 18470 | 9157 | 5636 | 9730 | 2813 | 336 | 12207 | 0 |
-| es | 2937 | 33 | 139 | 0 | 0 | 0 | 0 | 0 |
-| fr | 7910 | 106 | 403 | 92 | 62 | 4 | 150 | 0 |
+| es | 2937 | 34 | 139 | 0 | 0 | 0 | 0 | 0 |
+| fr | 7912 | 108 | 403 | 92 | 62 | 4 | 150 | 0 |
 | hy | 1533 | 22 | 151 | 3 | 0 | 0 | 3 | 0 |
-| it | 4850 | 295 | 452 | 824 | 387 | 5 | 1206 | 0 |
+| it | 4852 | 297 | 452 | 824 | 387 | 5 | 1206 | 0 |
 | ka | 2948 | 22 | 108 | 1 | 0 | 0 | 1 | 0 |
-| pt | 2785 | 36 | 60 | 1 | 0 | 0 | 1 | 0 |
-| ru | 4060 | 30 | 412 | 63 | 158 | 0 | 221 | 0 |
+| pt | 2789 | 40 | 60 | 1 | 0 | 0 | 1 | 0 |
+| ru | 4064 | 31 | 412 | 63 | 158 | 0 | 221 | 0 |
 | tt | 2279 | 24 | 99 | 1 | 0 | 0 | 1 | 0 |
 
 ## Entries without relations
@@ -47,16 +47,16 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | ba | 2295 | 2280 | 2191 | 2183 |
 | br | 765 | 750 | 672 | 664 |
 | cv | 845 | 829 | 743 | 736 |
-| de | 3391 | 3334 | 3240 | 3217 |
-| el | 3807 | 3745 | 3607 | 3570 |
+| de | 3395 | 3338 | 3244 | 3221 |
+| el | 3813 | 3748 | 3613 | 3573 |
 | en | 18470 | 10286 | 13144 | 8865 |
-| es | 2937 | 2919 | 2814 | 2807 |
-| fr | 7910 | 7804 | 7486 | 7435 |
+| es | 2937 | 2918 | 2814 | 2806 |
+| fr | 7912 | 7804 | 7488 | 7435 |
 | hy | 1533 | 1518 | 1393 | 1385 |
-| it | 4850 | 4241 | 4186 | 3885 |
+| it | 4852 | 4241 | 4188 | 3885 |
 | ka | 2948 | 2933 | 2846 | 2838 |
-| pt | 2785 | 2766 | 2740 | 2731 |
-| ru | 4060 | 4002 | 3508 | 3473 |
+| pt | 2789 | 2769 | 2744 | 2734 |
+| ru | 4064 | 4005 | 3512 | 3476 |
 | tt | 2279 | 2264 | 2189 | 2181 |
 
 ## Ambiguous terms left unresolved

@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1143,
+  "count": 1147,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -529,10 +529,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Der Ort, wo jemand wohnt."
+        "text": "Straße, Nummer und Stadt, wo man wohnt."
       },
       "answer": "Adresse",
-      "explain": "« Adresse » means: Der Ort, wo jemand wohnt. Example: Die Adresse steht auf dem Brief.",
+      "explain": "« Adresse » means: Straße, Nummer und Stadt, wo man wohnt. Example: Wie ist Ihre Adresse?",
       "source": {
         "entry": "de:adresse:noun",
         "repo": "COSYdictionary",
@@ -880,10 +880,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Die Anzahl der Lebensjahre einer Person."
+        "text": "Die Zahl der Jahre eines Menschen."
       },
       "answer": "Alter",
-      "explain": "« Alter » means: Die Anzahl der Lebensjahre einer Person. Example: Das ist Alter.",
+      "explain": "« Alter » means: Die Zahl der Jahre eines Menschen. Example: Alter: zwanzig Jahre.",
       "source": {
         "entry": "de:alter:noun",
         "repo": "COSYdictionary",
@@ -6010,10 +6010,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Die Adresse für elektronische Nachrichten."
+        "text": "Die Wörter mit @, um jemandem online zu schreiben."
       },
       "answer": "E-Mail-Adresse",
-      "explain": "« E-Mail-Adresse » means: Die Adresse für elektronische Nachrichten. Example: Das ist E-Mail-Adresse.",
+      "explain": "« E-Mail-Adresse » means: Die Wörter mit @, um jemandem online zu schreiben. Example: Meine E-Mail-Adresse steht hier.",
       "source": {
         "entry": "de:e-mail-adresse:noun",
         "repo": "COSYdictionary",
@@ -6037,10 +6037,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Elektronische Nachricht."
+        "text": "Eine Nachricht mit Computer oder Handy."
       },
       "answer": "E-Mail",
-      "explain": "« E-Mail » means: Elektronische Nachricht. Example: Ich schreibe eine E-Mail an meine Mutter.",
+      "explain": "« E-Mail » means: Eine Nachricht mit Computer oder Handy. Example: Ich schicke dir eine E-Mail.",
       "source": {
         "entry": "de:e-mail:noun",
         "repo": "COSYdictionary",
@@ -8089,10 +8089,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Der Name, den eine Familie gemeinsam trägt."
+        "text": "Der Name, den Eltern und Kinder oft teilen."
       },
       "answer": "Familienname",
-      "explain": "« Familienname » means: Der Name, den eine Familie gemeinsam trägt. Example: Das ist Familienname.",
+      "explain": "« Familienname » means: Der Name, den Eltern und Kinder oft teilen. Example: Unser Familienname ist Schmidt.",
       "source": {
         "entry": "de:familienname:noun",
         "repo": "COSYdictionary",
@@ -10052,6 +10052,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:geboren-sein:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Auf die Welt gekommen sein."
+      },
+      "answer": "geboren sein",
+      "explain": "« geboren sein » means: Auf die Welt gekommen sein. Example: Er muss in Bonn geboren sein.",
+      "source": {
+        "entry": "de:geboren-sein:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=geboren%20sein"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:geburtsdatum:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -10060,10 +10087,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Der Tag, Monat und das Jahr der Geburt."
+        "text": "Tag, Monat und Jahr, in dem man auf die Welt kommt."
       },
       "answer": "Geburtsdatum",
-      "explain": "« Geburtsdatum » means: Der Tag, Monat und das Jahr der Geburt. Example: Das ist Geburtsdatum.",
+      "explain": "« Geburtsdatum » means: Tag, Monat und Jahr, in dem man auf die Welt kommt. Example: Was ist Ihr Geburtsdatum?",
       "source": {
         "entry": "de:geburtsdatum:noun",
         "repo": "COSYdictionary",
@@ -10087,10 +10114,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Der Tag, an dem eine Person geboren wurde."
+        "text": "Der Tag in jedem Jahr, an dem man ein Jahr älter wird."
       },
       "answer": "Geburtstag",
-      "explain": "« Geburtstag » means: Der Tag, an dem eine Person geboren wurde. Example: Mein Geburtstag ist im Juni.",
+      "explain": "« Geburtstag » means: Der Tag in jedem Jahr, an dem man ein Jahr älter wird. Example: Mein Geburtstag ist im Mai.",
       "source": {
         "entry": "de:geburtstag:noun",
         "repo": "COSYdictionary",
@@ -13697,6 +13724,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:jahre-alt-sein:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Wörter, um zu sagen, wie viele Jahre man hat."
+      },
+      "answer": "... Jahre alt sein",
+      "explain": "« ... Jahre alt sein » means: Wörter, um zu sagen, wie viele Jahre man hat. Example: Ich bin zwanzig Jahre alt.",
+      "source": {
+        "entry": "de:jahre-alt-sein:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=...%20Jahre%20alt%20sein"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:jahre-alt:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -15151,6 +15205,33 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:kommen-aus:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein Land oder eine Stadt als Heimat haben."
+      },
+      "answer": "kommen aus",
+      "explain": "« kommen aus » means: Ein Land oder eine Stadt als Heimat haben. Example: Wir kommen aus Polen.",
+      "source": {
+        "entry": "de:kommen-aus:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=kommen%20aus"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {
@@ -17890,10 +17971,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Der Familienname einer Person."
+        "text": "Der Name am Ende, den auch die Familie hat."
       },
       "answer": "Nachname",
-      "explain": "« Nachname » means: Der Familienname einer Person. Example: Das ist mein Nachname.",
+      "explain": "« Nachname » means: Der Name am Ende, den auch die Familie hat. Example: Mein Nachname ist Braun.",
       "source": {
         "entry": "de:nachname:noun",
         "repo": "COSYdictionary",
@@ -20293,10 +20374,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Eine Nummer für die Postzustellung."
+        "text": "Zahlen, die der Post beim Suchen helfen."
       },
       "answer": "Postleitzahl",
-      "explain": "« Postleitzahl » means: Eine Nummer für die Postzustellung. Example: Das ist Postleitzahl.",
+      "explain": "« Postleitzahl » means: Zahlen, die der Post beim Suchen helfen. Example: Schreiben Sie die Postleitzahl.",
       "source": {
         "entry": "de:postleitzahl:noun",
         "repo": "COSYdictionary",
@@ -25666,10 +25747,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Eine Nummer für einen Anruf."
+        "text": "Die Zahlen, mit denen man eine Person anruft."
       },
       "answer": "Telefonnummer",
-      "explain": "« Telefonnummer » means: Eine Nummer für einen Anruf. Example: Das ist Telefonnummer.",
+      "explain": "« Telefonnummer » means: Die Zahlen, mit denen man eine Person anruft. Example: Wie ist Ihre Telefonnummer?",
       "source": {
         "entry": "de:telefonnummer:noun",
         "repo": "COSYdictionary",
@@ -27988,10 +28069,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Der vollständige Name einer Person."
+        "text": "Alle Vornamen und der Nachname zusammen."
       },
       "answer": "vollständiger Name",
-      "explain": "« vollständiger Name » means: Der vollständige Name einer Person. Example: Das ist vollständiger Name.",
+      "explain": "« vollständiger Name » means: Alle Vornamen und der Nachname zusammen. Example: Anna Maria Braun: Das ist ihr vollständiger Name.",
       "source": {
         "entry": "de:vollstandiger-name:noun",
         "repo": "COSYdictionary",
@@ -28123,10 +28204,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Der erste Name einer Person."
+        "text": "So nennen dich deine Freunde."
       },
       "answer": "Vorname",
-      "explain": "« Vorname » means: Der erste Name einer Person. Example: Das ist Vorname.",
+      "explain": "« Vorname » means: So nennen dich deine Freunde. Example: Mein Vorname ist Anna.",
       "source": {
         "entry": "de:vorname:noun",
         "repo": "COSYdictionary",
@@ -30568,6 +30649,33 @@
       "tags": [
         "numbers",
         "cardinal_numbers"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:zweiter-vorname:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Der Name nach dem ersten Vornamen."
+      },
+      "answer": "zweiter Vorname",
+      "explain": "« zweiter Vorname » means: Der Name nach dem ersten Vornamen. Example: Mein zweiter Vorname ist Rose.",
+      "source": {
+        "entry": "de:zweiter-vorname:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=zweiter%20Vorname"
+      },
+      "tags": [
+        "communication",
+        "personal_info"
       ]
     },
     {

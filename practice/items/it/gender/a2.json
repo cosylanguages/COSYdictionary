@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A2",
-  "count": 459,
+  "count": 458,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7715,52 +7715,6 @@
       "tags": [
         "politics",
         "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:email:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "email",
-        "emoji": "📧",
-        "transcription": "/iˈmel/",
-        "definition": "Messaggio di posta elettronica inviato via rete informatica.",
-        "example": "Ti invio un'email con tutti i dettagli del contratto."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« email » is feminine (l'email). Example: Ti invio un'email con tutti i dettagli del contratto.",
-      "source": {
-        "entry": "it:email:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/a2/communication.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=email",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
-      },
-      "tags": [
-        "technology",
-        "communication_tech"
       ]
     },
     {

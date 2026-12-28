@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 679,
+  "count": 680,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6676,7 +6676,7 @@
       "stimulus": {
         "text": "codice postale",
         "transcription": "/codice postale/",
-        "definition": "Un codice per la consegna postale."
+        "definition": "Cifre che aiutano la posta a trovare una via."
       },
       "options": [
         {
@@ -6697,7 +6697,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« codice postale » has a singular and a plural: « codici postali ». Example: Questo è codice postale.",
+      "explain": "« codice postale » has a singular and a plural: « codici postali ». Example: Scriva il codice postale.",
       "source": {
         "entry": "it:codice-postale:noun",
         "repo": "COSYdictionary",
@@ -6818,7 +6818,7 @@
         "text": "cognome",
         "emoji": "🪪",
         "transcription": "/koˈɲo.me/",
-        "definition": "Nome di famiglia."
+        "definition": "La parola che hai in comune con la tua famiglia."
       },
       "options": [
         {
@@ -6839,7 +6839,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« cognome » has a singular and a plural: « cognomi ». Example: Scrivi il cognome qui.",
+      "explain": "« cognome » has a singular and a plural: « cognomi ». Example: Qual è il suo cognome?",
       "source": {
         "entry": "it:cognome:noun",
         "repo": "COSYdictionary",
@@ -7201,7 +7201,7 @@
         "text": "compleanno",
         "emoji": "🎂",
         "transcription": "/kom.pleˈan.no/",
-        "definition": "Giorno della nascita."
+        "definition": "Il giorno di ogni anno in cui hai un anno in più."
       },
       "options": [
         {
@@ -7222,7 +7222,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« compleanno » has a singular and a plural: « compleanni ». Example: Il mio compleanno è in maggio.",
+      "explain": "« compleanno » has a singular and a plural: « compleanni ». Example: Il mio compleanno è a maggio.",
       "source": {
         "entry": "it:compleanno:noun",
         "repo": "COSYdictionary",
@@ -8538,7 +8538,7 @@
         "text": "data di nascita",
         "emoji": "📅",
         "transcription": "/ˈda.ta di ˈnaʃ.ʃi.ta/",
-        "definition": "Giorno in cui si è nati."
+        "definition": "Il giorno, il mese e l’anno in cui arrivi al mondo."
       },
       "options": [
         {
@@ -8559,7 +8559,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« data di nascita » has a singular and a plural: « date di nascita ». Example: La data di nascita è sul documento.",
+      "explain": "« data di nascita » has a singular and a plural: « date di nascita ». Example: Qual è la sua data di nascita?",
       "source": {
         "entry": "it:data-di-nascita:noun",
         "repo": "COSYdictionary",
@@ -9675,6 +9675,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:email:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "email",
+        "emoji": "📧",
+        "transcription": "/iˈmel/",
+        "definition": "Un messaggio che mandi con il computer o il telefono."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« email » has the same form in the singular and the plural. Example: Ti ho mandato una email.",
+      "source": {
+        "entry": "it:email:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=email"
+      },
+      "tags": [
+        "technology",
+        "communication_tech"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:entrata:noun#number",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -9973,7 +10021,7 @@
         "text": "età",
         "emoji": "🎂",
         "transcription": "/eˈta/",
-        "definition": "Anni di vita."
+        "definition": "Gli anni di una persona."
       },
       "options": [
         {
@@ -9994,7 +10042,7 @@
         }
       ],
       "answer": "invariable",
-      "explain": "« età » has the same form in the singular and the plural. Example: Scrivo la mia età sul modulo.",
+      "explain": "« età » has the same form in the singular and the plural. Example: Scriva la sua età qui.",
       "source": {
         "entry": "it:eta:noun",
         "repo": "COSYdictionary",
@@ -13658,7 +13706,7 @@
         "text": "indirizzo",
         "emoji": "✨",
         "transcription": "/indiˈrittso/",
-        "definition": "Il luogo dove qualcuno vive."
+        "definition": "La via, il numero e la città dove vivi."
       },
       "options": [
         {
@@ -13679,7 +13727,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« indirizzo » has a singular and a plural: « indirizzi ». Example: Qual è il tuo indirizzo?",
+      "explain": "« indirizzo » has a singular and a plural: « indirizzi ». Example: Qual è il suo indirizzo?",
       "source": {
         "entry": "it:indirizzo:noun",
         "repo": "COSYdictionary",
@@ -17969,7 +18017,7 @@
       "stimulus": {
         "text": "nome completo",
         "transcription": "/nome completo/",
-        "definition": "Tutte le denominazioni di una persona."
+        "definition": "Tutti i tuoi nomi e il cognome insieme."
       },
       "options": [
         {
@@ -17990,7 +18038,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« nome completo » has a singular and a plural: « nomi completi ». Example: Questo è nome completo.",
+      "explain": "« nome completo » has a singular and a plural: « nomi completi ». Example: Scriva il suo nome completo.",
       "source": {
         "entry": "it:nome-completo:noun",
         "repo": "COSYdictionary",
@@ -18017,7 +18065,7 @@
         "text": "nome",
         "emoji": "🏷️",
         "transcription": "/ˈnoː.me/",
-        "definition": "Parola con cui si identifica una persona o cosa."
+        "definition": "La parola con cui ti chiamano gli amici."
       },
       "options": [
         {
@@ -18038,7 +18086,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« nome » has a singular and a plural: « nomi ». Example: Il mio nome è Marco e vengo dall'Italia.",
+      "explain": "« nome » has a singular and a plural: « nomi ». Example: Il mio nome è Anna.",
       "source": {
         "entry": "it:nome:noun",
         "repo": "COSYdictionary",
@@ -18448,7 +18496,7 @@
         "text": "numero di telefono",
         "emoji": "📞",
         "transcription": "/ˈnu.me.ro di teˈlɛ.fo.no/",
-        "definition": "Serie di cifre per chiamare."
+        "definition": "Le cifre per chiamare una persona."
       },
       "options": [
         {
@@ -18469,7 +18517,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« numero di telefono » has a singular and a plural: « numeri di telefono ». Example: Il mio numero di telefono è nuovo.",
+      "explain": "« numero di telefono » has a singular and a plural: « numeri di telefono ». Example: Qual è il suo numero di telefono?",
       "source": {
         "entry": "it:numero-di-telefono:noun",
         "repo": "COSYdictionary",
@@ -25870,7 +25918,7 @@
       "stimulus": {
         "text": "secondo nome",
         "transcription": "/secondo nome/",
-        "definition": "Un nome tra il nome e il cognome."
+        "definition": "Il nome che viene dopo il primo."
       },
       "options": [
         {
@@ -25891,7 +25939,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« secondo nome » has a singular and a plural: « secondi nomi ». Example: Questo è secondo nome.",
+      "explain": "« secondo nome » has a singular and a plural: « secondi nomi ». Example: Il mio secondo nome è Luca.",
       "source": {
         "entry": "it:secondo-nome:noun",
         "repo": "COSYdictionary",

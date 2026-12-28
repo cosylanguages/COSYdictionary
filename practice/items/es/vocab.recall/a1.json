@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1019,
+  "count": 1020,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1150,10 +1150,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "El nombre que se transmite dentro de una familia."
+        "text": "La palabra que compartes con tu familia."
       },
       "answer": "apellido",
-      "explain": "« apellido » means: El nombre que se transmite dentro de una familia. Example: Mi apellido es García.",
+      "explain": "« apellido » means: La palabra que compartes con tu familia. Example: ¿Cuál es su apellido?",
       "source": {
         "entry": "es:apellido:noun",
         "repo": "COSYdictionary",
@@ -4984,10 +4984,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un código para la entrega postal."
+        "text": "Cifras que ayudan a correos a encontrar una calle."
       },
       "answer": "código postal",
-      "explain": "« código postal » means: Un código para la entrega postal. Example: Esto es código postal.",
+      "explain": "« código postal » means: Cifras que ayudan a correos a encontrar una calle. Example: Escriba su código postal.",
       "source": {
         "entry": "es:codigo-postal:noun",
         "repo": "COSYdictionary",
@@ -5713,10 +5713,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Servicio de mensajes por internet."
+        "text": "Un mensaje que envías con el ordenador o el móvil."
       },
       "answer": "correo electrónico",
-      "explain": "« correo electrónico » means: Servicio de mensajes por internet. Example: Envié el correo electrónico ayer.",
+      "explain": "« correo electrónico » means: Un mensaje que envías con el ordenador o el móvil. Example: Te envié un correo electrónico.",
       "source": {
         "entry": "es:correo-electronico:noun",
         "repo": "COSYdictionary",
@@ -6550,10 +6550,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Fecha en que se celebra el nacimiento de alguien."
+        "text": "El día de cada año en que tienes un año más."
       },
       "answer": "cumpleaños",
-      "explain": "« cumpleaños » means: Fecha en que se celebra el nacimiento de alguien. Example: Mi cumpleaños es en mayo.",
+      "explain": "« cumpleaños » means: El día de cada año en que tienes un año más. Example: Mi cumpleaños es en mayo.",
       "source": {
         "entry": "es:cumpleanos:noun",
         "repo": "COSYdictionary",
@@ -7414,10 +7414,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "La dirección para enviar mensajes electrónicos."
+        "text": "Las palabras con @ para escribir a alguien por internet."
       },
       "answer": "dirección de correo electrónico",
-      "explain": "« dirección de correo electrónico » means: La dirección para enviar mensajes electrónicos. Example: Esto es dirección de correo electrónico.",
+      "explain": "« dirección de correo electrónico » means: Las palabras con @ para escribir a alguien por internet. Example: Mi dirección de correo electrónico es esta.",
       "source": {
         "entry": "es:direccion-de-correo-electronico:noun",
         "repo": "COSYdictionary",
@@ -7441,10 +7441,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "El lugar donde una persona vive o recibe correo."
+        "text": "La calle, el número y la ciudad donde vives."
       },
       "answer": "dirección",
-      "explain": "« dirección » means: El lugar donde una persona vive o recibe correo. Example: Esto es dirección.",
+      "explain": "« dirección » means: La calle, el número y la ciudad donde vives. Example: ¿Cuál es su dirección?",
       "source": {
         "entry": "es:direccion:noun",
         "repo": "COSYdictionary",
@@ -7954,10 +7954,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Tiempo vivido por una persona."
+        "text": "Los años que tiene una persona."
       },
       "answer": "edad",
-      "explain": "« edad » means: Tiempo vivido por una persona. Example: La edad mínima es dieciocho.",
+      "explain": "« edad » means: Los años que tiene una persona. Example: Escriba su edad aquí.",
       "source": {
         "entry": "es:edad:noun",
         "repo": "COSYdictionary",
@@ -9871,10 +9871,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "El día, mes y año del nacimiento."
+        "text": "El día, el mes y el año en que llegas al mundo."
       },
       "answer": "fecha de nacimiento",
-      "explain": "« fecha de nacimiento » means: El día, mes y año del nacimiento. Example: Esto es fecha de nacimiento.",
+      "explain": "« fecha de nacimiento » means: El día, el mes y el año en que llegas al mundo. Example: ¿Cuál es su fecha de nacimiento?",
       "source": {
         "entry": "es:fecha-de-nacimiento:noun",
         "repo": "COSYdictionary",
@@ -15830,6 +15830,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:nacer:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Llegar al mundo."
+      },
+      "answer": "nacer",
+      "explain": "« nacer » means: Llegar al mundo. Example: El bebé va a nacer en mayo.",
+      "source": {
+        "entry": "es:nacer:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=nacer"
+      },
+      "tags": [
+        "actions",
+        "daily_routines"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:nacido-en:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -16486,10 +16513,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "El conjunto de nombres y apellidos de una persona."
+        "text": "Todos tus nombres y apellidos juntos."
       },
       "answer": "nombre completo",
-      "explain": "« nombre completo » means: El conjunto de nombres y apellidos de una persona. Example: Esto es nombre completo.",
+      "explain": "« nombre completo » means: Todos tus nombres y apellidos juntos. Example: Escriba su nombre completo.",
       "source": {
         "entry": "es:nombre-completo:noun",
         "repo": "COSYdictionary",
@@ -16513,10 +16540,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Palabra que identifica a una persona o cosa."
+        "text": "La palabra con la que te llaman tus amigos."
       },
       "answer": "nombre",
-      "explain": "« nombre » means: Palabra que identifica a una persona o cosa. Example: Escribe tu nombre aquí.",
+      "explain": "« nombre » means: La palabra con la que te llaman tus amigos. Example: Mi nombre es Ana.",
       "source": {
         "entry": "es:nombre:noun",
         "repo": "COSYdictionary",
@@ -17188,10 +17215,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un número para llamar a una persona."
+        "text": "Las cifras para llamar a una persona."
       },
       "answer": "número de teléfono",
-      "explain": "« número de teléfono » means: Un número para llamar a una persona. Example: Esto es número de teléfono.",
+      "explain": "« número de teléfono » means: Las cifras para llamar a una persona. Example: ¿Cuál es su número de teléfono?",
       "source": {
         "entry": "es:numero-de-telefono:noun",
         "repo": "COSYdictionary",
@@ -22453,10 +22480,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un nombre entre el nombre y el apellido."
+        "text": "El nombre que va después del primero."
       },
       "answer": "segundo nombre",
-      "explain": "« segundo nombre » means: Un nombre entre el nombre y el apellido. Example: Esto es segundo nombre.",
+      "explain": "« segundo nombre » means: El nombre que va después del primero. Example: Mi segundo nombre es Luis.",
       "source": {
         "entry": "es:segundo-nombre:noun",
         "repo": "COSYdictionary",
@@ -22723,10 +22750,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una frase que dice el origen de una persona."
+        "text": "Tener un pueblo o un país de origen."
       },
       "answer": "ser de",
-      "explain": "« ser de » means: Una frase que dice el origen de una persona. Example: Uso la frase «ser de».",
+      "explain": "« ser de » means: Tener un pueblo o un país de origen. Example: Es bonito ser de un pueblo.",
       "source": {
         "entry": "es:ser-de:phrase",
         "repo": "COSYdictionary",
@@ -24559,10 +24586,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una frase que dice la edad de una persona."
+        "text": "Palabras para decir cuántos años hay en tu vida."
       },
       "answer": "tener ... años",
-      "explain": "« tener ... años » means: Una frase que dice la edad de una persona. Example: Uso la frase «tener ... años».",
+      "explain": "« tener ... años » means: Palabras para decir cuántos años hay en tu vida. Example: Tengo veinte años.",
       "source": {
         "entry": "es:tener-anos:phrase",
         "repo": "COSYdictionary",

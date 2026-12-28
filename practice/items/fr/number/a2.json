@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A2",
-  "count": 775,
+  "count": 774,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -12299,54 +12299,6 @@
       "tags": [
         "Vocabulaire général",
         "Divers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:e-mail:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "e-mail",
-        "emoji": "📧",
-        "transcription": "/i.mɛl/",
-        "definition": "Message électronique envoyé par le réseau."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« e-mail » has a singular and a plural: « e-mails ». Example: Envoyez-moi un e-mail avec les détails.",
-      "source": {
-        "entry": "fr:e-mail:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/communication.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=e-mail"
-      },
-      "tags": [
-        "Communication",
-        "Salutations"
       ]
     },
     {

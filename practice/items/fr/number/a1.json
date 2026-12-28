@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A1",
-  "count": 874,
+  "count": 875,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -255,7 +255,7 @@
       "stimulus": {
         "text": "adresse",
         "transcription": "/a.dʁɛs/",
-        "definition": "Endroit où l'on habite."
+        "definition": "La rue, le numéro et la ville où on habite."
       },
       "options": [
         {
@@ -276,7 +276,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« adresse » has a singular and a plural: « adresses ». Example: J'écris mon adresse sur le formulaire.",
+      "explain": "« adresse » has a singular and a plural: « adresses ». Example: Quelle est votre adresse ?",
       "source": {
         "entry": "fr:adresse:noun",
         "repo": "COSYdictionary",
@@ -398,7 +398,7 @@
       "stimulus": {
         "text": "âge",
         "transcription": "/ɑʒ/",
-        "definition": "Durée de la vie d'un être."
+        "definition": "Le nombre d’années d’une personne."
       },
       "options": [
         {
@@ -419,7 +419,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« âge » has a singular and a plural: « âges ». Example: Il connaît l'âge de son grand-père.",
+      "explain": "« âge » has a singular and a plural: « âges ». Example: Écrivez votre âge ici.",
       "source": {
         "entry": "fr:age:noun",
         "repo": "COSYdictionary",
@@ -1160,7 +1160,7 @@
       "stimulus": {
         "text": "anniversaire",
         "transcription": "/a.ni.vɛʁ.sɛʁ/",
-        "definition": "Jour où l'on fête sa naissance."
+        "definition": "Le jour, chaque année, où on a un an de plus."
       },
       "options": [
         {
@@ -8626,7 +8626,7 @@
       "stimulus": {
         "text": "code postal",
         "transcription": "/code postal/",
-        "definition": "Un code pour la livraison du courrier."
+        "definition": "Des chiffres qui aident la poste à trouver une rue."
       },
       "options": [
         {
@@ -8647,7 +8647,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« code postal » has a singular and a plural: « codes postaux ». Example: C’est code postal.",
+      "explain": "« code postal » has a singular and a plural: « codes postaux ». Example: Écrivez votre code postal.",
       "source": {
         "entry": "fr:code-postal:noun",
         "repo": "COSYdictionary",
@@ -10763,7 +10763,7 @@
       "stimulus": {
         "text": "date de naissance",
         "transcription": "/date de naissance/",
-        "definition": "Le jour, le mois et l’année de la naissance."
+        "definition": "Le jour, le mois et l’année où on arrive au monde."
       },
       "options": [
         {
@@ -10784,7 +10784,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« date de naissance » has a singular and a plural: « dates de naissance ». Example: C’est date de naissance.",
+      "explain": "« date de naissance » has a singular and a plural: « dates de naissance ». Example: Quelle est votre date de naissance ?",
       "source": {
         "entry": "fr:date-de-naissance:noun",
         "repo": "COSYdictionary",
@@ -11427,7 +11427,7 @@
       "stimulus": {
         "text": "deuxième prénom",
         "transcription": "/deuxième prénom/",
-        "definition": "Un prénom placé entre le prénom et le nom de famille."
+        "definition": "Le prénom après le premier."
       },
       "options": [
         {
@@ -11448,7 +11448,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« deuxième prénom » has a singular and a plural: « deuxièmes prénoms ». Example: C’est deuxième prénom.",
+      "explain": "« deuxième prénom » has a singular and a plural: « deuxièmes prénoms ». Example: Mon deuxième prénom est Louis.",
       "source": {
         "entry": "fr:deuxieme-prenom:noun",
         "repo": "COSYdictionary",
@@ -12266,6 +12266,54 @@
       "tags": [
         "Navigation",
         "Demander et donner des directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:e-mail:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "e-mail",
+        "emoji": "📧",
+        "transcription": "/i.mɛl/",
+        "definition": "Un message envoyé avec un ordinateur ou un téléphone."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« e-mail » has a singular and a plural: « e-mails ». Example: J’ai envoyé un e-mail.",
+      "source": {
+        "entry": "fr:e-mail:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/personal-info.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=e-mail"
+      },
+      "tags": [
+        "Communication",
+        "Salutations"
       ]
     },
     {
@@ -24978,7 +25026,7 @@
       "stimulus": {
         "text": "nom complet",
         "transcription": "/nom complet/",
-        "definition": "Toutes les appellations d’une personne."
+        "definition": "Tous vos prénoms et votre nom ensemble."
       },
       "options": [
         {
@@ -24999,7 +25047,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« nom complet » has a singular and a plural: « noms complets ». Example: C’est nom complet.",
+      "explain": "« nom complet » has a singular and a plural: « noms complets ». Example: Écrivez votre nom complet.",
       "source": {
         "entry": "fr:nom-complet:noun",
         "repo": "COSYdictionary",
@@ -25642,7 +25690,7 @@
       "stimulus": {
         "text": "numéro de téléphone",
         "transcription": "/numéro de téléphone/",
-        "definition": "Un numéro pour appeler une personne."
+        "definition": "Les chiffres pour appeler une personne."
       },
       "options": [
         {
@@ -25663,7 +25711,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« numéro de téléphone » has a singular and a plural: « numéros de téléphone ». Example: C’est numéro de téléphone.",
+      "explain": "« numéro de téléphone » has a singular and a plural: « numéros de téléphone ». Example: Quel est votre numéro de téléphone ?",
       "source": {
         "entry": "fr:numero-de-telephone:noun",
         "repo": "COSYdictionary",
@@ -31016,7 +31064,7 @@
       "stimulus": {
         "text": "prénom",
         "transcription": "/pʁe.nɔ̃/",
-        "definition": "Un nom donné à la naissance."
+        "definition": "Le nom que vos amis et votre famille utilisent."
       },
       "options": [
         {
@@ -31037,7 +31085,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« prénom » has a singular and a plural: « prénoms ». Example: Mon prénom est court.",
+      "explain": "« prénom » has a singular and a plural: « prénoms ». Example: Mon prénom est Anna.",
       "source": {
         "entry": "fr:prenom:noun",
         "repo": "COSYdictionary",
