@@ -5,13 +5,13 @@
   "days": {
     "2026-11-01": {
       "A1": {
-        "id": "fr:compter:verb",
-        "word": "compter",
+        "id": "fr:respirer:verb",
+        "word": "respirer",
         "level": "A1",
-        "definition": "Dire les nombres dans l'ordre.",
-        "example": "Peux-tu compter de un à dix ?",
-        "transcription": "/kɔ̃.te/",
-        "emoji": "🔢",
+        "definition": "Prendre de l'air et le rejeter.",
+        "example": "Respire profondément.",
+        "transcription": "/ʁɛs.pi.ʁe/",
+        "emoji": "🫁",
         "slot_level": "A1",
         "review": false
       },
@@ -778,13 +778,16 @@
     },
     "2026-11-11": {
       "A1": {
-        "id": "fr:couper:verb",
-        "word": "couper",
+        "id": "fr:enseigner:verb",
+        "word": "enseigner",
         "level": "A1",
-        "definition": "Diviser avec quelque chose de tranchant ; réduire.",
-        "example": "Elle écourte sa pause déjeuner.",
-        "transcription": "/ku.pe/",
-        "emoji": "✂️",
+        "definition": "Transmettre des connaissances à un élève.",
+        "example": "Le professeur enseigne la grammaire française.",
+        "transcription": "/ɑ̃.sɛ.ɲe/",
+        "emoji": "👨‍🏫",
+        "antonyms": [
+          "apprendre"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -853,13 +856,16 @@
     },
     "2026-11-12": {
       "A1": {
-        "id": "fr:detester:verb",
-        "word": "détester",
+        "id": "fr:ouvrir:verb",
+        "word": "ouvrir",
         "level": "A1",
-        "definition": "Fortement ne pas aimer.",
-        "example": "Il déteste faire le trajet en bus.",
-        "transcription": "/de.tɛs.te/",
-        "emoji": "😡",
+        "definition": "Rendre accessible un passage ou un objet.",
+        "example": "J'ouvre la fenêtre pour aérer la pièce.",
+        "transcription": "/u.vʁiʁ/",
+        "emoji": "🔓",
+        "antonyms": [
+          "fermer"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1848,13 +1854,13 @@
     },
     "2026-11-25": {
       "A1": {
-        "id": "fr:dejeuner:verb",
-        "word": "déjeuner",
+        "id": "fr:payer:verb",
+        "word": "payer",
         "level": "A1",
-        "definition": "Prendre le repas de midi.",
-        "example": "Nous déjeunons ensemble à midi.",
-        "transcription": "/de.ʒœ.ne/",
-        "emoji": "🍽️",
+        "definition": "Donner de l'argent pour un achat.",
+        "example": "Je paye mon repas par carte bancaire.",
+        "transcription": "/pɛ.je/",
+        "emoji": "💳",
         "slot_level": "A1",
         "review": false
       },

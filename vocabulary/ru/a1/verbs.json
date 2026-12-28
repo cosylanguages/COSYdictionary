@@ -1,5 +1,229 @@
 [
   {
+    "id": "ru:brat:noun",
+    "word": "брат",
+    "image": "images/words/brother.png",
+    "level": "A1",
+    "introduced_at": "A1",
+    "form": "noun",
+    "theme": "actions",
+    "transliteration": "brat",
+    "gender": "masculine",
+    "countability": "countable",
+    "plural_form": "братья",
+    "emoji": "👦",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Сын тех же родителей по отношению к детям."
+        ],
+        "examples": [
+          "Мой старший брат отлично играет в футбол."
+        ]
+      }
+    },
+    "language": "ru",
+    "updated": "2026-12-28",
+    "sub_theme": "physical_actions",
+    "animacy": "animate",
+    "pos": "noun",
+    "sense_group": "ru:брат:noun",
+    "related_content": [
+      "COSYplatform:lesson:general-russian-a1:ru-a1-w1-l3-moya-semya"
+    ],
+    "antonym_ids": [
+      "ru:sestra:noun"
+    ]
+  },
+  {
+    "id": "ru:dolzhen:adjective",
+    "word": "должен",
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "dolzhen",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Обязан сделать что-либо."
+        ],
+        "examples": [
+          "Я должен много работать."
+        ]
+      }
+    },
+    "theme": "grammar",
+    "sub_theme": "auxiliaries_modals",
+    "concept": "actions.daily_life.must",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "no_emoji": true,
+    "pos": "adjective",
+    "feminine": "должна",
+    "neuter": "должно",
+    "plural_form": "должны",
+    "morphology": {
+      "short_forms": {
+        "masculine": "должен",
+        "feminine": "должна",
+        "neuter": "должно",
+        "plural": "должны"
+      }
+    },
+    "sense_group": "ru:должен:adjective"
+  },
+  {
+    "id": "ru:nuzhno:adverb",
+    "word": "нужно",
+    "theme": "grammar",
+    "sub_theme": "auxiliaries_modals",
+    "transliteration": "nuzhno",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Выражает необходимость сделать что-либо."
+        ],
+        "examples": [
+          "Мне нужно закончить работу сегодня."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "pos": "adverb",
+    "sense_group": "ru:нужно:adverb"
+  },
+  {
+    "id": "ru:nado:adverb",
+    "word": "надо",
+    "theme": "grammar",
+    "sub_theme": "auxiliaries_modals",
+    "transliteration": "nado",
+    "no_emoji": true,
+    "no_antonym": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Выражает обязательность или потребность."
+        ],
+        "examples": [
+          "Мне надо идти домой."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "pos": "adverb",
+    "sense_group": "ru:надо:adverb"
+  },
+  {
+    "id": "ru:mozhno:adverb",
+    "word": "можно",
+    "theme": "grammar",
+    "sub_theme": "auxiliaries_modals",
+    "transliteration": "mozhno",
+    "no_emoji": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Выражает разрешение на действие."
+        ],
+        "examples": [
+          "Здесь можно фотографировать."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "pos": "adverb",
+    "sense_group": "ru:можно:adverb",
+    "antonym_ids": [
+      "ru:nelzya:adverb"
+    ]
+  },
+  {
+    "id": "ru:nelzya:adverb",
+    "word": "нельзя",
+    "theme": "grammar",
+    "sub_theme": "auxiliaries_modals",
+    "transliteration": "nelzya",
+    "no_emoji": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Выражает запрет на действие."
+        ],
+        "examples": [
+          "Здесь нельзя курить."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "pos": "adverb",
+    "sense_group": "ru:нельзя:adverb",
+    "antonym_ids": [
+      "ru:mozhno:adverb"
+    ]
+  },
+  {
+    "id": "ru:zamok:noun",
+    "word": "замок",
+    "language": "ru",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "concept": "en:lock:noun",
+    "theme": "housing",
+    "sub_theme": "home_fixtures",
+    "gender": "masculine",
+    "countability": "countable",
+    "plural_form": "замки",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Устройство для закрытия двери."
+        ],
+        "examples": [
+          "Замок на двери сломан."
+        ]
+      },
+      "A2": {
+        "definitions": [
+          "Устройство для закрытия двери."
+        ],
+        "examples": [
+          "Замок на двери сломан."
+        ]
+      },
+      "B2": {
+        "definitions": [
+          "Устройство для закрытия двери."
+        ],
+        "examples": [
+          "Замок на двери сломан."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "transliteration": "zamok",
+    "animacy": "inanimate",
+    "no_emoji": true,
+    "no_antonym": true,
+    "pos": "noun",
+    "sense_group": "ru:замок:noun"
+  },
+  {
     "id": "ru:delat:verb",
     "word": "делать",
     "level": "A1",
@@ -21,7 +245,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:sdelat:verb",
       "COSYtools:ru-spryazhenie:делать"
@@ -88,7 +312,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "prepositions": [
       {
         "preposition": "в",
@@ -130,7 +354,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:priiti:verb",
       "COSYtools:ru-spryazhenie:приходить"
@@ -165,7 +389,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:хотеть"
     ],
@@ -178,71 +402,6 @@
     "aspect": "imperfective",
     "pos": "verb",
     "sense_group": "ru:хотеть:verb"
-  },
-  {
-    "id": "ru:lyubit:verb",
-    "word": "любить",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "transliteration": "lyubit",
-    "emoji": "❤️",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Чувствовать глубокую привязанность и симпатию."
-        ],
-        "examples": [
-          "Дети очень любят свою добрую маму."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:любить"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:любить:verb",
-    "antonym_ids": [
-      "ru:nenavidet:verb"
-    ]
-  },
-  {
-    "id": "ru:nravitsya:verb",
-    "word": "нравиться",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "transliteration": "nravitsya",
-    "emoji": "👍",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Вызывать приятное впечатление у кого-либо."
-        ],
-        "examples": [
-          "Мне очень нравится эта красивая книга."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:нравиться:verb"
   },
   {
     "id": "ru:pokupat:verb",
@@ -265,7 +424,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:kupit:verb",
       "COSYtools:ru-spryazhenie:покупать"
@@ -304,7 +463,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:платить"
     ],
@@ -344,7 +503,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:открывать"
     ],
@@ -381,7 +540,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🆘",
     "no_antonym": true,
     "related_forms": [
@@ -391,41 +550,6 @@
     "aspect": "imperfective",
     "pos": "verb",
     "sense_group": "ru:нуждаться:verb"
-  },
-  {
-    "id": "ru:nenavidet:verb",
-    "word": "ненавидеть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "nenavidet",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать сильную неприязнь."
-        ],
-        "examples": [
-          "Я ненавижу холодную погоду."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "negative_feelings",
-    "updated": "2026-12-11",
-    "emoji": "😡",
-    "no_antonym": true,
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:ненавидеть"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:ненавидеть:verb"
   },
   {
     "id": "ru:byt:verb",
@@ -449,7 +573,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:быть"
     ],
@@ -480,7 +604,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "collocations": [
       "иметь значение",
       "иметь право",
@@ -515,7 +639,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-18",
+    "updated": "2026-12-28",
     "emoji": "🛠️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -551,7 +675,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-18",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:нести"
     ],
@@ -587,7 +711,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-17",
+    "updated": "2026-12-28",
     "emoji": "🏆",
     "transitivity": "prepositional",
     "valency": [
@@ -601,689 +725,6 @@
       "ru:teryat:verb"
     ],
     "replaces": "преобладать"
-  },
-  {
-    "id": "ru:izuchat:verb",
-    "word": "изучать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "izuchat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Осваивать знания."
-        ],
-        "examples": [
-          "Я изучаю русский язык уже год."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:изучать"
-    ],
-    "updated": "2026-12-18",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:изучать:verb",
-    "antonym_ids": [
-      "ru:zabyvat:verb"
-    ],
-    "replaces": "изучать",
-    "sense_index": 1
-  },
-  {
-    "id": "ru:obozhat:verb",
-    "word": "обожать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "obozhat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Очень сильно любить кого-либо или что-либо."
-        ],
-        "examples": [
-          "Я обожаю путешествовать."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "concept": "feelings.emotions.adore",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "no_emoji": true,
-    "transitivity": "complex_transitive",
-    "valency": [
-      "sb/sth",
-      "to-infinitive"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:обожать:verb"
-  },
-  {
-    "id": "ru:ne-nravitsya:phrase",
-    "word": "не нравиться",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "ne nravitsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Не вызывать симпатии или одобрения."
-        ],
-        "examples": [
-          "Мне не нравится холодная погода."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "concept": "feelings.emotions.dislike",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "no_emoji": true,
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:не-нравиться:verb"
-  },
-  {
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "id": "ru:ubirat:verb",
-    "word": "убирать",
-    "form": "verb",
-    "transliteration": "ubirat",
-    "emoji": "🧹",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Делать помещение чистым."
-        ],
-        "examples": [
-          "Я убираю комнату по субботам."
-        ]
-      }
-    },
-    "theme": "housing",
-    "sub_theme": "chores",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:убирать"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:убирать:verb"
-  },
-  {
-    "id": "ru:podnimite-ruku:phrase",
-    "word": "поднимите руку",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "podnimite ruku",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Поднять руку чтобы задать вопрос в классе."
-        ],
-        "examples": [
-          "Поднимите руку если у вас есть вопрос."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "✋",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:поднимите-руку:verb"
-  },
-  {
-    "id": "ru:otkroite-knigu:phrase",
-    "word": "откройте книгу",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "otkroite knigu",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Открыть учебник на нужной странице."
-        ],
-        "examples": [
-          "Откройте книгу на странице десять."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "📖",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:откройте-книгу:verb"
-  },
-  {
-    "id": "ru:zakroite-knigu:phrase",
-    "word": "закройте книгу",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "zakroite knigu",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Закрыть учебник после окончания задания."
-        ],
-        "examples": [
-          "Закройте книгу сейчас пожалуйста."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "📕",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:закройте-книгу:verb"
-  },
-  {
-    "id": "ru:slushaite-vnimatelno:phrase",
-    "word": "слушайте внимательно",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "slushaite vnimatelno",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Слушать учителя с большим вниманием."
-        ],
-        "examples": [
-          "Слушайте внимательно первое предложение."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "👂",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:слушайте-внимательно:verb"
-  },
-  {
-    "id": "ru:povtorite-za-mnoi:phrase",
-    "word": "повторите за мной",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "povtorite za mnoi",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Произнести снова те же слова."
-        ],
-        "examples": [
-          "Повторите за мной громко."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "🔁",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:повторите-за-мной:verb"
-  },
-  {
-    "id": "ru:soblyudaite-tishinu:phrase",
-    "word": "соблюдайте тишину",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "soblyudaite tishinu",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Не разговаривать во время теста."
-        ],
-        "examples": [
-          "Соблюдайте тишину в классе сейчас."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "emoji": "🤫",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:соблюдайте-тишину:verb",
-    "unresolved_antonyms": [
-      "говорите"
-    ]
-  },
-  {
-    "id": "ru:napishite-na-doske:phrase",
-    "word": "напишите на доске",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "napishite na doske",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Написать правильный ответ на доске."
-        ],
-        "examples": [
-          "Напишите слово на доске."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "📝",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:напишите-на-доске:verb"
-  },
-  {
-    "id": "ru:prochitaitie-tekst:phrase",
-    "word": "прочитайте текст",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "prochitaite tekst",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Прочитать слова на странице."
-        ],
-        "examples": [
-          "Прочитайте текст с большим вниманием."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "📖",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:прочитайте-текст:verb"
-  },
-  {
-    "id": "ru:rabotaitie-v-parakh:phrase",
-    "word": "работайте в парах",
-    "language": "ru",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "rabotaite v parakh",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Выполнять упражнение вместе с другом."
-        ],
-        "examples": [
-          "Работайте в парах над этим упражнением."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "👥",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "ru:работайте-в-парах:verb"
-  },
-  {
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "id": "ru:povtorit:verb",
-    "word": "повторить",
-    "form": "verb",
-    "transliteration": "povtorit",
-    "emoji": "🔁",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Сказать или сделать ещё раз."
-        ],
-        "examples": [
-          "Повторите, пожалуйста, последнее слово."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "general",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:повторить"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "perfective",
-    "pos": "verb",
-    "sense_group": "ru:повторить:verb"
-  },
-  {
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "id": "ru:proiznosit:verb",
-    "word": "произносить",
-    "form": "verb",
-    "transliteration": "proiznosit",
-    "emoji": "🗣️",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Говорить слово вслух."
-        ],
-        "examples": [
-          "Как произносить это слово?"
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "general",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:произносить"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:произносить:verb"
-  },
-  {
-    "id": "ru:rezat:verb",
-    "word": "резать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "rezat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Разделять на части чем-то острым."
-        ],
-        "examples": [
-          "Мама режет хлеб на куски."
-        ]
-      }
-    },
-    "theme": "food",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "✂️",
-    "no_antonym": true,
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:резать"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:резать:verb"
-  },
-  {
-    "id": "ru:obedat:verb",
-    "word": "обедать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "obedat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Принимать пищу в середине дня."
-        ],
-        "examples": [
-          "Мы обедаем в кафе каждый день."
-        ]
-      }
-    },
-    "theme": "food",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "tags": [
-      "spoken"
-    ],
-    "no_antonym": true,
-    "emoji": "🍲",
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:обедать:verb"
-  },
-  {
-    "id": "ru:uzhinat:verb",
-    "word": "ужинать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "uzhinat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Принимать пищу вечером."
-        ],
-        "examples": [
-          "Семья ужинает вместе в семь часов."
-        ]
-      }
-    },
-    "theme": "food",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "tags": [
-      "spoken"
-    ],
-    "no_antonym": true,
-    "emoji": "🍽️",
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:ужинать:verb"
-  },
-  {
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "id": "ru:merit:verb",
-    "word": "мерить",
-    "form": "verb",
-    "transliteration": "merit",
-    "emoji": "📐",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Определять размер одежды или обуви."
-        ],
-        "examples": [
-          "Перед покупкой нужно мерить обувь."
-        ]
-      }
-    },
-    "theme": "clothing",
-    "sub_theme": "general",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:мерить"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:мерить:verb"
-  },
-  {
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "id": "ru:podkhodit:verb",
-    "word": "подходить",
-    "form": "verb",
-    "transliteration": "podkhodit",
-    "emoji": "✅",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Быть нужного размера или качества."
-        ],
-        "examples": [
-          "Этот размер мне подходит."
-        ]
-      }
-    },
-    "theme": "clothing",
-    "sub_theme": "general",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:подходить"
-    ],
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:подходить:verb"
-  },
-  {
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "id": "ru:otpravit:verb",
-    "word": "отправить",
-    "form": "verb",
-    "transliteration": "otpravit",
-    "emoji": "📤",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Дать письму или файлу уйти адресату."
-        ],
-        "examples": [
-          "Я отправил вам фото вчера."
-        ]
-      }
-    },
-    "theme": "technology",
-    "sub_theme": "general",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:отправить"
-    ],
-    "transitivity": "ditransitive",
-    "valency": [
-      "sth to sb"
-    ],
-    "governs_case": [
-      "accusative",
-      "dative"
-    ],
-    "aspect": "perfective",
-    "pos": "verb",
-    "sense_group": "ru:отправить:verb"
-  },
-  {
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "id": "ru:nazhat:verb",
-    "word": "нажать",
-    "form": "verb",
-    "transliteration": "nazhat",
-    "emoji": "👆",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Надавить пальцем на кнопку."
-        ],
-        "examples": [
-          "Нажмите зелёную кнопку."
-        ]
-      }
-    },
-    "theme": "technology",
-    "sub_theme": "general",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:нажать"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "perfective",
-    "pos": "verb",
-    "sense_group": "ru:нажать:verb"
   },
   {
     "id": "ru:zasypat:verb",
@@ -1305,7 +746,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "verb",
     "sense_group": "ru:засыпать:verb",
@@ -1338,7 +779,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "verb",
     "sense_group": "ru:молчать:verb",
@@ -1373,7 +814,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1405,7 +846,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sb"
@@ -1436,7 +877,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1471,7 +912,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:выбирать"
     ],
@@ -1505,7 +946,7 @@
     "theme": "actions",
     "sub_theme": "general",
     "concept": "actions.daily_life.would_like",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -1516,7 +957,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "id": "ru:otmechat:verb",
     "word": "отмечать",
@@ -1551,7 +992,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "id": "ru:poprobovat:verb",
     "word": "попробовать",
@@ -1604,7 +1045,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:delat:verb",
       "COSYtools:ru-spryazhenie:сделать"
@@ -1640,7 +1081,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:idti:verb"
     ],
@@ -1670,7 +1111,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:prikhodit:verb"
     ],
@@ -1704,7 +1145,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:мочь"
     ],
@@ -1735,7 +1176,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:знать"
     ],
@@ -1770,7 +1211,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:uvidet:verb",
       "COSYtools:ru-spryazhenie:видеть"
@@ -1806,7 +1247,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:videt:verb",
       "COSYtools:ru-spryazhenie:увидеть"
@@ -1841,7 +1282,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "prepositions": [
       {
         "preposition": "с",
@@ -1886,7 +1327,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:govorit:verb",
       "COSYtools:ru-spryazhenie:сказать"
@@ -1925,7 +1366,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:syest:verb",
       "COSYtools:ru-spryazhenie:есть"
@@ -1958,7 +1399,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:est:verb",
       "COSYtools:ru-spryazhenie:съесть"
@@ -1995,7 +1436,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:vypit:verb",
       "COSYtools:ru-spryazhenie:пить"
@@ -2032,7 +1473,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:pit:verb",
       "COSYtools:ru-spryazhenie:выпить"
@@ -2067,7 +1508,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:спать"
     ],
@@ -2101,7 +1542,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:жить"
     ],
@@ -2131,7 +1572,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:работать"
     ],
@@ -2166,7 +1607,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "imperfective",
     "pos": "verb",
@@ -2194,7 +1635,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:prochitat:verb",
       "COSYtools:ru-spryazhenie:читать"
@@ -2257,7 +1698,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:chitat:verb",
       "COSYtools:ru-spryazhenie:прочитать"
@@ -2293,7 +1734,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "derivations": [
       {
         "term": "записать",
@@ -2345,7 +1786,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:pisat:verb",
       "COSYtools:ru-spryazhenie:написать"
@@ -2381,7 +1822,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "prepositions": [
       {
         "preposition": "в",
@@ -2423,7 +1864,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:послушать"
     ],
@@ -2458,7 +1899,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "prepositions": [
       {
         "preposition": "на",
@@ -2526,7 +1967,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:посмотреть"
     ],
@@ -2561,7 +2002,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:ponyat:verb",
       "COSYtools:ru-spryazhenie:понимать"
@@ -2597,7 +2038,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:ponimat:verb",
       "COSYtools:ru-spryazhenie:понять"
@@ -2633,7 +2074,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "prepositions": [
       {
         "preposition": "о",
@@ -2697,7 +2138,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:dumat:verb",
       "COSYtools:ru-spryazhenie:подумать"
@@ -2728,7 +2169,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "ru:pokupat:verb",
       "COSYtools:ru-spryazhenie:купить"
@@ -2766,7 +2207,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:продавать"
     ],
@@ -2803,7 +2244,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:продать"
     ],
@@ -2840,7 +2281,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:закрывать"
     ],
@@ -2878,7 +2319,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:давать"
     ],
@@ -2924,7 +2365,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:брать"
     ],
@@ -2968,7 +2409,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:ходить"
     ],
@@ -3000,7 +2441,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:бегать"
     ],
@@ -3032,7 +2473,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "imperfective",
     "pos": "verb",
@@ -3060,7 +2501,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "perfective",
     "pos": "verb",
@@ -3087,7 +2528,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:начинать"
     ],
@@ -3125,7 +2566,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:заканчивать"
     ],
@@ -3141,107 +2582,6 @@
     "antonym_ids": [
       "ru:nachinat:verb"
     ]
-  },
-  {
-    "id": "ru:igrat:verb",
-    "word": "играть",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "leisure",
-    "sub_theme": "games_hobbies",
-    "transliteration": "igrat",
-    "emoji": "🎮",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Проводить время в играх и забавах."
-        ],
-        "examples": [
-          "Дети любят играть в большой футбол."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:играть"
-    ],
-    "transitivity": "prepositional",
-    "valency": [
-      "in sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:играть:verb"
-  },
-  {
-    "id": "ru:pet:verb",
-    "word": "петь",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "leisure",
-    "sub_theme": "entertainment_arts",
-    "transliteration": "pet",
-    "emoji": "🎤",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Исполнять музыкальные звуки голосом."
-        ],
-        "examples": [
-          "Девочка красиво поёт весёлую детскую песню."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:петь"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:петь:verb"
-  },
-  {
-    "id": "ru:tantsevat:verb",
-    "word": "танцевать",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "leisure",
-    "sub_theme": "entertainment_arts",
-    "transliteration": "tantsevat",
-    "emoji": "💃",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Двигаться ритмично под звучащую музыку."
-        ],
-        "examples": [
-          "Они любят танцевать на весёлом празднике."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:танцевать"
-    ],
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:танцевать:verb"
   },
   {
     "id": "ru:zhdat:verb",
@@ -3265,7 +2605,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:ждать"
     ],
@@ -3309,7 +2649,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:искать"
     ],
@@ -3346,7 +2686,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:находить"
     ],
@@ -3383,7 +2723,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sb/sth"
@@ -3416,7 +2756,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "prepositions": [
       {
         "preposition": "о",
@@ -3464,7 +2804,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "prepositions": [
       {
         "preposition": "на",
@@ -3505,7 +2845,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:помогать"
     ],
@@ -3536,7 +2876,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:помнить"
     ],
@@ -3573,7 +2913,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:забывать"
     ],
@@ -3612,7 +2952,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:чувствовать"
     ],
@@ -3647,7 +2987,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "imperfective",
     "pos": "verb",
@@ -3677,7 +3017,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "perfective",
     "pos": "verb",
@@ -3707,7 +3047,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "imperfective",
     "pos": "verb",
@@ -3737,7 +3077,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "perfective",
     "pos": "verb",
@@ -3767,7 +3107,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "imperfective",
     "pos": "verb",
@@ -3797,7 +3137,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "perfective",
     "pos": "verb",
@@ -3827,7 +3167,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:выходить"
     ],
@@ -3860,7 +3200,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "perfective",
     "pos": "verb",
@@ -3890,7 +3230,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:стоять"
     ],
@@ -3923,7 +3263,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "imperfective",
     "pos": "verb",
@@ -3954,7 +3294,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:падать"
     ],
@@ -3986,7 +3326,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-18",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -4020,7 +3360,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:готовить"
     ],
@@ -4055,7 +3395,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:чистить"
     ],
@@ -4090,7 +3430,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:мыть"
     ],
@@ -4125,7 +3465,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -4157,7 +3497,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:летать"
     ],
@@ -4189,7 +3529,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:плавать"
     ],
@@ -4198,72 +3538,6 @@
     "transitivity": "intransitive",
     "pos": "verb",
     "sense_group": "ru:плавать:verb"
-  },
-  {
-    "id": "ru:smeyatsya:verb",
-    "word": "смеяться",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "transliteration": "smeyatsya",
-    "emoji": "😄",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Издавать весёлые звуки при радости."
-        ],
-        "examples": [
-          "Дети громко смеются во время игры."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:смеяться"
-    ],
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:смеяться:verb",
-    "antonym_ids": [
-      "ru:plakat:verb"
-    ]
-  },
-  {
-    "id": "ru:plakat:verb",
-    "word": "плакать",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "theme": "emotions",
-    "sub_theme": "negative_feelings",
-    "transliteration": "plakat",
-    "emoji": "😭",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Проливать слёзы от боли или печали."
-        ],
-        "examples": [
-          "Маленький ребёнок плачет от сильной боли."
-        ]
-      }
-    },
-    "language": "ru",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:плакать"
-    ],
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:плакать:verb",
-    "antonym_ids": [
-      "ru:smeyatsya:verb"
-    ]
   },
   {
     "id": "ru:menyat:verb",
@@ -4287,7 +3561,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:менять"
     ],
@@ -4322,7 +3596,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:учить"
     ],
@@ -4356,7 +3630,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📥",
     "no_antonym": true,
     "related_forms": [
@@ -4391,7 +3665,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🎯",
     "no_antonym": true,
     "related_forms": [
@@ -4426,7 +3700,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📽️",
     "no_antonym": true,
     "related_forms": [
@@ -4464,7 +3738,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📦",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4496,7 +3770,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📉",
     "related_forms": [
       "COSYtools:ru-spryazhenie:терять"
@@ -4538,7 +3812,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🗣️",
     "no_antonym": true,
     "related_forms": [
@@ -4576,7 +3850,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "💬",
     "no_antonym": true,
     "transitivity": "intransitive",
@@ -4604,7 +3878,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🚶",
     "no_antonym": true,
     "related_forms": [
@@ -4635,7 +3909,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🚪",
     "no_antonym": true,
     "transitivity": "intransitive",
@@ -4663,7 +3937,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📦",
     "no_antonym": true,
     "transitivity": "intransitive",
@@ -4691,7 +3965,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🔙",
     "no_antonym": true,
     "transitivity": "intransitive",
@@ -4719,7 +3993,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "💸",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4730,34 +4004,6 @@
     "aspect": "imperfective",
     "pos": "verb",
     "sense_group": "ru:тратить:verb"
-  },
-  {
-    "id": "ru:naslazhdatsya:verb",
-    "word": "наслаждаться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "naslazhdatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Получать удовольствие от чего-либо."
-        ],
-        "examples": [
-          "Мы наслаждаемся тишиной в парке."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
-    "emoji": "😊",
-    "no_antonym": true,
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:наслаждаться:verb"
   },
   {
     "id": "ru:slyshat:verb",
@@ -4779,7 +4025,7 @@
     },
     "theme": "actions",
     "sub_theme": "mental_cognition",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "👂",
     "no_antonym": true,
     "related_forms": [
@@ -4814,7 +4060,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🛑",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -4846,7 +4092,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "➕",
     "no_antonym": true,
     "related_forms": [
@@ -4860,36 +4106,6 @@
     "aspect": "imperfective",
     "pos": "verb",
     "sense_group": "ru:добавлять:verb"
-  },
-  {
-    "id": "ru:umirat:verb",
-    "word": "умирать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "umirat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Прекращать жить."
-        ],
-        "examples": [
-          "Зимой некоторые растения умирают без света."
-        ]
-      }
-    },
-    "theme": "health",
-    "sub_theme": "conditions",
-    "updated": "2026-12-11",
-    "emoji": "⚰️",
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:умирать:verb",
-    "antonym_ids": [
-      "ru:zhit:verb"
-    ]
   },
   {
     "id": "ru:posylat:verb",
@@ -4911,7 +4127,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "✉️",
     "no_antonym": true,
     "transitivity": "ditransitive",
@@ -4946,7 +4162,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🏔️",
     "no_antonym": true,
     "transitivity": "ambitransitive",
@@ -4974,7 +4190,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🚜",
     "transitivity": "transitive",
     "valency": [
@@ -5008,7 +4224,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🛒",
     "transitivity": "transitive",
     "valency": [
@@ -5020,39 +4236,6 @@
     "sense_group": "ru:толкать:verb",
     "antonym_ids": [
       "ru:tyanut:verb"
-    ]
-  },
-  {
-    "id": "ru:ulybatsya:verb",
-    "word": "улыбаться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "ulybatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Делать счастливое выражение лица ртом."
-        ],
-        "examples": [
-          "Она улыбается своим друзьям."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
-    "emoji": "😊",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:улыбаться"
-    ],
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:улыбаться:verb",
-    "antonym_ids": [
-      "ru:plakat:verb"
     ]
   },
   {
@@ -5075,7 +4258,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🦘",
     "no_antonym": true,
     "related_forms": [
@@ -5106,7 +4289,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "👨‍🏫",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -5138,7 +4321,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🚆",
     "no_antonym": true,
     "pos": "verb",
@@ -5146,66 +4329,6 @@
     "unit_type": "collocation",
     "aspect": "imperfective",
     "sense_group": "ru:ездить-на-работу:verb"
-  },
-  {
-    "id": "ru:snimat:verb",
-    "word": "снимать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "snimat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Платить деньги за пользование домом или квартирой, принадлежащей кому-то другому."
-        ],
-        "examples": [
-          "Мы снимаем небольшую квартиру в центре."
-        ]
-      }
-    },
-    "theme": "housing",
-    "sub_theme": "daily_life",
-    "updated": "2026-12-11",
-    "emoji": "🏠",
-    "no_antonym": true,
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:снимать:verb"
-  },
-  {
-    "id": "ru:trenirovatsya:verb",
-    "word": "тренироваться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "trenirovatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Заниматься физической активностью, чтобы оставаться здоровым."
-        ],
-        "examples": [
-          "Он тренируется в спортзале три раза в неделю."
-        ]
-      }
-    },
-    "theme": "sports",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "🏋️",
-    "no_antonym": true,
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:тренироваться:verb"
   },
   {
     "id": "ru:naveshchat:verb",
@@ -5227,7 +4350,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🏘️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -5238,99 +4361,6 @@
     "aspect": "imperfective",
     "pos": "verb",
     "sense_group": "ru:навещать:verb"
-  },
-  {
-    "id": "ru:bronirovat:verb",
-    "word": "бронировать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "bronirovat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Резервировать место, билет или услугу заранее."
-        ],
-        "examples": [
-          "Я бронирую номер в гостинице заранее."
-        ]
-      }
-    },
-    "theme": "travel",
-    "sub_theme": "transit_booking",
-    "updated": "2026-12-11",
-    "emoji": "📖",
-    "no_antonym": true,
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:бронировать:verb"
-  },
-  {
-    "id": "ru:sobirat-veshchi:verb",
-    "word": "собирать вещи",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "sobirat veshchi",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Складывать предметы в сумку или чемодан для поездки."
-        ],
-        "examples": [
-          "Она собирает вещи перед поездкой."
-        ]
-      }
-    },
-    "theme": "travel",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "🎒",
-    "no_antonym": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "unit_type": "collocation",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "sense_group": "ru:собирать-вещи:verb"
-  },
-  {
-    "id": "ru:skuchat:verb",
-    "word": "скучать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "skuchat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Грустить об отсутствии кого-либо или испытывать скуку."
-        ],
-        "examples": [
-          "Я скучаю по своей семье."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "negative_feelings",
-    "updated": "2026-12-11",
-    "emoji": "😢",
-    "no_antonym": true,
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:скучать:verb"
   },
   {
     "id": "ru:zakazyvat:verb",
@@ -5352,7 +4382,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📦",
     "no_antonym": true,
     "related_forms": [
@@ -5387,7 +4417,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "❔",
     "no_antonym": true,
     "transitivity": "intransitive",
@@ -5417,7 +4447,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "motion_type": "multidirectional",
     "aspect": "imperfective",
     "transitivity": "transitive",
@@ -5427,104 +4457,6 @@
     "governs_case": "accusative",
     "pos": "verb",
     "sense_group": "ru:носить:verb"
-  },
-  {
-    "id": "ru:puteshestvovat:verb",
-    "word": "путешествовать",
-    "form": "verb",
-    "theme": "travel",
-    "sub_theme": "general",
-    "transliteration": "puteshestvovat",
-    "emoji": "✈️",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Совершать поездки по разным дальним странам."
-        ],
-        "examples": [
-          "Летом мы любим путешествовать по красивым древним городам."
-        ]
-      }
-    },
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:путешествовать"
-    ],
-    "transitivity": "intransitive",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:путешествовать:verb"
-  },
-  {
-    "id": "ru:risovat:verb",
-    "word": "рисовать",
-    "form": "verb",
-    "theme": "leisure",
-    "sub_theme": "entertainment_arts",
-    "transliteration": "risovat",
-    "emoji": "🎨",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Изображать предметы красками и карандашом."
-        ],
-        "examples": [
-          "Девочка любит рисовать цветными карандашами в альбоме."
-        ]
-      }
-    },
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:рисовать"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:рисовать:verb"
-  },
-  {
-    "id": "ru:fotografirovat:verb",
-    "word": "фотографировать",
-    "form": "verb",
-    "theme": "leisure",
-    "sub_theme": "entertainment_arts",
-    "transliteration": "fotografirovat",
-    "emoji": "📷",
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Делать снимки предметов на фотоаппарат."
-        ],
-        "examples": [
-          "Туристы начинают фотографировать старинные здания в городе."
-        ]
-      }
-    },
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-11",
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth"
-    ],
-    "governs_case": "accusative",
-    "aspect": "imperfective",
-    "pos": "verb",
-    "sense_group": "ru:фотографировать:verb"
   },
   {
     "id": "ru:prosypatsya:verb",
@@ -5547,7 +4479,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "imperfective",
     "pos": "verb",
@@ -5577,7 +4509,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:вставать"
     ],
@@ -5611,7 +4543,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:ru-spryazhenie:звонить"
     ],
@@ -5642,7 +4574,7 @@
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "aspect": "perfective",
     "pos": "verb",
@@ -5669,3472 +4601,13 @@
     "theme": "actions",
     "sub_theme": "general",
     "concept": "actions.daily_life.have_to",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "intransitive",
     "aspect": "imperfective",
     "pos": "verb",
     "sense_group": "ru:приходиться:verb"
-  },
-  {
-    "id": "ru:boyatsya:verb",
-    "word": "бояться",
-    "form": "verb",
-    "theme": "emotions",
-    "sub_theme": "negative_feelings",
-    "transliteration": "boyatsya",
-    "no_emoji": true,
-    "no_antonym": true,
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать страх перед чем-либо."
-        ],
-        "examples": [
-          "Дети боятся темноты."
-        ]
-      }
-    },
-    "language": "ru",
-    "level": "A1",
-    "introduced_at": "A1",
-    "updated": "2026-12-13",
-    "pos": "verb",
-    "is_irregular": true,
-    "conjugation_class": "1st_conj",
-    "auxiliary": "быть",
-    "aspect": "imperfective",
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "genitive",
-    "related_forms": [
-      "ru:strakh:noun"
-    ],
-    "sense_group": "ru:бояться:verb"
-  },
-  {
-    "id": "ru:radovatsya:verb",
-    "word": "радоваться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "radovatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать радость."
-        ],
-        "examples": [
-          "Дети радуются первому снегу."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:радоваться"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:радоваться:verb",
-    "antonym_ids": [
-      "ru:grustit:verb"
-    ]
-  },
-  {
-    "id": "ru:zvat:verb",
-    "word": "звать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "zvat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Окликивать кого-либо."
-        ],
-        "examples": [
-          "Мама зовёт детей домой."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:звать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:звать:verb",
-    "unresolved_antonyms": [
-      "прогонять"
-    ]
-  },
-  {
-    "id": "ru:otdavat:verb",
-    "word": "отдавать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "otdavat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Возвращать вещь."
-        ],
-        "examples": [
-          "Он отдаёт долги вовремя."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:отдавать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:отдавать:verb",
-    "unresolved_antonyms": [
-      "забирать"
-    ]
-  },
-  {
-    "id": "ru:byvat:verb",
-    "word": "бывать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "byvat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Находиться где-либо время от времени."
-        ],
-        "examples": [
-          "Я часто бываю в библиотеке."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:бывать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:бывать:verb",
-    "no_antonym": true
-  },
-  {
-    "id": "ru:zanimatsya:verb",
-    "word": "заниматься",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "zanimatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Уделять время учебе."
-        ],
-        "examples": [
-          "Я занимаюсь спортом три раза в неделю."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:заниматься"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:заниматься:verb",
-    "antonym_ids": [
-      "ru:bezdelnichat:verb"
-    ]
-  },
-  {
-    "id": "ru:shagat:verb",
-    "word": "шагать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "shagat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Идти шагами."
-        ],
-        "examples": [
-          "Он шагает по улице."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:шагать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:шагать:verb",
-    "antonym_ids": [
-      "ru:stoyat:verb"
-    ]
-  },
-  {
-    "id": "ru:ekhat:verb",
-    "word": "ехать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "ekhat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Двигаться на транспорте."
-        ],
-        "examples": [
-          "Мы едем на поезде в Москву."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:ехать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:ехать:verb",
-    "antonym_ids": [
-      "ru:idti:verb"
-    ]
-  },
-  {
-    "id": "ru:plyt:verb",
-    "word": "плыть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "plyt",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Двигаться по воде."
-        ],
-        "examples": [
-          "Мы плывём к другому берегу."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:плыть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:плыть:verb",
-    "unresolved_antonyms": [
-      "тонуть"
-    ]
-  },
-  {
-    "id": "ru:porabotat:verb",
-    "word": "поработать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "porabotat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Заниматься трудом."
-        ],
-        "examples": [
-          "Я поработал над проектом два часа."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поработать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:поработать:verb",
-    "antonym_ids": [
-      "ru:otdykhat:verb"
-    ]
-  },
-  {
-    "id": "ru:otdokhnut:verb",
-    "word": "отдохнуть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "otdokhnut",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Проводить время в покое."
-        ],
-        "examples": [
-          "Мы отдохнули на море неделю."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:отдохнуть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:отдохнуть:verb",
-    "antonym_ids": [
-      "ru:rabotat:verb"
-    ]
-  },
-  {
-    "id": "ru:uznat:verb",
-    "word": "узнать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "uznat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Иметь сведения о чём-либо."
-        ],
-        "examples": [
-          "Я узнал новость из газеты."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:узнать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:узнать:verb",
-    "unresolved_antonyms": [
-      "не знать"
-    ]
-  },
-  {
-    "id": "ru:pozavtrakat:verb",
-    "word": "позавтракать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pozavtrakat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Принимать утреннюю пищу."
-        ],
-        "examples": [
-          "Мы позавтракали на террасе."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:позавтракать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:позавтракать:verb",
-    "unresolved_antonyms": [
-      "голодать"
-    ]
-  },
-  {
-    "id": "ru:poobedat:verb",
-    "word": "пообедать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poobedat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Принимать дневную пищу."
-        ],
-        "examples": [
-          "Мы пообедали в кафе."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:пообедать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:пообедать:verb",
-    "unresolved_antonyms": [
-      "голодать"
-    ]
-  },
-  {
-    "id": "ru:pouzhinat:verb",
-    "word": "поужинать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pouzhinat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Принимать вечернюю пищу."
-        ],
-        "examples": [
-          "Мы поужинали в ресторане."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поужинать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:поужинать:verb",
-    "unresolved_antonyms": [
-      "голодать"
-    ]
-  },
-  {
-    "id": "ru:pogulyat:verb",
-    "word": "погулять",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pogulyat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Совершать прогулку."
-        ],
-        "examples": [
-          "Мы погуляли по парку после обеда."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:погулять"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:погулять:verb",
-    "unresolved_antonyms": [
-      "сидеть дома"
-    ]
-  },
-  {
-    "id": "ru:poigrat:verb",
-    "word": "поиграть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poigrat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Заниматься игрой."
-        ],
-        "examples": [
-          "Дети поиграли в футбол после школы."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поиграть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:поиграть:verb",
-    "antonym_ids": [
-      "ru:rabotat:verb"
-    ]
-  },
-  {
-    "id": "ru:otkryt-perfective:verb",
-    "word": "открыть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "otkryt",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Делать доступным проём."
-        ],
-        "examples": [
-          "Она открыла окно, чтобы проветрить комнату."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:открыть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:открыть:verb",
-    "antonym_ids": [
-      "ru:zakryvat:verb"
-    ]
-  },
-  {
-    "id": "ru:zakryt-perfective:verb",
-    "word": "закрыть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "zakryt",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Затворять проём."
-        ],
-        "examples": [
-          "Закрой, пожалуйста, дверь на ключ."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:закрыть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:закрыть:verb",
-    "antonym_ids": [
-      "ru:otkryvat:verb"
-    ]
-  },
-  {
-    "id": "ru:nachat-perfective:verb",
-    "word": "начать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "nachat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Приступать к действию."
-        ],
-        "examples": [
-          "Мы начали урок вовремя."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:начать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:начать:verb",
-    "antonym_ids": [
-      "ru:zakanchivat:verb"
-    ]
-  },
-  {
-    "id": "ru:pomoch-perfective:verb",
-    "word": "помочь",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pomoch",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Оказывать содействие."
-        ],
-        "examples": [
-          "Помоги мне, пожалуйста, донести сумки."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:помочь"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:помочь:verb",
-    "antonym_ids": [
-      "ru:meshat:verb"
-    ]
-  },
-  {
-    "id": "ru:rasskazat:verb",
-    "word": "рассказать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "rasskazat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Сообщать устно."
-        ],
-        "examples": [
-          "Он рассказал интересную историю."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:рассказать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:рассказать:verb",
-    "antonym_ids": [
-      "ru:molchat:verb"
-    ]
-  },
-  {
-    "id": "ru:pokazat:verb",
-    "word": "показать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pokazat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Представлять взору."
-        ],
-        "examples": [
-          "Покажи мне свою фотографию."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:показать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:показать:verb",
-    "antonym_ids": [
-      "ru:pryatat:verb"
-    ]
-  },
-  {
-    "id": "ru:zabyt-perfective:verb",
-    "word": "забыть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "zabyt",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Утрачивать из памяти."
-        ],
-        "examples": [
-          "Не забудь закрыть окно."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:забыть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:забыть:verb",
-    "antonym_ids": [
-      "ru:pomnit:verb"
-    ]
-  },
-  {
-    "id": "ru:poletat:verb",
-    "word": "полетать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poletat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Передвигаться по воздуху."
-        ],
-        "examples": [
-          "Птицы полетали над полем и сели на дерево."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:полетать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:полетать:verb",
-    "antonym_ids": [
-      "ru:padat:verb"
-    ]
-  },
-  {
-    "id": "ru:pobegat:verb",
-    "word": "побегать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pobegat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Быстро передвигаться ногами."
-        ],
-        "examples": [
-          "Дети побегали по парку и устали."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:побегать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:побегать:verb",
-    "antonym_ids": [
-      "ru:stoyat:verb"
-    ]
-  },
-  {
-    "id": "ru:podozhdat-perfective:verb",
-    "word": "подождать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "podozhdat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Находиться в ожидании."
-        ],
-        "examples": [
-          "Подожди меня пять минут."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:подождать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:подождать:verb",
-    "antonym_ids": [
-      "ru:ukhodit:verb"
-    ]
-  },
-  {
-    "id": "ru:spet:verb",
-    "word": "спеть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "spet",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Исполнять вокальное произведение."
-        ],
-        "examples": [
-          "Она спела красивую песню."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:спеть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "ambitransitive",
-    "sense_group": "ru:спеть:verb",
-    "antonym_ids": [
-      "ru:molchat:verb"
-    ]
-  },
-  {
-    "id": "ru:potantsevat:verb",
-    "word": "потанцевать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "potantsevat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Двигаться под музыку."
-        ],
-        "examples": [
-          "Мы потанцевали на празднике."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:потанцевать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:потанцевать:verb",
-    "antonym_ids": [
-      "ru:stoyat:verb"
-    ]
-  },
-  {
-    "id": "ru:narisovat:verb",
-    "word": "нарисовать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "narisovat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Изображать красками."
-        ],
-        "examples": [
-          "Ребёнок нарисовал дом и солнце."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:нарисовать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:нарисовать:verb",
-    "unresolved_antonyms": [
-      "стирать"
-    ]
-  },
-  {
-    "id": "ru:poteryat:verb",
-    "word": "потерять",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poteryat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Лишаться вещи."
-        ],
-        "examples": [
-          "Он потерял ключи в парке."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:потерять"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:потерять:verb",
-    "antonym_ids": [
-      "ru:nahodit:verb"
-    ]
-  },
-  {
-    "id": "ru:posmeyatsya:verb",
-    "word": "посмеяться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "posmeyatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Выражать радость смехом."
-        ],
-        "examples": [
-          "Мы посмеялись над шуткой."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:посмеяться"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:посмеяться:verb",
-    "antonym_ids": [
-      "ru:plakat:verb"
-    ]
-  },
-  {
-    "id": "ru:poplakat:verb",
-    "word": "поплакать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poplakat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Проливать слёзы."
-        ],
-        "examples": [
-          "Она поплакала и успокоилась."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поплакать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:поплакать:verb",
-    "antonym_ids": [
-      "ru:smeyatsya:verb"
-    ]
-  },
-  {
-    "id": "ru:pomyt:verb",
-    "word": "помыть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pomyt",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Очищать водой."
-        ],
-        "examples": [
-          "Я помыл посуду после ужина."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:помыть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:помыть:verb",
-    "antonym_ids": [
-      "ru:pachkat:verb"
-    ]
-  },
-  {
-    "id": "ru:poschitat:verb",
-    "word": "посчитать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poschitat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Вычислять количество."
-        ],
-        "examples": [
-          "Посчитай, сколько стоит покупка."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:посчитать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:посчитать:verb",
-    "unresolved_antonyms": [
-      "сбиваться"
-    ]
-  },
-  {
-    "id": "ru:pomechtat:verb",
-    "word": "помечтать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pomechtat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Предаваться грёзам."
-        ],
-        "examples": [
-          "Она помечтала о путешествии."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:помечтать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:помечтать:verb",
-    "unresolved_antonyms": [
-      "реализовать"
-    ]
-  },
-  {
-    "id": "ru:poprygat:verb",
-    "word": "попрыгать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poprygat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Совершать прыжки."
-        ],
-        "examples": [
-          "Дети попрыгали на батуте."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:попрыгать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:попрыгать:verb",
-    "antonym_ids": [
-      "ru:sidet:verb"
-    ]
-  },
-  {
-    "id": "ru:upast-perfective:verb",
-    "word": "упасть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "upast",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Опускаться под тяжестью."
-        ],
-        "examples": [
-          "Ребёнок упал на льду."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:упасть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:упасть:verb",
-    "antonym_ids": [
-      "ru:vzletat:verb"
-    ]
-  },
-  {
-    "id": "ru:vstat:verb",
-    "word": "встать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "vstat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Подниматься на ноги."
-        ],
-        "examples": [
-          "Она встала рано утром."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:встать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:встать:verb",
-    "antonym_ids": [
-      "ru:saditsya:verb"
-    ]
-  },
-  {
-    "id": "ru:sest:verb",
-    "word": "сесть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "sest",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Принимать сидячее положение."
-        ],
-        "examples": [
-          "Сядь, пожалуйста, на стул."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:сесть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:сесть:verb",
-    "sense_index": 2,
-    "antonym_ids": [
-      "ru:vstavat:verb"
-    ]
-  },
-  {
-    "id": "ru:lech:verb",
-    "word": "лечь",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "lech",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Принимать горизонтальное положение."
-        ],
-        "examples": [
-          "Я лягу спать через час."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:лечь"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:лечь:verb",
-    "antonym_ids": [
-      "ru:vstavat:verb"
-    ]
-  },
-  {
-    "id": "ru:obradovatsya:verb",
-    "word": "обрадоваться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "obradovatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать радость."
-        ],
-        "examples": [
-          "Она обрадовалась хорошей новости."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:обрадоваться"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:обрадоваться:verb",
-    "antonym_ids": [
-      "ru:grustit:verb"
-    ]
-  },
-  {
-    "id": "ru:ulybnutsya:verb",
-    "word": "улыбнуться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "ulybnutsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Выражать радость мимикой."
-        ],
-        "examples": [
-          "Она улыбнулась мне в ответ."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:улыбнуться"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:улыбнуться:verb",
-    "antonym_ids": [
-      "ru:khmuritsya:verb"
-    ]
-  },
-  {
-    "id": "ru:pozvat:verb",
-    "word": "позвать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pozvat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Окликивать кого-либо."
-        ],
-        "examples": [
-          "Позови детей к столу."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:позвать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:позвать:verb",
-    "unresolved_antonyms": [
-      "прогонять"
-    ]
-  },
-  {
-    "id": "ru:vzyat-perfective:verb",
-    "word": "взять",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "vzyat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Захватывать рукой."
-        ],
-        "examples": [
-          "Он взял книгу со стола."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:взять"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:взять:verb",
-    "antonym_ids": [
-      "ru:davat:verb"
-    ]
-  },
-  {
-    "id": "ru:pozhit:verb",
-    "word": "пожить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pozhit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Находиться в живых."
-        ],
-        "examples": [
-          "Он пожил в деревне всё лето."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:пожить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:пожить:verb",
-    "antonym_ids": [
-      "ru:umirat:verb"
-    ]
-  },
-  {
-    "id": "ru:pobyvat:verb",
-    "word": "побывать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pobyvat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Находиться где-либо время от времени."
-        ],
-        "examples": [
-          "Мы побывали в музее в прошлые выходные."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:побывать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:побывать:verb",
-    "antonym_ids": [
-      "ru:otsutstvovat:verb"
-    ]
-  },
-  {
-    "id": "ru:zakazat:verb",
-    "word": "заказать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "zakazat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Делать заказ."
-        ],
-        "examples": [
-          "Мы заказали пиццу на ужин."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:заказать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:заказать:verb",
-    "antonym_ids": [
-      "ru:otmenyat:verb"
-    ]
-  },
-  {
-    "id": "ru:pozanimatsya:verb",
-    "word": "позаниматься",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pozanimatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Уделять время учебе."
-        ],
-        "examples": [
-          "Я позанимался спортом перед ужином."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:позаниматься"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:позаниматься:verb",
-    "antonym_ids": [
-      "ru:bezdelnichat:verb"
-    ]
-  },
-  {
-    "id": "ru:poiskat:verb",
-    "word": "поискать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poiskat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Стараться найти."
-        ],
-        "examples": [
-          "Я поискал ключи по всей квартире."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поискать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:поискать:verb",
-    "antonym_ids": [
-      "ru:nahodit:verb"
-    ]
-  },
-  {
-    "id": "ru:slomat:verb",
-    "word": "сломать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "slomat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Разрушать предмет."
-        ],
-        "examples": [
-          "Мальчик сломал ветку на прогулке."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:сломать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:сломать:verb",
-    "antonym_ids": [
-      "ru:chinit:verb"
-    ]
-  },
-  {
-    "id": "ru:pomenyat:verb",
-    "word": "поменять",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pomenyat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Делать иным."
-        ],
-        "examples": [
-          "Мы поменяли старую лампу на новую."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поменять"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:поменять:verb",
-    "antonym_ids": [
-      "ru:sokhranyat:verb"
-    ]
-  },
-  {
-    "id": "ru:shagnut:verb",
-    "word": "шагнуть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "shagnut",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Идти шагами."
-        ],
-        "examples": [
-          "Шагни вперёд и не бойся."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:шагнуть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:шагнуть:verb",
-    "antonym_ids": [
-      "ru:stoyat:verb"
-    ]
-  },
-  {
-    "id": "ru:poekhat:verb",
-    "word": "поехать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poekhat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Двигаться на транспорте."
-        ],
-        "examples": [
-          "Мы поехали на дачу утром."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поехать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:поехать:verb",
-    "antonym_ids": [
-      "ru:idti:verb"
-    ]
-  },
-  {
-    "id": "ru:poplyt:verb",
-    "word": "поплыть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poplyt",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Двигаться по воде."
-        ],
-        "examples": [
-          "Лодка поплыла к острову."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поплыть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:поплыть:verb",
-    "unresolved_antonyms": [
-      "тонуть"
-    ]
-  },
-  {
-    "id": "ru:porezat:verb",
-    "word": "порезать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "porezat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Делить ножом."
-        ],
-        "examples": [
-          "Она порезала хлеб ножом."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:порезать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:порезать:verb",
-    "unresolved_antonyms": [
-      "клеить"
-    ]
-  },
-  {
-    "id": "ru:smoch:verb",
-    "word": "смочь",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "smoch",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Иметь физическую или моральную возможность делать что-либо."
-        ],
-        "examples": [
-          "Я смогу прийти завтра."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:смочь"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:смочь:verb",
-    "unresolved_antonyms": [
-      "не мочь"
-    ]
-  },
-  {
-    "id": "ru:pobyt:verb",
-    "word": "побыть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pobyt",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Существовать, находиться где-либо, являться кем-либо."
-        ],
-        "examples": [
-          "Я хочу побыть дома один."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:побыть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:побыть:verb",
-    "antonym_ids": [
-      "ru:otsutstvovat:verb"
-    ]
-  },
-  {
-    "id": "ru:predpochitat:verb",
-    "word": "предпочитать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "predpochitat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Отдавать преимущество."
-        ],
-        "examples": [
-          "Я предпочитаю чай кофе."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:предпочитать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:предпочитать:verb"
-  },
-  {
-    "id": "ru:umyvatsya:verb",
-    "word": "умываться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "umyvatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Мыть себе лицо, руки."
-        ],
-        "examples": [
-          "Он умывается холодной водой."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:умываться"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:умываться:verb"
-  },
-  {
-    "id": "ru:britsya:verb",
-    "word": "бриться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "britsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Срезать волосяной покров."
-        ],
-        "examples": [
-          "Он бреется перед работой."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:бриться"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:бриться:verb"
-  },
-  {
-    "id": "ru:nadevat:verb",
-    "word": "надевать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "nadevat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Помещать одежду на тело."
-        ],
-        "examples": [
-          "Она надевает куртку перед выходом."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:надевать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:надевать:verb"
-  },
-  {
-    "id": "ru:privesti:verb",
-    "word": "привести",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "privesti",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ведя, доставить; стать причиной."
-        ],
-        "examples": [
-          "Он привёл друга на встречу."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:привести"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:привести:verb"
-  },
-  {
-    "id": "ru:saditsya:verb",
-    "word": "садиться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "saditsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Принимать сидячее положение."
-        ],
-        "examples": [
-          "Она садится у окна."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:садиться"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:садиться:verb",
-    "antonym_ids": [
-      "ru:vstavat:verb"
-    ]
-  },
-  {
-    "id": "ru:lozhitsya:verb",
-    "word": "ложиться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "lozhitsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Принимать горизонтальное положение."
-        ],
-        "examples": [
-          "Она ложится спать в десять."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:ложиться"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:ложиться:verb",
-    "antonym_ids": [
-      "ru:vstavat:verb"
-    ]
-  },
-  {
-    "id": "ru:grustit:verb",
-    "word": "грустить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "grustit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать печаль."
-        ],
-        "examples": [
-          "Она грустит о старом друге."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:грустить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:грустить:verb",
-    "antonym_ids": [
-      "ru:radovatsya:verb"
-    ]
-  },
-  {
-    "id": "ru:krichat:verb",
-    "word": "кричать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "krichat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Громко издавать звуки."
-        ],
-        "examples": [
-          "Не кричи так громко!"
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:кричать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:кричать:verb",
-    "antonym_ids": [
-      "ru:sheptat:verb"
-    ]
-  },
-  {
-    "id": "ru:darit:verb",
-    "word": "дарить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "darit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Безвозмездно передавать."
-        ],
-        "examples": [
-          "Он дарит цветы на праздник."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:дарить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "ambitransitive",
-    "sense_group": "ru:дарить:verb",
-    "unresolved_antonyms": [
-      "забирать"
-    ]
-  },
-  {
-    "id": "ru:stavit:verb",
-    "word": "ставить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "stavit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Помещать стоя."
-        ],
-        "examples": [
-          "Он ставит цветы в вазу."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:ставить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:ставить:verb",
-    "unresolved_antonyms": [
-      "ронять"
-    ]
-  },
-  {
-    "id": "ru:derzhat:verb",
-    "word": "держать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "derzhat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Сохранять в руках."
-        ],
-        "examples": [
-          "Она держит сумку в руке."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:держать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:держать:verb",
-    "unresolved_antonyms": [
-      "ронять"
-    ]
-  },
-  {
-    "id": "ru:lezhat:verb",
-    "word": "лежать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "lezhat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Находиться в горизонтальном положении."
-        ],
-        "examples": [
-          "Книга лежит на столе."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:лежать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:лежать:verb",
-    "antonym_ids": [
-      "ru:stoyat:verb"
-    ]
-  },
-  {
-    "id": "ru:izuchit:verb",
-    "word": "изучить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "izuchit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Осваивать знания."
-        ],
-        "examples": [
-          "Мы изучили эту тему за неделю."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:изучить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:изучить:verb",
-    "antonym_ids": [
-      "ru:zabyvat:verb"
-    ]
-  },
-  {
-    "id": "ru:sprosit-perfective:verb",
-    "word": "спросить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "sprosit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Обращаться с вопросом."
-        ],
-        "examples": [
-          "Спроси у учителя, когда будет экзамен."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:спросить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:спросить:verb",
-    "antonym_ids": [
-      "ru:otvechat:verb"
-    ]
-  },
-  {
-    "id": "ru:otvetit-perfective:verb",
-    "word": "ответить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "otvetit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Давать ответ."
-        ],
-        "examples": [
-          "Пожалуйста, ответь на вопрос."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:ответить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:ответить:verb",
-    "antonym_ids": [
-      "ru:sprashivat:verb"
-    ]
-  },
-  {
-    "id": "ru:zakonchit-perfective:verb",
-    "word": "закончить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "zakonchit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Доводить действие до конца."
-        ],
-        "examples": [
-          "Она закончила работу в шесть."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:закончить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:закончить:verb",
-    "antonym_ids": [
-      "ru:nachinat:verb"
-    ]
-  },
-  {
-    "id": "ru:prigotovit:verb",
-    "word": "приготовить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "prigotovit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Варить или жарить пищу."
-        ],
-        "examples": [
-          "Мама приготовила ужин для всей семьи."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:приготовить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:приготовить:verb",
-    "unresolved_antonyms": [
-      "голодать"
-    ]
-  },
-  {
-    "id": "ru:poboyatsya:verb",
-    "word": "побояться",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poboyatsya",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать страх."
-        ],
-        "examples": [
-          "Он побоялся спросить дорогу."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:побояться"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:побояться:verb",
-    "unresolved_antonyms": [
-      "храбриться"
-    ]
-  },
-  {
-    "id": "ru:pogrustit:verb",
-    "word": "погрустить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pogrustit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать печаль."
-        ],
-        "examples": [
-          "Она немного погрустила и успокоилась."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:погрустить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:погрустить:verb",
-    "antonym_ids": [
-      "ru:radovatsya:verb"
-    ]
-  },
-  {
-    "id": "ru:pokrichat:verb",
-    "word": "покричать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pokrichat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Громко издавать звуки."
-        ],
-        "examples": [
-          "Он покричал на стадионе и охрип."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:покричать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:покричать:verb",
-    "antonym_ids": [
-      "ru:sheptat:verb"
-    ]
-  },
-  {
-    "id": "ru:podarit:verb",
-    "word": "подарить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "podarit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Безвозмездно передавать."
-        ],
-        "examples": [
-          "Он подарил маме цветы."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:подарить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:подарить:verb",
-    "unresolved_antonyms": [
-      "забирать"
-    ]
-  },
-  {
-    "id": "ru:poluchit:verb",
-    "word": "получить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poluchit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Брать в владение."
-        ],
-        "examples": [
-          "Она получила письмо от подруги."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:получить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:получить:verb",
-    "antonym_ids": [
-      "ru:otdavat:verb"
-    ]
-  },
-  {
-    "id": "ru:polozhit:verb",
-    "word": "положить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "polozhit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Помещать плашмя."
-        ],
-        "examples": [
-          "Положи книгу на полку."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:положить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:положить:verb",
-    "antonym_ids": [
-      "ru:brat:verb"
-    ]
-  },
-  {
-    "id": "ru:postavit:verb",
-    "word": "поставить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "postavit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Помещать стоя."
-        ],
-        "examples": [
-          "Поставь чашку на стол."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поставить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:поставить:verb",
-    "unresolved_antonyms": [
-      "ронять"
-    ]
-  },
-  {
-    "id": "ru:uslyshat:verb",
-    "word": "услышать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "uslyshat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Воспринимать органом слуха."
-        ],
-        "examples": [
-          "Я услышал знакомый голос."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:услышать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:услышать:verb",
-    "unresolved_antonyms": [
-      "глохнуть"
-    ]
-  },
-  {
-    "id": "ru:polyubit:verb",
-    "word": "полюбить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "polyubit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Испытывать глубокую привязанность."
-        ],
-        "examples": [
-          "Он полюбил этот город с первого взгляда."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:полюбить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:полюбить:verb",
-    "antonym_ids": [
-      "ru:nenavidet:verb"
-    ]
-  },
-  {
-    "id": "ru:vyuchit:verb",
-    "word": "выучить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "vyuchit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Передавать или усваивать знания."
-        ],
-        "examples": [
-          "Я выучил новое слово."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:выучить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:выучить:verb",
-    "antonym_ids": [
-      "ru:zabyvat:verb"
-    ]
-  },
-  {
-    "id": "ru:pozvonit:verb",
-    "word": "позвонить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pozvonit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Вызывать по телефону."
-        ],
-        "examples": [
-          "Я позвоню тебе вечером."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:позвонить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:позвонить:verb",
-    "antonym_ids": [
-      "ru:molchat:verb"
-    ]
-  },
-  {
-    "id": "ru:razbudit:verb",
-    "word": "разбудить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "razbudit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Прерывать чей-то сон."
-        ],
-        "examples": [
-          "Не разбуди ребёнка шумом."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:разбудить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:разбудить:verb",
-    "unresolved_antonyms": [
-      "усыплять"
-    ]
-  },
-  {
-    "id": "ru:vklyuchit:verb",
-    "word": "включить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "vklyuchit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Запускать прибор."
-        ],
-        "examples": [
-          "Пожалуйста, включи свет в коридоре."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:включить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:включить:verb",
-    "antonym_ids": [
-      "ru:vyklyuchat:verb"
-    ]
-  },
-  {
-    "id": "ru:vyklyuchit:verb",
-    "word": "выключить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "vyklyuchit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Прекращать работу прибора."
-        ],
-        "examples": [
-          "Не забудь выключить компьютер."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:выключить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:выключить:verb",
-    "antonym_ids": [
-      "ru:vklyuchat:verb"
-    ]
-  },
-  {
-    "id": "ru:poderzhat:verb",
-    "word": "подержать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poderzhat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Сохранять в руках."
-        ],
-        "examples": [
-          "Подержи, пожалуйста, сумку минуту."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:подержать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:подержать:verb",
-    "unresolved_antonyms": [
-      "ронять"
-    ]
-  },
-  {
-    "id": "ru:poznakomit:verb",
-    "word": "познакомить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "poznakomit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Представлять людей друг другу."
-        ],
-        "examples": [
-          "Он познакомил меня со своей сестрой."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:познакомить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:познакомить:verb",
-    "unresolved_antonyms": [
-      "скрывать"
-    ]
-  },
-  {
-    "id": "ru:polezhat:verb",
-    "word": "полежать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "polezhat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Находиться в горизонтальном положении."
-        ],
-        "examples": [
-          "Я хочу полежать после обеда."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:полежать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:полежать:verb",
-    "antonym_ids": [
-      "ru:stoyat:verb"
-    ]
-  },
-  {
-    "id": "ru:pospat:verb",
-    "word": "поспать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pospat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Находиться в сне."
-        ],
-        "examples": [
-          "Я поспал час после обеда."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:поспать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:поспать:verb",
-    "antonym_ids": [
-      "ru:bodrstvovat:verb"
-    ]
-  },
-  {
-    "id": "ru:postoyat:verb",
-    "word": "постоять",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "postoyat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Находиться на ногах."
-        ],
-        "examples": [
-          "Мы постояли на мосту и полюбовались видом."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:постоять"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:постоять:verb",
-    "antonym_ids": [
-      "ru:lezhat:verb"
-    ]
-  },
-  {
-    "id": "ru:podyshat:verb",
-    "word": "подышать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "podyshat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Вдыхать воздух."
-        ],
-        "examples": [
-          "Выйди на улицу и подыши свежим воздухом."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:подышать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:подышать:verb",
-    "antonym_ids": [
-      "ru:zadykhatsya:verb"
-    ]
-  },
-  {
-    "id": "ru:vspomnit:verb",
-    "word": "вспомнить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "vspomnit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Удерживать в памяти или иметь в воспоминаниях."
-        ],
-        "examples": [
-          "Я не могу вспомнить его имя."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:вспомнить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:вспомнить:verb",
-    "antonym_ids": [
-      "ru:zabyvat:verb"
-    ]
-  },
-  {
-    "id": "ru:budit:verb",
-    "word": "будить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "budit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Прерывать чей-то сон."
-        ],
-        "examples": [
-          "Мама будит сына в семь утра."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:будить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:будить:verb",
-    "unresolved_antonyms": [
-      "усыплять"
-    ]
-  },
-  {
-    "id": "ru:znakomit:verb",
-    "word": "знакомить",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "znakomit",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Представлять людей друг другу."
-        ],
-        "examples": [
-          "Он знакомит гостей с коллегами."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:знакомить"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:знакомить:verb",
-    "unresolved_antonyms": [
-      "скрывать"
-    ]
-  },
-  {
-    "id": "ru:bezhat:verb",
-    "word": "бежать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "bezhat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Быстро передвигаться ногами."
-        ],
-        "examples": [
-          "Мальчик быстро бежит к школе."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:бежать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "ambitransitive",
-    "sense_group": "ru:бежать:verb",
-    "antonym_ids": [
-      "ru:stoyat:verb"
-    ]
-  },
-  {
-    "id": "ru:otdat:verb",
-    "word": "отдать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "otdat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Возвращать вещь."
-        ],
-        "examples": [
-          "Я отдал книгу другу."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:отдать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:отдать:verb",
-    "unresolved_antonyms": [
-      "забирать"
-    ]
-  },
-  {
-    "id": "ru:dat-perfective:verb",
-    "word": "дать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "dat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Передавать в руки."
-        ],
-        "examples": [
-          "Дай мне, пожалуйста, ручку."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:дать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:дать:verb",
-    "antonym_ids": [
-      "ru:brat:verb"
-    ]
-  },
-  {
-    "id": "ru:pobezhat:verb",
-    "word": "побежать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "pobezhat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Быстро передвигаться ногами."
-        ],
-        "examples": [
-          "Она побежала к остановке."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:побежать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:побежать:verb",
-    "antonym_ids": [
-      "ru:stoyat:verb"
-    ]
-  },
-  {
-    "id": "ru:zakhotet:verb",
-    "word": "захотеть",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "zakhotet",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Иметь желание."
-        ],
-        "examples": [
-          "Она захотела пить после прогулки."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:захотеть"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "perfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "transitive",
-    "sense_group": "ru:захотеть:verb",
-    "antonym_ids": [
-      "ru:otkazyvatsya:verb"
-    ]
-  },
-  {
-    "id": "ru:dyshat:verb",
-    "word": "дышать",
-    "language": "ru",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "general",
-    "sub_theme": "miscellaneous",
-    "transliteration": "dyshat",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Вдыхать воздух."
-        ],
-        "examples": [
-          "В лесу легко дышать."
-        ]
-      }
-    },
-    "related_forms": [
-      "COSYtools:ru-spryazhenie:дышать"
-    ],
-    "updated": "2026-12-13",
-    "aspect": "imperfective",
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "sense_group": "ru:дышать:verb",
-    "antonym_ids": [
-      "ru:zadykhatsya:verb"
-    ]
   },
   {
     "id": "ru:zazhigat:verb",
@@ -9156,7 +4629,7 @@
         ]
       }
     },
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transliteration": "zazhigat",
     "transitivity": "transitive",
     "valency": [

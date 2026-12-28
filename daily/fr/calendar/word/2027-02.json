@@ -5,15 +5,15 @@
   "days": {
     "2027-02-01": {
       "A1": {
-        "id": "fr:cadeau:noun",
-        "word": "cadeau",
+        "id": "fr:cochon:noun",
+        "word": "cochon",
         "pos": "noun",
-        "definition": "Objet offert à quelqu'un pour faire plaisir.",
-        "example": "Elle a reçu un beau cadeau d'anniversaire.",
-        "transcription": "/ka.do/",
+        "definition": "Animal de ferme rose à queue en tire-bouchon.",
+        "example": "Le cochon vit dans la ferme.",
+        "transcription": "/kɔ.ʃɔ̃/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🎁"
+        "emoji": "🐷"
       },
       "A2": {
         "id": "fr:interessant:adjective",
@@ -71,15 +71,16 @@
     },
     "2027-02-02": {
       "A1": {
-        "id": "fr:armoire:noun",
-        "word": "armoire",
-        "pos": "noun",
-        "definition": "Un meuble pour ranger les vêtements.",
-        "example": "Mes vêtements sont dans l'armoire.",
-        "transcription": "/aʁ.mwaʁ/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "👗"
+        "id": "fr:ferme:adjective",
+        "word": "fermé",
+        "pos": "adjective",
+        "definition": "Qui n'est pas accessible ou ouvert.",
+        "example": "La porte principale est fermée le soir.",
+        "transcription": "/fɛʁ.me/",
+        "emoji": "🔒",
+        "antonyms": [
+          "ouvert"
+        ]
       },
       "A2": {
         "id": "fr:commode:adjective",
@@ -129,13 +130,16 @@
     },
     "2027-02-03": {
       "A1": {
-        "id": "fr:argente:adjective",
-        "word": "argenté",
+        "id": "fr:vide:adjective",
+        "word": "vide",
         "pos": "adjective",
-        "definition": "Comme un métal gris et brillant.",
-        "example": "Mon téléphone est argenté.",
-        "transcription": "/aʁ.ʒɑ̃.te/",
-        "emoji": "⚪"
+        "definition": "Qui ne contient rien.",
+        "example": "La boîte de gâteaux est vide.",
+        "transcription": "/vid/",
+        "emoji": "🫙",
+        "antonyms": [
+          "plein"
+        ]
       },
       "A2": {
         "id": "fr:actuel:adjective",
@@ -194,13 +198,15 @@
     },
     "2027-02-04": {
       "A1": {
-        "id": "fr:amoureux:adjective",
-        "word": "amoureux",
-        "pos": "adjective",
-        "definition": "Qui aime quelqu’un.",
-        "example": "Il est amoureux de son amie.",
-        "transcription": "/amuʁø/",
-        "emoji": "😍"
+        "id": "fr:mai:noun",
+        "word": "mai",
+        "pos": "noun",
+        "definition": "le mois après avril et avant juin",
+        "example": "Les jours sont chauds en mai.",
+        "transcription": "/mɛ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "fr:crepe:noun",
@@ -327,15 +333,15 @@
     },
     "2027-02-06": {
       "A1": {
-        "id": "fr:ticket:noun",
-        "word": "ticket",
+        "id": "fr:ecrivain:noun",
+        "word": "écrivain",
         "pos": "noun",
-        "definition": "Billet pour le bus ou cinéma.",
-        "example": "Un ticket de métro.",
-        "transcription": "/ti.kɛ/",
-        "article": "le",
+        "definition": "Une personne qui écrit des livres ou des articles.",
+        "example": "Cet écrivain a beaucoup de lecteurs.",
+        "transcription": "/ekʁivɛ̃/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "🎟️"
+        "emoji": "✍️"
       },
       "A2": {
         "id": "fr:compte:noun",
@@ -532,15 +538,15 @@
     },
     "2027-02-09": {
       "A1": {
-        "id": "fr:moins:adverb",
-        "word": "moins",
-        "pos": "adverb",
-        "definition": "Un mot pour une petite quantité.",
-        "example": "Mettez moins de sucre dans le thé.",
-        "transcription": "/mwɛ̃/",
-        "emoji": "➖",
+        "id": "fr:utile:adjective",
+        "word": "utile",
+        "pos": "adjective",
+        "definition": "Qui rend un service appréciable.",
+        "example": "Ce dictionnaire de français est très utile.",
+        "transcription": "/y.til/",
+        "emoji": "🛠️",
         "antonyms": [
-          "plus"
+          "inutile"
         ]
       },
       "A2": {
@@ -596,15 +602,17 @@
     },
     "2027-02-10": {
       "A1": {
-        "id": "fr:affaires:noun",
-        "word": "affaires",
-        "pos": "noun",
-        "definition": "Activités commerciales.",
-        "example": "Il voyage pour les affaires.",
-        "transcription": "/a.fɛʁ/",
-        "article": "les",
-        "gender": "feminine",
-        "emoji": "💼"
+        "id": "fr:aujourd-hui:adverb",
+        "word": "aujourd'hui",
+        "pos": "adverb",
+        "definition": "Le jour présent.",
+        "example": "Aujourd'hui, il fait un soleil magnifique.",
+        "transcription": "/o.ʒuʁ.dɥi/",
+        "emoji": "📅",
+        "antonyms": [
+          "hier",
+          "demain"
+        ]
       },
       "A2": {
         "id": "fr:commun:adjective",
@@ -657,15 +665,15 @@
     },
     "2027-02-11": {
       "A1": {
-        "id": "fr:montagne:noun",
-        "word": "montagne",
+        "id": "fr:actrice:noun",
+        "word": "actrice",
         "pos": "noun",
-        "definition": "Grande élévation naturelle du relief de la terre.",
-        "example": "Les sommets de la montagne sont enneigés.",
-        "transcription": "/mɔ̃.taɲ/",
-        "article": "la",
+        "definition": "Une femme qui joue dans un film ou au théâtre.",
+        "example": "L'actrice est très connue.",
+        "transcription": "/ak.tʁis/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "⛰️"
+        "emoji": "🎭"
       },
       "A2": {
         "id": "fr:pollution:noun",
@@ -721,15 +729,15 @@
     },
     "2027-02-12": {
       "A1": {
-        "id": "fr:boutique:noun",
-        "word": "boutique",
+        "id": "fr:quantite:noun",
+        "word": "quantité",
         "pos": "noun",
-        "definition": "Commerce de petite corps où l'on vend des produits.",
-        "example": "Une boutique de mode.",
-        "transcription": "/bu.tik/",
+        "definition": "Nombre ou montant d'objets.",
+        "example": "Il y a une grande quantité de fruits.",
+        "transcription": "/kɑ̃.ti.te/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "👗"
+        "emoji": "📊"
       },
       "A2": {
         "id": "fr:balle:noun",
@@ -977,15 +985,15 @@
     },
     "2027-02-16": {
       "A1": {
-        "id": "fr:droit:adjective",
-        "word": "droit",
+        "id": "fr:dur:adjective",
+        "word": "dur",
         "pos": "adjective",
-        "definition": "Qui est du côté opposé à la gauche.",
-        "example": "Tournez la tête vers le côté droit.",
-        "transcription": "/dʁwa/",
-        "emoji": "➡️",
+        "definition": "Qui ne se casse pas.",
+        "example": "Le pain sec est devenu très dur.",
+        "transcription": "/dyʁ/",
+        "emoji": "🪨",
         "antonyms": [
-          "gauche"
+          "doux"
         ]
       },
       "A2": {
@@ -1359,15 +1367,16 @@
     },
     "2027-02-22": {
       "A1": {
-        "id": "fr:bras:noun",
-        "word": "bras",
-        "pos": "noun",
-        "definition": "Une partie du corps entre l'épaule et la main.",
-        "example": "Elle tient son bébé dans ses bras.",
-        "transcription": "/bʁa/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "💪"
+        "id": "fr:difficile:adjective",
+        "word": "difficile",
+        "pos": "adjective",
+        "definition": "Qui demande beaucoup d'efforts.",
+        "example": "Ce problème de mathématiques est difficile.",
+        "transcription": "/di.fi.sil/",
+        "emoji": "🧩",
+        "antonyms": [
+          "facile"
+        ]
       },
       "A2": {
         "id": "fr:paresseux:adjective",
@@ -1382,19 +1391,14 @@
         ]
       },
       "B1": {
-        "id": "fr:magie:noun",
-        "word": "magie",
+        "id": "fr:renovation:noun",
+        "word": "rénovation",
         "pos": "noun",
-        "definition": "Ensemble de phénomènes inexplicables ou charme captivant qui éveille l'émerveillement.",
-        "example": "Retrouver la magie des instants simples redonne du sens au quotidien.",
-        "transcription": "/ma.ʒi/",
-        "article": "la",
-        "gender": "feminine",
-        "derivatives": [
-          "magique (adjective)",
-          "magicien (noun)",
-          "magiquement (adverb)"
-        ]
+        "definition": "Remise à neuf d'un bâtiment.",
+        "example": "La rénovation a duré six mois.",
+        "transcription": "/ʁe.nɔ.va.sjɔ̃/",
+        "article": "une",
+        "gender": "feminine"
       },
       "B2": {
         "id": "fr:ecart:noun",
@@ -1504,15 +1508,15 @@
     },
     "2027-02-24": {
       "A1": {
-        "id": "fr:souper:noun",
-        "word": "souper",
+        "id": "fr:ete:noun",
+        "word": "été",
         "pos": "noun",
-        "definition": "Dernier repas du soir.",
-        "example": "Prendre le souper.",
-        "transcription": "/su.pe/",
-        "article": "le",
+        "definition": "la saison après le printemps et avant l'automne",
+        "example": "Il fait chaud en été.",
+        "transcription": "/e.te/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "🥣"
+        "emoji": "☀️"
       },
       "A2": {
         "id": "fr:fiable:adjective",
@@ -1633,15 +1637,15 @@
     },
     "2027-02-26": {
       "A1": {
-        "id": "fr:chandail:noun",
-        "word": "chandail",
+        "id": "fr:papier:noun",
+        "word": "papier",
         "pos": "noun",
-        "definition": "Vêtement chaud qui couvre le haut du corps.",
-        "example": "Il porte un chandail bleu.",
-        "transcription": "/ʃɑ̃.daj/",
+        "definition": "Matière mince sur laquelle on écrit.",
+        "example": "J'écris mon nom sur une feuille de papier.",
+        "transcription": "/pa.pje/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🧶"
+        "emoji": "📄"
       },
       "A2": {
         "id": "fr:conseil:noun",

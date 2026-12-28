@@ -1,33 +1,33 @@
 [
   {
-    "id": "it:avere-bisogno:verb",
-    "word": "avere bisogno",
+    "id": "it:serratura:noun",
+    "word": "serratura",
+    "language": "it",
+    "form": "noun",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "communication",
-    "sub_theme": "general",
-    "form": "verb",
-    "transcription": "/aˈve.re biˈzo.ɲo/",
-    "emoji": "🆘",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
+    "status": "needs_review",
+    "concept": "en:lock:noun",
+    "theme": "housing",
+    "sub_theme": "home_fixtures",
+    "article": "la",
+    "gender": "feminine",
+    "countability": "countable",
+    "plural_form": "serrature",
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Sentire la necessità di qualcosa o di qualcuno.",
-          "Avere la necessità di qualcosa o di qualcuno."
+          "Meccanismo che chiude la porta."
         ],
         "examples": [
-          "Posso avere bisogno di aiuto.",
-          "Ho bisogno di aiuto con questa valigia."
+          "La serratura è rotta."
         ]
       }
     },
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "unit_type": "collocation",
-    "sense_group": "it:avere-bisogno:verb"
+    "updated": "2026-12-28",
+    "transcription": "/serraˈtura/",
+    "pos": "noun",
+    "sense_group": "it:serratura:noun"
   },
   {
     "id": "it:fare:verb",
@@ -48,7 +48,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈfaː.re/",
     "emoji": "🛠️",
     "no_antonym": true,
@@ -106,7 +106,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/anˈdaː.re/",
     "emoji": "🚶",
     "prepositions": [
@@ -144,7 +144,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/veˈniː.re/",
     "emoji": "🚶‍♂️",
     "derivations": [
@@ -190,7 +190,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/voˈleː.re/",
     "emoji": "💭",
     "no_antonym": true,
@@ -224,7 +224,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/aˈmaː.re/",
     "emoji": "❤️",
     "related_forms": [
@@ -260,7 +260,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/pjaˈtʃeː.re/",
     "emoji": "😊",
     "no_antonym": true,
@@ -292,7 +292,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/komˈpraː.re/",
     "emoji": "🛒",
     "related_forms": [
@@ -327,7 +327,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/paˈɡaː.re/",
     "emoji": "💳",
     "no_antonym": true,
@@ -357,7 +357,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/aˈpriː.re/",
     "emoji": "🔓",
     "related_forms": [
@@ -393,7 +393,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/oˈdi.a.re/",
     "emoji": "😡",
     "no_antonym": true,
@@ -424,7 +424,7 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈɛs.se.re/",
     "emoji": "👤",
     "no_antonym": true,
@@ -458,7 +458,7 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/aˈveː.re/",
     "emoji": "🤲",
     "no_antonym": true,
@@ -476,405 +476,6 @@
     ],
     "pos": "verb",
     "sense_group": "it:avere:verb"
-  },
-  {
-    "id": "it:non-piacere:phrase",
-    "word": "non piacere",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/non pjaˈtʃe.re/",
-    "emoji": "👎",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Non provare gusto o simpatia per qualcosa."
-        ],
-        "examples": [
-          "Non mi piace il caffè freddo."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
-    "concept": "en:dislike:verb",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:non-piacere:verb",
-    "antonym_ids": [
-      "it:piacere:verb"
-    ]
-  },
-  {
-    "id": "it:adorare:verb",
-    "word": "adorare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/adoˈra.re/",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Amare o apprezzare molto qualcuno o qualcosa."
-        ],
-        "examples": [
-          "Adoro viaggiare in estate."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "concept": "feelings.emotions.adore",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "no_emoji": true,
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth",
-      "to-infinitive"
-    ],
-    "pos": "verb",
-    "sense_group": "it:adorare:verb"
-  },
-  {
-    "id": "it:domandare:verb",
-    "word": "domandare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Rivolgere una domanda per sapere qualcosa"
-        ],
-        "examples": [
-          "Voglio domandare un'informazione al professore."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
-    "transcription": "/do.manˈda.re/",
-    "related_forms": [
-      "COSYtools:it-coniugatore:domandare"
-    ],
-    "no_emoji": true,
-    "transitivity": "ditransitive",
-    "valency": [
-      "sth to sb"
-    ],
-    "pos": "verb",
-    "sense_group": "it:domandare:verb",
-    "antonym_ids": [
-      "it:rispondere:verb"
-    ]
-  },
-  {
-    "id": "it:parlare-italiano:phrase",
-    "word": "parlare italiano",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Esprimersi usando la lingua italiana"
-        ],
-        "examples": [
-          "Imparo a parlare italiano con i compagni."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
-    "transcription": "/parˈla.re i.taˈlja.no/",
-    "no_antonym": true,
-    "emoji": "🗣️",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:parlare-italiano:verb"
-  },
-  {
-    "id": "it:scrivere-una-lettera:phrase",
-    "word": "scrivere una lettera",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Tracciare parole su carta per inviarle"
-        ],
-        "examples": [
-          "Desidero scrivere una lettera a mia madre."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
-    "transcription": "/ˈskri.ve.re ˈu.na ˈlet.te.ra/",
-    "no_antonym": true,
-    "emoji": "✍️",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:scrivere-una-lettera:verb"
-  },
-  {
-    "id": "it:leggere-un-libro:phrase",
-    "word": "leggere un libro",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Passare gli occhi sulle pagine scritte"
-        ],
-        "examples": [
-          "Amo leggere un libro prima di dormire."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "transcription": "/ˈlɛd.dʒe.re un ˈli.bro/",
-    "no_antonym": true,
-    "emoji": "📖",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:leggere-un-libro:verb"
-  },
-  {
-    "id": "it:raccontare:verb",
-    "word": "raccontare",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "communication",
-    "sub_theme": "general",
-    "form": "verb",
-    "transcription": "/rak.konˈta.re/",
-    "emoji": "🗣️",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Dire una storia.",
-          "Esporre a voce una storia o un fatto."
-        ],
-        "examples": [
-          "Mi piace raccontare una storia.",
-          "Il nonno racconta una storia bella."
-        ]
-      }
-    },
-    "transitivity": "ditransitive",
-    "valency": [
-      "sth to sb"
-    ],
-    "pos": "verb",
-    "sense_group": "it:raccontare:verb"
-  },
-  {
-    "id": "it:chiacchierare:verb",
-    "word": "chiacchierare",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "communication",
-    "sub_theme": "general",
-    "form": "verb",
-    "transcription": "/kjak.kjeˈra.re/",
-    "emoji": "💬",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Parlare con calma.",
-          "Conversare in modo informale e piacevole."
-        ],
-        "examples": [
-          "Mi piace chiacchierare con gli amici.",
-          "Ci piace chiacchierare al bar dopo le lezioni."
-        ]
-      }
-    },
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "it:chiacchierare:verb"
-  },
-  {
-    "id": "it:esclamare:verb",
-    "word": "esclamare",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "communication",
-    "sub_theme": "general",
-    "form": "verb",
-    "transcription": "/es.klaˈma.re/",
-    "emoji": "❗",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Dire con forza.",
-          "Pronunciare con forte enfasi o sorpresa."
-        ],
-        "examples": [
-          "Non esclamare in classe.",
-          "Che bella sorpresa, esclama Maria!"
-        ]
-      }
-    },
-    "transitivity": "ambitransitive",
-    "pos": "verb",
-    "sense_group": "it:esclamare:verb"
-  },
-  {
-    "id": "it:salutarsi:verb",
-    "word": "salutarsi",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "communication",
-    "sub_theme": "general",
-    "form": "verb",
-    "transcription": "/sa.luˈtar.si/",
-    "emoji": "👋",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Dire ciao a vicenda.",
-          "Rivolgersi un saluto a vicenda incontrandosi."
-        ],
-        "examples": [
-          "È bello salutarsi con un sorriso.",
-          "Ci salutiamo con un abbraccio caloroso."
-        ]
-      }
-    },
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "it:salutarsi:verb"
-  },
-  {
-    "id": "it:conoscersi:verb",
-    "word": "conoscersi",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "communication",
-    "sub_theme": "general",
-    "form": "verb",
-    "transcription": "/koˈno.ʃer.si/",
-    "emoji": "🤝",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Incontrare una persona per la prima volta.",
-          "Incontrarsi e fare la conoscenza reciproca."
-        ],
-        "examples": [
-          "È bello conoscersi.",
-          "Ci conosciamo da molti anni."
-        ]
-      }
-    },
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "it:conoscersi:verb"
-  },
-  {
-    "id": "it:chiamarsi:verb",
-    "word": "chiamarsi",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "communication",
-    "sub_theme": "general",
-    "form": "verb",
-    "transcription": "/kjaˈmar.si/",
-    "emoji": "🏷️",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Avere un nome.",
-          "Avere un determinato nome di persona."
-        ],
-        "examples": [
-          "Il bambino vuole chiamarsi Marco.",
-          "Mio fratello minore si chiama Luca."
-        ]
-      }
-    },
-    "transitivity": "copular",
-    "valency": [
-      "sb"
-    ],
-    "pos": "verb",
-    "sense_group": "it:chiamarsi:verb"
-  },
-  {
-    "id": "it:chiamare:verb",
-    "word": "chiamare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Telefonare a qualcuno al cellulare per parlare."
-        ],
-        "examples": [
-          "Chiamo mia madre al telefono per sapere come sta."
-        ]
-      },
-      "A2": {
-        "definitions": [
-          "Telefonare a qualcuno al cellulare per parlare."
-        ],
-        "examples": [
-          "Chiamo mia madre al telefono per sapere come sta."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "transcription": "/kjaˈmaː.re/",
-    "emoji": "📞",
-    "no_antonym": true,
-    "related_forms": [
-      "COSYtools:it-coniugatore:chiamare"
-    ],
-    "transitivity": "transitive",
-    "valency": [
-      "sb"
-    ],
-    "pos": "verb",
-    "sense_group": "it:chiamare:verb"
   },
   {
     "id": "it:mandare:verb",
@@ -897,7 +498,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:send:verb",
     "auxiliary": "avere",
     "related_forms": [
@@ -912,628 +513,6 @@
     "antonym_ids": [
       "it:ricevere:verb"
     ]
-  },
-  {
-    "id": "it:vorrei:verb",
-    "word": "vorrei",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "communication",
-    "sub_theme": "general",
-    "form": "verb",
-    "transcription": "/vorˈrɛi/",
-    "emoji": "☕",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Forma di cortesia del verbo volere.",
-          "Forma di cortesia per esprimere un desiderio o fare una richiesta."
-        ],
-        "examples": [
-          "Vorrei un caffè.",
-          "Vorrei un caffè per favore."
-        ]
-      }
-    },
-    "transitivity": "transitive",
-    "valency": [
-      "sth",
-      "to-infinitive"
-    ],
-    "pos": "verb",
-    "sense_group": "it:vorrei:verb"
-  },
-  {
-    "id": "it:viaggiare:verb",
-    "word": "viaggiare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Spostarsi e visitare Paesi e città diverse."
-        ],
-        "examples": [
-          "Amo viaggiare all'estero durante le vacanze estive."
-        ]
-      },
-      "A2": {
-        "definitions": [
-          "Spostarsi e visitare Paesi e città diverse."
-        ],
-        "examples": [
-          "Amo viaggiare all'estero durante le vacanze estive."
-        ]
-      }
-    },
-    "theme": "leisure",
-    "updated": "2026-12-11",
-    "transcription": "/vjadˈdʒaː.re/",
-    "emoji": "✈️",
-    "no_antonym": true,
-    "related_forms": [
-      "COSYtools:it-coniugatore:viaggiare"
-    ],
-    "sub_theme": "sports",
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "it:viaggiare:verb"
-  },
-  {
-    "id": "it:acquistare:verb",
-    "word": "acquistare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ottenere un bene pagando il prezzo richiesto"
-        ],
-        "examples": [
-          "Voglio acquistare un regalo per papà."
-        ]
-      }
-    },
-    "theme": "shopping",
-    "sub_theme": "transactions_pricing",
-    "updated": "2026-12-11",
-    "transcription": "/ak.kwisˈta.re/",
-    "no_antonym": true,
-    "emoji": "🛍️",
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "pos": "verb",
-    "sense_group": "it:acquistare:verb"
-  },
-  {
-    "id": "it:girare-a-destra:phrase",
-    "word": "girare a destra",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Svoltare verso il lato destro della strada"
-        ],
-        "examples": [
-          "Girare a destra al semaforo."
-        ]
-      }
-    },
-    "theme": "navigation",
-    "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-11",
-    "transcription": "/dʒiˈra.re a ˈdɛs.tra/",
-    "emoji": "➡️",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:girare-a-destra:verb",
-    "antonym_ids": [
-      "it:girare-a-sinistra:phrase"
-    ]
-  },
-  {
-    "id": "it:girare-a-sinistra:phrase",
-    "word": "girare a sinistra",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Svoltare verso il lato sinistro della strada"
-        ],
-        "examples": [
-          "Girare a sinistra dopo la banca."
-        ]
-      }
-    },
-    "theme": "navigation",
-    "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-11",
-    "transcription": "/dʒiˈra.re a siˈnis.tra/",
-    "emoji": "⬅️",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:girare-a-sinistra:verb",
-    "antonym_ids": [
-      "it:girare-a-destra:phrase"
-    ]
-  },
-  {
-    "id": "it:andare-dritto:phrase",
-    "word": "andare dritto",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Procedere senza deviare a destra o sinistra"
-        ],
-        "examples": [
-          "Andare dritto fino alla grande piazza."
-        ]
-      }
-    },
-    "theme": "navigation",
-    "sub_theme": "asking_giving_directions",
-    "updated": "2026-12-11",
-    "transcription": "/anˈda.re ˈdrit.to/",
-    "no_antonym": true,
-    "emoji": "⬆️",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:andare-dritto:verb"
-  },
-  {
-    "id": "it:studiare-la-lezione:phrase",
-    "word": "studiare la lezione",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Leggere e ripassare i compiti di scuola"
-        ],
-        "examples": [
-          "Devo studiare la lezione prima dell'esame."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "learning_activities",
-    "updated": "2026-12-11",
-    "transcription": "/stuˈdja.re la letˈtsjo.ne/",
-    "no_antonym": true,
-    "emoji": "📚",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:studiare-la-lezione:verb"
-  },
-  {
-    "id": "it:alza-la-mano:phrase",
-    "word": "alza la mano",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "sollevare la mano per chiedere la parola"
-        ],
-        "examples": [
-          "Alza la mano per fare una domanda."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/ˈal.tsa la ˈma.no/",
-    "no_antonym": true,
-    "emoji": "✋",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:alza-la-mano:verb"
-  },
-  {
-    "id": "it:apri-il-libro:phrase",
-    "word": "apri il libro",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "aprire il manuale alla pagina indicata"
-        ],
-        "examples": [
-          "Apri il libro a pagina dieci."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/ˈa.pri il ˈli.bro/",
-    "no_antonym": true,
-    "emoji": "📖",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:apri-il-libro:verb"
-  },
-  {
-    "id": "it:chiudi-il-libro:phrase",
-    "word": "chiudi il libro",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "chiudere il libro al termine dell'esercizio"
-        ],
-        "examples": [
-          "Chiudi il libro adesso per favore."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/ˈkju.di il ˈli.bro/",
-    "no_antonym": true,
-    "emoji": "📕",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:chiudi-il-libro:verb"
-  },
-  {
-    "id": "it:ascolta:verb",
-    "word": "ascolta",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "prestare attenzione a quello che viene detto"
-        ],
-        "examples": [
-          "Ascolta l'insegnante con molta attenzione."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/asˈkol.ta/",
-    "no_antonym": true,
-    "emoji": "👂",
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth"
-    ],
-    "pos": "verb",
-    "sense_group": "it:ascolta:verb"
-  },
-  {
-    "id": "it:ripeti-dopo-di-me:phrase",
-    "word": "ripeti dopo di me",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "pronunciare le stesse parole pronunciate dall'insegnante"
-        ],
-        "examples": [
-          "Ripeti dopo di me ad alta voce."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/riˈpɛ.ti ˈdo.po di me/",
-    "no_antonym": true,
-    "emoji": "🔁",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:ripeti-dopo-di-me:verb"
-  },
-  {
-    "id": "it:fai-attenzione:phrase",
-    "word": "fai attenzione",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "concentrarsi sulla spiegazione o sulla lezione"
-        ],
-        "examples": [
-          "Fai attenzione a questo importante esempio."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/fai at.tenˈtsjo.ne/",
-    "no_antonym": true,
-    "emoji": "🔍",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:fai-attenzione:verb"
-  },
-  {
-    "id": "it:fai-silenzio:phrase",
-    "word": "fai silenzio",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "non parlare durante l'esame o la spiegazione"
-        ],
-        "examples": [
-          "Fai silenzio durante la prova scritta."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/fai siˈlen.tsjo/",
-    "emoji": "🤫",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:fai-silenzio:verb",
-    "unresolved_antonyms": [
-      "parla"
-    ]
-  },
-  {
-    "id": "it:scrivi-sulla-lavagna:phrase",
-    "word": "scrivi sulla lavagna",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "tracciare parole o numeri sulla lavagna della classe"
-        ],
-        "examples": [
-          "Scrivi la risposta sulla lavagna adesso."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/ˈskri.vi ˈsul.la laˈvaɲ.ɲa/",
-    "no_antonym": true,
-    "emoji": "📝",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:scrivi-sulla-lavagna:verb"
-  },
-  {
-    "id": "it:leggi-il-testo:phrase",
-    "word": "leggi il testo",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "pronunciare le parole scritte nella pagina"
-        ],
-        "examples": [
-          "Leggi il testo della prima pagina."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/ˈled.dʒi il ˈtɛs.to/",
-    "no_antonym": true,
-    "emoji": "📖",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:leggi-il-testo:verb"
-  },
-  {
-    "id": "it:lavora-in-coppia:phrase",
-    "word": "lavora in coppia",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Svolgere un esercizio insieme a un compagno"
-        ],
-        "examples": [
-          "Lavora in coppia con il tuo compagno."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "transcription": "/laˈvo.ra in ˈkop.pja/",
-    "no_antonym": true,
-    "emoji": "👥",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:lavora-in-coppia:verb"
-  },
-  {
-    "id": "it:svegliarsi:verb",
-    "word": "svegliarsi",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Uscire dal sonno e riaprire gli occhi al mattino."
-        ],
-        "examples": [
-          "Mi sveglio ogni mattina esattamente alle sette."
-        ]
-      },
-      "A2": {
-        "definitions": [
-          "Uscire dal sonno e riaprire gli occhi al mattino."
-        ],
-        "examples": [
-          "Mi sveglio ogni mattina esattamente alle sette."
-        ]
-      }
-    },
-    "theme": "activities",
-    "updated": "2026-12-11",
-    "transcription": "/zveˈʎar.si/",
-    "emoji": "⏰",
-    "sub_theme": "daily_life",
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "it:svegliarsi:verb",
-    "unresolved_antonyms": [
-      "addormentarsi"
-    ]
-  },
-  {
-    "id": "it:alzarsi:verb",
-    "word": "alzarsi",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Uscire dal letto dopo essersi svegliati."
-        ],
-        "examples": [
-          "Mi alzo subito dal letto per fare colazione."
-        ]
-      },
-      "A2": {
-        "definitions": [
-          "Uscire dal letto dopo essersi svegliati."
-        ],
-        "examples": [
-          "Mi alzo subito dal letto per fare colazione."
-        ]
-      }
-    },
-    "theme": "activities",
-    "updated": "2026-12-11",
-    "transcription": "/alˈtsar.si/",
-    "emoji": "🌅",
-    "sub_theme": "daily_life",
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "it:alzarsi:verb",
-    "unresolved_antonyms": [
-      "coricarsi"
-    ]
-  },
-  {
-    "id": "it:pranzare:verb",
-    "word": "pranzare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Fare il pranzo a metà giornata."
-        ],
-        "examples": [
-          "Pranziamo insieme alle una."
-        ]
-      }
-    },
-    "theme": "food",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "tags": [
-      "spoken"
-    ],
-    "transcription": "/pranˈtsa.re/",
-    "no_antonym": true,
-    "emoji": "🍝",
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "it:pranzare:verb"
-  },
-  {
-    "id": "it:cenare:verb",
-    "word": "cenare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Fare la cena la sera."
-        ],
-        "examples": [
-          "Ceniamo a casa questa sera."
-        ]
-      }
-    },
-    "theme": "food",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "tags": [
-      "spoken"
-    ],
-    "transcription": "/tʃeˈna.re/",
-    "no_antonym": true,
-    "emoji": "🍕",
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "it:cenare:verb"
   },
   {
     "id": "it:ascoltare-musica:phrase",
@@ -1553,7 +532,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/as.kolˈta.re ˈmu.zi.ka/",
     "no_antonym": true,
     "emoji": "🎧",
@@ -1580,7 +559,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/gwarˈda.re la tivˈvu/",
     "no_antonym": true,
     "emoji": "📺",
@@ -1607,7 +586,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈfa.re la ˈspe.za/",
     "no_antonym": true,
     "emoji": "🛒",
@@ -1635,7 +614,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈfa.re la ˈdot.tʃa/",
     "no_antonym": true,
     "emoji": "🚿",
@@ -1664,7 +643,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈprɛn.de.re ˈlau.to.bus/",
     "no_antonym": true,
     "emoji": "🚌",
@@ -1691,7 +670,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/manˈdʒa.re la ˈpit.tsa/",
     "no_antonym": true,
     "emoji": "🍕",
@@ -1718,7 +697,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈbe.re un kafˈfɛ/",
     "no_antonym": true,
     "emoji": "☕",
@@ -1745,7 +724,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ku.tʃiˈna.re la ˈtʃe.na/",
     "no_antonym": true,
     "emoji": "🍳",
@@ -1772,7 +751,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/puˈli.re la ˈka.za/",
     "no_antonym": true,
     "emoji": "🧹",
@@ -1800,7 +779,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈfa.re un ˈvjad.dʒo/",
     "no_antonym": true,
     "emoji": "🧳",
@@ -1826,7 +805,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈprɛn.de.re un kafˈfɛ/",
     "no_antonym": true,
     "emoji": "☕",
@@ -1855,7 +834,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/anˈda.re a ˈskwɔ.la/",
     "no_antonym": true,
     "emoji": "🏫",
@@ -1882,7 +861,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/veˈni.re a ˈka.za/",
     "no_antonym": true,
     "emoji": "🏠",
@@ -1908,7 +887,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈvi.ve.re in iˈta.lja/",
     "no_antonym": true,
     "emoji": "🇮🇹",
@@ -1927,7 +906,7 @@
     "form": "verb",
     "transcription": "/laʃˈʃa.re/",
     "emoji": "🧳",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -1959,7 +938,7 @@
     "form": "verb",
     "transcription": "/bi.zoˈɲa.re/",
     "emoji": "⚠️",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -1988,7 +967,7 @@
     "form": "verb",
     "transcription": "/es.ploˈra.re/",
     "emoji": "🗺️",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2020,7 +999,7 @@
     "form": "verb",
     "transcription": "/kam.ped.dʒaˈre/",
     "emoji": "🏕️",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2049,7 +1028,7 @@
     "form": "verb",
     "transcription": "/pet.tiˈnar.si/",
     "emoji": "💇",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2078,7 +1057,7 @@
     "form": "verb",
     "transcription": "/ab.bratˈtʃa.re/",
     "emoji": "🤗",
-    "updated": "2026-12-18",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2112,7 +1091,7 @@
     "form": "verb",
     "transcription": "/baˈtʃa.re/",
     "emoji": "😘",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2144,7 +1123,7 @@
     "form": "verb",
     "transcription": "/zveˈʎa.re/",
     "emoji": "⏰",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2176,7 +1155,7 @@
     "form": "verb",
     "transcription": "/in.konˈtrar.si/",
     "emoji": "👥",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2205,7 +1184,7 @@
     "form": "verb",
     "transcription": "/ferˈmar.si/",
     "emoji": "🛑",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2234,7 +1213,7 @@
     "form": "verb",
     "transcription": "/ˈpɛr.der.si/",
     "emoji": "🗺️",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2263,7 +1242,7 @@
     "form": "verb",
     "transcription": "/o.rjenˈtar.si/",
     "emoji": "🧭",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2292,7 +1271,7 @@
     "form": "verb",
     "transcription": "/zvesˈtir.si/",
     "emoji": "👕",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "language": "it",
     "no_antonym": true,
     "cefr_views": {
@@ -2321,7 +1300,7 @@
     "form": "verb",
     "transcription": "/pet.tiˈna.re/",
     "emoji": "💇",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "language": "it",
     "cefr_views": {
@@ -2362,7 +1341,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/poˈteː.re/",
     "emoji": "💪",
     "no_antonym": true,
@@ -2392,7 +1371,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/saˈpeː.re/",
     "emoji": "🧠",
     "no_antonym": true,
@@ -2428,7 +1407,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/veˈdeː.re/",
     "emoji": "👁️",
     "no_antonym": true,
@@ -2461,7 +1440,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈdiː.re/",
     "emoji": "🗣️",
     "no_antonym": true,
@@ -2495,7 +1474,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/parˈlaː.re/",
     "emoji": "💬",
     "no_antonym": true,
@@ -2535,7 +1514,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/manˈdʒaː.re/",
     "emoji": "🍽️",
     "no_antonym": true,
@@ -2566,7 +1545,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈbeː.re/",
     "emoji": "🥤",
     "no_antonym": true,
@@ -2597,7 +1576,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/dorˈmiː.re/",
     "emoji": "😴",
     "transitivity": "intransitive",
@@ -2626,7 +1605,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈviː.ve.re/",
     "emoji": "🏡",
     "related_forms": [
@@ -2658,7 +1637,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/la.voˈraː.re/",
     "emoji": "💼",
     "no_antonym": true,
@@ -2689,7 +1668,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/stuˈdjaː.re/",
     "emoji": "📚",
     "no_antonym": true,
@@ -2719,7 +1698,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈlɛd.dʒe.re/",
     "emoji": "📖",
     "no_antonym": true,
@@ -2753,7 +1732,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈskriː.ve.re/",
     "emoji": "✍️",
     "no_antonym": true,
@@ -2809,7 +1788,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/as.kolˈtaː.re/",
     "emoji": "🎧",
     "no_antonym": true,
@@ -2843,7 +1822,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/gwarˈdaː.re/",
     "emoji": "👀",
     "no_antonym": true,
@@ -2877,7 +1856,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/kaˈpiː.re/",
     "emoji": "💡",
     "no_antonym": true,
@@ -2911,7 +1890,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/penˈsaː.re/",
     "emoji": "🤔",
     "no_antonym": true,
@@ -2947,7 +1926,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/aˈveː.re biˈzoɲ.ɲo di/",
     "emoji": "🆘",
     "no_antonym": true,
@@ -2974,7 +1953,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈven.de.re/",
     "emoji": "🏷️",
     "related_forms": [
@@ -3017,7 +1996,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈkjuː.de.re/",
     "emoji": "🔒",
     "related_forms": [
@@ -3049,7 +2028,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈdaː.re/",
     "emoji": "🎁",
     "related_forms": [
@@ -3105,7 +2084,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "transcription": "/ˈprɛn.de.re/",
     "emoji": "🤲",
     "related_forms": [
@@ -3175,7 +2154,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/kam.miˈnaː.re/",
     "emoji": "🚶",
     "no_antonym": true,
@@ -3205,7 +2184,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈkor.re.re/",
     "emoji": "🏃",
     "no_antonym": true,
@@ -3235,7 +2214,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ferˈmaː.re/",
     "emoji": "🛑",
     "related_forms": [
@@ -3270,7 +2249,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/i.nitˈtsjaː.re/",
     "emoji": "▶️",
     "prepositions": [
@@ -3305,7 +2284,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/fiˈniː.re/",
     "emoji": "⏹️",
     "related_forms": [
@@ -3337,7 +2316,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/dʒoˈkaː.re/",
     "emoji": "⚽",
     "no_antonym": true,
@@ -3367,7 +2346,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/kanˈtaː.re/",
     "emoji": "🎤",
     "no_antonym": true,
@@ -3397,7 +2376,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/balˈlaː.re/",
     "emoji": "💃",
     "no_antonym": true,
@@ -3427,7 +2406,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/as.petˈtaː.re/",
     "emoji": "⏳",
     "no_antonym": true,
@@ -3468,7 +2447,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "transcription": "/tʃerˈkaː.re/",
     "emoji": "🔍",
     "related_forms": [
@@ -3507,7 +2486,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/troˈvaː.re/",
     "emoji": "🎯",
     "related_forms": [
@@ -3542,7 +2521,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈkjen.de.re/",
     "related_forms": [
       "COSYtools:it-coniugatore:chiedere"
@@ -3577,7 +2556,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/risˈpon.de.re/",
     "emoji": "💬",
     "prepositions": [
@@ -3615,7 +2594,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/a.juˈtaː.re/",
     "emoji": "🤝",
     "no_antonym": true,
@@ -3654,7 +2633,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ri.korˈdaː.re/",
     "emoji": "🧠",
     "related_forms": [
@@ -3689,7 +2668,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/di.men.tiˈkaː.re/",
     "emoji": "🙈",
     "related_forms": [
@@ -3725,7 +2704,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/senˈtiː.re/",
     "emoji": "👂",
     "no_antonym": true,
@@ -3759,7 +2738,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ar.riˈvaː.re/",
     "emoji": "🛬",
     "related_forms": [
@@ -3791,7 +2770,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/parˈtiː.re/",
     "emoji": "🛫",
     "related_forms": [
@@ -3823,7 +2802,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/enˈtraː.re/",
     "emoji": "🚪",
     "related_forms": [
@@ -3855,7 +2834,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/uˈʃiː.re/",
     "emoji": "🚪",
     "related_forms": [
@@ -3887,7 +2866,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈstaː.re in ˈpjeː.di/",
     "emoji": "🧍",
     "pos": "verb",
@@ -3916,7 +2895,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/seˈder.si/",
     "emoji": "🪑",
     "transitivity": "intransitive",
@@ -3953,7 +2932,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/kaˈdeː.re/",
     "emoji": "📉",
     "no_antonym": true,
@@ -3983,7 +2962,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/porˈtaː.re/",
     "emoji": "📦",
     "no_antonym": true,
@@ -4053,7 +3032,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/tras.porˈtaː.re/",
     "emoji": "🚚",
     "no_antonym": true,
@@ -4083,7 +3062,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ku.tʃiˈnaː.re/",
     "emoji": "🍳",
     "no_antonym": true,
@@ -4113,7 +3092,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/puˈliː.re/",
     "emoji": "🧹",
     "related_forms": [
@@ -4148,7 +3127,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/laˈvaː.re/",
     "emoji": "🧼",
     "no_antonym": true,
@@ -4181,7 +3160,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-18",
+    "updated": "2026-12-28",
     "transcription": "/gwiˈdaː.re/",
     "emoji": "🚗",
     "no_antonym": true,
@@ -4215,7 +3194,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/voˈlaː.re/",
     "emoji": "✈️",
     "no_antonym": true,
@@ -4245,7 +3224,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/nwoˈtaː.re/",
     "emoji": "🏊",
     "no_antonym": true,
@@ -4275,7 +3254,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈriː.de.re/",
     "emoji": "😂",
     "related_forms": [
@@ -4307,7 +3286,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈpjan.dʒe.re/",
     "emoji": "😭",
     "related_forms": [
@@ -4339,7 +3318,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/eˈzis.te.re/",
     "emoji": "✨",
     "no_antonym": true,
@@ -4366,7 +3345,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/kamˈbjaː.re/",
     "emoji": "🔄",
     "no_antonym": true,
@@ -4396,7 +3375,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/im.paˈraː.re/",
     "emoji": "🧠",
     "related_forms": [
@@ -4428,7 +3407,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/in.seɲˈɲaː.re/",
     "emoji": "👨‍🏫",
     "related_forms": [
@@ -4465,7 +3444,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/otteˈnere/",
     "emoji": "📥",
     "no_antonym": true,
@@ -4496,7 +3475,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈmet.te.re/",
     "emoji": "📥",
     "no_antonym": true,
@@ -4567,7 +3546,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/uˈza.re/",
     "emoji": "🛠️",
     "no_antonym": true,
@@ -4601,7 +3580,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/moˈstra.re/",
     "emoji": "📽️",
     "no_antonym": true,
@@ -4635,7 +3614,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/teˈne.re/",
     "emoji": "📦",
     "no_antonym": true,
@@ -4671,7 +3650,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/taʎˈʎa.re/",
     "emoji": "✂️",
     "no_antonym": true,
@@ -4701,7 +3680,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈmwɔ.ve.re/",
     "emoji": "📦",
     "no_antonym": true,
@@ -4734,7 +3713,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/torˈna.re/",
     "emoji": "🔙",
     "no_antonym": true,
@@ -4765,7 +3744,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/goˈde.re/",
     "emoji": "😊",
     "no_antonym": true,
@@ -4793,7 +3772,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/uˈdi.re/",
     "emoji": "👂",
     "no_antonym": true,
@@ -4825,7 +3804,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/adˈdʒun.dʒe.re/",
     "emoji": "➕",
     "no_antonym": true,
@@ -4855,7 +3834,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/moˈri.re/",
     "emoji": "⚰️",
     "related_forms": [
@@ -4888,7 +3867,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/reˈsta.re/",
     "emoji": "🏨",
     "no_antonym": true,
@@ -4916,7 +3895,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/pasˈsa.re/",
     "emoji": "🏔️",
     "no_antonym": true,
@@ -4946,7 +3925,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/tiˈra.re/",
     "emoji": "🚜",
     "transitivity": "transitive",
@@ -4979,7 +3958,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈspin.dʒe.re/",
     "emoji": "🛒",
     "transitivity": "transitive",
@@ -5012,7 +3991,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/sorˈri.de.re/",
     "emoji": "😊",
     "transitivity": "intransitive",
@@ -5042,7 +4021,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/salˈta.re/",
     "emoji": "🦘",
     "no_antonym": true,
@@ -5069,7 +4048,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈfa.re il pen.doˈla.re/",
     "emoji": "🚆",
     "no_antonym": true,
@@ -5097,7 +4076,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/e.zer.tʃiˈtar.si/",
     "emoji": "🏋️",
     "no_antonym": true,
@@ -5124,7 +4103,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/kon.siʎˈʎa.re/",
     "emoji": "👍",
     "no_antonym": true,
@@ -5157,7 +4136,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/far ˈma.le/",
     "emoji": "🤕",
     "no_antonym": true,
@@ -5185,7 +4164,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ri.poˈza.re/",
     "emoji": "🛋️",
     "no_antonym": true,
@@ -5215,7 +4194,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/pre.noˈta.re/",
     "emoji": "📖",
     "no_antonym": true,
@@ -5245,7 +4224,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈfa.re le vaˈli.dʒe/",
     "emoji": "🎒",
     "no_antonym": true,
@@ -5273,7 +4252,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/an.nulˈla.re/",
     "emoji": "❌",
     "no_antonym": true,
@@ -5314,7 +4293,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/or.diˈna.re/",
     "emoji": "📦",
     "no_antonym": true,
@@ -5347,7 +4326,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/siɲ.ɲi.fiˈka.re/",
     "emoji": "❔",
     "no_antonym": true,
@@ -5378,7 +4357,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ko.minˈtʃa.re/",
     "emoji": "▶️",
     "no_antonym": true,
@@ -5408,7 +4387,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/spat.tsəˈla.re/",
     "emoji": "🪥",
     "no_antonym": true,
@@ -5438,7 +4417,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ka.valˈka.re/",
     "emoji": "🐎",
     "no_antonym": true,
@@ -5467,7 +4446,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/pre.feˈri.re/",
     "emoji": "👉",
     "no_antonym": true,
@@ -5501,7 +4480,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/o.doˈra.re/",
     "emoji": "👃",
     "no_antonym": true,
@@ -5533,7 +4512,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/as.sadˈdʒa.re/",
     "emoji": "👅",
     "no_antonym": true,
@@ -5563,45 +4542,13 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/zdraˈjar.si/",
     "emoji": "🛌",
     "no_antonym": true,
     "transitivity": "intransitive",
     "pos": "verb",
     "sense_group": "it:sdraiarsi:verb"
-  },
-  {
-    "id": "it:suonare:verb",
-    "word": "suonare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Produrre un suono con uno strumento musicale o con la voce."
-        ],
-        "examples": [
-          "Mio fratello suona il pianoforte."
-        ]
-      }
-    },
-    "theme": "arts",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "transcription": "/swoˈna.re/",
-    "emoji": "🎵",
-    "no_antonym": true,
-    "related_forms": [
-      "COSYtools:it-coniugatore:suonare"
-    ],
-    "transitivity": "ambitransitive",
-    "pos": "verb",
-    "auxiliary": "avere",
-    "unit_type": "word",
-    "sense_group": "it:suonare:verb"
   },
   {
     "id": "it:compitare:verb",
@@ -5622,7 +4569,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/kom.piˈta.re/",
     "emoji": "🔤",
     "no_antonym": true,
@@ -5652,7 +4599,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/in.diˈka.re/",
     "emoji": "☝️",
     "no_antonym": true,
@@ -5682,7 +4629,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/griˈda.re/",
     "emoji": "📢",
     "no_antonym": true,
@@ -5709,7 +4656,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/kalˈtʃa.re/",
     "emoji": "🦶",
     "no_antonym": true,
@@ -5739,7 +4686,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/lanˈtʃa.re/",
     "emoji": "⚾",
     "no_antonym": true,
@@ -5772,7 +4719,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/rim.balˈtsa.re/",
     "emoji": "🏀",
     "no_antonym": true,
@@ -5799,7 +4746,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/diˈpin.dʒe.re/",
     "emoji": "🎨",
     "no_antonym": true,
@@ -5829,7 +4776,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/sal.telˈla.re/",
     "emoji": "🐇",
     "no_antonym": true,
@@ -5856,7 +4803,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/seɲˈɲa.re/",
     "emoji": "✅",
     "no_antonym": true,
@@ -5886,7 +4833,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/barˈra.re/",
     "emoji": "❌",
     "no_antonym": true,
@@ -5896,36 +4843,6 @@
     ],
     "pos": "verb",
     "sense_group": "it:barrare:verb"
-  },
-  {
-    "id": "it:colorare:verb",
-    "word": "colorare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Mettere rosso, blu o verde su un disegno."
-        ],
-        "examples": [
-          "Devo colorare la mappa."
-        ]
-      }
-    },
-    "theme": "colors",
-    "sub_theme": "general",
-    "updated": "2026-12-27",
-    "transcription": "/ko.loˈra.re/",
-    "emoji": "🖍️",
-    "no_antonym": true,
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "pos": "verb",
-    "sense_group": "it:colorare:verb"
   },
   {
     "id": "it:combattere:verb",
@@ -5946,7 +4863,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/komˈbat.te.re/",
     "emoji": "⚔️",
     "no_antonym": true,
@@ -5973,7 +4890,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/manˈda.re un ˈɛs.se ˈɛm.me ˈɛs.se/",
     "emoji": "📱",
     "no_antonym": true,
@@ -6004,7 +4921,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/sus.surˈra.re/",
     "emoji": "🤫",
     "no_antonym": true,
@@ -6031,7 +4948,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/tokˈka.re/",
     "emoji": "🫫",
     "no_antonym": true,
@@ -6062,7 +4979,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/koˈnoʃʃere/",
     "emoji": "🤝",
     "no_antonym": true,
@@ -6095,7 +5012,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/saˈlire/",
     "emoji": "🪜",
     "no_antonym": true,
@@ -6125,7 +5042,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈʃendere/",
     "emoji": "📉",
     "no_antonym": true,
@@ -6156,7 +5073,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/respiˈrare/",
     "emoji": "🫁",
     "no_antonym": true,
@@ -6184,7 +5101,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/tosˈsire/",
     "emoji": "😷",
     "no_antonym": true,
@@ -6215,7 +5132,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/starnuˈtire/",
     "emoji": "🤧",
     "no_antonym": true,
@@ -6243,7 +5160,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/zbadidˈʎare/",
     "emoji": "🥱",
     "no_antonym": true,
@@ -6271,7 +5188,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ar.ram.piˈkar.si/",
     "emoji": "🧗",
     "no_antonym": true,
@@ -6299,7 +5216,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/spoʎˈʎarsi/",
     "emoji": "👕",
     "transitivity": "intransitive",
@@ -6329,7 +5246,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/riemˈpire/",
     "emoji": "🫗",
     "no_antonym": true,
@@ -6360,7 +5277,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/dezideˈrare/",
     "emoji": "🤞",
     "no_antonym": true,
@@ -6395,7 +5312,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/annoˈtare/",
     "emoji": "📝",
     "no_antonym": true,
@@ -6425,7 +5342,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/prodʒetˈtare/",
     "emoji": "📐",
     "no_antonym": true,
@@ -6455,7 +5372,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/funtsjoˈnare/",
     "emoji": "⚙️",
     "no_antonym": true,
@@ -6483,7 +5400,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/ˈzmettere/",
     "emoji": "🛑",
     "no_antonym": true,
@@ -6510,7 +5427,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/kompleˈtare/",
     "emoji": "✅",
     "no_antonym": true,
@@ -6547,7 +5464,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transcription": "/in.konˈtraː.re/",
     "emoji": "👥",
     "no_antonym": true,
@@ -6583,7 +5500,7 @@
     "theme": "actions",
     "sub_theme": "daily_routines",
     "concept": "actions.daily_life.would_like",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -6615,7 +5532,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:need:verb",
     "auxiliary": "avere",
     "pos": "verb",
@@ -6623,33 +5540,6 @@
     "unit_type": "collocation",
     "no_antonym": true,
     "sense_group": "it:aver-bisogno:verb"
-  },
-  {
-    "id": "it:comprare-un-libro:phrase",
-    "word": "comprare un libro",
-    "language": "it",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Acquistare un volume stampato in libreria"
-        ],
-        "examples": [
-          "Vado in libreria per comprare un libro."
-        ]
-      }
-    },
-    "theme": "work",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "transcription": "/komˈpra.re un ˈli.bro/",
-    "no_antonym": true,
-    "emoji": "📚",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:comprare-un-libro:verb"
   },
   {
     "id": "it:digitare:verb",
@@ -6672,7 +5562,7 @@
     },
     "theme": "work",
     "sub_theme": "office_business",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:type:verb",
     "auxiliary": "avere",
     "related_forms": [
@@ -6685,122 +5575,6 @@
     "no_antonym": true,
     "pos": "verb",
     "sense_group": "it:digitare:verb"
-  },
-  {
-    "id": "it:c-e:verb",
-    "word": "c'è",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "grammar",
-    "sub_theme": "pronouns",
-    "form": "verb",
-    "transcription": "/ˈtʃɛ/",
-    "emoji": "👉",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Forma per indicare una cosa presente.",
-          "Espressione usata per indicare la presenza di una persona o cosa singolare."
-        ],
-        "examples": [
-          "C'è una porta.",
-          "C'è un bar vicino alla stazione."
-        ]
-      }
-    },
-    "transitivity": "intransitive",
-    "pos": "verb",
-    "sense_group": "it:cè:verb"
-  },
-  {
-    "id": "it:ci-sono:phrase",
-    "word": "ci sono",
-    "level": "A1",
-    "introduced_at": "A1",
-    "theme": "grammar",
-    "sub_theme": "pronouns",
-    "form": "phrase",
-    "transcription": "/tʃi ˈso.no/",
-    "emoji": "👉",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "language": "it",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Forma per indicare più cose presenti.",
-          "Espressione usata per indicare la presenza di persone o cose plurali."
-        ],
-        "examples": [
-          "Ci sono due porte.",
-          "Ci sono tre studenti in aula."
-        ]
-      }
-    },
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "it:ci-sono:verb"
-  },
-  {
-    "id": "it:abitare:verb",
-    "word": "abitare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Dimorare in un luogo."
-        ],
-        "examples": [
-          "Abito a Roma da tre anni."
-        ]
-      }
-    },
-    "transcription": "abiˈtare",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "ambitransitive",
-    "sense_group": "it:abitare:verb",
-    "antonym_ids": [
-      "it:traslocare:verb"
-    ]
-  },
-  {
-    "id": "it:accompagnare:verb",
-    "word": "accompagnare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Andare insieme a qualcuno."
-        ],
-        "examples": [
-          "Accompagno mia sorella alla stazione."
-        ]
-      }
-    },
-    "transcription": "akkompaˈɲɲare",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "ambitransitive",
-    "sense_group": "it:accompagnare:verb",
-    "unresolved_antonyms": [
-      "abbandonare"
-    ]
   },
   {
     "id": "it:attraversare:verb",
@@ -6821,7 +5595,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
@@ -6829,65 +5603,6 @@
     "transitivity": "transitive",
     "transcription": "/attraverˈsare/",
     "sense_group": "it:attraversare:verb"
-  },
-  {
-    "id": "it:battere:verb",
-    "word": "battere",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Colpire con forza."
-        ],
-        "examples": [
-          "Il cuore batte forte per l'emozione."
-        ]
-      }
-    },
-    "transcription": "ˈbattere",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "ambitransitive",
-    "sense_group": "it:battere:verb",
-    "unresolved_antonyms": [
-      "accarezzare"
-    ]
-  },
-  {
-    "id": "it:detestare:verb",
-    "word": "detestare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Provare profonda avversione o odio per qualcosa o qualcuno."
-        ],
-        "examples": [
-          "Detesto il rumore del traffico."
-        ]
-      }
-    },
-    "transcription": "deteˈstare",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "ambitransitive",
-    "sense_group": "it:detestare:verb",
-    "antonym_ids": [
-      "it:amare:verb",
-      "it:adorare:verb"
-    ]
   },
   {
     "id": "it:farsi-la-barba:verb",
@@ -6909,7 +5624,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
@@ -6917,73 +5632,6 @@
     "transitivity": "intransitive",
     "transcription": "/ˈfarsi la ˈbarba/",
     "sense_group": "it:farsi-la-barba:verb"
-  },
-  {
-    "id": "it:indossare:verb",
-    "word": "indossare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Portare sul corpo un capo d'abbigliamento."
-        ],
-        "examples": [
-          "Mio padre indossa una giacca scura per la riunione."
-        ]
-      },
-      "A2": {
-        "definitions": [
-          "Portare sul corpo un capo d'abbigliamento."
-        ],
-        "examples": [
-          "Mio padre indossa una giacca scura per la riunione."
-        ]
-      }
-    },
-    "theme": "clothing",
-    "updated": "2026-12-11",
-    "transcription": "/in.dosˈsaː.re/",
-    "emoji": "👔",
-    "no_antonym": true,
-    "sub_theme": "general",
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "pos": "verb",
-    "sense_group": "it:indossare:verb"
-  },
-  {
-    "id": "it:regalare:verb",
-    "word": "regalare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Donare senza compenso."
-        ],
-        "examples": [
-          "Regalo un libro a mio fratello."
-        ]
-      }
-    },
-    "transcription": "reɡaˈlare",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "ambitransitive",
-    "sense_group": "it:regalare:verb",
-    "antonym_ids": [
-      "it:vendere:verb"
-    ]
   },
   {
     "id": "it:sbagliare:verb",
@@ -7004,7 +5652,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
@@ -7012,162 +5660,5 @@
     "transitivity": "ambitransitive",
     "transcription": "/zbaʎˈʎare/",
     "sense_group": "it:sbagliare:verb"
-  },
-  {
-    "id": "it:stare:verb",
-    "word": "stare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Trovarsi in una condizione."
-        ],
-        "examples": [
-          "Oggi sto a casa perché sono stanco."
-        ]
-      }
-    },
-    "transcription": "ˈstare",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "ambitransitive",
-    "sense_group": "it:stare:verb",
-    "antonym_ids": [
-      "it:andare:verb"
-    ]
-  },
-  {
-    "id": "it:telefonare:verb",
-    "word": "telefonare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Chiamare al telefono."
-        ],
-        "examples": [
-          "Telefono a mia madre ogni sera."
-        ]
-      }
-    },
-    "transcription": "telefoˈnare",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "ambitransitive",
-    "sense_group": "it:telefonare:verb",
-    "antonym_ids": [
-      "it:scrivere:verb"
-    ]
-  },
-  {
-    "id": "it:tentare:verb",
-    "word": "tentare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Compiere uno sforzo per raggiungere un fine."
-        ],
-        "examples": [
-          "Ha tentato di risolvere l'enigma senza successo.",
-          "I vigili hanno tentato di domare l'incendio."
-        ]
-      }
-    },
-    "transcription": "tenˈtare",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "prepositional",
-    "sense_group": "it:tentare:verb",
-    "unresolved_synonyms": [
-      "provare a",
-      "sforzarsi di"
-    ],
-    "unresolved_antonyms": [
-      "desistere da",
-      "rinunciare a"
-    ]
-  },
-  {
-    "id": "it:terminare:verb",
-    "word": "terminare",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Giungere al termine d'un lavoro o compito."
-        ],
-        "examples": [
-          "Ha terminato di redigere la relazione annuale.",
-          "Appena termino di pulire la stanza ti chiamo."
-        ]
-      }
-    },
-    "transcription": "termiˈnare",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "prepositional",
-    "sense_group": "it:terminare:verb",
-    "synonym_ids": [
-      "it:completare:verb"
-    ],
-    "unresolved_synonyms": [
-      "finire di"
-    ],
-    "unresolved_antonyms": [
-      "cominciare a"
-    ]
-  },
-  {
-    "id": "it:togliere:verb",
-    "word": "togliere",
-    "language": "it",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Rimuovere un capo."
-        ],
-        "examples": [
-          "Togli le scarpe.",
-          "Ha tolto il cappello."
-        ]
-      }
-    },
-    "transcription": "ˈtɔʎ.ʎe.re",
-    "pos": "verb",
-    "theme": "general",
-    "sub_theme": "common_things",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "transitivity": "ambitransitive",
-    "no_antonym": true,
-    "sense_group": "it:togliere:verb"
   }
 ]

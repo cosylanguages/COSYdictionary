@@ -5,13 +5,13 @@
   "days": {
     "2027-08-01": {
       "A1": {
-        "id": "ru:restoran:noun",
-        "word": "ресторан",
+        "id": "ru:pilot:noun",
+        "word": "пилот",
         "pos": "noun",
-        "definition": "Заведение, где подают готовые блюда.",
-        "example": "Вечером мы ужинаем в красивом ресторане.",
+        "definition": "Специалист, который управляет самолётом или вертолётом.",
+        "example": "Опытный пилот ведёт большой самолёт в другой город.",
         "gender": "masculine",
-        "emoji": "🍽️"
+        "emoji": "👨‍✈️"
       },
       "A2": {
         "id": "ru:molniya:noun",
@@ -23,28 +23,28 @@
         "emoji": "⚡"
       },
       "B1": {
-        "id": "ru:tishina:noun",
-        "word": "тишина",
+        "id": "ru:lichnost:noun",
+        "word": "личность",
         "pos": "noun",
-        "definition": "Отсутствие шума и звуков.",
-        "example": "В стеклянном сосуде царит абсолютная тишина.",
+        "definition": "Человек с его индивидуальными чертами и интересами.",
+        "example": "За ролью заботливой матери скрывается яркая личность.",
         "gender": "feminine",
         "derivatives": [
-          "тихий (adjective)",
-          "тихо (adverb)",
-          "затихать (verb)"
+          "личный (adjective)",
+          "лично (adverb)",
+          "безличный (adjective)"
         ]
       },
       "B2": {
-        "id": "ru:preobrazovanie:noun",
-        "word": "преобразование",
+        "id": "ru:tyutorstvo:noun",
+        "word": "тьюторство",
         "pos": "noun",
-        "definition": "Полное изменение.",
-        "example": "Преобразование города быстрое.",
+        "definition": "Сопровождение ученика наставником.",
+        "example": "Тьюторство помогает новым студентам.",
         "gender": "neuter",
-        "emoji": "🔄",
+        "emoji": "👩‍🏫",
         "derivatives": [
-          "преобразовывать (verb)"
+          "тьютор (noun)"
         ]
       },
       "C1": {
@@ -84,25 +84,22 @@
         "emoji": "⏳"
       },
       "B1": {
-        "id": "ru:otkrytiye:noun",
-        "word": "открытие",
+        "id": "ru:zhilyo:noun",
+        "word": "жильё",
         "pos": "noun",
-        "definition": "Нахождение чего-то неизвестного.",
-        "example": "Открытие вакцины спасло жизни.",
-        "gender": "neuter",
-        "emoji": "🔎"
+        "definition": "Место, где живут люди.",
+        "example": "Жильё в центре дорогое.",
+        "gender": "neuter"
       },
       "B2": {
-        "id": "ru:rasstroystvo:noun",
-        "word": "расстройство",
-        "pos": "noun",
-        "definition": "Нарушение нормальной работы организма или психики.",
-        "example": "Расстройство сна требует лечения.",
-        "gender": "neuter",
-        "emoji": "🧠",
+        "id": "ru:veroyatno:adverb",
+        "word": "вероятно",
+        "pos": "adverb",
+        "definition": "Описывает вероятность.",
+        "example": "Вероятно, будет дождь.",
+        "emoji": "🌧️",
         "derivatives": [
-          "расстроить (verb)",
-          "расстроенный (adjective)"
+          "вероятный (adjective)"
         ]
       },
       "C1": {
@@ -128,13 +125,13 @@
     },
     "2027-08-03": {
       "A1": {
-        "id": "ru:voskresenye:noun",
-        "word": "воскресенье",
+        "id": "ru:voditel:noun",
+        "word": "водитель",
         "pos": "noun",
-        "definition": "день после субботы и перед понедельником",
-        "example": "Воскресенье — последний день недели.",
-        "gender": "neuter",
-        "emoji": "🗓️"
+        "definition": "Человек, управляющий автомобилем или автобусом.",
+        "example": "Вежливый водитель везёт пассажиров в город.",
+        "gender": "masculine",
+        "emoji": "👨‍✈️"
       },
       "A2": {
         "id": "ru:poslezavtra:adverb",
@@ -145,24 +142,22 @@
         "emoji": "📅"
       },
       "B1": {
-        "id": "ru:stil:noun",
-        "word": "стиль",
+        "id": "ru:orkestr:noun",
+        "word": "оркестр",
         "pos": "noun",
-        "definition": "Совокупность приёмов, характерных для речи, письма или эпохи.",
-        "example": "У каждого автора свой стиль.",
+        "definition": "Большой коллектив музыкантов, играющих вместе.",
+        "example": "Оркестр играл так тихо, что было слышно дыхание зала.",
         "gender": "masculine"
       },
       "B2": {
-        "id": "ru:naslediye:noun",
-        "word": "наследие",
-        "pos": "noun",
-        "definition": "То, что осталось от прошлого и передаётся дальше.",
-        "example": "Наследие города охраняет закон.",
-        "gender": "neuter",
+        "id": "ru:preobrazuemyy:adjective",
+        "word": "преобразуемый",
+        "pos": "adjective",
+        "definition": "Который можно преобразовать.",
+        "example": "Данные преобразуемы.",
+        "emoji": "📌",
         "derivatives": [
-          "наследовать (verb)",
-          "наследство (noun)",
-          "наследник (noun)"
+          "преобразовывать (verb)"
         ]
       },
       "C1": {
@@ -188,13 +183,13 @@
     },
     "2027-08-04": {
       "A1": {
-        "id": "ru:perchatka:noun",
-        "word": "перчатка",
+        "id": "ru:pasport:noun",
+        "word": "паспорт",
         "pos": "noun",
-        "definition": "Одежда для кисти руки с пальцами.",
-        "example": "Зимой я ношу тёплую кожаную перчатку.",
-        "gender": "feminine",
-        "emoji": "🧤"
+        "definition": "Официальный документ, подтверждающий личность человека за границей.",
+        "example": "Турист показывает свой заграничный паспорт на таможне в аэропорту.",
+        "gender": "masculine",
+        "emoji": "🛂"
       },
       "A2": {
         "id": "ru:dieta:noun",
@@ -206,24 +201,27 @@
         "emoji": "🥗"
       },
       "B1": {
-        "id": "ru:personazh:noun",
-        "word": "персонаж",
+        "id": "ru:volshebnik:noun",
+        "word": "волшебник",
         "pos": "noun",
-        "definition": "Действующее лицо художественного произведения.",
-        "example": "Главный персонаж романа меняется к концу книги.",
-        "gender": "masculine"
+        "definition": "Человек, совершающий чудеса и магию.",
+        "example": "Хотел стать настоящим волшебником, но пока учится.",
+        "gender": "masculine",
+        "derivatives": [
+          "волшебство (noun)",
+          "волшебный (adjective)",
+          "волшебно (adverb)"
+        ]
       },
       "B2": {
-        "id": "ru:avtonomiya:noun",
-        "word": "автономия",
+        "id": "ru:illyuziya:noun",
+        "word": "иллюзия",
         "pos": "noun",
-        "definition": "Право или способность действовать независимо.",
-        "example": "Сотрудники работают лучше, когда у них есть автономия.",
+        "definition": "Обманчивое представление о человеке или ситуации.",
+        "example": "Знаки на асфальте оказались лишь красивой иллюзией.",
         "gender": "feminine",
-        "emoji": "🔓",
         "derivatives": [
-          "автономный (adjective)",
-          "автономно (adverb)"
+          "иллюзорный (adjective)"
         ]
       },
       "C1": {
@@ -249,48 +247,45 @@
     },
     "2027-08-05": {
       "A1": {
-        "id": "ru:kofta:noun",
-        "word": "кофта",
-        "pos": "noun",
-        "definition": "Тёплая вязаная одежда на верхнюю часть тела.",
-        "example": "Мне нравится эта синяя кофта.",
-        "gender": "feminine",
-        "emoji": "🧥"
+        "id": "ru:gromkiy:adjective",
+        "word": "громкий",
+        "pos": "adjective",
+        "definition": "Издающий много шума.",
+        "example": "В соседней комнате раздался громкий детский смех.",
+        "emoji": "🔊"
       },
       "A2": {
-        "id": "ru:pryamo:adverb",
-        "word": "прямо",
-        "pos": "adverb",
-        "definition": "В ровном направлении без поворотов в стороны.",
-        "example": "Идите прямо по этой широкой улице до центрального парка.",
-        "emoji": "⬆️",
-        "antonyms": [
-          "назад"
-        ]
+        "id": "ru:vozvrashcheniye:noun",
+        "word": "возвращение",
+        "pos": "noun",
+        "definition": "Приезд назад домой.",
+        "example": "Возвращение домой было долгим.",
+        "gender": "neuter",
+        "emoji": "🔙"
       },
       "B1": {
-        "id": "ru:steklo:noun",
-        "word": "стекло",
+        "id": "ru:otchayanie:noun",
+        "word": "отчаяние",
         "pos": "noun",
-        "definition": "Прозрачный твердый материал.",
-        "example": "Прозрачное стекло разделяет двух любящих людей.",
+        "definition": "Состояние глубокой безнадежности и тоски.",
+        "example": "Ее отчаянная просьба звучала в полной тишине.",
         "gender": "neuter",
         "derivatives": [
-          "стеклянный (adjective)",
-          "стекольщик (noun)"
+          "отчаиваться (verb)",
+          "отчаянный (adjective)",
+          "отчаянно (adverb)"
         ]
       },
       "B2": {
-        "id": "ru:diagnostika:noun",
-        "word": "диагностика",
+        "id": "ru:preobrazovanie:noun",
+        "word": "преобразование",
         "pos": "noun",
-        "definition": "Определение болезни.",
-        "example": "Диагностика подтвердила заболевание.",
-        "gender": "feminine",
-        "emoji": "🩺",
+        "definition": "Полное изменение.",
+        "example": "Преобразование города быстрое.",
+        "gender": "neuter",
+        "emoji": "🔄",
         "derivatives": [
-          "диагностировать (verb)",
-          "диагностический (adjective)"
+          "преобразовывать (verb)"
         ]
       },
       "C1": {
@@ -332,24 +327,25 @@
         "emoji": "🧑‍💼"
       },
       "B1": {
-        "id": "ru:metod:noun",
-        "word": "метод",
+        "id": "ru:zarabotok:noun",
+        "word": "заработок",
         "pos": "noun",
-        "definition": "Способ делать что-то.",
-        "example": "Метод преподавания современный.",
+        "definition": "Деньги, которые человек получает за работу.",
+        "example": "Заработок позволяет покрывать расходы.",
         "gender": "masculine",
-        "emoji": "🧭"
+        "emoji": "💵"
       },
       "B2": {
-        "id": "ru:stereotip:noun",
-        "word": "стереотип",
+        "id": "ru:rasstroystvo:noun",
+        "word": "расстройство",
         "pos": "noun",
-        "definition": "Упрощённое и шаблонное представление о человеке.",
-        "example": "Песня разрывает стереотипы о том, как должна вести себя мать.",
-        "gender": "masculine",
+        "definition": "Нарушение нормальной работы организма или психики.",
+        "example": "Расстройство сна требует лечения.",
+        "gender": "neuter",
+        "emoji": "🧠",
         "derivatives": [
-          "стереотипный (adjective)",
-          "стереотипировать (verb)"
+          "расстроить (verb)",
+          "расстроенный (adjective)"
         ]
       },
       "C1": {
@@ -392,28 +388,28 @@
         "emoji": "🏭"
       },
       "B1": {
-        "id": "ru:tselostnost:noun",
-        "word": "целостность",
+        "id": "ru:otkhody:noun",
+        "word": "отходы",
         "pos": "noun",
-        "definition": "Состояние внутренней гармонии всех черт характера.",
-        "example": "Человек стремится объединить все тридцать три черты в единую целостность.",
-        "gender": "feminine",
+        "definition": "Материал, который больше не нужен и выбрасывается.",
+        "example": "Нам нужно сократить пищевые отходы.",
+        "gender": "plural",
+        "emoji": "🗑️",
         "derivatives": [
-          "целостный (adjective)",
-          "целый (adjective)",
-          "целиком (adverb)"
+          "отход (noun)"
         ]
       },
       "B2": {
-        "id": "ru:galereya:noun",
-        "word": "галерея",
+        "id": "ru:naslediye:noun",
+        "word": "наследие",
         "pos": "noun",
-        "definition": "Место для выставки произведений искусства.",
-        "example": "Галерея открыла новую выставку.",
-        "gender": "feminine",
-        "emoji": "🖼️",
+        "definition": "То, что осталось от прошлого и передаётся дальше.",
+        "example": "Наследие города охраняет закон.",
+        "gender": "neuter",
         "derivatives": [
-          "галерист (noun)"
+          "наследовать (verb)",
+          "наследство (noun)",
+          "наследник (noun)"
         ]
       },
       "C1": {
@@ -457,23 +453,25 @@
         "emoji": "🎨"
       },
       "B1": {
-        "id": "ru:prioritet:noun",
-        "word": "приоритет",
+        "id": "ru:uprazhneniye:noun",
+        "word": "упражнение",
         "pos": "noun",
-        "definition": "То, что должно быть сделано первым.",
-        "example": "Здоровье — первый приоритет.",
-        "gender": "masculine",
-        "emoji": "🥇"
+        "definition": "Физическая нагрузка или задание для тренировки.",
+        "example": "Упражнение каждый день укрепляет сердце.",
+        "gender": "neuter",
+        "emoji": "🏃"
       },
       "B2": {
-        "id": "ru:relevantnyy:adjective",
-        "word": "релевантный",
-        "pos": "adjective",
-        "definition": "Связанный с темой.",
-        "example": "Информация релевантна исследованию.",
-        "emoji": "📌",
+        "id": "ru:avtonomiya:noun",
+        "word": "автономия",
+        "pos": "noun",
+        "definition": "Право или способность действовать независимо.",
+        "example": "Сотрудники работают лучше, когда у них есть автономия.",
+        "gender": "feminine",
+        "emoji": "🔓",
         "derivatives": [
-          "релевантность (noun)"
+          "автономный (adjective)",
+          "автономно (adverb)"
         ]
       },
       "C1": {
@@ -504,13 +502,13 @@
     },
     "2027-08-09": {
       "A1": {
-        "id": "ru:reka:noun",
-        "word": "река",
+        "id": "ru:obezayana:noun",
+        "word": "обезьяна",
         "pos": "noun",
-        "definition": "Поток воды, текущий по руслу.",
-        "example": "Вдоль нашего города течёт широкая река.",
+        "definition": "Ловкое млекопитающее с развитыми лапами.",
+        "example": "Весёлая обезьяна ест жёлтый спелый банан.",
         "gender": "feminine",
-        "emoji": "🏞️"
+        "emoji": "🐒"
       },
       "A2": {
         "id": "ru:khimchistka:noun",
@@ -522,27 +520,22 @@
         "emoji": "👔"
       },
       "B1": {
-        "id": "ru:pandemiya:noun",
-        "word": "пандемия",
+        "id": "ru:tekhnologiya:noun",
+        "word": "технология",
         "pos": "noun",
-        "definition": "Болезнь, которая распространяется по всему миру.",
-        "example": "Пандемия изменила повседневную жизнь.",
+        "definition": "Совокупность инструментов и методов, созданных человеком.",
+        "example": "Технология быстро меняется.",
         "gender": "feminine",
-        "emoji": "🦠"
+        "emoji": "💻"
       },
       "B2": {
-        "id": "ru:spravedlivost:noun",
-        "word": "справедливость",
+        "id": "ru:riad:noun",
+        "word": "риад",
         "pos": "noun",
-        "definition": "Соответствие поступков и решений закону и морали; беспристрастное отношение.",
-        "example": "Она верила в справедливость и честный суд.",
-        "gender": "feminine",
-        "emoji": "⚖️",
-        "derivatives": [
-          "справедливый (adjective)",
-          "справедливо (adverb)",
-          "несправедливость (noun)"
-        ]
+        "definition": "Традиционный марокканский дом с внутренним двором.",
+        "example": "Риад стоит в старом городе.",
+        "gender": "masculine",
+        "emoji": "🏠"
       },
       "C1": {
         "id": "ru:konnotatsiya:noun",
@@ -568,13 +561,13 @@
     },
     "2027-08-10": {
       "A1": {
-        "id": "ru:zakuska:noun",
-        "word": "закуска",
+        "id": "ru:stol:noun",
+        "word": "стол",
         "pos": "noun",
-        "definition": "Еда, которую подают перед главным блюдом.",
-        "example": "На столе были салат и закуски.",
-        "gender": "feminine",
-        "emoji": "🥗"
+        "definition": "Предмет мебели с плоской горизонтальной поверхностью.",
+        "example": "На деревянном столе стоит большая белая тарелка.",
+        "gender": "masculine",
+        "emoji": "🪑"
       },
       "A2": {
         "id": "ru:zasukha:noun",
@@ -586,27 +579,24 @@
         "emoji": "🌵"
       },
       "B1": {
-        "id": "ru:dykhanie:noun",
-        "word": "дыхание",
+        "id": "ru:obucheniye:noun",
+        "word": "обучение",
         "pos": "noun",
-        "definition": "Процесс вдоха и выдоха, знак жизни и энергии.",
-        "example": "Затаить дыхание от красоты ночного пейзажа.",
+        "definition": "Процесс получения новых знаний и умений.",
+        "example": "Обучение иностранным языкам требует времени.",
         "gender": "neuter",
-        "derivatives": [
-          "дышать (verb)",
-          "дыхательный (adjective)"
-        ]
+        "emoji": "📚"
       },
       "B2": {
-        "id": "ru:svecha:noun",
-        "word": "свеча",
+        "id": "ru:stereotip:noun",
+        "word": "стереотип",
         "pos": "noun",
-        "definition": "Источник света из воска, символ уюта.",
-        "example": "Зажгутся свечи на столе теплым вечером.",
-        "gender": "feminine",
+        "definition": "Упрощённое и шаблонное представление о человеке.",
+        "example": "Песня разрывает стереотипы о том, как должна вести себя мать.",
+        "gender": "masculine",
         "derivatives": [
-          "свечной (adjective)",
-          "свечка (noun)"
+          "стереотипный (adjective)",
+          "стереотипировать (verb)"
         ]
       },
       "C1": {
@@ -631,16 +621,13 @@
     },
     "2027-08-11": {
       "A1": {
-        "id": "ru:zhena:noun",
-        "word": "жена",
+        "id": "ru:avgust:noun",
+        "word": "август",
         "pos": "noun",
-        "definition": "Замужняя женщина по отношению к своему мужу.",
-        "example": "Его жена преподаёт английский язык студентам.",
-        "gender": "feminine",
-        "emoji": "👩",
-        "antonyms": [
-          "муж"
-        ]
+        "definition": "месяц после июля и перед сентябрём",
+        "example": "Август — последний летний месяц.",
+        "gender": "masculine",
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "ru:rasstoyaniye:noun",
@@ -652,28 +639,23 @@
         "emoji": "📏"
       },
       "B1": {
-        "id": "ru:zashchita:noun",
-        "word": "защита",
+        "id": "ru:gipoteza:noun",
+        "word": "гипотеза",
         "pos": "noun",
-        "definition": "Создание внешней стены от несправедливой колкости.",
-        "example": "Молчание иногда становится лучшей защитой от чужой грубости.",
-        "gender": "feminine",
-        "derivatives": [
-          "защищать (verb)",
-          "защитный (adjective)",
-          "защитник (noun)"
-        ]
+        "definition": "Предположение, которое нужно проверить.",
+        "example": "Гипотеза подтвердилась.",
+        "gender": "feminine"
       },
       "B2": {
-        "id": "ru:predpolozhenie:noun",
-        "word": "предположение",
+        "id": "ru:galereya:noun",
+        "word": "галерея",
         "pos": "noun",
-        "definition": "Идея без доказательства.",
-        "example": "Это предположение нужно проверить.",
-        "gender": "neuter",
-        "emoji": "💭",
+        "definition": "Место для выставки произведений искусства.",
+        "example": "Галерея открыла новую выставку.",
+        "gender": "feminine",
+        "emoji": "🖼️",
         "derivatives": [
-          "предполагать (verb)"
+          "галерист (noun)"
         ]
       },
       "C1": {
@@ -697,46 +679,41 @@
     },
     "2027-08-12": {
       "A1": {
-        "id": "ru:banan:noun",
-        "word": "банан",
+        "id": "ru:sreda:noun",
+        "word": "среда",
         "pos": "noun",
-        "definition": "Сладкий длинный плод жёлтого цвета.",
-        "example": "Обезьяна держит сладкий жёлтый банан.",
-        "gender": "masculine",
-        "emoji": "🍌"
+        "definition": "день после вторника и перед четвергом",
+        "example": "Среда — середина недели.",
+        "gender": "feminine",
+        "emoji": "🗓️"
       },
       "A2": {
-        "id": "ru:stressovyi:adjective",
-        "word": "стрессовый",
-        "pos": "adjective",
-        "definition": "Связанный со стрессом.",
-        "example": "Стрессовый период закончился.",
-        "emoji": "😫"
+        "id": "ru:dogovor:noun",
+        "word": "договор",
+        "pos": "noun",
+        "definition": "Документ с условиями сделки.",
+        "example": "Мы подписали договор на год.",
+        "gender": "masculine",
+        "emoji": "📄"
       },
       "B1": {
-        "id": "ru:vysota:noun",
-        "word": "высота",
+        "id": "ru:kriteriy:noun",
+        "word": "критерий",
         "pos": "noun",
-        "definition": "Пространство высоко над землёй, символ свободы.",
-        "example": "Высота этого дома — двадцать метров.",
-        "gender": "feminine",
-        "derivatives": [
-          "высокий (adjective)",
-          "высоко (adverb)",
-          "повышать (verb)"
-        ]
+        "definition": "Мера, по которой оценивают что-то.",
+        "example": "Критерий выбора — опыт.",
+        "gender": "masculine",
+        "emoji": "📏"
       },
       "B2": {
-        "id": "ru:vosproizvedeniye:noun",
-        "word": "воспроизведение",
-        "pos": "noun",
-        "definition": "Повторение процесса или результата.",
-        "example": "Воспроизведение эксперимента подтвердило вывод.",
-        "gender": "neuter",
-        "emoji": "🔁",
+        "id": "ru:relevantnyy:adjective",
+        "word": "релевантный",
+        "pos": "adjective",
+        "definition": "Связанный с темой.",
+        "example": "Информация релевантна исследованию.",
+        "emoji": "📌",
         "derivatives": [
-          "воспроизводить (verb)",
-          "воспроизводство (noun)"
+          "релевантность (noun)"
         ]
       },
       "C1": {
@@ -780,24 +757,26 @@
         "emoji": "🛫"
       },
       "B1": {
-        "id": "ru:bezrabotitsa:noun",
-        "word": "безработица",
+        "id": "ru:teoriya:noun",
+        "word": "теория",
         "pos": "noun",
-        "definition": "Положение людей, у которых нет работы.",
-        "example": "Безработица выросла в прошлом году.",
+        "definition": "Совокупность идей, объясняющих явление.",
+        "example": "Теория эволюции известна всем.",
         "gender": "feminine",
-        "emoji": "📉"
+        "emoji": "💡"
       },
       "B2": {
-        "id": "ru:zadolzhennost:noun",
-        "word": "задолженность",
+        "id": "ru:spravedlivost:noun",
+        "word": "справедливость",
         "pos": "noun",
-        "definition": "Сумма долгов.",
-        "example": "Задолженность семьи растёт.",
+        "definition": "Соответствие поступков и решений закону и морали; беспристрастное отношение.",
+        "example": "Она верила в справедливость и честный суд.",
         "gender": "feminine",
-        "emoji": "💳",
+        "emoji": "⚖️",
         "derivatives": [
-          "задолжать (verb)"
+          "справедливый (adjective)",
+          "справедливо (adverb)",
+          "несправедливость (noun)"
         ]
       },
       "C1": {
@@ -839,25 +818,29 @@
         "emoji": "🏛️"
       },
       "B1": {
-        "id": "ru:predpriyatiye:noun",
-        "word": "предприятие",
+        "id": "ru:tishina:noun",
+        "word": "тишина",
         "pos": "noun",
-        "definition": "Организация, которая производит товары или услуги.",
-        "example": "Предприятие имеет сто сотрудников.",
-        "gender": "neuter",
-        "emoji": "🏢"
+        "definition": "Отсутствие шума и звуков.",
+        "example": "В стеклянном сосуде царит абсолютная тишина.",
+        "gender": "feminine",
+        "derivatives": [
+          "тихий (adjective)",
+          "тихо (adverb)",
+          "затихать (verb)"
+        ]
       },
       "B2": {
-        "id": "ru:immigratsiya:noun",
-        "word": "иммиграция",
+        "id": "ru:ventilyatsiya:noun",
+        "word": "вентиляция",
         "pos": "noun",
-        "definition": "Приезд людей в страну для постоянного проживания.",
-        "example": "Иммиграция влияет на состав населения.",
+        "definition": "Обмен воздуха в помещении.",
+        "example": "Вентиляция в подвале недостаточна.",
         "gender": "feminine",
-        "emoji": "🌍",
         "derivatives": [
-          "иммигрировать (verb)",
-          "иммигрант (noun)"
+          "вентилировать (verb)",
+          "вентилятор (noun)",
+          "вентиляционный (adjective)"
         ]
       },
       "C1": {
@@ -883,14 +866,14 @@
     },
     "2027-08-15": {
       "A1": {
-        "id": "ru:bolshoi:adjective",
-        "word": "большой",
+        "id": "ru:dalyokyi:adjective",
+        "word": "далёкий",
         "pos": "adjective",
-        "definition": "Значительного размера, превосходящий средний размер.",
-        "example": "Мы видим большой дом на улице.",
-        "emoji": "🐘",
+        "definition": "Находящийся на большом расстоянии от нас.",
+        "example": "Далёкий город расположен у самого моря.",
+        "emoji": "🗺️",
         "antonyms": [
-          "маленький"
+          "близкий"
         ]
       },
       "A2": {
@@ -903,25 +886,25 @@
         "emoji": "🎬"
       },
       "B1": {
-        "id": "ru:bunt:noun",
-        "word": "бунт",
+        "id": "ru:otkrytiye:noun",
+        "word": "открытие",
         "pos": "noun",
-        "definition": "Протест против скучных правил и банальности.",
-        "example": "В её песнях всегда чувствуется дух юношеского бунта.",
-        "gender": "masculine",
-        "derivatives": [
-          "бунтовать (verb)",
-          "бунтарь (noun)",
-          "бунтарский (adjective)"
-        ]
+        "definition": "Нахождение чего-то неизвестного.",
+        "example": "Открытие вакцины спасло жизни.",
+        "gender": "neuter",
+        "emoji": "🔎"
       },
       "B2": {
-        "id": "ru:tezis:noun",
-        "word": "тезис",
+        "id": "ru:predpolozhenie:noun",
+        "word": "предположение",
         "pos": "noun",
-        "definition": "Кратко сформулированная мысль, которую автор доказывает в тексте или выступлении.",
-        "example": "Тезис должен быть сформулирован в первом абзаце.",
-        "gender": "masculine"
+        "definition": "Идея без доказательства.",
+        "example": "Это предположение нужно проверить.",
+        "gender": "neuter",
+        "emoji": "💭",
+        "derivatives": [
+          "предполагать (verb)"
+        ]
       },
       "C1": {
         "id": "ru:pragmatichnyy:adjective",
@@ -966,28 +949,24 @@
         "emoji": "🧑‍💼"
       },
       "B1": {
-        "id": "ru:risk:noun",
-        "word": "риск",
+        "id": "ru:stil:noun",
+        "word": "стиль",
         "pos": "noun",
-        "definition": "Возможность опасности или неудачи при каком-либо действии.",
-        "example": "В этом проекте есть большой риск.",
-        "gender": "masculine",
-        "derivatives": [
-          "рисковать (verb)",
-          "рискованный (adjective)",
-          "рискованно (adverb)"
-        ]
+        "definition": "Совокупность приёмов, характерных для речи, письма или эпохи.",
+        "example": "У каждого автора свой стиль.",
+        "gender": "masculine"
       },
       "B2": {
-        "id": "ru:neizbezhnost:noun",
-        "word": "неизбежность",
+        "id": "ru:vosproizvedeniye:noun",
+        "word": "воспроизведение",
         "pos": "noun",
-        "definition": "То, чего невозможно избежать или предотвратить.",
-        "example": "Она пытается удержать ускользающую жизнь вопреки неизбежности.",
-        "gender": "feminine",
+        "definition": "Повторение процесса или результата.",
+        "example": "Воспроизведение эксперимента подтвердило вывод.",
+        "gender": "neuter",
+        "emoji": "🔁",
         "derivatives": [
-          "неизбежный (adjective)",
-          "неизбежно (adverb)"
+          "воспроизводить (verb)",
+          "воспроизводство (noun)"
         ]
       },
       "C1": {
@@ -1031,24 +1010,23 @@
         "emoji": "🤝"
       },
       "B1": {
-        "id": "ru:bolezn:noun",
-        "word": "болезнь",
+        "id": "ru:personazh:noun",
+        "word": "персонаж",
         "pos": "noun",
-        "definition": "Состояние, когда тело не здорово.",
-        "example": "Болезнь длилась две недели.",
-        "gender": "feminine",
-        "emoji": "🤒"
+        "definition": "Действующее лицо художественного произведения.",
+        "example": "Главный персонаж романа меняется к концу книги.",
+        "gender": "masculine"
       },
       "B2": {
-        "id": "ru:mechtatelnost:noun",
-        "word": "мечтательность",
+        "id": "ru:zadolzhennost:noun",
+        "word": "задолженность",
         "pos": "noun",
-        "definition": "Склонность предаваться фантазиям и мечтам.",
-        "example": "Юношеская мечтательность помогает верить в чудеса.",
+        "definition": "Сумма долгов.",
+        "example": "Задолженность семьи растёт.",
         "gender": "feminine",
+        "emoji": "💳",
         "derivatives": [
-          "мечтательный (adjective)",
-          "мечтательно (adverb)"
+          "задолжать (verb)"
         ]
       },
       "C1": {
@@ -1089,24 +1067,28 @@
         "emoji": "👥"
       },
       "B1": {
-        "id": "ru:neuverennost:noun",
-        "word": "неуверенность",
+        "id": "ru:steklo:noun",
+        "word": "стекло",
         "pos": "noun",
-        "definition": "Чувство нехватки своих способностей.",
-        "example": "Неуверенность мешает ему говорить.",
-        "gender": "feminine",
-        "emoji": "😟"
-      },
-      "B2": {
-        "id": "ru:samopoznanie:noun",
-        "word": "самопознание",
-        "pos": "noun",
-        "definition": "Процесс постижения своего истинного 'Я'.",
-        "example": "Герой ищет свой единственный ответ в нелегком пути самопознания.",
+        "definition": "Прозрачный твердый материал.",
+        "example": "Прозрачное стекло разделяет двух любящих людей.",
         "gender": "neuter",
         "derivatives": [
-          "познание (noun)",
-          "познавательный (adjective)"
+          "стеклянный (adjective)",
+          "стекольщик (noun)"
+        ]
+      },
+      "B2": {
+        "id": "ru:immigratsiya:noun",
+        "word": "иммиграция",
+        "pos": "noun",
+        "definition": "Приезд людей в страну для постоянного проживания.",
+        "example": "Иммиграция влияет на состав населения.",
+        "gender": "feminine",
+        "emoji": "🌍",
+        "derivatives": [
+          "иммигрировать (verb)",
+          "иммигрант (noun)"
         ]
       },
       "C1": {
@@ -1149,25 +1131,21 @@
         "emoji": "🏆"
       },
       "B1": {
-        "id": "ru:reforma:noun",
-        "word": "реформа",
+        "id": "ru:metod:noun",
+        "word": "метод",
         "pos": "noun",
-        "definition": "Изменение системы для её улучшения.",
-        "example": "Реформа налоговой системы была принята.",
-        "gender": "feminine",
-        "emoji": "📜"
+        "definition": "Способ делать что-то.",
+        "example": "Метод преподавания современный.",
+        "gender": "masculine",
+        "emoji": "🧭"
       },
       "B2": {
-        "id": "ru:nakazaniye:noun",
-        "word": "наказание",
+        "id": "ru:tezis:noun",
+        "word": "тезис",
         "pos": "noun",
-        "definition": "Мера ответственности за нарушение.",
-        "example": "Наказание назначено судом.",
-        "gender": "neuter",
-        "emoji": "🔨",
-        "derivatives": [
-          "наказывать (verb)"
-        ]
+        "definition": "Кратко сформулированная мысль, которую автор доказывает в тексте или выступлении.",
+        "example": "Тезис должен быть сформулирован в первом абзаце.",
+        "gender": "masculine"
       },
       "C1": {
         "id": "ru:strogiy:adjective",
@@ -1210,24 +1188,28 @@
         "emoji": "📦"
       },
       "B1": {
-        "id": "ru:pribyl:noun",
-        "word": "прибыль",
+        "id": "ru:tselostnost:noun",
+        "word": "целостность",
         "pos": "noun",
-        "definition": "Деньги, которые остаются после всех расходов.",
-        "example": "Компания получила большую прибыль.",
-        "gender": "feminine",
-        "emoji": "📈"
-      },
-      "B2": {
-        "id": "ru:strategiya:noun",
-        "word": "стратегия",
-        "pos": "noun",
-        "definition": "План действий, рассчитанный на длительный срок.",
-        "example": "Без стратегии компания теряет рынок.",
+        "definition": "Состояние внутренней гармонии всех черт характера.",
+        "example": "Человек стремится объединить все тридцать три черты в единую целостность.",
         "gender": "feminine",
         "derivatives": [
-          "стратегический (adjective)",
-          "стратег (noun)"
+          "целостный (adjective)",
+          "целый (adjective)",
+          "целиком (adverb)"
+        ]
+      },
+      "B2": {
+        "id": "ru:neizbezhnost:noun",
+        "word": "неизбежность",
+        "pos": "noun",
+        "definition": "То, чего невозможно избежать или предотвратить.",
+        "example": "Она пытается удержать ускользающую жизнь вопреки неизбежности.",
+        "gender": "feminine",
+        "derivatives": [
+          "неизбежный (adjective)",
+          "неизбежно (adverb)"
         ]
       },
       "C1": {
@@ -1253,40 +1235,42 @@
     },
     "2027-08-21": {
       "A1": {
-        "id": "ru:rot:noun",
-        "word": "рот",
+        "id": "ru:otel:noun",
+        "word": "отель",
         "pos": "noun",
-        "definition": "Отверстие на лице для принятия пищи.",
-        "example": "Ребёнок открывает рот для приёма еды.",
+        "definition": "Гостиница с номерами для приезжих туристов.",
+        "example": "Туристы живут в красивом городском отеле.",
         "gender": "masculine",
-        "emoji": "👄"
+        "emoji": "🏨"
       },
       "A2": {
-        "id": "ru:tipichnyi:adjective",
-        "word": "типичный",
-        "pos": "adjective",
-        "definition": "Характерный для большинства.",
-        "example": "Типичный пример показывает правило.",
-        "emoji": "🔄"
+        "id": "ru:sobstvennik:noun",
+        "word": "собственник",
+        "pos": "noun",
+        "definition": "Человек, которому принадлежит квартира.",
+        "example": "Собственник повысил цену.",
+        "gender": "masculine",
+        "emoji": "🔑"
       },
       "B1": {
-        "id": "ru:ustroystvo:noun",
-        "word": "устройство",
+        "id": "ru:prioritet:noun",
+        "word": "приоритет",
         "pos": "noun",
-        "definition": "Прибор или механизм, который выполняет работу.",
-        "example": "Устройство заряжается от кабеля.",
-        "gender": "neuter",
-        "emoji": "🔌"
+        "definition": "То, что должно быть сделано первым.",
+        "example": "Здоровье — первый приоритет.",
+        "gender": "masculine",
+        "emoji": "🥇"
       },
       "B2": {
-        "id": "ru:ditya:noun",
-        "word": "дитя",
+        "id": "ru:mechtatelnost:noun",
+        "word": "мечтательность",
         "pos": "noun",
-        "definition": "Ребёнок (в архаичном или поэтическом стиле).",
-        "example": "Мать держала дитя на руках.",
-        "gender": "neuter",
-        "antonyms": [
-          "взрослый"
+        "definition": "Склонность предаваться фантазиям и мечтам.",
+        "example": "Юношеская мечтательность помогает верить в чудеса.",
+        "gender": "feminine",
+        "derivatives": [
+          "мечтательный (adjective)",
+          "мечтательно (adverb)"
         ]
       },
       "C1": {
@@ -1332,23 +1316,24 @@
         ]
       },
       "B1": {
-        "id": "ru:skulptura:noun",
-        "word": "скульптура",
+        "id": "ru:pandemiya:noun",
+        "word": "пандемия",
         "pos": "noun",
-        "definition": "Произведение искусства, созданное из камня, металла или дерева.",
-        "example": "Скульптура стоит в центре парка.",
-        "gender": "feminine"
+        "definition": "Болезнь, которая распространяется по всему миру.",
+        "example": "Пандемия изменила повседневную жизнь.",
+        "gender": "feminine",
+        "emoji": "🦠"
       },
       "B2": {
-        "id": "ru:vozmozhnost:noun",
-        "word": "возможность",
+        "id": "ru:samopoznanie:noun",
+        "word": "самопознание",
         "pos": "noun",
-        "definition": "Удобный шанс.",
-        "example": "Это хорошая возможность.",
-        "gender": "feminine",
-        "emoji": "🌟",
+        "definition": "Процесс постижения своего истинного 'Я'.",
+        "example": "Герой ищет свой единственный ответ в нелегком пути самопознания.",
+        "gender": "neuter",
         "derivatives": [
-          "возможный (adjective)"
+          "познание (noun)",
+          "познавательный (adjective)"
         ]
       },
       "C1": {
@@ -1394,24 +1379,23 @@
         "emoji": "🤝"
       },
       "B1": {
-        "id": "ru:migratsiya:noun",
-        "word": "миграция",
+        "id": "ru:shale:noun",
+        "word": "шале",
         "pos": "noun",
-        "definition": "Перемещение людей из одной страны в другую.",
-        "example": "Миграция меняет состав общества.",
-        "gender": "feminine",
-        "emoji": "🌍"
+        "definition": "Деревянный дом в горах.",
+        "example": "Шале стоит у подножия горы.",
+        "gender": "neuter"
       },
       "B2": {
-        "id": "ru:legitimnost:noun",
-        "word": "легитимность",
+        "id": "ru:nakazaniye:noun",
+        "word": "наказание",
         "pos": "noun",
-        "definition": "Признание власти обществом.",
-        "example": "Легитимность правительства зависит от выборов.",
-        "gender": "feminine",
-        "emoji": "🏛️",
+        "definition": "Мера ответственности за нарушение.",
+        "example": "Наказание назначено судом.",
+        "gender": "neuter",
+        "emoji": "🔨",
         "derivatives": [
-          "легитимный (adjective)"
+          "наказывать (verb)"
         ]
       },
       "C1": {
@@ -1463,26 +1447,28 @@
         ]
       },
       "B1": {
-        "id": "ru:asfalt:noun",
-        "word": "асфальт",
+        "id": "ru:zashchita:noun",
+        "word": "защита",
         "pos": "noun",
-        "definition": "Твердое покрытие городских дорог.",
-        "example": "Дождевые капли смывали рисунки на асфальте.",
-        "gender": "masculine",
+        "definition": "Создание внешней стены от несправедливой колкости.",
+        "example": "Молчание иногда становится лучшей защитой от чужой грубости.",
+        "gender": "feminine",
         "derivatives": [
-          "асфальтовый (adjective)",
-          "асфальтировать (verb)"
+          "защищать (verb)",
+          "защитный (adjective)",
+          "защитник (noun)"
         ]
       },
       "B2": {
-        "id": "ru:obsuzhdaemyy:adjective",
-        "word": "обсуждаемый",
-        "pos": "adjective",
-        "definition": "Который можно обсудить для соглашения.",
-        "example": "Цена обсуждаема.",
-        "emoji": "📌",
+        "id": "ru:strategiya:noun",
+        "word": "стратегия",
+        "pos": "noun",
+        "definition": "План действий, рассчитанный на длительный срок.",
+        "example": "Без стратегии компания теряет рынок.",
+        "gender": "feminine",
         "derivatives": [
-          "обсуждать (verb)"
+          "стратегический (adjective)",
+          "стратег (noun)"
         ]
       },
       "C1": {
@@ -1527,25 +1513,27 @@
         ]
       },
       "B1": {
-        "id": "ru:smysl:noun",
-        "word": "смысл",
+        "id": "ru:vysota:noun",
+        "word": "высота",
         "pos": "noun",
-        "definition": "Значение чего-либо.",
-        "example": "Смысл текста был ясен.",
-        "gender": "masculine",
-        "emoji": "💡"
+        "definition": "Пространство высоко над землёй, символ свободы.",
+        "example": "Высота этого дома — двадцать метров.",
+        "gender": "feminine",
+        "derivatives": [
+          "высокий (adjective)",
+          "высоко (adverb)",
+          "повышать (verb)"
+        ]
       },
       "B2": {
-        "id": "ru:epidemiya:noun",
-        "word": "эпидемия",
+        "id": "ru:ditya:noun",
+        "word": "дитя",
         "pos": "noun",
-        "definition": "Быстрое распространение болезни.",
-        "example": "Эпидемия гриппа затронула регион.",
-        "gender": "feminine",
-        "emoji": "🦠",
-        "derivatives": [
-          "эпидемический (adjective)",
-          "эпидемиология (noun)"
+        "definition": "Ребёнок (в архаичном или поэтическом стиле).",
+        "example": "Мать держала дитя на руках.",
+        "gender": "neuter",
+        "antonyms": [
+          "взрослый"
         ]
       },
       "C1": {
@@ -1570,14 +1558,13 @@
     },
     "2027-08-26": {
       "A1": {
-        "id": "ru:predprinimatelnitsa:noun",
-        "word": "предпринимательница",
+        "id": "ru:ofitsiant:noun",
+        "word": "официант",
         "pos": "noun",
-        "definition": "Женщина, которая создаёт бизнес.",
-        "example": "Предпринимательница открывает мастерскую.",
-        "transcription": "/prʲɪtprʲɪnʲɪˈmatʲɪlʲnʲɪt͡sə/",
-        "gender": "feminine",
-        "emoji": "💼"
+        "definition": "Работник кафе или ресторана, который приносит еду и напитки гостям.",
+        "example": "Вежливый официант быстро принёс нам горячий чай и меню.",
+        "gender": "masculine",
+        "emoji": "🧑‍🍳"
       },
       "A2": {
         "id": "ru:sverkhurochnye:noun",
@@ -1589,28 +1576,24 @@
         "emoji": "⏰"
       },
       "B1": {
-        "id": "ru:osvobozhdenie:noun",
-        "word": "освобождение",
+        "id": "ru:bezrabotitsa:noun",
+        "word": "безработица",
         "pos": "noun",
-        "definition": "Избавление от ограничений, зависимости или обязанностей.",
-        "example": "Отъезд из города принес долгожданное душевное освобождение.",
-        "gender": "neuter",
-        "derivatives": [
-          "освобождать (verb)",
-          "освобождённый (adjective)",
-          "свобода (noun)"
-        ]
+        "definition": "Положение людей, у которых нет работы.",
+        "example": "Безработица выросла в прошлом году.",
+        "gender": "feminine",
+        "emoji": "📉"
       },
       "B2": {
-        "id": "ru:sueta:noun",
-        "word": "суета",
+        "id": "ru:vozmozhnost:noun",
+        "word": "возможность",
         "pos": "noun",
-        "definition": "Беспокойная и бессмысленная деятельность.",
-        "example": "Внешняя суета больше не беспокоит героиню.",
+        "definition": "Удобный шанс.",
+        "example": "Это хорошая возможность.",
         "gender": "feminine",
+        "emoji": "🌟",
         "derivatives": [
-          "суетливый (adjective)",
-          "суетиться (verb)"
+          "возможный (adjective)"
         ]
       },
       "C1": {
@@ -1632,12 +1615,15 @@
     },
     "2027-08-27": {
       "A1": {
-        "id": "ru:finskiy:adjective",
-        "word": "финский",
+        "id": "ru:novyi:adjective",
+        "word": "новый",
         "pos": "adjective",
-        "definition": "Относящийся к Финляндии.",
-        "example": "Финская сауна знаменита.",
-        "emoji": "🇫🇮"
+        "definition": "Недавно сделанный, купленный или созданный.",
+        "example": "Я купил новый синий портфель вчера.",
+        "emoji": "🆕",
+        "antonyms": [
+          "старый"
+        ]
       },
       "A2": {
         "id": "ru:regulyarnyi:adjective",
@@ -1648,23 +1634,24 @@
         "emoji": "🔁"
       },
       "B1": {
-        "id": "ru:uzor:noun",
-        "word": "узор",
+        "id": "ru:predpriyatiye:noun",
+        "word": "предприятие",
         "pos": "noun",
-        "definition": "Рисунок из повторяющихся линий и фигур на поверхности.",
-        "example": "На подносе повторяется один и тот же узор.",
-        "gender": "masculine"
+        "definition": "Организация, которая производит товары или услуги.",
+        "example": "Предприятие имеет сто сотрудников.",
+        "gender": "neuter",
+        "emoji": "🏢"
       },
       "B2": {
-        "id": "ru:pravonarusheniye:noun",
-        "word": "правонарушение",
+        "id": "ru:legitimnost:noun",
+        "word": "легитимность",
         "pos": "noun",
-        "definition": "Нарушение закона.",
-        "example": "Правонарушение наказано судом.",
-        "gender": "neuter",
-        "emoji": "🚫",
+        "definition": "Признание власти обществом.",
+        "example": "Легитимность правительства зависит от выборов.",
+        "gender": "feminine",
+        "emoji": "🏛️",
         "derivatives": [
-          "правонарушитель (noun)"
+          "легитимный (adjective)"
         ]
       },
       "C1": {
@@ -1690,13 +1677,13 @@
     },
     "2027-08-28": {
       "A1": {
-        "id": "ru:niderlandets:noun",
-        "word": "нидерландец",
+        "id": "ru:yanvar:noun",
+        "word": "январь",
         "pos": "noun",
-        "definition": "Мужчина из Нидерландов.",
-        "example": "Нидерландец едет на велосипеде.",
+        "definition": "месяц после декабря и перед февралём",
+        "example": "Январь — первый месяц года.",
         "gender": "masculine",
-        "emoji": "🇳🇱"
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "ru:zakaz:noun",
@@ -1708,23 +1695,22 @@
         "emoji": "📦"
       },
       "B1": {
-        "id": "ru:eksperiment:noun",
-        "word": "эксперимент",
+        "id": "ru:perenaselyonnost:noun",
+        "word": "перенаселённость",
         "pos": "noun",
-        "definition": "Проверка идеи на практике.",
-        "example": "Эксперимент дал новые результаты.",
-        "gender": "masculine",
-        "emoji": "🧪"
+        "definition": "Слишком много людей в одном месте.",
+        "example": "Перенаселённость квартиры создаёт проблемы.",
+        "gender": "feminine"
       },
       "B2": {
-        "id": "ru:podderzhivaemyy:adjective",
-        "word": "поддерживаемый",
+        "id": "ru:obsuzhdaemyy:adjective",
+        "word": "обсуждаемый",
         "pos": "adjective",
-        "definition": "Который можно поддерживать.",
-        "example": "Оборудование поддерживаемо.",
+        "definition": "Который можно обсудить для соглашения.",
+        "example": "Цена обсуждаема.",
         "emoji": "📌",
         "derivatives": [
-          "поддерживать (verb)"
+          "обсуждать (verb)"
         ]
       },
       "C1": {
@@ -1751,13 +1737,15 @@
     },
     "2027-08-29": {
       "A1": {
-        "id": "ru:otvet:noun",
-        "word": "ответ",
-        "pos": "noun",
-        "definition": "Слово или письмо, которым отвечают на вопрос.",
-        "example": "Учитель дал правильный ответ.",
-        "gender": "masculine",
-        "emoji": "💬"
+        "id": "ru:bednyi:adjective",
+        "word": "бедный",
+        "pos": "adjective",
+        "definition": "Не имеющий достаточного количества денег.",
+        "example": "Бедный человек живёт в маленьком доме.",
+        "emoji": "🛖",
+        "antonyms": [
+          "богатый"
+        ]
       },
       "A2": {
         "id": "ru:drevnyi:adjective",
@@ -1771,25 +1759,29 @@
         ]
       },
       "B1": {
-        "id": "ru:sudba:noun",
-        "word": "судьба",
+        "id": "ru:risk:noun",
+        "word": "риск",
         "pos": "noun",
-        "definition": "Стечение обстоятельств и жизненный путь.",
-        "example": "Случайная встреча навсегда изменила их судьбу.",
-        "gender": "feminine",
+        "definition": "Возможность опасности или неудачи при каком-либо действии.",
+        "example": "В этом проекте есть большой риск.",
+        "gender": "masculine",
         "derivatives": [
-          "судьбоносный (adjective)"
+          "рисковать (verb)",
+          "рискованный (adjective)",
+          "рискованно (adverb)"
         ]
       },
       "B2": {
-        "id": "ru:oproverzheniye:noun",
-        "word": "опровержение",
+        "id": "ru:epidemiya:noun",
+        "word": "эпидемия",
         "pos": "noun",
-        "definition": "Доказательство того, что какое-то утверждение неверно.",
-        "example": "Опровержение заняло всего три абзаца.",
-        "gender": "neuter",
+        "definition": "Быстрое распространение болезни.",
+        "example": "Эпидемия гриппа затронула регион.",
+        "gender": "feminine",
+        "emoji": "🦠",
         "derivatives": [
-          "опровергать (verb)"
+          "эпидемический (adjective)",
+          "эпидемиология (noun)"
         ]
       },
       "C1": {
@@ -1837,23 +1829,23 @@
         ]
       },
       "B1": {
-        "id": "ru:pechal:noun",
-        "word": "печаль",
+        "id": "ru:dupleks:noun",
+        "word": "дуплекс",
         "pos": "noun",
-        "definition": "Чувство глубокой грусти.",
-        "example": "Печаль заполнила его сердце.",
-        "gender": "feminine"
+        "definition": "Жильё на двух уровнях.",
+        "example": "Дуплекс имеет внутреннюю лестницу.",
+        "gender": "masculine"
       },
       "B2": {
-        "id": "ru:potreblenie:noun",
-        "word": "потребление",
+        "id": "ru:sueta:noun",
+        "word": "суета",
         "pos": "noun",
-        "definition": "Использование ресурсов.",
-        "example": "Потребление энергии выросло.",
-        "gender": "neuter",
-        "emoji": "🔌",
+        "definition": "Беспокойная и бессмысленная деятельность.",
+        "example": "Внешняя суета больше не беспокоит героиню.",
+        "gender": "feminine",
         "derivatives": [
-          "потреблять (verb)"
+          "суетливый (adjective)",
+          "суетиться (verb)"
         ]
       },
       "C1": {
@@ -1875,16 +1867,13 @@
     },
     "2027-08-31": {
       "A1": {
-        "id": "ru:den:noun",
-        "word": "день",
+        "id": "ru:brazilyanka:noun",
+        "word": "бразильянка",
         "pos": "noun",
-        "definition": "Светлое время суток от утра до вечера.",
-        "example": "Сегодня был очень тёплый солнечный день.",
-        "gender": "masculine",
-        "emoji": "☀️",
-        "antonyms": [
-          "ночь"
-        ]
+        "definition": "Женщина из Бразилии.",
+        "example": "Бразильянка танцует самбу.",
+        "gender": "feminine",
+        "emoji": "🇧🇷"
       },
       "A2": {
         "id": "ru:yunost:noun",
@@ -1896,24 +1885,24 @@
         "emoji": "🌱"
       },
       "B1": {
-        "id": "ru:pamyat:noun",
-        "word": "память",
+        "id": "ru:neuverennost:noun",
+        "word": "неуверенность",
         "pos": "noun",
-        "definition": "Способность помнить информацию.",
-        "example": "Память помогает нам учиться.",
+        "definition": "Чувство нехватки своих способностей.",
+        "example": "Неуверенность мешает ему говорить.",
         "gender": "feminine",
-        "emoji": "🧩"
+        "emoji": "😟"
       },
       "B2": {
-        "id": "ru:reportazh:noun",
-        "word": "репортаж",
+        "id": "ru:pravonarusheniye:noun",
+        "word": "правонарушение",
         "pos": "noun",
-        "definition": "Журналистский материал с места событий.",
-        "example": "Репортаж показал жизнь деревни.",
-        "gender": "masculine",
-        "emoji": "🎥",
+        "definition": "Нарушение закона.",
+        "example": "Правонарушение наказано судом.",
+        "gender": "neuter",
+        "emoji": "🚫",
         "derivatives": [
-          "репортёр (noun)"
+          "правонарушитель (noun)"
         ]
       },
       "C1": {

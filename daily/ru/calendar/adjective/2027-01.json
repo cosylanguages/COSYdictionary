@@ -5,12 +5,12 @@
   "days": {
     "2027-01-01": {
       "A1": {
-        "id": "ru:datskiy:adjective",
-        "word": "датский",
+        "id": "ru:idealnyy:adjective",
+        "word": "идеальный",
         "pos": "adjective",
-        "definition": "Относящийся к Дании.",
-        "example": "Датский дизайн популярен.",
-        "emoji": "🇩🇰"
+        "definition": "Без каких-либо ошибок.",
+        "example": "Это был совершенно идеальный день для прогулки.",
+        "emoji": "✨"
       },
       "A2": {
         "id": "ru:udobnyi:adjective",
@@ -56,12 +56,15 @@
     },
     "2027-01-02": {
       "A1": {
-        "id": "ru:krasnyi:adjective",
-        "word": "красный",
+        "id": "ru:polnyi:adjective",
+        "word": "полный",
         "pos": "adjective",
-        "definition": "Как кровь или помидор.",
-        "example": "Мой рюкзак красный.",
-        "emoji": "🔴"
+        "definition": "Заполненный до самых краёв чем-либо.",
+        "example": "На столе стоит полный стакан свежей воды.",
+        "emoji": "🫗",
+        "antonyms": [
+          "пустой"
+        ]
       },
       "A2": {
         "id": "ru:grubyi:adjective",
@@ -108,12 +111,12 @@
     },
     "2027-01-03": {
       "A1": {
-        "id": "ru:shvedskiy:adjective",
-        "word": "шведский",
+        "id": "ru:norvezhskiy:adjective",
+        "word": "норвежский",
         "pos": "adjective",
-        "definition": "Относящийся к Швеции.",
-        "example": "Шведская литература известна.",
-        "emoji": "🇸🇪"
+        "definition": "Относящийся к Норвегии.",
+        "example": "Норвежские фьорды впечатляют.",
+        "emoji": "🇳🇴"
       },
       "A2": {
         "id": "ru:skuchayushchyi:adjective",
@@ -159,14 +162,14 @@
     },
     "2027-01-04": {
       "A1": {
-        "id": "ru:novyi:adjective",
-        "word": "новый",
+        "id": "ru:vysokyi:adjective",
+        "word": "высокий",
         "pos": "adjective",
-        "definition": "Недавно сделанный, купленный или созданный.",
-        "example": "Я купил новый синий портфель вчера.",
-        "emoji": "🆕",
+        "definition": "Имеющий большую высоту от земли.",
+        "example": "Высокое зеленое дерево растёт перед домом.",
+        "emoji": "🦒",
         "antonyms": [
-          "старый"
+          "низкий"
         ]
       },
       "A2": {
@@ -211,12 +214,12 @@
     },
     "2027-01-05": {
       "A1": {
-        "id": "ru:meksikanskiy:adjective",
-        "word": "мексиканский",
+        "id": "ru:krupnyy:adjective",
+        "word": "крупный",
         "pos": "adjective",
-        "definition": "Относящийся к Мексике.",
-        "example": "Я люблю мексиканский соус.",
-        "emoji": "🇲🇽"
+        "definition": "Больше среднего размера.",
+        "example": "В нашей стране построили крупный современный город.",
+        "emoji": "📏"
       },
       "A2": {
         "id": "ru:produktivnyi:adjective",
@@ -255,15 +258,12 @@
     },
     "2027-01-06": {
       "A1": {
-        "id": "ru:krasivyi:adjective",
-        "word": "красивый",
+        "id": "ru:vazhnyi:adjective",
+        "word": "важный",
         "pos": "adjective",
-        "definition": "Приятный для взгляда своим внешним видом.",
-        "example": "Она носит красивое красное платье.",
-        "emoji": "✨",
-        "antonyms": [
-          "некрасивый"
-        ]
+        "definition": "Имеющий большое значение или ценность.",
+        "example": "Завтра у нас будет очень важный урок.",
+        "emoji": "⭐"
       },
       "A2": {
         "id": "ru:pokhozhyi:adjective",
@@ -309,12 +309,15 @@
     },
     "2027-01-07": {
       "A1": {
-        "id": "ru:sinii:adjective",
-        "word": "синий",
+        "id": "ru:ustavshii:adjective",
+        "word": "уставший",
         "pos": "adjective",
-        "definition": "Как море или вечернее небо.",
-        "example": "У него синий свитер.",
-        "emoji": "🔵"
+        "definition": "Испытывающий утомление от долгой работы.",
+        "example": "Уставший рабочий отдыхает на мягком диване.",
+        "emoji": "😫",
+        "antonyms": [
+          "бодрый"
+        ]
       },
       "A2": {
         "id": "ru:glavnyi:adjective",
@@ -358,12 +361,12 @@
     },
     "2027-01-08": {
       "A1": {
-        "id": "ru:ukrainskiy:adjective",
-        "word": "украинский",
+        "id": "ru:onlayn:adjective",
+        "word": "онлайн",
         "pos": "adjective",
-        "definition": "Относящийся к Украине.",
-        "example": "Украинский язык мелодичен.",
-        "emoji": "🇺🇦"
+        "definition": "Использующий интернет.",
+        "example": "Студенты слушают новую интересную лекцию онлайн сегодня.",
+        "emoji": "🌐"
       },
       "A2": {
         "id": "ru:regulyarnyi:adjective",
@@ -409,14 +412,14 @@
     },
     "2027-01-09": {
       "A1": {
-        "id": "ru:malenkyi:adjective",
-        "word": "маленький",
+        "id": "ru:horoshyi:adjective",
+        "word": "хороший",
         "pos": "adjective",
-        "definition": "Небольшого размера, незначительного объёма.",
-        "example": "Маленький серый котёнок спит сладко.",
-        "emoji": "🐭",
+        "definition": "Обладающий положительными качествами, приятный.",
+        "example": "Это очень хороший новый фильм.",
+        "emoji": "👍",
         "antonyms": [
-          "большой"
+          "плохой"
         ]
       },
       "A2": {
@@ -465,12 +468,15 @@
     },
     "2027-01-10": {
       "A1": {
-        "id": "ru:belgiyskiy:adjective",
-        "word": "бельгийский",
+        "id": "ru:pustoi:adjective",
+        "word": "пустой",
         "pos": "adjective",
-        "definition": "Относящийся к Бельгии.",
-        "example": "Бельгийский шоколад вкусный.",
-        "emoji": "🇧🇪"
+        "definition": "Не содержащий ничего внутри, не имеющий содержимого.",
+        "example": "На столе лежит пустая стеклянная тарелка.",
+        "emoji": "🫙",
+        "antonyms": [
+          "полный"
+        ]
       },
       "A2": {
         "id": "ru:nezavisimyi:adjective",
@@ -513,15 +519,12 @@
     },
     "2027-01-11": {
       "A1": {
-        "id": "ru:bolshoi:adjective",
-        "word": "большой",
+        "id": "ru:nebolshoy:adjective",
+        "word": "небольшой",
         "pos": "adjective",
-        "definition": "Значительного размера, превосходящий средний размер.",
-        "example": "Мы видим большой дом на улице.",
-        "emoji": "🐘",
-        "antonyms": [
-          "маленький"
-        ]
+        "definition": "Маленький по размеру; небольшое количество.",
+        "example": "Ученик принёс в школу небольшой красивый подарок.",
+        "emoji": "📏"
       },
       "A2": {
         "id": "ru:komfortnyi:adjective",
@@ -565,14 +568,14 @@
     },
     "2027-01-12": {
       "A1": {
-        "id": "ru:molodoi:adjective",
-        "word": "молодой",
+        "id": "ru:schastlivyi:adjective",
+        "word": "счастливый",
         "pos": "adjective",
-        "definition": "Не проживший ещё долгого времени.",
-        "example": "Молодой учитель преподаёт наш урок сегодня.",
-        "emoji": "🧑",
+        "definition": "Испытывающий глубокую радость и счастье.",
+        "example": "Сегодня очень счастливый день для нас.",
+        "emoji": "😊",
         "antonyms": [
-          "старый"
+          "грустный"
         ]
       },
       "A2": {
@@ -616,12 +619,15 @@
     },
     "2027-01-13": {
       "A1": {
-        "id": "ru:rozovyi:adjective",
-        "word": "розовый",
+        "id": "ru:raznyi:adjective",
+        "word": "разный",
         "pos": "adjective",
-        "definition": "Между красным и белым.",
-        "example": "На нём розовый свитер.",
-        "emoji": "🩷"
+        "definition": "Не похожий на другой, отличающийся.",
+        "example": "На столе лежат книги разных цветов.",
+        "emoji": "🔀",
+        "antonyms": [
+          "одинаковый"
+        ]
       },
       "A2": {
         "id": "ru:neobkhodimyy:adjective",
@@ -661,14 +667,14 @@
     },
     "2027-01-14": {
       "A1": {
-        "id": "ru:belyi:adjective",
-        "word": "белый",
+        "id": "ru:tvjordyi:adjective",
+        "word": "твёрдый",
         "pos": "adjective",
-        "definition": "Как снег или молоко.",
-        "example": "Наш потолок белый.",
-        "emoji": "⚪",
+        "definition": "Сохраняющий свою форму, не мягкий.",
+        "example": "На дороге лежит большой твёрдый камень.",
+        "emoji": "🪨",
         "antonyms": [
-          "чёрный"
+          "мягкий"
         ]
       },
       "A2": {
@@ -710,12 +716,15 @@
     },
     "2027-01-15": {
       "A1": {
-        "id": "ru:fioletovyi:adjective",
-        "word": "фиолетовый",
+        "id": "ru:nepravilnyi:adjective",
+        "word": "неправильный",
         "pos": "adjective",
-        "definition": "Между красным и синим.",
-        "example": "У меня фиолетовый зонт.",
-        "emoji": "🟣"
+        "definition": "Содержащий ошибку, не соответствующий правилам.",
+        "example": "Ученик сделал неправильный ответ на этот вопрос.",
+        "emoji": "❌",
+        "antonyms": [
+          "правильный"
+        ]
       },
       "A2": {
         "id": "ru:skuchnyi:adjective",
@@ -762,14 +771,14 @@
     },
     "2027-01-16": {
       "A1": {
-        "id": "ru:nekrasivyi:adjective",
-        "word": "некрасивый",
+        "id": "ru:bolnoi:adjective",
+        "word": "больной",
         "pos": "adjective",
-        "definition": "Непривлекательный внешне, не вызывающий радости.",
-        "example": "На улице стоит некрасивый старый дом.",
-        "emoji": "🏚️",
+        "definition": "Страдающий от болезни, нездоровый.",
+        "example": "Больной человек лежит в своей кровати.",
+        "emoji": "🤒",
         "antonyms": [
-          "красивый"
+          "здоровый"
         ]
       },
       "A2": {
@@ -814,12 +823,15 @@
     },
     "2027-01-17": {
       "A1": {
-        "id": "ru:portugalskiy:adjective",
-        "word": "португальский",
+        "id": "ru:otkrytyi:adjective",
+        "word": "открытый",
         "pos": "adjective",
-        "definition": "Относящийся к Португалии.",
-        "example": "Он учит португальский язык.",
-        "emoji": "🇵🇹"
+        "definition": "Распахнутый, доступный для входа или взгляда.",
+        "example": "В комнате стоит открытое деревянное окно.",
+        "emoji": "🔓",
+        "antonyms": [
+          "закрытый"
+        ]
       },
       "A2": {
         "id": "ru:budushchii:adjective",
@@ -862,12 +874,15 @@
     },
     "2027-01-18": {
       "A1": {
-        "id": "ru:zamechatelnyy:adjective",
-        "word": "замечательный",
+        "id": "ru:sladkyi:adjective",
+        "word": "сладкий",
         "pos": "adjective",
-        "definition": "Чрезвычайно хороший; вызывающий восторг.",
-        "example": "Сегодня у нас получился замечательный семейный праздник.",
-        "emoji": "✨"
+        "definition": "Имеющий вкус сахара или мёда.",
+        "example": "Дети любят есть сладкие спелые яблоки.",
+        "emoji": "🍬",
+        "antonyms": [
+          "горький"
+        ]
       },
       "A2": {
         "id": "ru:terpelivyi:adjective",
@@ -913,12 +928,15 @@
     },
     "2027-01-19": {
       "A1": {
-        "id": "ru:krupnyy:adjective",
-        "word": "крупный",
+        "id": "ru:vkusnyi:adjective",
+        "word": "вкусный",
         "pos": "adjective",
-        "definition": "Больше среднего размера.",
-        "example": "В нашей стране построили крупный современный город.",
-        "emoji": "📏"
+        "definition": "Приятный на вкус, доставляющий удовольствие.",
+        "example": "Мама приготовила очень вкусный горячий обед.",
+        "emoji": "😋",
+        "antonyms": [
+          "невкусный"
+        ]
       },
       "A2": {
         "id": "ru:podderzhivayushchii:adjective",
@@ -962,12 +980,15 @@
     },
     "2027-01-20": {
       "A1": {
-        "id": "ru:turetskiy:adjective",
-        "word": "турецкий",
+        "id": "ru:zakrytyi:adjective",
+        "word": "закрытый",
         "pos": "adjective",
-        "definition": "Относящийся к Турции.",
-        "example": "Мы пьём турецкий чай.",
-        "emoji": "🇹🇷"
+        "definition": "Затворенный, недоступный для свободного входа.",
+        "example": "Наш любимый магазин сегодня закрытый вечером.",
+        "emoji": "🔒",
+        "antonyms": [
+          "открытый"
+        ]
       },
       "A2": {
         "id": "ru:tvorcheskii:adjective",
@@ -1011,15 +1032,12 @@
     },
     "2027-01-21": {
       "A1": {
-        "id": "ru:chornyi:adjective",
-        "word": "чёрный",
+        "id": "ru:finskiy:adjective",
+        "word": "финский",
         "pos": "adjective",
-        "definition": "Самый тёмный, как ночь.",
-        "example": "Я пью чёрный кофе.",
-        "emoji": "⚫",
-        "antonyms": [
-          "белый"
-        ]
+        "definition": "Относящийся к Финляндии.",
+        "example": "Финская сауна знаменита.",
+        "emoji": "🇫🇮"
       },
       "A2": {
         "id": "ru:uspeshnyi:adjective",
@@ -1062,12 +1080,12 @@
     },
     "2027-01-22": {
       "A1": {
-        "id": "ru:seryi:adjective",
-        "word": "серый",
+        "id": "ru:korichnevyi:adjective",
+        "word": "коричневый",
         "pos": "adjective",
-        "definition": "Между чёрным и белым.",
-        "example": "Сегодня день серый.",
-        "emoji": "🩶"
+        "definition": "Как кофе или шоколад.",
+        "example": "У меня коричневый чемодан.",
+        "emoji": "🟤"
       },
       "A2": {
         "id": "ru:obychnyi:adjective",
@@ -1109,12 +1127,15 @@
     },
     "2027-01-23": {
       "A1": {
-        "id": "ru:lichnyy:adjective",
-        "word": "личный",
+        "id": "ru:dalyokyi:adjective",
+        "word": "далёкий",
         "pos": "adjective",
-        "definition": "Который принадлежит только одному человеку.",
-        "example": "Это мой личный дневник.",
-        "emoji": "🔒"
+        "definition": "Находящийся на большом расстоянии от нас.",
+        "example": "Далёкий город расположен у самого моря.",
+        "emoji": "🗺️",
+        "antonyms": [
+          "близкий"
+        ]
       },
       "A2": {
         "id": "ru:smelyi:adjective",
@@ -1162,15 +1183,12 @@
     },
     "2027-01-24": {
       "A1": {
-        "id": "ru:dorogoi:adjective",
-        "word": "дорогой",
+        "id": "ru:shvedskiy:adjective",
+        "word": "шведский",
         "pos": "adjective",
-        "definition": "Имеющий высокую цену, стоящий больших денег.",
-        "example": "Отец купил дорогой новый автомобиль в автосалоне города.",
-        "emoji": "💎",
-        "antonyms": [
-          "дешёвый"
-        ]
+        "definition": "Относящийся к Швеции.",
+        "example": "Шведская литература известна.",
+        "emoji": "🇸🇪"
       },
       "A2": {
         "id": "ru:zapominayushchiysya:adjective",
@@ -1215,15 +1233,12 @@
     },
     "2027-01-25": {
       "A1": {
-        "id": "ru:zakrytyi:adjective",
-        "word": "закрытый",
+        "id": "ru:zdorovyi:adjective",
+        "word": "здоровый",
         "pos": "adjective",
-        "definition": "Затворенный, недоступный для свободного входа.",
-        "example": "Наш любимый магазин сегодня закрытый вечером.",
-        "emoji": "🔒",
-        "antonyms": [
-          "открытый"
-        ]
+        "definition": "Небольной; полезный для здоровья.",
+        "example": "Здоровый образ жизни важен.",
+        "emoji": "🍎"
       },
       "A2": {
         "id": "ru:vzvolnovannyi:adjective",
@@ -1269,15 +1284,12 @@
     },
     "2027-01-26": {
       "A1": {
-        "id": "ru:polnyi:adjective",
-        "word": "полный",
+        "id": "ru:krasnyi:adjective",
+        "word": "красный",
         "pos": "adjective",
-        "definition": "Заполненный до самых краёв чем-либо.",
-        "example": "На столе стоит полный стакан свежей воды.",
-        "emoji": "🫗",
-        "antonyms": [
-          "пустой"
-        ]
+        "definition": "Как кровь или помидор.",
+        "example": "Мой рюкзак красный.",
+        "emoji": "🔴"
       },
       "A2": {
         "id": "ru:interesnyi:adjective",
@@ -1324,12 +1336,15 @@
     },
     "2027-01-27": {
       "A1": {
-        "id": "ru:otlichnyy:adjective",
-        "word": "отличный",
+        "id": "ru:krasivyi:adjective",
+        "word": "красивый",
         "pos": "adjective",
-        "definition": "Чрезвычайно хороший; высокого стандарта.",
-        "example": "Студент получил самый отличный результат на экзамене.",
-        "emoji": "✨"
+        "definition": "Приятный для взгляда своим внешним видом.",
+        "example": "Она носит красивое красное платье.",
+        "emoji": "✨",
+        "antonyms": [
+          "некрасивый"
+        ]
       },
       "A2": {
         "id": "ru:sovremennyi:adjective",
@@ -1376,12 +1391,12 @@
     },
     "2027-01-28": {
       "A1": {
-        "id": "ru:nebolshoy:adjective",
-        "word": "небольшой",
+        "id": "ru:nemetskiy:adjective",
+        "word": "немецкий",
         "pos": "adjective",
-        "definition": "Маленький по размеру; небольшое количество.",
-        "example": "Ученик принёс в школу небольшой красивый подарок.",
-        "emoji": "📏"
+        "definition": "Относящийся к Германии.",
+        "example": "Я изучаю немецкий язык.",
+        "emoji": "🇩🇪"
       },
       "A2": {
         "id": "ru:druzhelyubnyi:adjective",
@@ -1435,12 +1450,12 @@
     },
     "2027-01-29": {
       "A1": {
-        "id": "ru:vernyy:adjective",
-        "word": "верный",
+        "id": "ru:meksikanskiy:adjective",
+        "word": "мексиканский",
         "pos": "adjective",
-        "definition": "Верно или правильно; без ошибок.",
-        "example": "Собака — самый верный и преданный друг.",
-        "emoji": "✨"
+        "definition": "Относящийся к Мексике.",
+        "example": "Я люблю мексиканский соус.",
+        "emoji": "🇲🇽"
       },
       "A2": {
         "id": "ru:organizovannyi:adjective",
@@ -1485,12 +1500,15 @@
     },
     "2027-01-30": {
       "A1": {
-        "id": "ru:drugoy:adjective",
-        "word": "другой",
+        "id": "ru:dlinnyi:adjective",
+        "word": "длинный",
         "pos": "adjective",
-        "definition": "Не такой же.",
-        "example": "Мы решили выбрать совсем другой учебный план.",
-        "emoji": "↔️"
+        "definition": "Имеющий большую протяжённость в длину.",
+        "example": "Длинная широкая дорога ведёт в город.",
+        "emoji": "📐",
+        "antonyms": [
+          "короткий"
+        ]
       },
       "A2": {
         "id": "ru:drevnyi:adjective",
@@ -1537,15 +1555,12 @@
     },
     "2027-01-31": {
       "A1": {
-        "id": "ru:tvjordyi:adjective",
-        "word": "твёрдый",
+        "id": "ru:datskiy:adjective",
+        "word": "датский",
         "pos": "adjective",
-        "definition": "Сохраняющий свою форму, не мягкий.",
-        "example": "На дороге лежит большой твёрдый камень.",
-        "emoji": "🪨",
-        "antonyms": [
-          "мягкий"
-        ]
+        "definition": "Относящийся к Дании.",
+        "example": "Датский дизайн популярен.",
+        "emoji": "🇩🇰"
       },
       "A2": {
         "id": "ru:tselyi:adjective",

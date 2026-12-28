@@ -5,15 +5,13 @@
   "days": {
     "2026-09-01": {
       "A1": {
-        "id": "fr:avril:noun",
-        "word": "avril",
-        "pos": "noun",
-        "definition": "le mois après mars et avant mai",
-        "example": "Il pleut souvent en avril.",
-        "transcription": "/a.vʁil/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🗓️"
+        "id": "fr:deja:adverb",
+        "word": "déjà",
+        "pos": "adverb",
+        "definition": "Adverbe indiquant qu'une chose s'est produite.",
+        "example": "Avez-vous déjà vu Paris ?",
+        "transcription": "/de.ʒa/",
+        "emoji": "⏱️"
       },
       "A2": {
         "id": "fr:usine:noun",
@@ -90,15 +88,13 @@
     },
     "2026-09-02": {
       "A1": {
-        "id": "fr:promenade:noun",
-        "word": "promenade",
-        "pos": "noun",
-        "definition": "Action de se bouger à pied pour le plaisir.",
-        "example": "Nous faisons une longue promenade dans la forêt.",
-        "transcription": "/pʁɔm.nad/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🚶"
+        "id": "fr:peut-etre:adverb",
+        "word": "peut-être",
+        "pos": "adverb",
+        "definition": "Une réponse entre oui et non.",
+        "example": "Peut-être vendredi.",
+        "transcription": "/pø.tɛtʁ/",
+        "emoji": "🤷"
       },
       "A2": {
         "id": "fr:promotion:noun",
@@ -253,15 +249,18 @@
     },
     "2026-09-04": {
       "A1": {
-        "id": "fr:septembre:noun",
-        "word": "septembre",
+        "id": "fr:probleme:noun",
+        "word": "problème",
         "pos": "noun",
-        "definition": "le mois après août et avant octobre",
-        "example": "L'école commence en septembre.",
-        "transcription": "/sɛp.tɑ̃bʁ/",
+        "definition": "Situation difficile qui demande une solution.",
+        "example": "Nous avons trouvé la solution à ce problème.",
+        "transcription": "/pʁɔ.blɛm/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🗓️"
+        "emoji": "🧩",
+        "antonyms": [
+          "solution"
+        ]
       },
       "A2": {
         "id": "fr:public:adjective",
@@ -331,15 +330,16 @@
     },
     "2026-09-05": {
       "A1": {
-        "id": "fr:reunion:noun",
-        "word": "réunion",
-        "pos": "noun",
-        "definition": "Un groupe de personnes qui parlent.",
-        "example": "La réunion de travail commence à neuf heures.",
-        "transcription": "/ʁe.y.njɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🤝"
+        "id": "fr:rouge:adjective",
+        "word": "rouge",
+        "pos": "adjective",
+        "definition": "Comme le sang ou la tomate.",
+        "example": "Mon sac est rouge.",
+        "transcription": "/ʁuʒ/",
+        "emoji": "🔴",
+        "antonyms": [
+          "vert"
+        ]
       },
       "A2": {
         "id": "fr:ile:noun",
@@ -400,15 +400,13 @@
     },
     "2026-09-06": {
       "A1": {
-        "id": "fr:novembre:noun",
-        "word": "novembre",
-        "pos": "noun",
-        "definition": "le mois après octobre et avant décembre",
-        "example": "Il fait froid en novembre.",
-        "transcription": "/nɔ.vɑ̃bʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🗓️"
+        "id": "fr:dore:adjective",
+        "word": "doré",
+        "pos": "adjective",
+        "definition": "Comme un métal jaune et cher.",
+        "example": "Le cadre est doré.",
+        "transcription": "/dɔ.ʁe/",
+        "emoji": "🪙"
       },
       "A2": {
         "id": "fr:armee:noun",
@@ -475,15 +473,16 @@
     },
     "2026-09-07": {
       "A1": {
-        "id": "fr:collegue:noun",
-        "word": "collègue",
-        "pos": "noun",
-        "definition": "Personne qui travaille dans la même entreprise.",
-        "example": "Je mange avec mes collègues à midi.",
-        "transcription": "/kɔ.lɛɡ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🧑‍💼"
+        "id": "fr:jamais:adverb",
+        "word": "jamais",
+        "pos": "adverb",
+        "definition": "Un mot qui veut dire pas une fois.",
+        "example": "Je ne suis jamais en retard à l'école.",
+        "transcription": "/ʒa.mɛ/",
+        "emoji": "🚫",
+        "antonyms": [
+          "toujours"
+        ]
       },
       "A2": {
         "id": "fr:pharmacie:noun",
@@ -547,15 +546,18 @@
     },
     "2026-09-08": {
       "A1": {
-        "id": "fr:coiffeur:noun",
-        "word": "coiffeur",
+        "id": "fr:paix:noun",
+        "word": "paix",
         "pos": "noun",
-        "definition": "Personne qui coupe les cheveux.",
-        "example": "Je vais chez le coiffeur pour me faire couper les cheveux.",
-        "transcription": "/kwa.fœʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "💇"
+        "definition": "Un temps calme sans guerre.",
+        "example": "Tout le monde souhaite vivre en paix.",
+        "transcription": "/pɛ/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🕊️",
+        "antonyms": [
+          "guerre"
+        ]
       },
       "A2": {
         "id": "fr:venteux:adjective",
@@ -618,16 +620,13 @@
     },
     "2026-09-09": {
       "A1": {
-        "id": "fr:poli:adjective",
-        "word": "poli",
+        "id": "fr:argente:adjective",
+        "word": "argenté",
         "pos": "adjective",
-        "definition": "Qui respecte les règles de la bonne éducation.",
-        "example": "Un enfant poli dit toujours merci.",
-        "transcription": "/pɔ.li/",
-        "emoji": "🎩",
-        "antonyms": [
-          "impoli"
-        ]
+        "definition": "Comme un métal gris et brillant.",
+        "example": "Mon téléphone est argenté.",
+        "transcription": "/aʁ.ʒɑ̃.te/",
+        "emoji": "⚪"
       },
       "A2": {
         "id": "fr:chanson:noun",
@@ -698,15 +697,13 @@
     },
     "2026-09-10": {
       "A1": {
-        "id": "fr:chapeau:noun",
-        "word": "chapeau",
-        "pos": "noun",
-        "definition": "Un objet pour la tête.",
-        "example": "Il met un chapeau de paille sous le soleil.",
-        "transcription": "/ʃa.po/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🎩"
+        "id": "fr:gris:adjective",
+        "word": "gris",
+        "pos": "adjective",
+        "definition": "Entre le noir et le blanc.",
+        "example": "Aujourd’hui, le ciel est gris.",
+        "transcription": "/ɡʁi/",
+        "emoji": "🩶"
       },
       "A2": {
         "id": "fr:entretien:noun",
@@ -782,15 +779,15 @@
     },
     "2026-09-11": {
       "A1": {
-        "id": "fr:musee:noun",
-        "word": "musée",
+        "id": "fr:cercle:noun",
+        "word": "cercle",
         "pos": "noun",
-        "definition": "Un endroit où l'on regarde des objets d'art.",
-        "example": "Le musée d'art est très intéressant.",
-        "transcription": "/my.ze/",
+        "definition": "Une forme parfaitement ronde.",
+        "example": "Le cercle est rond.",
+        "transcription": "/sɛʁkl/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🏛️"
+        "emoji": "⭕"
       },
       "A2": {
         "id": "fr:drole:adjective",
@@ -1090,15 +1087,18 @@
     },
     "2026-09-15": {
       "A1": {
-        "id": "fr:coeur:noun",
-        "word": "cœur",
+        "id": "fr:amour:noun",
+        "word": "amour",
         "pos": "noun",
-        "definition": "Ce qui pousse le sang dans le corps.",
-        "example": "Son cœur bat très vite pendant le sport.",
-        "transcription": "/kœʁ/",
-        "article": "le",
+        "definition": "Un sentiment fort pour quelqu’un.",
+        "example": "L'amour de la famille est précieux.",
+        "transcription": "/a.muʁ/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "❤️"
+        "emoji": "❤️",
+        "antonyms": [
+          "haine"
+        ]
       },
       "A2": {
         "id": "fr:blessure:noun",
@@ -1171,15 +1171,15 @@
     },
     "2026-09-16": {
       "A1": {
-        "id": "fr:macon:noun",
-        "word": "maçon",
+        "id": "fr:pied:noun",
+        "word": "pied",
         "pos": "noun",
-        "definition": "Ouvrier qui construit les murs et les maisons avec des briques.",
-        "example": "Le maçon travaille bien.",
-        "transcription": "/ma.sɔ̃/",
+        "definition": "Le bout de la jambe qui touche le sol.",
+        "example": "Nous allons à l'école à pied.",
+        "transcription": "/pje/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🧱"
+        "emoji": "🦶"
       },
       "A2": {
         "id": "fr:glace-meteo:noun",
@@ -1249,15 +1249,16 @@
     },
     "2026-09-17": {
       "A1": {
-        "id": "fr:ete:noun",
-        "word": "été",
-        "pos": "noun",
-        "definition": "la saison après le printemps et avant l'automne",
-        "example": "Il fait chaud en été.",
-        "transcription": "/e.te/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "☀️"
+        "id": "fr:ensemble:adverb",
+        "word": "ensemble",
+        "pos": "adverb",
+        "definition": "Adverbe signifiant les uns avec les autres.",
+        "example": "Nous chantons ensemble une jolie chanson.",
+        "transcription": "/ɑ̃.sɑ̃bl/",
+        "emoji": "👥",
+        "antonyms": [
+          "séparément"
+        ]
       },
       "A2": {
         "id": "fr:poivron:noun",
@@ -1320,15 +1321,15 @@
     },
     "2026-09-18": {
       "A1": {
-        "id": "fr:vent:noun",
-        "word": "vent",
+        "id": "fr:cadeau:noun",
+        "word": "cadeau",
         "pos": "noun",
-        "definition": "Déplacement de l'air de l'atmosphère.",
-        "example": "Le vent souffle fort cet après-midi.",
-        "transcription": "/vɑ̃/",
+        "definition": "Objet offert à quelqu'un pour faire plaisir.",
+        "example": "Elle a reçu un beau cadeau d'anniversaire.",
+        "transcription": "/ka.do/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "💨"
+        "emoji": "🎁"
       },
       "A2": {
         "id": "fr:athletique:adjective",
@@ -1389,15 +1390,16 @@
     },
     "2026-09-19": {
       "A1": {
-        "id": "fr:piece-monnaie:noun",
-        "word": "pièce",
-        "pos": "noun",
-        "definition": "Monnaie métallique circulaire.",
-        "example": "Il me reste deux pièces de un euro.",
-        "transcription": "/pjɛs/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🪙"
+        "id": "fr:souvent:adverb",
+        "word": "souvent",
+        "pos": "adverb",
+        "definition": "Un mot pour dire que cela arrive beaucoup.",
+        "example": "Nous allons souvent au parc le dimanche.",
+        "transcription": "/su.vɑ̃/",
+        "emoji": "🔁",
+        "antonyms": [
+          "rarement"
+        ]
       },
       "A2": {
         "id": "fr:eclair:noun",
@@ -1465,15 +1467,15 @@
     },
     "2026-09-20": {
       "A1": {
-        "id": "fr:aout:noun",
-        "word": "août",
+        "id": "fr:art:noun",
+        "word": "art",
         "pos": "noun",
-        "definition": "le mois après juillet et avant septembre",
-        "example": "Les gens prennent des vacances en août.",
-        "transcription": "/ut/",
+        "definition": "Création de belles choses.",
+        "example": "J'aime l'art moderne.",
+        "transcription": "/aʁ/",
         "article": "l'",
         "gender": "masculine",
-        "emoji": "🗓️"
+        "emoji": "🎨"
       },
       "A2": {
         "id": "fr:feuille:noun",
@@ -1533,15 +1535,15 @@
     },
     "2026-09-21": {
       "A1": {
-        "id": "fr:ceinture:noun",
-        "word": "ceinture",
+        "id": "fr:bras:noun",
+        "word": "bras",
         "pos": "noun",
-        "definition": "Une bande pour tenir un pantalon.",
-        "example": "Il ajuste la ceinture de son pantalon.",
-        "transcription": "/sɛ̃.tyʁ/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🛞"
+        "definition": "Une partie du corps entre l'épaule et la main.",
+        "example": "Elle tient son bébé dans ses bras.",
+        "transcription": "/bʁa/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "💪"
       },
       "A2": {
         "id": "fr:myrtille:noun",
@@ -1607,15 +1609,16 @@
     },
     "2026-09-22": {
       "A1": {
-        "id": "fr:reservation:noun",
-        "word": "réservation",
-        "pos": "noun",
-        "definition": "Action de retenir une chambre d'hôtel ou une place.",
-        "example": "J'ai fait une réservation d'hôtel sur internet.",
-        "transcription": "/ʁe.zɛʁ.va.sjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📅"
+        "id": "fr:la:adverb",
+        "word": "là",
+        "pos": "adverb",
+        "definition": "Adverbe désignant un endroit proche.",
+        "example": "Pose ton sac juste là.",
+        "transcription": "/la/",
+        "emoji": "👉",
+        "antonyms": [
+          "ici"
+        ]
       },
       "A2": {
         "id": "fr:trottoir:noun",
@@ -1688,15 +1691,16 @@
     },
     "2026-09-23": {
       "A1": {
-        "id": "fr:agriculteur:noun",
-        "word": "agriculteur",
-        "pos": "noun",
-        "definition": "Personne qui cultive la terre et élève des animaux à la ferme.",
-        "example": "L'agriculteur travaille tôt le matin dans les champs.",
-        "transcription": "/a.ɡʁi.kyl.tœʁ/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🚜"
+        "id": "fr:moins:adverb",
+        "word": "moins",
+        "pos": "adverb",
+        "definition": "Un mot pour une petite quantité.",
+        "example": "Mettez moins de sucre dans le thé.",
+        "transcription": "/mwɛ̃/",
+        "emoji": "➖",
+        "antonyms": [
+          "plus"
+        ]
       },
       "A2": {
         "id": "fr:jean:noun",
@@ -1775,16 +1779,15 @@
     },
     "2026-09-24": {
       "A1": {
-        "id": "fr:cher:adjective",
-        "word": "cher",
-        "pos": "adjective",
-        "definition": "Qui a un prix élevé.",
-        "example": "Cet ordinateur portable est trop cher pour mon budget.",
-        "transcription": "/ʃɛʁ/",
-        "emoji": "💎",
-        "antonyms": [
-          "bon marché"
-        ]
+        "id": "fr:reussite:noun",
+        "word": "réussite",
+        "pos": "noun",
+        "definition": "Le fait de gagner ou d'être content.",
+        "example": "C'est une réussite.",
+        "transcription": "/ʁe.y.sit/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🏆"
       },
       "A2": {
         "id": "fr:salaire:noun",
@@ -1843,15 +1846,15 @@
     },
     "2026-09-25": {
       "A1": {
-        "id": "fr:octobre:noun",
-        "word": "octobre",
+        "id": "fr:eglise:noun",
+        "word": "église",
         "pos": "noun",
-        "definition": "le mois après septembre et avant novembre",
-        "example": "Il pleut souvent en octobre.",
-        "transcription": "/ɔk.tɔbʁ/",
+        "definition": "Lieu de culte chrétien.",
+        "example": "L'église du village est belle.",
+        "transcription": "/e.ɡliz/",
         "article": "l'",
-        "gender": "masculine",
-        "emoji": "🗓️"
+        "gender": "feminine",
+        "emoji": "⛪"
       },
       "A2": {
         "id": "fr:population:noun",
@@ -1921,15 +1924,13 @@
     },
     "2026-09-26": {
       "A1": {
-        "id": "fr:ambition:noun",
-        "word": "ambition",
-        "pos": "noun",
-        "definition": "Un désir fort.",
-        "example": "Son ambition est de devenir manager.",
-        "transcription": "/ɑ̃.bi.sjɔ̃/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🚀"
+        "id": "fr:parfois:adverb",
+        "word": "parfois",
+        "pos": "adverb",
+        "definition": "Adverbe signifiant à certaines occasions.",
+        "example": "Parfois, il pleut au printemps.",
+        "transcription": "/paʁ.fwa/",
+        "emoji": "🔀"
       },
       "A2": {
         "id": "fr:bruyant:adjective",
@@ -2089,15 +2090,15 @@
     },
     "2026-09-28": {
       "A1": {
-        "id": "fr:bibliotheque:noun",
-        "word": "bibliothèque",
+        "id": "fr:clientele:noun",
+        "word": "clientèle",
         "pos": "noun",
-        "definition": "Un endroit avec des livres à lire.",
-        "example": "J'étudie au calme dans la bibliothèque.",
-        "transcription": "/bi.bli.jɔ.tɛk/",
+        "definition": "Ensemble des clients.",
+        "example": "Une clientèle fidèle.",
+        "transcription": "/kli.jɑ̃.tɛl/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "📚"
+        "emoji": "👥"
       },
       "A2": {
         "id": "fr:vitamine:noun",
@@ -2168,15 +2169,16 @@
     },
     "2026-09-29": {
       "A1": {
-        "id": "fr:mars:noun",
-        "word": "mars",
-        "pos": "noun",
-        "definition": "le mois après février et avant avril",
-        "example": "Le printemps commence en mars.",
-        "transcription": "/maʁs/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🗓️"
+        "id": "fr:tot:adverb",
+        "word": "tôt",
+        "pos": "adverb",
+        "definition": "Avant l'heure.",
+        "example": "Le matin, je me réveille très tôt.",
+        "transcription": "/to/",
+        "emoji": "🌅",
+        "antonyms": [
+          "tard"
+        ]
       },
       "A2": {
         "id": "fr:stresse:adjective",
@@ -2254,15 +2256,15 @@
     },
     "2026-09-30": {
       "A1": {
-        "id": "fr:ours:noun",
-        "word": "ours",
+        "id": "fr:prix:noun",
+        "word": "prix",
         "pos": "noun",
-        "definition": "Grand mammifère fort et poilu.",
-        "example": "L'ours brun vit dans la forêt sauvage.",
-        "transcription": "/uʁs/",
-        "article": "l'",
+        "definition": "Valeur en argent d'une chose.",
+        "example": "Le prix de ce livre est de dix euros.",
+        "transcription": "/pʁi/",
+        "article": "le",
         "gender": "masculine",
-        "emoji": "🐻"
+        "emoji": "🏷️"
       },
       "A2": {
         "id": "fr:horaire:noun",

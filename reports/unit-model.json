@@ -17,17 +17,17 @@
     "pluralFormArticle": 0
   },
   "formCounts": {
+    "interjection": 274,
     "phrase": 3212,
     "noun": 28654,
-    "adjective": 8699,
-    "verb": 8793,
-    "interjection": 274,
     "particle": 229,
     "adverb": 1193,
     "pronoun": 363,
-    "postposition": 148,
     "conjunction": 155,
+    "adjective": 8699,
     "determiner": 673,
+    "postposition": 148,
+    "verb": 8793,
     "numeral": 1806,
     "preposition": 297,
     "idiom": 3657,
@@ -35,27 +35,27 @@
     "phrasal_verb": 571
   },
   "posCounts": {
-    "sentence": 628,
-    "noun": 29314,
-    "adjective": 9041,
-    "verb": 13307,
     "interjection": 647,
+    "noun": 29314,
     "particle": 229,
     "adverb": 1934,
     "pronoun": 372,
-    "postposition": 148,
     "conjunction": 190,
+    "adjective": 9041,
     "determiner": 693,
+    "postposition": 148,
+    "verb": 13307,
     "numeral": 1806,
+    "sentence": 628,
     "preposition": 415,
     "clause": 164
   },
   "unitTypeCounts": {
-    "sentence": 450,
     "word": 5520,
-    "compound": 4888,
     "formula": 449,
     "collocation": 3049,
+    "compound": 4888,
+    "sentence": 450,
     "connector": 74,
     "phrase": 87,
     "idiom": 3648,
@@ -68,17 +68,17 @@
   },
   "transitivityCounts": {
     "transitive": 5014,
-    "copular": 96,
     "intransitive": 4299,
-    "prepositional": 837,
-    "complex_transitive": 152,
     "ambitransitive": 943,
+    "complex_transitive": 152,
+    "copular": 96,
+    "prepositional": 837,
     "ditransitive": 230,
     "impersonal": 18
   },
   "animacyCounts": {
-    "inanimate": 2189,
-    "animate": 360
+    "animate": 360,
+    "inanimate": 2189
   },
   "registerCounts": {
     "neutral": 4232,
@@ -304,20 +304,11 @@
     "posMissing": [],
     "unitTypeMissing": [
       {
-        "id": "ba:esh-kone:noun",
-        "word": "эш көнө",
+        "id": "ba:ni-oson:adverb",
+        "word": "ни өсөн",
         "language": "ba",
-        "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ba/a1/days_months_seasons.json"
-      },
-      {
-        "id": "ba:bogon-kis:phrase",
-        "word": "бөгөн кис",
-        "language": "ba",
-        "form": "phrase",
-        "level": "A1",
-        "file": "vocabulary/ba/a1/days_months_seasons.json"
+        "file": "vocabulary/ba/a1/additional.json"
       },
       {
         "id": "ba:kyz-dus:noun",
@@ -325,7 +316,7 @@
         "language": "ba",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ba/a1/family.json"
+        "file": "vocabulary/ba/a1/family/immediate-family.json"
       },
       {
         "id": "ba:yegit-dus:noun",
@@ -333,7 +324,7 @@
         "language": "ba",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ba/a1/family.json"
+        "file": "vocabulary/ba/a1/family/immediate-family.json"
       },
       {
         "id": "ba:toshko-ash:noun",
@@ -341,14 +332,7 @@
         "language": "ba",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ba/a1/food.json"
-      },
-      {
-        "id": "ba:ni-oson:adverb",
-        "word": "ни өсөн",
-        "language": "ba",
-        "level": "A1",
-        "file": "vocabulary/ba/a1/grammar.json"
+        "file": "vocabulary/ba/a1/food/basics.json"
       },
       {
         "id": "ba:vanna-bulmahe:noun",
@@ -356,7 +340,7 @@
         "language": "ba",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ba/a1/housing.json"
+        "file": "vocabulary/ba/a1/home/rooms.json"
       },
       {
         "id": "ba:yoko-bulmahe:noun",
@@ -364,7 +348,7 @@
         "language": "ba",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ba/a1/housing.json"
+        "file": "vocabulary/ba/a1/home/rooms.json"
       },
       {
         "id": "ba:kunak-bulmahe:noun",
@@ -372,7 +356,7 @@
         "language": "ba",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ba/a1/housing.json"
+        "file": "vocabulary/ba/a1/home/rooms.json"
       },
       {
         "id": "ba:ash-bulmahe:noun",
@@ -380,7 +364,23 @@
         "language": "ba",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ba/a1/housing.json"
+        "file": "vocabulary/ba/a1/home/rooms.json"
+      },
+      {
+        "id": "ba:esh-kone:noun",
+        "word": "эш көнө",
+        "language": "ba",
+        "form": "noun",
+        "level": "A1",
+        "file": "vocabulary/ba/a1/time/frequency.json"
+      },
+      {
+        "id": "ba:bogon-kis:phrase",
+        "word": "бөгөн кис",
+        "language": "ba",
+        "form": "phrase",
+        "level": "A1",
+        "file": "vocabulary/ba/a1/time/frequency.json"
       },
       {
         "id": "ba:kon-yaktyhy:noun",
@@ -423,19 +423,19 @@
         "file": "vocabulary/ba/a2/time.json"
       },
       {
+        "id": "br:leun-a-energiezh:adjective",
+        "word": "leun a energiezh",
+        "language": "br",
+        "level": "A1",
+        "file": "vocabulary/br/a1/people/character.json"
+      },
+      {
         "id": "br:devezh-labour:noun",
         "word": "devezh labour",
         "language": "br",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/br/a1/days_months_seasons.json"
-      },
-      {
-        "id": "br:leun-a-energiezh:adjective",
-        "word": "leun a energiezh",
-        "language": "br",
-        "level": "A1",
-        "file": "vocabulary/br/a1/descriptors.json"
+        "file": "vocabulary/br/a1/time/frequency.json"
       },
       {
         "id": "br:e-pad-an-deiz:phrase",
@@ -462,36 +462,12 @@
         "file": "vocabulary/br/a2/time.json"
       },
       {
-        "id": "cv:esh-kune:noun",
-        "word": "ӗҫ кунӗ",
-        "language": "cv",
-        "form": "noun",
-        "level": "A1",
-        "file": "vocabulary/cv/a1/days_months_seasons.json"
-      },
-      {
-        "id": "cv:shuralna-kun:noun",
-        "word": "ҫуралнӑ кун",
-        "language": "cv",
-        "form": "noun",
-        "level": "A1",
-        "file": "vocabulary/cv/a1/days_months_seasons.json"
-      },
-      {
-        "id": "cv:payan-kas:phrase",
-        "word": "паян каҫ",
-        "language": "cv",
-        "form": "phrase",
-        "level": "A1",
-        "file": "vocabulary/cv/a1/days_months_seasons.json"
-      },
-      {
         "id": "cv:yultash-kher:noun",
         "word": "юлташ хӗр",
         "language": "cv",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/cv/a1/family.json"
+        "file": "vocabulary/cv/a1/family/immediate-family.json"
       },
       {
         "id": "cv:yultash-arsyn:noun",
@@ -499,7 +475,7 @@
         "language": "cv",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/cv/a1/family.json"
+        "file": "vocabulary/cv/a1/family/immediate-family.json"
       },
       {
         "id": "cv:irkhi-apat:noun",
@@ -507,7 +483,7 @@
         "language": "cv",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/cv/a1/food.json"
+        "file": "vocabulary/cv/a1/food/basics.json"
       },
       {
         "id": "cv:kantarkhi-apat:noun",
@@ -515,7 +491,7 @@
         "language": "cv",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/cv/a1/food.json"
+        "file": "vocabulary/cv/a1/food/basics.json"
       },
       {
         "id": "cv:kaskhi-apat:noun",
@@ -523,7 +499,7 @@
         "language": "cv",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/cv/a1/food.json"
+        "file": "vocabulary/cv/a1/food/basics.json"
       },
       {
         "id": "cv:syvarmalli-pulem:noun",
@@ -531,7 +507,7 @@
         "language": "cv",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/cv/a1/housing/rooms.json"
+        "file": "vocabulary/cv/a1/home/rooms.json"
       },
       {
         "id": "cv:kunak-puleme:noun",
@@ -539,7 +515,7 @@
         "language": "cv",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/cv/a1/housing/rooms.json"
+        "file": "vocabulary/cv/a1/home/rooms.json"
       },
       {
         "id": "cv:ash-puleme:noun",
@@ -547,7 +523,31 @@
         "language": "cv",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/cv/a1/housing/rooms.json"
+        "file": "vocabulary/cv/a1/home/rooms.json"
+      },
+      {
+        "id": "cv:esh-kune:noun",
+        "word": "ӗҫ кунӗ",
+        "language": "cv",
+        "form": "noun",
+        "level": "A1",
+        "file": "vocabulary/cv/a1/time/frequency.json"
+      },
+      {
+        "id": "cv:shuralna-kun:noun",
+        "word": "ҫуралнӑ кун",
+        "language": "cv",
+        "form": "noun",
+        "level": "A1",
+        "file": "vocabulary/cv/a1/time/frequency.json"
+      },
+      {
+        "id": "cv:payan-kas:phrase",
+        "word": "паян каҫ",
+        "language": "cv",
+        "form": "phrase",
+        "level": "A1",
+        "file": "vocabulary/cv/a1/time/frequency.json"
       },
       {
         "id": "cv:kun-suti:noun",
@@ -590,19 +590,19 @@
         "file": "vocabulary/cv/a2/time.json"
       },
       {
+        "id": "de:zweiter-vorname:noun",
+        "word": "zweiter Vorname",
+        "language": "de",
+        "level": "A1",
+        "file": "vocabulary/de/a1/personal-information/basics.json"
+      },
+      {
         "id": "de:heute-abend:phrase",
         "word": "heute Abend",
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/days_months_seasons.json"
-      },
-      {
-        "id": "de:zweiter-vorname:noun",
-        "word": "zweiter Vorname",
-        "language": "de",
-        "level": "A1",
-        "file": "vocabulary/de/a1/personal-info.json"
+        "file": "vocabulary/de/a1/time/frequency.json"
       },
       {
         "id": "de:schwer-fassbar:adjective",
@@ -620,60 +620,60 @@
         "file": "vocabulary/de/b2/verbs.json"
       },
       {
-        "id": "el:diefthynsi-email:noun",
-        "word": "διεύθυνση email",
-        "language": "el",
-        "level": "A1",
-        "file": "vocabulary/el/a1/personal-info.json"
-      },
-      {
         "id": "el:dekatos-tritos:number",
         "word": "δέκατος τρίτος",
         "language": "el",
-        "level": "A2",
-        "file": "vocabulary/el/a2/numbers.json"
+        "level": "A1",
+        "file": "vocabulary/el/a1/numbers/ordinal-numbers.json"
       },
       {
         "id": "el:dekatos-tetartos:number",
         "word": "δέκατος τέταρτος",
         "language": "el",
-        "level": "A2",
-        "file": "vocabulary/el/a2/numbers.json"
+        "level": "A1",
+        "file": "vocabulary/el/a1/numbers/ordinal-numbers.json"
       },
       {
         "id": "el:dekatos-pemptos:number",
         "word": "δέκατος πέμπτος",
         "language": "el",
-        "level": "A2",
-        "file": "vocabulary/el/a2/numbers.json"
+        "level": "A1",
+        "file": "vocabulary/el/a1/numbers/ordinal-numbers.json"
       },
       {
         "id": "el:dekatos-ektos:number",
         "word": "δέκατος έκτος",
         "language": "el",
-        "level": "A2",
-        "file": "vocabulary/el/a2/numbers.json"
+        "level": "A1",
+        "file": "vocabulary/el/a1/numbers/ordinal-numbers.json"
       },
       {
         "id": "el:dekatos-evdomos:number",
         "word": "δέκατος έβδομος",
         "language": "el",
-        "level": "A2",
-        "file": "vocabulary/el/a2/numbers.json"
+        "level": "A1",
+        "file": "vocabulary/el/a1/numbers/ordinal-numbers.json"
       },
       {
         "id": "el:dekatos-ogdoos:number",
         "word": "δέκατος όγδοος",
         "language": "el",
-        "level": "A2",
-        "file": "vocabulary/el/a2/numbers.json"
+        "level": "A1",
+        "file": "vocabulary/el/a1/numbers/ordinal-numbers.json"
       },
       {
         "id": "el:dekatos-enatos:number",
         "word": "δέκατος ένατος",
         "language": "el",
-        "level": "A2",
-        "file": "vocabulary/el/a2/numbers.json"
+        "level": "A1",
+        "file": "vocabulary/el/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "el:diefthynsi-email:noun",
+        "word": "διεύθυνση email",
+        "language": "el",
+        "level": "A1",
+        "file": "vocabulary/el/a1/personal-information/basics.json"
       },
       {
         "id": "el:fos-tis-imeras:noun",
@@ -692,12 +692,20 @@
         "file": "vocabulary/el/a2/time.json"
       },
       {
+        "id": "es:lleno-de-energia:adjective",
+        "word": "lleno de energía",
+        "language": "es",
+        "form": "adjective",
+        "level": "A1",
+        "file": "vocabulary/es/a1/people/character.json"
+      },
+      {
         "id": "es:dia-laborable:noun",
         "word": "día laborable",
         "language": "es",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/es/a1/days_months_seasons.json"
+        "file": "vocabulary/es/a1/time/frequency.json"
       },
       {
         "id": "es:esta-noche:phrase",
@@ -705,15 +713,7 @@
         "language": "es",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/es/a1/days_months_seasons.json"
-      },
-      {
-        "id": "es:lleno-de-energia:adjective",
-        "word": "lleno de energía",
-        "language": "es",
-        "form": "adjective",
-        "level": "A1",
-        "file": "vocabulary/es/a1/descriptors.json"
+        "file": "vocabulary/es/a1/time/frequency.json"
       },
       {
         "id": "es:mil-millones:number",
@@ -739,27 +739,27 @@
         "file": "vocabulary/es/a2/time.json"
       },
       {
-        "id": "fr:jour-de-semaine:noun",
-        "word": "jour de semaine",
-        "language": "fr",
-        "form": "noun",
-        "level": "A1",
-        "file": "vocabulary/fr/a1/days_months_seasons.json"
-      },
-      {
         "id": "fr:plein-d-energie:adjective",
         "word": "plein d’énergie",
         "language": "fr",
         "form": "adjective",
         "level": "A1",
-        "file": "vocabulary/fr/a1/descriptors.json"
+        "file": "vocabulary/fr/a1/people/character.json"
       },
       {
         "id": "fr:adresse-e-mail:noun",
         "word": "adresse e-mail",
         "language": "fr",
         "level": "A1",
-        "file": "vocabulary/fr/a1/personal-info.json"
+        "file": "vocabulary/fr/a1/personal-information/basics.json"
+      },
+      {
+        "id": "fr:jour-de-semaine:noun",
+        "word": "jour de semaine",
+        "language": "fr",
+        "form": "noun",
+        "level": "A1",
+        "file": "vocabulary/fr/a1/time/frequency.json"
       },
       {
         "id": "fr:lumiere-du-jour:noun",
@@ -808,20 +808,20 @@
         "file": "vocabulary/fr/c1/verbs.json"
       },
       {
-        "id": "hy:ashkhatankayin-or:noun",
-        "word": "աշխատանքային օր",
-        "language": "hy",
-        "form": "noun",
-        "level": "A1",
-        "file": "vocabulary/hy/a1/days_months_seasons.json"
-      },
-      {
         "id": "hy:tsnndyan-or:noun",
         "word": "ծննդյան օր",
         "language": "hy",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/hy/a1/days_months_seasons.json"
+        "file": "vocabulary/hy/a1/personal-information/basics.json"
+      },
+      {
+        "id": "hy:ashkhatankayin-or:noun",
+        "word": "աշխատանքային օր",
+        "language": "hy",
+        "form": "noun",
+        "level": "A1",
+        "file": "vocabulary/hy/a1/time/frequency.json"
       },
       {
         "id": "hy:aysor-erekoyan:phrase",
@@ -829,7 +829,7 @@
         "language": "hy",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/hy/a1/days_months_seasons.json"
+        "file": "vocabulary/hy/a1/time/frequency.json"
       },
       {
         "id": "hy:tserekayin-luys:noun",
@@ -869,14 +869,14 @@
         "language": "it",
         "form": "adjective",
         "level": "A1",
-        "file": "vocabulary/it/a1/descriptors.json"
+        "file": "vocabulary/it/a1/people/character.json"
       },
       {
         "id": "it:indirizzo-email:noun",
         "word": "indirizzo email",
         "language": "it",
         "level": "A1",
-        "file": "vocabulary/it/a1/personal-info.json"
+        "file": "vocabulary/it/a1/personal-information/basics.json"
       },
       {
         "id": "it:luce-del-giorno:noun",
@@ -911,20 +911,12 @@
         "file": "vocabulary/it/b2/verbs.json"
       },
       {
-        "id": "ka:dges-saghamos:phrase",
-        "word": "დღეს საღამოს",
-        "language": "ka",
-        "form": "phrase",
-        "level": "A1",
-        "file": "vocabulary/ka/a1/days_months_seasons.json"
-      },
-      {
         "id": "ka:imitom-rom:conjunction",
         "word": "იმიტომ რომ",
         "language": "ka",
         "form": "conjunction",
         "level": "A1",
-        "file": "vocabulary/ka/a1/grammar.json"
+        "file": "vocabulary/ka/a1/additional.json"
       },
       {
         "id": "ka:misaghebi-otakhi:noun",
@@ -932,7 +924,15 @@
         "language": "ka",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ka/a1/housing/rooms.json"
+        "file": "vocabulary/ka/a1/home/rooms.json"
+      },
+      {
+        "id": "ka:dges-saghamos:phrase",
+        "word": "დღეს საღამოს",
+        "language": "ka",
+        "form": "phrase",
+        "level": "A1",
+        "file": "vocabulary/ka/a1/time/frequency.json"
       },
       {
         "id": "ka:dghis-shuki:noun",
@@ -959,36 +959,12 @@
         "file": "vocabulary/ka/a2/time.json"
       },
       {
-        "id": "pt:dia-util:noun",
-        "word": "dia útil",
-        "language": "pt",
-        "form": "noun",
-        "level": "A1",
-        "file": "vocabulary/pt/a1/days_months_seasons.json"
-      },
-      {
-        "id": "pt:hoje-a-noite:phrase",
-        "word": "hoje à noite",
-        "language": "pt",
-        "form": "phrase",
-        "level": "A1",
-        "file": "vocabulary/pt/a1/days_months_seasons.json"
-      },
-      {
-        "id": "pt:cheio-de-energia:adjective",
-        "word": "cheio de energia",
-        "language": "pt",
-        "form": "adjective",
-        "level": "A1",
-        "file": "vocabulary/pt/a1/descriptors.json"
-      },
-      {
         "id": "pt:a-esquerda:phrase",
         "word": "à esquerda",
         "language": "pt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/pt/a1/general.json"
+        "file": "vocabulary/pt/a1/city/directions.json"
       },
       {
         "id": "pt:a-direita:phrase",
@@ -996,7 +972,7 @@
         "language": "pt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/pt/a1/general.json"
+        "file": "vocabulary/pt/a1/city/directions.json"
       },
       {
         "id": "pt:sala-de-estar:noun",
@@ -1004,7 +980,7 @@
         "language": "pt",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/pt/a1/housing/rooms.json"
+        "file": "vocabulary/pt/a1/home/rooms.json"
       },
       {
         "id": "pt:sala-de-jantar:noun",
@@ -1012,84 +988,108 @@
         "language": "pt",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/pt/a1/housing/rooms.json"
+        "file": "vocabulary/pt/a1/home/rooms.json"
+      },
+      {
+        "id": "pt:decimo-primeiro:number",
+        "word": "décimo primeiro",
+        "language": "pt",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "pt:decimo-segundo:number",
+        "word": "décimo segundo",
+        "language": "pt",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "pt:decimo-terceiro:number",
+        "word": "décimo terceiro",
+        "language": "pt",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "pt:decimo-quarto:number",
+        "word": "décimo quarto",
+        "language": "pt",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "pt:decimo-quinto:number",
+        "word": "décimo quinto",
+        "language": "pt",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "pt:decimo-sexto:number",
+        "word": "décimo sexto",
+        "language": "pt",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "pt:decimo-setimo:number",
+        "word": "décimo sétimo",
+        "language": "pt",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "pt:decimo-oitavo:number",
+        "word": "décimo oitavo",
+        "language": "pt",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "pt:decimo-nono:number",
+        "word": "décimo nono",
+        "language": "pt",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/numbers/ordinal-numbers.json"
+      },
+      {
+        "id": "pt:cheio-de-energia:adjective",
+        "word": "cheio de energia",
+        "language": "pt",
+        "form": "adjective",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/people/character.json"
       },
       {
         "id": "pt:nome-proprio:noun",
         "word": "nome próprio",
         "language": "pt",
         "level": "A1",
-        "file": "vocabulary/pt/a1/personal-info.json"
+        "file": "vocabulary/pt/a1/personal-information/basics.json"
       },
       {
         "id": "pt:nome-de-familia:noun",
         "word": "nome de família",
         "language": "pt",
         "level": "A1",
-        "file": "vocabulary/pt/a1/personal-info.json"
+        "file": "vocabulary/pt/a1/personal-information/basics.json"
       },
       {
-        "id": "pt:decimo-primeiro:number",
-        "word": "décimo primeiro",
+        "id": "pt:dia-util:noun",
+        "word": "dia útil",
         "language": "pt",
-        "level": "A2",
-        "file": "vocabulary/pt/a2/numbers.json"
+        "form": "noun",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/time/frequency.json"
       },
       {
-        "id": "pt:decimo-segundo:number",
-        "word": "décimo segundo",
+        "id": "pt:hoje-a-noite:phrase",
+        "word": "hoje à noite",
         "language": "pt",
-        "level": "A2",
-        "file": "vocabulary/pt/a2/numbers.json"
-      },
-      {
-        "id": "pt:decimo-terceiro:number",
-        "word": "décimo terceiro",
-        "language": "pt",
-        "level": "A2",
-        "file": "vocabulary/pt/a2/numbers.json"
-      },
-      {
-        "id": "pt:decimo-quarto:number",
-        "word": "décimo quarto",
-        "language": "pt",
-        "level": "A2",
-        "file": "vocabulary/pt/a2/numbers.json"
-      },
-      {
-        "id": "pt:decimo-quinto:number",
-        "word": "décimo quinto",
-        "language": "pt",
-        "level": "A2",
-        "file": "vocabulary/pt/a2/numbers.json"
-      },
-      {
-        "id": "pt:decimo-sexto:number",
-        "word": "décimo sexto",
-        "language": "pt",
-        "level": "A2",
-        "file": "vocabulary/pt/a2/numbers.json"
-      },
-      {
-        "id": "pt:decimo-setimo:number",
-        "word": "décimo sétimo",
-        "language": "pt",
-        "level": "A2",
-        "file": "vocabulary/pt/a2/numbers.json"
-      },
-      {
-        "id": "pt:decimo-oitavo:number",
-        "word": "décimo oitavo",
-        "language": "pt",
-        "level": "A2",
-        "file": "vocabulary/pt/a2/numbers.json"
-      },
-      {
-        "id": "pt:decimo-nono:number",
-        "word": "décimo nono",
-        "language": "pt",
-        "level": "A2",
-        "file": "vocabulary/pt/a2/numbers.json"
+        "form": "phrase",
+        "level": "A1",
+        "file": "vocabulary/pt/a1/time/frequency.json"
       },
       {
         "id": "pt:mil-milhoes:number",
@@ -1128,14 +1128,14 @@
         "language": "ru",
         "form": "adjective",
         "level": "A1",
-        "file": "vocabulary/ru/a1/descriptors.json"
+        "file": "vocabulary/ru/a1/people/character.json"
       },
       {
         "id": "ru:vtoroe-imya:noun",
         "word": "второе имя",
         "language": "ru",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "ru:segodnya-vecherom:adverb",
@@ -1143,7 +1143,7 @@
         "language": "ru",
         "form": "adverb",
         "level": "A1",
-        "file": "vocabulary/ru/a1/time.json"
+        "file": "vocabulary/ru/a1/time/frequency.json"
       },
       {
         "id": "ru:dnevnoy-svet:noun",
@@ -1170,28 +1170,12 @@
         "file": "vocabulary/ru/a2/time.json"
       },
       {
-        "id": "tt:esh-kone:noun",
-        "word": "эш көне",
-        "language": "tt",
-        "form": "noun",
-        "level": "A1",
-        "file": "vocabulary/tt/a1/days_months_seasons.json"
-      },
-      {
-        "id": "tt:bugen-kich:phrase",
-        "word": "бүген кич",
-        "language": "tt",
-        "form": "phrase",
-        "level": "A1",
-        "file": "vocabulary/tt/a1/days_months_seasons.json"
-      },
-      {
         "id": "tt:kyz-dus:noun",
         "word": "кыз дус",
         "language": "tt",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/tt/a1/family.json"
+        "file": "vocabulary/tt/a1/family/immediate-family.json"
       },
       {
         "id": "tt:yegit-dus:noun",
@@ -1199,7 +1183,7 @@
         "language": "tt",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/tt/a1/family.json"
+        "file": "vocabulary/tt/a1/family/immediate-family.json"
       },
       {
         "id": "tt:vanna-bulmase:noun",
@@ -1207,7 +1191,7 @@
         "language": "tt",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/tt/a1/housing/rooms.json"
+        "file": "vocabulary/tt/a1/home/rooms.json"
       },
       {
         "id": "tt:yoky-bulmase:noun",
@@ -1215,7 +1199,7 @@
         "language": "tt",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/tt/a1/housing/rooms.json"
+        "file": "vocabulary/tt/a1/home/rooms.json"
       },
       {
         "id": "tt:kunak-bulmase:noun",
@@ -1223,7 +1207,7 @@
         "language": "tt",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/tt/a1/housing/rooms.json"
+        "file": "vocabulary/tt/a1/home/rooms.json"
       },
       {
         "id": "tt:ash-bulmase:noun",
@@ -1231,7 +1215,23 @@
         "language": "tt",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/tt/a1/housing/rooms.json"
+        "file": "vocabulary/tt/a1/home/rooms.json"
+      },
+      {
+        "id": "tt:esh-kone:noun",
+        "word": "эш көне",
+        "language": "tt",
+        "form": "noun",
+        "level": "A1",
+        "file": "vocabulary/tt/a1/time/frequency.json"
+      },
+      {
+        "id": "tt:bugen-kich:phrase",
+        "word": "бүген кич",
+        "language": "tt",
+        "form": "phrase",
+        "level": "A1",
+        "file": "vocabulary/tt/a1/time/frequency.json"
       },
       {
         "id": "tt:kon-yaktycy:noun",
@@ -1284,7 +1284,7 @@
         "language": "ba",
         "form": "verb",
         "level": "A1",
-        "file": "vocabulary/ba/a1/verbs.json"
+        "file": "vocabulary/ba/a1/people/feelings-emotions.json"
       },
       {
         "id": "br:dijunin:verb",
@@ -1372,7 +1372,7 @@
         "language": "de",
         "form": "verb",
         "level": "A1",
-        "file": "vocabulary/de/a1/numbers.json"
+        "file": "vocabulary/de/a1/numbers/mathematics.json"
       },
       {
         "id": "de:dividieren:verb",
@@ -1380,7 +1380,7 @@
         "language": "de",
         "form": "verb",
         "level": "A1",
-        "file": "vocabulary/de/a1/numbers.json"
+        "file": "vocabulary/de/a1/numbers/mathematics.json"
       },
       {
         "id": "de:erhalten:verb",
@@ -2580,7 +2580,7 @@
         "language": "es",
         "form": "verb",
         "level": "A1",
-        "file": "vocabulary/es/a1/numbers.json"
+        "file": "vocabulary/es/a1/numbers/mathematics.json"
       },
       {
         "id": "es:dividir:verb",
@@ -2588,7 +2588,7 @@
         "language": "es",
         "form": "verb",
         "level": "A1",
-        "file": "vocabulary/es/a1/numbers.json"
+        "file": "vocabulary/es/a1/numbers/mathematics.json"
       },
       {
         "id": "es:abogar:verb",
@@ -2881,12 +2881,20 @@
     ],
     "animacyMissing": [
       {
+        "id": "ru:veshch:noun",
+        "word": "вещь",
+        "language": "ru",
+        "form": "noun",
+        "level": "A1",
+        "file": "vocabulary/ru/a1/additional.json"
+      },
+      {
         "id": "ru:pitomets:noun",
         "word": "питомец",
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/animals.json"
+        "file": "vocabulary/ru/a1/animals/wild-animals.json"
       },
       {
         "id": "ru:devushka:noun",
@@ -2894,7 +2902,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/family.json"
+        "file": "vocabulary/ru/a1/family/immediate-family.json"
       },
       {
         "id": "ru:paren:noun",
@@ -2902,15 +2910,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/family.json"
-      },
-      {
-        "id": "ru:veshch:noun",
-        "word": "вещь",
-        "language": "ru",
-        "form": "noun",
-        "level": "A1",
-        "file": "vocabulary/ru/a1/general.json"
+        "file": "vocabulary/ru/a1/family/immediate-family.json"
       },
       {
         "id": "ru:vannaya:noun",
@@ -2918,7 +2918,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/housing/rooms.json"
+        "file": "vocabulary/ru/a1/home/rooms.json"
       },
       {
         "id": "ru:tsifra:noun",
@@ -2926,7 +2926,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/numbers.json"
+        "file": "vocabulary/ru/a1/numbers/mathematics.json"
       },
       {
         "id": "ru:vychislenie:noun",
@@ -2934,7 +2934,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/numbers.json"
+        "file": "vocabulary/ru/a1/numbers/mathematics.json"
       },
       {
         "id": "ru:summa-1:noun",
@@ -2942,7 +2942,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/numbers.json"
+        "file": "vocabulary/ru/a1/numbers/mathematics.json"
       },
       {
         "id": "ru:polnoe-imya:noun",
@@ -2950,7 +2950,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "ru:otchestvo:noun",
@@ -2958,7 +2958,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "ru:familiya-1:noun",
@@ -2966,7 +2966,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "ru:familiya-2:noun",
@@ -2974,7 +2974,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "ru:data-rozhdeniya:noun",
@@ -2982,7 +2982,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "ru:adres-elektronnoy-pochty:noun",
@@ -2990,7 +2990,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "ru:pochtovyy-indeks:noun",
@@ -2998,7 +2998,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "ru:pevitsa:noun",
@@ -3006,7 +3006,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/work.json"
+        "file": "vocabulary/ru/a1/work/jobs.json"
       },
       {
         "id": "ru:prodavshchitsa:noun",
@@ -3014,7 +3014,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/work.json"
+        "file": "vocabulary/ru/a1/work/jobs.json"
       },
       {
         "id": "ru:ofitsiantka:noun",
@@ -3022,7 +3022,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/work.json"
+        "file": "vocabulary/ru/a1/work/jobs.json"
       },
       {
         "id": "ru:predprinimatelnitsa:noun",
@@ -3030,7 +3030,7 @@
         "language": "ru",
         "form": "noun",
         "level": "A1",
-        "file": "vocabulary/ru/a1/work.json"
+        "file": "vocabulary/ru/a1/work/jobs.json"
       },
       {
         "id": "ru:dnevnoy-svet:noun",
@@ -3154,7 +3154,7 @@
         "word": "сәләм",
         "language": "ba",
         "level": "A1",
-        "file": "vocabulary/ba/a1/communication.json"
+        "file": "vocabulary/ba/a1/additional.json"
       },
       {
         "id": "ba:hau-bul:phrase",
@@ -3162,14 +3162,14 @@
         "language": "ba",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ba/a1/communication.json"
+        "file": "vocabulary/ba/a1/additional.json"
       },
       {
         "id": "ba:zinhar:interjection",
         "word": "зинһар",
         "language": "ba",
         "level": "A1",
-        "file": "vocabulary/ba/a1/communication.json"
+        "file": "vocabulary/ba/a1/additional.json"
       },
       {
         "id": "ba:rakhmat-tugel:phrase",
@@ -3177,7 +3177,7 @@
         "language": "ba",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ba/a1/communication.json"
+        "file": "vocabulary/ba/a1/additional.json"
       },
       {
         "id": "ba:problemayuq:phrase",
@@ -3185,7 +3185,7 @@
         "language": "ba",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ba/a1/communication.json"
+        "file": "vocabulary/ba/a1/additional.json"
       },
       {
         "id": "ba:tanyu:phrase",
@@ -3193,7 +3193,7 @@
         "language": "ba",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ba/a1/communication.json"
+        "file": "vocabulary/ba/a1/additional.json"
       },
       {
         "id": "br:mar-plij:phrase",
@@ -3201,7 +3201,7 @@
         "language": "br",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/br/a1/communication.json"
+        "file": "vocabulary/br/a1/additional.json"
       },
       {
         "id": "br:a-galon-vat:phrase",
@@ -3209,7 +3209,7 @@
         "language": "br",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/br/a1/communication.json"
+        "file": "vocabulary/br/a1/additional.json"
       },
       {
         "id": "br:n-eus-ket-a-broblem:phrase",
@@ -3217,7 +3217,7 @@
         "language": "br",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/br/a1/communication.json"
+        "file": "vocabulary/br/a1/additional.json"
       },
       {
         "id": "br:plijet-on:phrase",
@@ -3225,7 +3225,7 @@
         "language": "br",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/br/a1/communication.json"
+        "file": "vocabulary/br/a1/additional.json"
       },
       {
         "id": "cv:syva-pul:phrase",
@@ -3233,21 +3233,21 @@
         "language": "cv",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/cv/a1/communication.json"
+        "file": "vocabulary/cv/a1/additional.json"
       },
       {
         "id": "cv:tarhasshan:interjection",
         "word": "тархасшăн",
         "language": "cv",
         "level": "A1",
-        "file": "vocabulary/cv/a1/communication.json"
+        "file": "vocabulary/cv/a1/additional.json"
       },
       {
         "id": "cv:tav-1:interjection",
         "word": "тав",
         "language": "cv",
         "level": "A1",
-        "file": "vocabulary/cv/a1/communication.json"
+        "file": "vocabulary/cv/a1/additional.json"
       },
       {
         "id": "cv:problema-shuk:phrase",
@@ -3255,7 +3255,7 @@
         "language": "cv",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/cv/a1/communication.json"
+        "file": "vocabulary/cv/a1/additional.json"
       },
       {
         "id": "cv:pallashni:phrase",
@@ -3263,7 +3263,7 @@
         "language": "cv",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/cv/a1/communication.json"
+        "file": "vocabulary/cv/a1/additional.json"
       },
       {
         "id": "de:kein-problem:phrase",
@@ -3271,7 +3271,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/communication.json"
+        "file": "vocabulary/de/a1/additional.json"
       },
       {
         "id": "de:freut-mich:phrase",
@@ -3279,7 +3279,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/communication.json"
+        "file": "vocabulary/de/a1/additional.json"
       },
       {
         "id": "de:schoenen-tag-noch:phrase",
@@ -3287,7 +3287,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/communication.json"
+        "file": "vocabulary/de/a1/additional.json"
       },
       {
         "id": "de:schoenen-abend-noch:phrase",
@@ -3295,7 +3295,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/communication.json"
+        "file": "vocabulary/de/a1/additional.json"
       },
       {
         "id": "de:gern-geschehen:phrase",
@@ -3303,7 +3303,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/communication.json"
+        "file": "vocabulary/de/a1/additional.json"
       },
       {
         "id": "de:entschuldigen-sie:phrase",
@@ -3311,7 +3311,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/communication.json"
+        "file": "vocabulary/de/a1/additional.json"
       },
       {
         "id": "de:schon-gut:phrase",
@@ -3319,7 +3319,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/communication.json"
+        "file": "vocabulary/de/a1/additional.json"
       },
       {
         "id": "de:geboren-sein:phrase",
@@ -3327,7 +3327,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/personal-info.json"
+        "file": "vocabulary/de/a1/personal-information/basics.json"
       },
       {
         "id": "de:jahre-alt-sein:phrase",
@@ -3335,7 +3335,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/personal-info.json"
+        "file": "vocabulary/de/a1/personal-information/basics.json"
       },
       {
         "id": "de:kommen-aus:phrase",
@@ -3343,7 +3343,7 @@
         "language": "de",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/de/a1/personal-info.json"
+        "file": "vocabulary/de/a1/personal-information/basics.json"
       },
       {
         "id": "el:kanena-problema:phrase",
@@ -3351,14 +3351,14 @@
         "language": "el",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/el/a1/communication.json"
+        "file": "vocabulary/el/a1/additional.json"
       },
       {
         "id": "el:chairete:interjection",
         "word": "χαίρετε",
         "language": "el",
         "level": "A1",
-        "file": "vocabulary/el/a1/communication.json"
+        "file": "vocabulary/el/a1/additional.json"
       },
       {
         "id": "el:kali-sas-mera:phrase",
@@ -3366,7 +3366,7 @@
         "language": "el",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/el/a1/communication.json"
+        "file": "vocabulary/el/a1/additional.json"
       },
       {
         "id": "el:kalo-vrady:phrase",
@@ -3374,7 +3374,7 @@
         "language": "el",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/el/a1/communication.json"
+        "file": "vocabulary/el/a1/additional.json"
       },
       {
         "id": "el:efcharisto-poly:phrase",
@@ -3382,14 +3382,14 @@
         "language": "el",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/el/a1/communication.json"
+        "file": "vocabulary/el/a1/additional.json"
       },
       {
         "id": "el:tipota:interjection",
         "word": "τίποτα",
         "language": "el",
         "level": "A1",
-        "file": "vocabulary/el/a1/communication.json"
+        "file": "vocabulary/el/a1/additional.json"
       },
       {
         "id": "el:eimai-chronon:phrase",
@@ -3397,7 +3397,7 @@
         "language": "el",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/el/a1/personal-info.json"
+        "file": "vocabulary/el/a1/personal-information/basics.json"
       },
       {
         "id": "el:eimai-apo:phrase",
@@ -3405,7 +3405,7 @@
         "language": "el",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/el/a1/personal-info.json"
+        "file": "vocabulary/el/a1/personal-information/basics.json"
       },
       {
         "id": "en:dont-worry:phrase",
@@ -3429,7 +3429,7 @@
         "language": "es",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/es/a1/communication.json"
+        "file": "vocabulary/es/a1/additional.json"
       },
       {
         "id": "es:no-hay-problema:phrase",
@@ -3437,7 +3437,7 @@
         "language": "es",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/es/a1/communication.json"
+        "file": "vocabulary/es/a1/additional.json"
       },
       {
         "id": "es:mucho-gusto:phrase",
@@ -3445,21 +3445,21 @@
         "language": "es",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/es/a1/communication.json"
+        "file": "vocabulary/es/a1/additional.json"
       },
       {
         "id": "es:buenas:interjection",
         "word": "buenas",
         "language": "es",
         "level": "A1",
-        "file": "vocabulary/es/a1/communication.json"
+        "file": "vocabulary/es/a1/additional.json"
       },
       {
         "id": "es:chao:interjection",
         "word": "chao",
         "language": "es",
         "level": "A1",
-        "file": "vocabulary/es/a1/communication.json"
+        "file": "vocabulary/es/a1/additional.json"
       },
       {
         "id": "es:que-tengas-una-buena-tarde:phrase",
@@ -3467,7 +3467,7 @@
         "language": "es",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/es/a1/communication.json"
+        "file": "vocabulary/es/a1/additional.json"
       },
       {
         "id": "es:muchas-gracias:phrase",
@@ -3475,7 +3475,7 @@
         "language": "es",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/es/a1/communication.json"
+        "file": "vocabulary/es/a1/additional.json"
       },
       {
         "id": "es:lo-siento:phrase",
@@ -3483,14 +3483,14 @@
         "language": "es",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/es/a1/communication.json"
+        "file": "vocabulary/es/a1/additional.json"
       },
       {
         "id": "es:claro:interjection",
         "word": "claro",
         "language": "es",
         "level": "A1",
-        "file": "vocabulary/es/a1/communication.json"
+        "file": "vocabulary/es/a1/additional.json"
       },
       {
         "id": "fr:merci-beaucoup:phrase",
@@ -3498,7 +3498,7 @@
         "language": "fr",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/fr/a1/communication.json"
+        "file": "vocabulary/fr/a1/additional.json"
       },
       {
         "id": "fr:etre-ne:phrase",
@@ -3506,14 +3506,14 @@
         "language": "fr",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/fr/a1/personal-info.json"
+        "file": "vocabulary/fr/a1/personal-information/basics.json"
       },
       {
         "id": "hy:khndrem:interjection",
         "word": "խնդրեմ",
         "language": "hy",
         "level": "A1",
-        "file": "vocabulary/hy/a1/communication.json"
+        "file": "vocabulary/hy/a1/additional.json"
       },
       {
         "id": "hy:khndir-chka:phrase",
@@ -3521,7 +3521,7 @@
         "language": "hy",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/hy/a1/communication.json"
+        "file": "vocabulary/hy/a1/additional.json"
       },
       {
         "id": "hy:urakh-em-tsanotanal:phrase",
@@ -3529,14 +3529,14 @@
         "language": "hy",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/hy/a1/communication.json"
+        "file": "vocabulary/hy/a1/additional.json"
       },
       {
         "id": "it:salve:interjection",
         "word": "salve",
         "language": "it",
         "level": "A1",
-        "file": "vocabulary/it/a1/communication.json"
+        "file": "vocabulary/it/a1/additional.json"
       },
       {
         "id": "it:mi-scusi:phrase",
@@ -3544,7 +3544,7 @@
         "language": "it",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/it/a1/communication.json"
+        "file": "vocabulary/it/a1/additional.json"
       },
       {
         "id": "it:non-ti-preoccupare:phrase",
@@ -3552,7 +3552,7 @@
         "language": "it",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/it/a1/communication.json"
+        "file": "vocabulary/it/a1/additional.json"
       },
       {
         "id": "it:essere-nato:phrase",
@@ -3560,21 +3560,21 @@
         "language": "it",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/it/a1/personal-info.json"
+        "file": "vocabulary/it/a1/personal-information/basics.json"
       },
       {
         "id": "ka:gtkhovt:interjection",
         "word": "გთხოვთ",
         "language": "ka",
         "level": "A1",
-        "file": "vocabulary/ka/a1/communication.json"
+        "file": "vocabulary/ka/a1/additional.json"
       },
       {
         "id": "ka:arapris:interjection",
         "word": "არაფრის",
         "language": "ka",
         "level": "A1",
-        "file": "vocabulary/ka/a1/communication.json"
+        "file": "vocabulary/ka/a1/additional.json"
       },
       {
         "id": "ka:problema-ar-aris:phrase",
@@ -3582,7 +3582,7 @@
         "language": "ka",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ka/a1/communication.json"
+        "file": "vocabulary/ka/a1/additional.json"
       },
       {
         "id": "ka:sasiamovnoa-gatsnoba:phrase",
@@ -3590,7 +3590,7 @@
         "language": "ka",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ka/a1/communication.json"
+        "file": "vocabulary/ka/a1/additional.json"
       },
       {
         "id": "pt:de-nada:phrase",
@@ -3598,7 +3598,7 @@
         "language": "pt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/pt/a1/communication.json"
+        "file": "vocabulary/pt/a1/additional.json"
       },
       {
         "id": "pt:sem-problema:phrase",
@@ -3606,7 +3606,7 @@
         "language": "pt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/pt/a1/communication.json"
+        "file": "vocabulary/pt/a1/additional.json"
       },
       {
         "id": "pt:prazer-em-conhecer:phrase",
@@ -3614,14 +3614,14 @@
         "language": "pt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/pt/a1/communication.json"
+        "file": "vocabulary/pt/a1/additional.json"
       },
       {
         "id": "pt:tchau:interjection",
         "word": "tchau",
         "language": "pt",
         "level": "A1",
-        "file": "vocabulary/pt/a1/communication.json"
+        "file": "vocabulary/pt/a1/education/learning-materials.json"
       },
       {
         "id": "pt:muito-obrigado:phrase",
@@ -3629,14 +3629,14 @@
         "language": "pt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/pt/a1/communication.json"
+        "file": "vocabulary/pt/a1/education/learning-materials.json"
       },
       {
         "id": "pt:desculpe:interjection",
         "word": "desculpe",
         "language": "pt",
         "level": "A1",
-        "file": "vocabulary/pt/a1/communication.json"
+        "file": "vocabulary/pt/a1/education/learning-materials.json"
       },
       {
         "id": "pt:nao-ha-problema:phrase",
@@ -3644,7 +3644,7 @@
         "language": "pt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/pt/a1/communication.json"
+        "file": "vocabulary/pt/a1/education/learning-materials.json"
       },
       {
         "id": "ru:net-problem:phrase",
@@ -3652,7 +3652,7 @@
         "language": "ru",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ru/a1/communication.json"
+        "file": "vocabulary/ru/a1/additional.json"
       },
       {
         "id": "ru:do-skoroi-vstrechi:phrase",
@@ -3660,7 +3660,7 @@
         "language": "ru",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ru/a1/communication.json"
+        "file": "vocabulary/ru/a1/additional.json"
       },
       {
         "id": "ru:uvidimsya-pozzhe:phrase",
@@ -3668,7 +3668,7 @@
         "language": "ru",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ru/a1/communication.json"
+        "file": "vocabulary/ru/a1/additional.json"
       },
       {
         "id": "ru:bolshoe-spasibo:phrase",
@@ -3676,7 +3676,7 @@
         "language": "ru",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ru/a1/communication.json"
+        "file": "vocabulary/ru/a1/additional.json"
       },
       {
         "id": "ru:mne-let:phrase",
@@ -3684,7 +3684,7 @@
         "language": "ru",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "ru:byt-iz:phrase",
@@ -3692,14 +3692,14 @@
         "language": "ru",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/ru/a1/personal-info.json"
+        "file": "vocabulary/ru/a1/personal-information/basics.json"
       },
       {
         "id": "tt:salam:interjection",
         "word": "сәлам",
         "language": "tt",
         "level": "A1",
-        "file": "vocabulary/tt/a1/communication.json"
+        "file": "vocabulary/tt/a1/additional.json"
       },
       {
         "id": "tt:sau-bul:phrase",
@@ -3707,14 +3707,14 @@
         "language": "tt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/tt/a1/communication.json"
+        "file": "vocabulary/tt/a1/additional.json"
       },
       {
         "id": "tt:zinhar:interjection",
         "word": "зинһар",
         "language": "tt",
         "level": "A1",
-        "file": "vocabulary/tt/a1/communication.json"
+        "file": "vocabulary/tt/a1/additional.json"
       },
       {
         "id": "tt:rakhmat-tugel:phrase",
@@ -3722,7 +3722,7 @@
         "language": "tt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/tt/a1/communication.json"
+        "file": "vocabulary/tt/a1/additional.json"
       },
       {
         "id": "tt:problem-yuk:phrase",
@@ -3730,7 +3730,7 @@
         "language": "tt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/tt/a1/communication.json"
+        "file": "vocabulary/tt/a1/additional.json"
       },
       {
         "id": "tt:tanyu:phrase",
@@ -3738,7 +3738,7 @@
         "language": "tt",
         "form": "phrase",
         "level": "A1",
-        "file": "vocabulary/tt/a1/communication.json"
+        "file": "vocabulary/tt/a1/additional.json"
       }
     ],
     "genderInvalid": [],

@@ -5,13 +5,16 @@
   "days": {
     "2027-11-01": {
       "A1": {
-        "id": "it:annullare:verb",
-        "word": "annullare",
+        "id": "it:entrare:verb",
+        "word": "entrare",
         "level": "A1",
-        "definition": "Decidere che qualcosa di pianificato non avverrà.",
-        "example": "Ha dovuto annullare il suo volo a causa di una malattia.",
-        "transcription": "/an.nulˈla.re/",
-        "emoji": "❌",
+        "definition": "Passare dall'esterno all'interno di un ambiente.",
+        "example": "Entriamo nella scuola alle otto di mattina.",
+        "transcription": "/enˈtraː.re/",
+        "emoji": "🚪",
+        "antonyms": [
+          "uscire"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -29,16 +32,13 @@
     },
     "2027-11-02": {
       "A1": {
-        "id": "it:ricordare:verb",
-        "word": "ricordare",
+        "id": "it:tossire:verb",
+        "word": "tossire",
         "level": "A1",
-        "definition": "Conservare nel ricordo qualcosa del passato.",
-        "example": "Ricordo perfettamente il nome della strada.",
-        "transcription": "/ri.korˈdaː.re/",
-        "emoji": "🧠",
-        "antonyms": [
-          "dimenticare"
-        ],
+        "definition": "Espellere aria dai polmoni con un rumore improvviso.",
+        "example": "Lui tossisce perché ha il raffreddore.",
+        "transcription": "/tosˈsire/",
+        "emoji": "😷",
         "slot_level": "A1",
         "review": false
       },
@@ -56,13 +56,16 @@
     },
     "2027-11-03": {
       "A1": {
-        "id": "it:desiderare:verb",
-        "word": "desiderare",
+        "id": "it:morire:verb",
+        "word": "morire",
         "level": "A1",
-        "definition": "Volere qualcosa che si ritiene piacevole o necessario.",
-        "example": "Desidero un po' di pace.",
-        "transcription": "/dezideˈrare/",
-        "emoji": "🤞",
+        "definition": "Smettere di vivere.",
+        "example": "Le piante muoiono senza acqua.",
+        "transcription": "/moˈri.re/",
+        "emoji": "⚰️",
+        "antonyms": [
+          "vivere"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -80,13 +83,13 @@
     },
     "2027-11-04": {
       "A1": {
-        "id": "it:mettere:verb",
-        "word": "mettere",
+        "id": "it:annullare:verb",
+        "word": "annullare",
         "level": "A1",
-        "definition": "Collocare qualcosa in un posto.",
-        "example": "Metti la borsa qui.",
-        "transcription": "/ˈmet.te.re/",
-        "emoji": "📥",
+        "definition": "Decidere che qualcosa di pianificato non avverrà.",
+        "example": "Ha dovuto annullare il suo volo a causa di una malattia.",
+        "transcription": "/an.nulˈla.re/",
+        "emoji": "❌",
         "slot_level": "A1",
         "review": false
       },
@@ -104,13 +107,16 @@
     },
     "2027-11-05": {
       "A1": {
-        "id": "it:portare:verb",
-        "word": "portare",
+        "id": "it:ricordare:verb",
+        "word": "ricordare",
         "level": "A1",
-        "definition": "Trasportare o recare con sé qualcosa in un luogo.",
-        "example": "Porto un bel regalo alla festa del mio amico.",
-        "transcription": "/porˈtaː.re/",
-        "emoji": "📦",
+        "definition": "Conservare nel ricordo qualcosa del passato.",
+        "example": "Ricordo perfettamente il nome della strada.",
+        "transcription": "/ri.korˈdaː.re/",
+        "emoji": "🧠",
+        "antonyms": [
+          "dimenticare"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -128,16 +134,13 @@
     },
     "2027-11-06": {
       "A1": {
-        "id": "it:amare:verb",
-        "word": "amare",
+        "id": "it:desiderare:verb",
+        "word": "desiderare",
         "level": "A1",
-        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
-        "example": "Amo molto la mia famiglia e i miei amici.",
-        "transcription": "/aˈmaː.re/",
-        "emoji": "❤️",
-        "antonyms": [
-          "odiare"
-        ],
+        "definition": "Volere qualcosa che si ritiene piacevole o necessario.",
+        "example": "Desidero un po' di pace.",
+        "transcription": "/dezideˈrare/",
+        "emoji": "🤞",
         "slot_level": "A1",
         "review": false
       },
@@ -159,13 +162,13 @@
     },
     "2027-11-07": {
       "A1": {
-        "id": "it:guardare:verb",
-        "word": "guardare",
+        "id": "it:mettere:verb",
+        "word": "mettere",
         "level": "A1",
-        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
-        "example": "Guardiamo un bel film in televisione stasera.",
-        "transcription": "/gwarˈdaː.re/",
-        "emoji": "👀",
+        "definition": "Collocare qualcosa in un posto.",
+        "example": "Metti la borsa qui.",
+        "transcription": "/ˈmet.te.re/",
+        "emoji": "📥",
         "slot_level": "A1",
         "review": false
       },
@@ -183,13 +186,13 @@
     },
     "2027-11-08": {
       "A1": {
-        "id": "it:studiare:verb",
-        "word": "studiare",
+        "id": "it:portare:verb",
+        "word": "portare",
         "level": "A1",
-        "definition": "Impegnarsi ad apprendere concetti o una lingua.",
-        "example": "Studio la lingua italiana ogni pomeriggio.",
-        "transcription": "/stuˈdjaː.re/",
-        "emoji": "📚",
+        "definition": "Trasportare o recare con sé qualcosa in un luogo.",
+        "example": "Porto un bel regalo alla festa del mio amico.",
+        "transcription": "/porˈtaː.re/",
+        "emoji": "📦",
         "slot_level": "A1",
         "review": false
       },
@@ -207,13 +210,16 @@
     },
     "2027-11-09": {
       "A1": {
-        "id": "it:ottenere:verb",
-        "word": "ottenere",
+        "id": "it:amare:verb",
+        "word": "amare",
         "level": "A1",
-        "definition": "Ricevere o raggiungere qualcosa che si cerca.",
-        "example": "Ottengo un buon stipendio.",
-        "transcription": "/otteˈnere/",
-        "emoji": "📥",
+        "definition": "Provare un forte sentimento d'affetto per qualcuno.",
+        "example": "Amo molto la mia famiglia e i miei amici.",
+        "transcription": "/aˈmaː.re/",
+        "emoji": "❤️",
+        "antonyms": [
+          "odiare"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -231,13 +237,13 @@
     },
     "2027-11-10": {
       "A1": {
-        "id": "it:viaggiare:verb",
-        "word": "viaggiare",
+        "id": "it:guardare:verb",
+        "word": "guardare",
         "level": "A1",
-        "definition": "Spostarsi e visitare Paesi e città diverse.",
-        "example": "Amo viaggiare all'estero durante le vacanze estive.",
-        "transcription": "/vjadˈdʒaː.re/",
-        "emoji": "✈️",
+        "definition": "Fissare lo sguardo su qualcuno o qualcosa.",
+        "example": "Guardiamo un bel film in televisione stasera.",
+        "transcription": "/gwarˈdaː.re/",
+        "emoji": "👀",
         "slot_level": "A1",
         "review": false
       },
@@ -255,13 +261,13 @@
     },
     "2027-11-11": {
       "A1": {
-        "id": "it:odiare:verb",
-        "word": "odiare",
+        "id": "it:studiare:verb",
+        "word": "studiare",
         "level": "A1",
-        "definition": "Provare una forte avversione per qualcuno o qualcosa.",
-        "example": "Odia fare il pendolare in autobus.",
-        "transcription": "/oˈdi.a.re/",
-        "emoji": "😡",
+        "definition": "Impegnarsi ad apprendere concetti o una lingua.",
+        "example": "Studio la lingua italiana ogni pomeriggio.",
+        "transcription": "/stuˈdjaː.re/",
+        "emoji": "📚",
         "slot_level": "A1",
         "review": false
       },
@@ -279,16 +285,13 @@
     },
     "2027-11-12": {
       "A1": {
-        "id": "it:comprare:verb",
-        "word": "comprare",
+        "id": "it:ottenere:verb",
+        "word": "ottenere",
         "level": "A1",
-        "definition": "Acquistare beni pagando un prezzo in denaro.",
-        "example": "Compro il pane fresco dal fornaio ogni mattina.",
-        "transcription": "/komˈpraː.re/",
-        "emoji": "🛒",
-        "antonyms": [
-          "vendere"
-        ],
+        "definition": "Ricevere o raggiungere qualcosa che si cerca.",
+        "example": "Ottengo un buon stipendio.",
+        "transcription": "/otteˈnere/",
+        "emoji": "📥",
         "slot_level": "A1",
         "review": false
       },
@@ -306,13 +309,13 @@
     },
     "2027-11-13": {
       "A1": {
-        "id": "it:chiamare:verb",
-        "word": "chiamare",
+        "id": "it:odiare:verb",
+        "word": "odiare",
         "level": "A1",
-        "definition": "Telefonare a qualcuno al cellulare per parlare.",
-        "example": "Chiamo mia madre al telefono per sapere come sta.",
-        "transcription": "/kjaˈmaː.re/",
-        "emoji": "📞",
+        "definition": "Provare una forte avversione per qualcuno o qualcosa.",
+        "example": "Odia fare il pendolare in autobus.",
+        "transcription": "/oˈdi.a.re/",
+        "emoji": "😡",
         "slot_level": "A1",
         "review": false
       },
@@ -330,13 +333,16 @@
     },
     "2027-11-14": {
       "A1": {
-        "id": "it:essere:verb",
-        "word": "essere",
+        "id": "it:comprare:verb",
+        "word": "comprare",
         "level": "A1",
-        "definition": "Verbo fondamentale che indica l'esistere o una qualità.",
-        "example": "Io sono italiano e abito a Firenze.",
-        "transcription": "/ˈɛs.se.re/",
-        "emoji": "👤",
+        "definition": "Acquistare beni pagando un prezzo in denaro.",
+        "example": "Compro il pane fresco dal fornaio ogni mattina.",
+        "transcription": "/komˈpraː.re/",
+        "emoji": "🛒",
+        "antonyms": [
+          "vendere"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -357,13 +363,13 @@
     },
     "2027-11-15": {
       "A1": {
-        "id": "it:nuotare:verb",
-        "word": "nuotare",
+        "id": "it:chiamare:verb",
+        "word": "chiamare",
         "level": "A1",
-        "definition": "Muoversi nell'acqua con il corpo.",
-        "example": "Nuoto volentieri nel mare azzurro d'estate.",
-        "transcription": "/nwoˈtaː.re/",
-        "emoji": "🏊",
+        "definition": "Telefonare a qualcuno al cellulare per parlare.",
+        "example": "Chiamo mia madre al telefono per sapere come sta.",
+        "transcription": "/kjaˈmaː.re/",
+        "emoji": "📞",
         "slot_level": "A1",
         "review": false
       },
@@ -384,13 +390,13 @@
     },
     "2027-11-16": {
       "A1": {
-        "id": "it:sapere:verb",
-        "word": "sapere",
+        "id": "it:essere:verb",
+        "word": "essere",
         "level": "A1",
-        "definition": "Avere la conoscenza o la nozione di una cosa.",
-        "example": "So parlare bene due lingue straniere.",
-        "transcription": "/saˈpeː.re/",
-        "emoji": "🧠",
+        "definition": "Verbo fondamentale che indica l'esistere o una qualità.",
+        "example": "Io sono italiano e abito a Firenze.",
+        "transcription": "/ˈɛs.se.re/",
+        "emoji": "👤",
         "slot_level": "A1",
         "review": false
       },
@@ -408,16 +414,13 @@
     },
     "2027-11-17": {
       "A1": {
-        "id": "it:arrivare:verb",
-        "word": "arrivare",
+        "id": "it:nuotare:verb",
+        "word": "nuotare",
         "level": "A1",
-        "definition": "Giungere a destinazione al termine di un viaggio.",
-        "example": "Il treno arriva alla stazione alle dieci.",
-        "transcription": "/ar.riˈvaː.re/",
-        "emoji": "🛬",
-        "antonyms": [
-          "partire"
-        ],
+        "definition": "Muoversi nell'acqua con il corpo.",
+        "example": "Nuoto volentieri nel mare azzurro d'estate.",
+        "transcription": "/nwoˈtaː.re/",
+        "emoji": "🏊",
         "slot_level": "A1",
         "review": false
       },
@@ -435,13 +438,13 @@
     },
     "2027-11-18": {
       "A1": {
-        "id": "it:contare:verb",
-        "word": "contare",
+        "id": "it:sapere:verb",
+        "word": "sapere",
         "level": "A1",
-        "definition": "Dire i numeri in ordine.",
-        "example": "Puoi contare da uno a dieci?",
-        "transcription": "/konˈta.re/",
-        "emoji": "🔢",
+        "definition": "Avere la conoscenza o la nozione di una cosa.",
+        "example": "So parlare bene due lingue straniere.",
+        "transcription": "/saˈpeː.re/",
+        "emoji": "🧠",
         "slot_level": "A1",
         "review": false
       },
@@ -459,13 +462,16 @@
     },
     "2027-11-19": {
       "A1": {
-        "id": "it:avere:verb",
-        "word": "avere",
+        "id": "it:arrivare:verb",
+        "word": "arrivare",
         "level": "A1",
-        "definition": "Verbo ausiliare che indica possesso o sensazione.",
-        "example": "Ho due cani e un gatto a casa.",
-        "transcription": "/aˈveː.re/",
-        "emoji": "🤲",
+        "definition": "Giungere a destinazione al termine di un viaggio.",
+        "example": "Il treno arriva alla stazione alle dieci.",
+        "transcription": "/ar.riˈvaː.re/",
+        "emoji": "🛬",
+        "antonyms": [
+          "partire"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -486,16 +492,13 @@
     },
     "2027-11-20": {
       "A1": {
-        "id": "it:trovare:verb",
-        "word": "trovare",
+        "id": "it:avere:verb",
+        "word": "avere",
         "level": "A1",
-        "definition": "Riuscire a scorgere ciò che si cercava.",
-        "example": "Ho trovato le mie chiavi sopra la scrivania.",
-        "transcription": "/troˈvaː.re/",
-        "emoji": "🎯",
-        "antonyms": [
-          "cercare"
-        ],
+        "definition": "Verbo ausiliare che indica possesso o sensazione.",
+        "example": "Ho due cani e un gatto a casa.",
+        "transcription": "/aˈveː.re/",
+        "emoji": "🤲",
         "slot_level": "A1",
         "review": false
       },
@@ -513,13 +516,16 @@
     },
     "2027-11-21": {
       "A1": {
-        "id": "it:potere:verb",
-        "word": "potere",
+        "id": "it:trovare:verb",
+        "word": "trovare",
         "level": "A1",
-        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
-        "example": "Posso entrare in aula adesso?",
-        "transcription": "/poˈteː.re/",
-        "emoji": "💪",
+        "definition": "Riuscire a scorgere ciò che si cercava.",
+        "example": "Ho trovato le mie chiavi sopra la scrivania.",
+        "transcription": "/troˈvaː.re/",
+        "emoji": "🎯",
+        "antonyms": [
+          "cercare"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -537,13 +543,13 @@
     },
     "2027-11-22": {
       "A1": {
-        "id": "it:usare:verb",
-        "word": "usare",
+        "id": "it:potere:verb",
+        "word": "potere",
         "level": "A1",
-        "definition": "Impiegare qualcosa per uno scopo.",
-        "example": "Uso il mio telefono per tutto.",
-        "transcription": "/uˈza.re/",
-        "emoji": "🛠️",
+        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
+        "example": "Posso entrare in aula adesso?",
+        "transcription": "/poˈteː.re/",
+        "emoji": "💪",
         "slot_level": "A1",
         "review": false
       },
@@ -561,16 +567,13 @@
     },
     "2027-11-23": {
       "A1": {
-        "id": "it:aprire:verb",
-        "word": "aprire",
+        "id": "it:usare:verb",
+        "word": "usare",
         "level": "A1",
-        "definition": "Spostare un battente per permettere il passaggio.",
-        "example": "Apro la finestra della camera per far entrare aria fresca.",
-        "transcription": "/aˈpriː.re/",
-        "emoji": "🔓",
-        "antonyms": [
-          "chiudere"
-        ],
+        "definition": "Impiegare qualcosa per uno scopo.",
+        "example": "Uso il mio telefono per tutto.",
+        "transcription": "/uˈza.re/",
+        "emoji": "🛠️",
         "slot_level": "A1",
         "review": false
       },
@@ -591,15 +594,15 @@
     },
     "2027-11-24": {
       "A1": {
-        "id": "it:ridere:verb",
-        "word": "ridere",
+        "id": "it:aprire:verb",
+        "word": "aprire",
         "level": "A1",
-        "definition": "Esprimere allegria o divertimento con il volto e la voce.",
-        "example": "Rido di cuore per una battuta spiritosa.",
-        "transcription": "/ˈriː.de.re/",
-        "emoji": "😂",
+        "definition": "Spostare un battente per permettere il passaggio.",
+        "example": "Apro la finestra della camera per far entrare aria fresca.",
+        "transcription": "/aˈpriː.re/",
+        "emoji": "🔓",
         "antonyms": [
-          "piangere"
+          "chiudere"
         ],
         "slot_level": "A1",
         "review": false
@@ -621,13 +624,16 @@
     },
     "2027-11-25": {
       "A1": {
-        "id": "it:lavorare:verb",
-        "word": "lavorare",
+        "id": "it:ridere:verb",
+        "word": "ridere",
         "level": "A1",
-        "definition": "Svolgere un'attività lavorativa o una professione.",
-        "example": "Mio padre lavora cinque giorni alla settimana.",
-        "transcription": "/la.voˈraː.re/",
-        "emoji": "💼",
+        "definition": "Esprimere allegria o divertimento con il volto e la voce.",
+        "example": "Rido di cuore per una battuta spiritosa.",
+        "transcription": "/ˈriː.de.re/",
+        "emoji": "😂",
+        "antonyms": [
+          "piangere"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -645,13 +651,13 @@
     },
     "2027-11-26": {
       "A1": {
-        "id": "it:cambiare:verb",
-        "word": "cambiare",
+        "id": "it:lavorare:verb",
+        "word": "lavorare",
         "level": "A1",
-        "definition": "Rendere o diventare diverso da prima.",
-        "example": "Cambio vestiti dopo l'allenamento sportivo.",
-        "transcription": "/kamˈbjaː.re/",
-        "emoji": "🔄",
+        "definition": "Svolgere un'attività lavorativa o una professione.",
+        "example": "Mio padre lavora cinque giorni alla settimana.",
+        "transcription": "/la.voˈraː.re/",
+        "emoji": "💼",
         "slot_level": "A1",
         "review": false
       },
@@ -669,13 +675,13 @@
     },
     "2027-11-27": {
       "A1": {
-        "id": "it:ballare:verb",
-        "word": "ballare",
+        "id": "it:cambiare:verb",
+        "word": "cambiare",
         "level": "A1",
-        "definition": "Muovere il corpo a ritmo di musica.",
-        "example": "Balliamo insieme durante la festa di compleanno.",
-        "transcription": "/balˈlaː.re/",
-        "emoji": "💃",
+        "definition": "Rendere o diventare diverso da prima.",
+        "example": "Cambio vestiti dopo l'allenamento sportivo.",
+        "transcription": "/kamˈbjaː.re/",
+        "emoji": "🔄",
         "slot_level": "A1",
         "review": false
       },
@@ -693,13 +699,13 @@
     },
     "2027-11-28": {
       "A1": {
-        "id": "it:giocare:verb",
-        "word": "giocare",
+        "id": "it:ballare:verb",
+        "word": "ballare",
         "level": "A1",
-        "definition": "Divertirsi svolgendo un gioco o uno sport.",
-        "example": "I bambini giocano con la palla nel giardino.",
-        "transcription": "/dʒoˈkaː.re/",
-        "emoji": "⚽",
+        "definition": "Muovere il corpo a ritmo di musica.",
+        "example": "Balliamo insieme durante la festa di compleanno.",
+        "transcription": "/balˈlaː.re/",
+        "emoji": "💃",
         "slot_level": "A1",
         "review": false
       },
@@ -720,13 +726,13 @@
     },
     "2027-11-29": {
       "A1": {
-        "id": "it:incontrare:verb",
-        "word": "incontrare",
+        "id": "it:giocare:verb",
+        "word": "giocare",
         "level": "A1",
-        "definition": "Trovarsi con qualcuno in un luogo per parlare.",
-        "example": "Incontro il mio amico in piazza per prendere un caffè.",
-        "transcription": "/in.konˈtraː.re/",
-        "emoji": "👥",
+        "definition": "Divertirsi svolgendo un gioco o uno sport.",
+        "example": "I bambini giocano con la palla nel giardino.",
+        "transcription": "/dʒoˈkaː.re/",
+        "emoji": "⚽",
         "slot_level": "A1",
         "review": false
       },
@@ -747,13 +753,13 @@
     },
     "2027-11-30": {
       "A1": {
-        "id": "it:leggere:verb",
-        "word": "leggere",
+        "id": "it:incontrare:verb",
+        "word": "incontrare",
         "level": "A1",
-        "definition": "Decifrare con la vista un testo scritto.",
-        "example": "Leggo un libro interessante prima di dormire.",
-        "transcription": "/ˈlɛd.dʒe.re/",
-        "emoji": "📖",
+        "definition": "Trovarsi con qualcuno in un luogo per parlare.",
+        "example": "Incontro il mio amico in piazza per prendere un caffè.",
+        "transcription": "/in.konˈtraː.re/",
+        "emoji": "👥",
         "slot_level": "A1",
         "review": false
       },

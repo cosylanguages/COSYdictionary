@@ -1,5 +1,63 @@
 [
   {
+    "id": "el:tha-ithela:phrase",
+    "word": "θα ήθελα",
+    "language": "el",
+    "form": "phrase",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "tha ithela",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Εκφράζω μια ευγενική επιθυμία."
+        ],
+        "examples": [
+          "Θα ήθελα έναν καφέ, παρακαλώ."
+        ]
+      }
+    },
+    "theme": "actions",
+    "sub_theme": "daily_routines",
+    "concept": "actions.daily_life.would_like",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "no_emoji": true,
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "sense_group": "el:θα-ήθελα:sentence"
+  },
+  {
+    "id": "el:kleidaria:noun",
+    "word": "κλειδαριά",
+    "language": "el",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "status": "needs_review",
+    "concept": "en:lock:noun",
+    "theme": "housing",
+    "sub_theme": "furniture",
+    "article": "η",
+    "gender": "feminine",
+    "countability": "countable",
+    "plural_form": "κλειδαριές",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Μηχανισμός που κλειδώνει πόρτα."
+        ],
+        "examples": [
+          "Η κλειδαριά είναι χαλασμένη."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "transliteration": "kleidariá",
+    "pos": "noun",
+    "sense_group": "el:κλειδαριά:noun"
+  },
+  {
     "id": "el:agapo:verb",
     "word": "αγαπώ",
     "language": "el",
@@ -20,7 +78,7 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:love:verb",
     "voice": "active",
     "related_forms": [
@@ -58,7 +116,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:κάνω"
@@ -98,7 +156,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:πηγαίνω"
     ],
@@ -136,7 +194,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:έρχομαι"
     ],
@@ -189,7 +247,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:θέλω"
@@ -224,7 +282,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "voice": "active",
     "pos": "verb",
@@ -253,7 +311,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:χρειάζομαι"
@@ -288,7 +346,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:αγοράζω"
     ],
@@ -325,7 +383,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:πληρώνω"
@@ -360,7 +418,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:ανοίγω"
     ],
@@ -392,7 +450,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "😡",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:μισώ"
@@ -430,7 +488,7 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:είμαι"
@@ -466,7 +524,7 @@
     },
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:έχω"
@@ -505,7 +563,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-18",
+    "updated": "2026-12-28",
     "emoji": "📦",
     "no_antonym": true,
     "voice": "active",
@@ -524,7 +582,7 @@
     "level": "A1",
     "introduced_at": "A1",
     "status": "needs_review",
-    "updated": "2026-12-18",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "id": "el:apagorevo:verb",
     "word": "απαγορεύω",
@@ -558,127 +616,6 @@
     "sense_index": 1
   },
   {
-    "id": "el:m-aresei:verb",
-    "word": "μ' αρέσει",
-    "language": "el",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "m' aresei",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Έχω θετική γνώμη ή συναίσθημα για κάτι."
-        ],
-        "examples": [
-          "Μ' αρέσει η μουσική."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "concept": "feelings.emotions.like",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "no_emoji": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "unit_type": "collocation",
-    "voice": "active",
-    "sense_group": "el:μ-αρέσει:verb"
-  },
-  {
-    "id": "el:latreyo:verb",
-    "word": "λατρεύω",
-    "language": "el",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "latreyo",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Αγαπώ πολύ έντονα κάποιον ή κάτι."
-        ],
-        "examples": [
-          "Λατρεύω τα ταξίδια."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "concept": "feelings.emotions.adore",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "no_emoji": true,
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth"
-    ],
-    "governs_case": "accusative",
-    "voice": "active",
-    "pos": "verb",
-    "sense_group": "el:λατρεύω:verb"
-  },
-  {
-    "id": "el:den-m-aresei:phrase",
-    "word": "δεν μ' αρέσει",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "den m' aresei",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Δεν βρίσκω ευχάριστο κάτι."
-        ],
-        "examples": [
-          "Δεν μ' αρέσει ο κρύος καιρός."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "concept": "feelings.emotions.dislike",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "no_emoji": true,
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:δεν-μ-αρέσει:verb"
-  },
-  {
-    "id": "el:den-aresi:phrase",
-    "word": "δεν αρέσει",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "den arései",
-    "emoji": "👎",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Δεν προκαλεί ευχάριστο συναισθήμα."
-        ],
-        "examples": [
-          "Δεν μου αρέσει το κρύο φαγητό."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
-    "concept": "en:dislike:verb",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:δεν-αρέσει:verb",
-    "antonym_ids": [
-      "el:areso:verb"
-    ]
-  },
-  {
     "id": "el:areso:verb",
     "word": "αρέσω",
     "language": "el",
@@ -699,7 +636,7 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:like:verb",
     "voice": "active",
     "related_forms": [
@@ -709,251 +646,6 @@
     "pos": "verb",
     "sense_group": "el:αρέσω:verb",
     "no_antonym": true
-  },
-  {
-    "id": "el:kano-erotisi:phrase",
-    "word": "κάνω ερώτηση",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "káno erótisi",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "ρωτώ τον δάσκαλο στην τάξη"
-        ],
-        "examples": [
-          "Θέλω να κάνω ερώτηση τώρα."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "greetings",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "no_emoji": true,
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:κάνω-ερώτηση:verb"
-  },
-  {
-    "id": "el:milo-ellinika:phrase",
-    "word": "μιλώ ελληνικά",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "miló elliniká",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "μιλάω την ελληνική γλώσσα"
-        ],
-        "examples": [
-          "Μαθαίνω να μιλώ ελληνικά."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "greetings",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "🗣️",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:μιλώ-ελληνικά:verb"
-  },
-  {
-    "id": "el:grafo-gramma:phrase",
-    "word": "γράφω γράμμα",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "gráfo grámma",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "στέλνω επιστολή σε φίλο"
-        ],
-        "examples": [
-          "Γράφω γράμμα στην οικογένεια."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "greetings",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "✍️",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:γράφω-γράμμα:verb"
-  },
-  {
-    "id": "el:diavazo-vivlio:phrase",
-    "word": "διαβάζω βιβλίο",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "diavázo vivlío",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "κοιτάζω τις σελίδες βιβλίου"
-        ],
-        "examples": [
-          "Διαβάζω βιβλίο στο κρεβάτι."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "greetings",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "📖",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:διαβάζω-βιβλίο:verb"
-  },
-  {
-    "id": "el:apanto:verb",
-    "word": "απαντώ",
-    "language": "el",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "apanto",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Λέω κάτι ως αντίδραση σε μια ερώτηση."
-        ],
-        "examples": [
-          "Απαντώ στο τηλέφωνο."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "concept": "communication.conversation.answer",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "no_emoji": true,
-    "transitivity": "ambitransitive",
-    "voice": "active",
-    "pos": "verb",
-    "sense_group": "el:απαντώ:verb"
-  },
-  {
-    "id": "el:kano-kratisi:phrase",
-    "word": "κάνω κράτηση",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "káno krátisi",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "κλείνω δωμάτιο ή τραπέζι εκ των προτέρων"
-        ],
-        "examples": [
-          "Θέλω να κάνω κράτηση στο εστιατόριο."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "🏨",
-    "no_antonym": true,
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:κάνω-κράτηση:verb"
-  },
-  {
-    "id": "el:pefto-gia-ypno:phrase",
-    "word": "πέφτω για ύπνο",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "péfto gia ýpno",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "ξαπλώνω στο κρεβάτι για να κοιμηθώ"
-        ],
-        "examples": [
-          "Πέφτω για ύπνο νωρίς το βράδυ."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "🛌",
-    "no_antonym": true,
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:πέφτω-για-ύπνο:verb"
-  },
-  {
-    "id": "el:troo-proino:phrase",
-    "word": "τρώω πρωινό",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "tróo proinó",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "καταναλώνω το πρώτο γεύμα της ημέρας"
-        ],
-        "examples": [
-          "Τρώω πρωινό κάθε μέρα στις οκτώ."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "🥣",
-    "no_antonym": true,
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:τρώω-πρωινό:verb"
-  },
-  {
-    "id": "el:ftiachno-valitsa:phrase",
-    "word": "φτιάχνω βαλίτσα",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "ftiáchno valítsa",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "ετοιμάζω τα πράγματά μου για ταξίδι"
-        ],
-        "examples": [
-          "Φτιάχνω βαλίτσα για τις διακοπές μου."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "emoji": "🧳",
-    "no_antonym": true,
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:φτιάχνω-βαλίτσα:verb"
   },
   {
     "id": "el:kouventiazo:verb",
@@ -976,7 +668,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:talk:verb",
     "voice": "active",
     "related_forms": [
@@ -986,420 +678,6 @@
     "pos": "verb",
     "sense_group": "el:κουβεντιάζω:verb",
     "no_antonym": true
-  },
-  {
-    "id": "el:agorazo-pragmata:phrase",
-    "word": "αγοράζω πράγματα",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "agorázo prágmata",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "αποκτώ αγαθά πληρώνοντας χρήματα"
-        ],
-        "examples": [
-          "Θέλω να αγοράσω πράγματα για το σπίτι."
-        ]
-      }
-    },
-    "theme": "shopping",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "🛍️",
-    "sub_theme": "transactions_pricing",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:αγοράζω-πράγματα:verb"
-  },
-  {
-    "id": "el:plironi-metritois:phrase",
-    "word": "πληρώνω μετρητοίς",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "pliróno metritoís",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "δίνω χαρτονομίσματα για την αγορά"
-        ],
-        "examples": [
-          "Προτιμώ να πληρώνω μετρητοίς στο μαγαζί."
-        ]
-      }
-    },
-    "theme": "shopping",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "💵",
-    "sub_theme": "transactions_pricing",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:πληρώνω-μετρητοίς:verb"
-  },
-  {
-    "id": "el:sikose-to-cheri:phrase",
-    "word": "σήκωσε το χέρι",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "síkose to chéri",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "βάζω το χέρι ψηλά για να μιλήσω"
-        ],
-        "examples": [
-          "Σήκωσε το χέρι σου για να κάνεις ερώτηση."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "✋",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:σήκωσε-το-χέρι:verb"
-  },
-  {
-    "id": "el:anixe-to-vivlio:phrase",
-    "word": "άνοιξε το βιβλίο",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "ánixe to vivlío",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "ανοίγω το βιβλίο στη σωστή σελίδα"
-        ],
-        "examples": [
-          "Άνοιξε το βιβλίο στη σελίδα δέκα."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "📖",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:άνοιξε-το-βιβλίο:verb"
-  },
-  {
-    "id": "el:klise-to-vivlio:phrase",
-    "word": "κλείσε το βιβλίο",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "klíse to vivlío",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "κλείνω το βιβλίο μετά την άσκηση"
-        ],
-        "examples": [
-          "Κλείσε το βιβλίο τώρα παρακαλώ."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "📕",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:κλείσε-το-βιβλίο:verb"
-  },
-  {
-    "id": "el:akouse-prosektika:phrase",
-    "word": "άκουσε προσεκτικά",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "ákouse prosektiká",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "ακούω τον δάσκαλο με μεγάλη προσοχή"
-        ],
-        "examples": [
-          "Άκουσε προσεκτικά την πρόταση."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "👂",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:άκουσε-προσεκτικά:verb"
-  },
-  {
-    "id": "el:epanalave-meta-apo-mena:phrase",
-    "word": "επανέλαβε μετά από μένα",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "epanélave metá apó ména",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "λέω ξανά τις ίδιες λέξεις"
-        ],
-        "examples": [
-          "Επανέλαβε μετά από μένα δυνατά."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "🔁",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:επανέλαβε-μετά-από-μένα:verb"
-  },
-  {
-    "id": "el:kane-hisychia:phrase",
-    "word": "κάνε ησυχία",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "káne isychía",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "δεν μιλάω κατά τη διάρκεια της εξέτασης"
-        ],
-        "examples": [
-          "Κάνε ησυχία στην τάξη τώρα."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "emoji": "🤫",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:κάνε-ησυχία:verb",
-    "no_antonym": true
-  },
-  {
-    "id": "el:grapse-ston-pinaka:phrase",
-    "word": "γράψε στον πίνακα",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "grápse ston pínaka",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "γράφω τη σωστή απάντηση στον πίνακα"
-        ],
-        "examples": [
-          "Γράψε τη λέξη στον πίνακα."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "📝",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:γράψε-στον-πίνακα:verb"
-  },
-  {
-    "id": "el:diavase-to-keimeno:phrase",
-    "word": "διάβασε το κείμενο",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "diávase to keímeno",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "διαβάζω τις λέξεις της σελίδας"
-        ],
-        "examples": [
-          "Διάβασε το κείμενο με προσοχή."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "📖",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:διάβασε-το-κείμενο:verb"
-  },
-  {
-    "id": "el:ergasou-se-zevgaria:phrase",
-    "word": "εργάσου σε ζευγάρια",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "ergásou se zevgária",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "κάνω την άσκηση μαζί με συμμαθητή"
-        ],
-        "examples": [
-          "Εργάσου σε ζευγάρια με τον φίλο σου."
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "👥",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:εργάσου-σε-ζευγάρια:verb"
-  },
-  {
-    "id": "el:katalaves:verb",
-    "word": "κατάλαβες",
-    "language": "el",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "katálaves",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "ρωτώ αν το νόημα είναι σαφές"
-        ],
-        "examples": [
-          "Κατάλαβες τη νέα άσκηση;"
-        ]
-      }
-    },
-    "theme": "education",
-    "sub_theme": "classroom_language",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "💡",
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "voice": "active",
-    "pos": "verb",
-    "sense_group": "el:κατάλαβες:verb"
-  },
-  {
-    "id": "el:stripse-dexia:phrase",
-    "word": "στρίψε δεξιά",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "strípse dexiá",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "στρίβω προς τη δεξιά πλευρά του δρόμου"
-        ],
-        "examples": [
-          "Στρίψε δεξιά στο φανάρι."
-        ]
-      }
-    },
-    "theme": "travel",
-    "updated": "2026-12-11",
-    "emoji": "➡️",
-    "sub_theme": "places_destinations",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:στρίψε-δεξιά:verb",
-    "antonym_ids": [
-      "el:stripse-aristera:phrase"
-    ]
-  },
-  {
-    "id": "el:stripse-aristera:phrase",
-    "word": "στρίψε αριστερά",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "strípse aristerá",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "στρίβω προς την αριστερή πλευρά του δρόμου"
-        ],
-        "examples": [
-          "Στρίψε αριστερά μετά την τράπεζα."
-        ]
-      }
-    },
-    "theme": "travel",
-    "updated": "2026-12-11",
-    "emoji": "⬅️",
-    "sub_theme": "places_destinations",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:στρίψε-αριστερά:verb",
-    "antonym_ids": [
-      "el:stripse-dexia:phrase"
-    ]
-  },
-  {
-    "id": "el:pigene-iseia:phrase",
-    "word": "πήγαινε ίσια",
-    "language": "el",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "pígene ísia",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "προχωρώ χωρίς να στρίψω δεξιά ή αριστερά"
-        ],
-        "examples": [
-          "Πήγαινε ίσια μέχρι τη γωνία."
-        ]
-      }
-    },
-    "theme": "travel",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "emoji": "⬆️",
-    "sub_theme": "places_destinations",
-    "pos": "verb",
-    "unit_type": "collocation",
-    "sense_group": "el:πήγαινε-ίσια:verb"
   },
   {
     "id": "el:anevaino:verb",
@@ -1420,7 +698,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "sub_theme": "physical_movement",
@@ -1448,7 +726,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "sub_theme": "physical_movement",
@@ -1476,7 +754,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🎧",
     "sub_theme": "daily_routines",
@@ -1503,7 +781,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "📺",
     "sub_theme": "daily_routines",
@@ -1530,7 +808,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🛒",
     "sub_theme": "daily_routines",
@@ -1557,7 +835,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🚌",
     "sub_theme": "daily_routines",
@@ -1584,7 +862,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "📚",
     "sub_theme": "daily_routines",
@@ -1611,7 +889,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🍕",
     "sub_theme": "daily_routines",
@@ -1638,7 +916,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "☕",
     "sub_theme": "daily_routines",
@@ -1665,7 +943,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🍳",
     "sub_theme": "daily_routines",
@@ -1692,7 +970,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🧹",
     "sub_theme": "daily_routines",
@@ -1719,7 +997,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🧳",
     "sub_theme": "daily_routines",
@@ -1746,7 +1024,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "☕",
     "sub_theme": "daily_routines",
@@ -1773,7 +1051,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "📚",
     "sub_theme": "daily_routines",
@@ -1800,7 +1078,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🏫",
     "sub_theme": "daily_routines",
@@ -1827,7 +1105,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🏠",
     "sub_theme": "daily_routines",
@@ -1854,7 +1132,7 @@
       }
     },
     "theme": "actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "emoji": "🇬🇷",
     "sub_theme": "daily_routines",
@@ -1883,7 +1161,7 @@
     "theme": "actions",
     "sub_theme": "daily_routines",
     "concept": "actions.daily_life.watch",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -1916,7 +1194,7 @@
     "theme": "actions",
     "sub_theme": "daily_routines",
     "concept": "actions.daily_life.have_to",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -1944,7 +1222,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:μπορώ"
@@ -1975,7 +1253,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:ξέρω"
@@ -2010,7 +1288,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:βλέπω"
@@ -2046,7 +1324,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:λέω"
@@ -2081,7 +1359,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:μιλάω"
@@ -2112,7 +1390,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:τρώω"
@@ -2144,7 +1422,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:πίνω"
@@ -2176,7 +1454,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:κοιμάμαι"
@@ -2207,7 +1485,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:ζω"
@@ -2238,7 +1516,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:δουλεύω"
@@ -2270,7 +1548,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "voice": "active",
     "transitivity": "ambitransitive",
@@ -2298,7 +1576,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:διαβάζω"
@@ -2330,7 +1608,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "derivations": [
       {
@@ -2381,7 +1659,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:ακούω"
@@ -2418,7 +1696,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:κοιτάζω"
@@ -2453,7 +1731,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:καταλαβαίνω"
@@ -2488,7 +1766,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:σκέφτομαι"
@@ -2519,7 +1797,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:αγαπάω"
@@ -2554,7 +1832,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:πουλάω"
     ],
@@ -2591,7 +1869,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:κλείνω"
     ],
@@ -2624,7 +1902,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:δίνω"
     ],
@@ -2666,7 +1944,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:παίρνω"
     ],
@@ -2708,7 +1986,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:περπατάω"
@@ -2739,7 +2017,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:τρέχω"
@@ -2770,7 +2048,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:σταματάω"
     ],
@@ -2803,7 +2081,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:αρχίζω"
     ],
@@ -2836,7 +2114,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:τελειώνω"
     ],
@@ -2869,7 +2147,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:παίζω"
@@ -2900,7 +2178,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:τραγουδάω"
@@ -2931,7 +2209,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:χορεύω"
@@ -2970,7 +2248,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:περιμένω"
@@ -3013,7 +2291,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:ψάχνω"
     ],
@@ -3050,7 +2328,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:βρίσκω"
     ],
@@ -3086,7 +2364,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:ρωτάω"
     ],
@@ -3124,7 +2402,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:απαντάω"
     ],
@@ -3157,7 +2435,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "voice": "active",
     "transitivity": "transitive",
@@ -3189,7 +2467,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:θυμάμαι"
     ],
@@ -3226,7 +2504,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "voice": "active",
     "transitivity": "transitive",
     "valency": [
@@ -3260,7 +2538,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:νιώθω"
@@ -3303,7 +2581,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:φτάνω"
     ],
@@ -3336,7 +2614,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:φεύγω"
     ],
@@ -3369,7 +2647,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "voice": "active",
     "transitivity": "intransitive",
     "pos": "verb",
@@ -3399,7 +2677,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "voice": "active",
     "transitivity": "intransitive",
     "pos": "verb",
@@ -3429,7 +2707,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "voice": "deponent",
     "transitivity": "intransitive",
     "pos": "verb",
@@ -3459,7 +2737,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:κάθομαι"
     ],
@@ -3492,7 +2770,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:πέφτω"
@@ -3523,7 +2801,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "voice": "active",
     "derivations": [
@@ -3581,7 +2859,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "voice": "active",
     "transitivity": "transitive",
@@ -3613,7 +2891,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:μαγειρεύω"
@@ -3644,7 +2922,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:καθαρίζω"
@@ -3679,7 +2957,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:πλένω"
@@ -3722,7 +3000,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:οδηγώ"
@@ -3761,7 +3039,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:πετάω"
@@ -3792,7 +3070,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:κολυμπάω"
@@ -3823,7 +3101,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:γελάω"
     ],
@@ -3856,7 +3134,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:κλαίω"
     ],
@@ -3889,7 +3167,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "voice": "active",
     "transitivity": "intransitive",
@@ -3917,7 +3195,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "related_forms": [
       "COSYtools:el-klisi-rimaton:αλλάζω"
@@ -3948,7 +3226,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:μαθαίνω"
     ],
@@ -3981,7 +3259,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "voice": "active",
     "transitivity": "ambitransitive",
     "valency": [
@@ -4015,7 +3293,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🚶‍♂️",
     "no_antonym": true,
     "related_forms": [
@@ -4058,7 +3336,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-18",
+    "updated": "2026-12-28",
     "emoji": "❌",
     "no_antonym": true,
     "voice": "active",
@@ -4092,7 +3370,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🩹",
     "no_antonym": true,
     "voice": "active",
@@ -4120,7 +3398,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🧩",
     "no_antonym": true,
     "related_forms": [
@@ -4151,7 +3429,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "😌",
     "no_antonym": true,
     "voice": "active",
@@ -4183,7 +3461,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🏦",
     "no_antonym": true,
     "voice": "active",
@@ -4211,7 +3489,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🤔",
     "no_antonym": true,
     "related_forms": [
@@ -4242,7 +3520,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📥",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:βάζω"
@@ -4284,7 +3562,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🌱",
     "no_antonym": true,
     "voice": "deponent",
@@ -4316,7 +3594,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🎉",
     "no_antonym": true,
     "related_forms": [
@@ -4347,7 +3625,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🤸",
     "no_antonym": true,
     "voice": "deponent",
@@ -4375,7 +3653,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "👉",
     "no_antonym": true,
     "related_forms": [
@@ -4410,7 +3688,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📊",
     "no_antonym": true,
     "voice": "deponent",
@@ -4442,7 +3720,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🔍",
     "no_antonym": true,
     "voice": "active",
@@ -4474,7 +3752,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🤞",
     "no_antonym": true,
     "related_forms": [
@@ -4505,7 +3783,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🗣️",
     "no_antonym": true,
     "voice": "active",
@@ -4537,7 +3815,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🔁",
     "no_antonym": true,
     "voice": "active",
@@ -4569,7 +3847,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "☑️",
     "no_antonym": true,
     "voice": "active",
@@ -4601,7 +3879,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🏛️",
     "no_antonym": true,
     "voice": "deponent",
@@ -4633,7 +3911,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🛠️",
     "no_antonym": true,
     "voice": "active",
@@ -4665,7 +3943,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "↩️",
     "no_antonym": true,
     "voice": "active",
@@ -4693,7 +3971,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📞",
     "no_antonym": true,
     "voice": "active",
@@ -4745,7 +4023,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🏆",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:κερδίζω"
@@ -4778,7 +4056,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "✂️",
     "no_antonym": true,
     "voice": "active",
@@ -4810,7 +4088,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🏷️",
     "no_antonym": true,
     "voice": "active",
@@ -4838,7 +4116,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🤲",
     "no_antonym": true,
     "voice": "active",
@@ -4870,7 +4148,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📬",
     "no_antonym": true,
     "voice": "active",
@@ -4902,7 +4180,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🌱",
     "no_antonym": true,
     "voice": "active",
@@ -4930,7 +4208,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🏠",
     "no_antonym": true,
     "related_forms": [
@@ -4961,7 +4239,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🚌",
     "no_antonym": true,
     "voice": "active",
@@ -4989,7 +4267,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🤝",
     "no_antonym": true,
     "voice": "deponent",
@@ -5029,7 +4307,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🔑",
     "no_antonym": true,
     "voice": "active",
@@ -5061,7 +4339,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🚀",
     "voice": "active",
     "transitivity": "ambitransitive",
@@ -5091,7 +4369,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🛋️",
     "no_antonym": true,
     "related_forms": [
@@ -5122,7 +4400,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "💸",
     "voice": "active",
     "transitivity": "transitive",
@@ -5156,7 +4434,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "⏰",
     "no_antonym": true,
     "related_forms": [
@@ -5187,7 +4465,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "📅",
     "no_antonym": true,
     "voice": "active",
@@ -5219,7 +4497,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🍕",
     "no_antonym": true,
     "voice": "active",
@@ -5251,7 +4529,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "👥",
     "no_antonym": true,
     "voice": "deponent",
@@ -5279,7 +4557,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🎤",
     "no_antonym": true,
     "voice": "active",
@@ -5311,7 +4589,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🥀",
     "voice": "active",
     "transitivity": "intransitive",
@@ -5341,7 +4619,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🚶",
     "no_antonym": true,
     "voice": "active",
@@ -5369,7 +4647,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🦘",
     "no_antonym": true,
     "voice": "active",
@@ -5397,7 +4675,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🤕",
     "no_antonym": true,
     "related_forms": [
@@ -5428,7 +4706,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-26",
+    "updated": "2026-12-28",
     "emoji": "➕",
     "no_antonym": true,
     "voice": "active",
@@ -5461,7 +4739,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "✉️",
     "no_antonym": true,
     "voice": "active",
@@ -5493,7 +4771,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🎯",
     "no_antonym": true,
     "related_forms": [
@@ -5524,7 +4802,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🧍",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:σηκώνομαι"
@@ -5557,7 +4835,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "💡",
     "no_antonym": true,
     "voice": "active",
@@ -5585,7 +4863,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "💔",
     "no_antonym": true,
     "voice": "active",
@@ -5617,7 +4895,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "👐",
     "voice": "active",
     "transitivity": "transitive",
@@ -5651,7 +4929,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "✉️",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:στέλνω"
@@ -5688,7 +4966,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "↪️",
     "no_antonym": true,
     "voice": "active",
@@ -5716,7 +4994,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "⚡",
     "no_antonym": true,
     "voice": "active",
@@ -5744,7 +5022,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🤝",
     "no_antonym": true,
     "related_forms": [
@@ -5775,7 +5053,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "👥",
     "no_antonym": true,
     "voice": "active",
@@ -5807,7 +5085,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "▶️",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:συνεχίζω"
@@ -5840,7 +5118,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "👍",
     "no_antonym": true,
     "voice": "active",
@@ -5872,7 +5150,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🤝",
     "no_antonym": true,
     "voice": "active",
@@ -5904,7 +5182,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "✏️",
     "no_antonym": true,
     "voice": "active",
@@ -5936,7 +5214,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "✈️",
     "no_antonym": true,
     "related_forms": [
@@ -5967,7 +5245,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🧲",
     "voice": "active",
     "transitivity": "transitive",
@@ -6001,7 +5279,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "👀",
     "no_antonym": true,
     "voice": "deponent",
@@ -6033,7 +5311,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "👕",
     "no_antonym": true,
     "voice": "active",
@@ -6065,7 +5343,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🛠️",
     "no_antonym": true,
     "voice": "active",
@@ -6097,7 +5375,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🧘",
     "no_antonym": true,
     "voice": "active",
@@ -6125,7 +5403,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "😊",
     "no_antonym": true,
     "voice": "active",
@@ -6153,7 +5431,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🔍",
     "related_forms": [
       "COSYtools:el-klisi-rimaton:χάνω"
@@ -6195,7 +5473,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "💳",
     "no_antonym": true,
     "voice": "active",
@@ -6227,7 +5505,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🛠️",
     "no_antonym": true,
     "related_forms": [
@@ -6262,7 +5540,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "💸",
     "no_antonym": true,
     "voice": "active",
@@ -6294,7 +5572,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "emoji": "🏗️",
     "no_antonym": true,
     "voice": "active",
@@ -6327,7 +5605,7 @@
     },
     "theme": "actions",
     "sub_theme": "mental_cognition",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:forget:verb",
     "voice": "active",
     "related_forms": [
@@ -6365,7 +5643,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6395,7 +5673,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6425,7 +5703,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6455,7 +5733,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6514,7 +5792,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6544,7 +5822,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6574,7 +5852,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6604,7 +5882,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6634,7 +5912,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6664,7 +5942,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6694,7 +5972,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6724,7 +6002,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -6754,7 +6032,7 @@
     },
     "theme": "work",
     "sub_theme": "office_business",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:type:verb",
     "voice": "active",
     "related_forms": [
@@ -6786,7 +6064,7 @@
     "theme": "grammar",
     "sub_theme": "auxiliaries_modals",
     "concept": "actions.daily_life.must",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "intransitive",
@@ -6815,100 +6093,12 @@
         ]
       }
     },
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transliteration": "anávo",
     "transitivity": "ambitransitive",
     "voice": "active",
     "pos": "verb",
     "sense_group": "el:ανάβω:verb"
-  },
-  {
-    "id": "el:aisthanomai:verb",
-    "word": "αισθάνομαι",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "language": "el",
-    "status": "needs_review",
-    "emoji": "💗",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Νιώθω κάτι μέσα μου."
-        ],
-        "examples": [
-          "Αισθάνομαι κουρασμένος."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "transliteration": "aisthánomai",
-    "transitivity": "ambitransitive",
-    "valency": [
-      "sth",
-      "adj"
-    ],
-    "voice": "deponent",
-    "pos": "verb",
-    "sense_group": "el:αισθάνομαι:verb"
-  },
-  {
-    "id": "el:lypamai:verb",
-    "word": "λυπάμαι",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "language": "el",
-    "status": "needs_review",
-    "emoji": "😢",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Νιώθω στενοχώρια."
-        ],
-        "examples": [
-          "Λυπάμαι για το λάθος."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "transliteration": "lypámai",
-    "transitivity": "intransitive",
-    "voice": "deponent",
-    "pos": "verb",
-    "sense_group": "el:λυπάμαι:verb"
-  },
-  {
-    "id": "el:fovamai:verb",
-    "word": "φοβάμαι",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "language": "el",
-    "status": "needs_review",
-    "emoji": "😨",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Νιώθω φόβο."
-        ],
-        "examples": [
-          "Φοβάμαι τα σκυλιά."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "transliteration": "fovámai",
-    "transitivity": "intransitive",
-    "voice": "deponent",
-    "pos": "verb",
-    "sense_group": "el:φοβάμαι:verb"
   },
   {
     "id": "el:kratao:verb",
@@ -6931,7 +6121,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transliteration": "kratáo",
     "collocations": [
       "κρατάω επαφή",
@@ -6946,65 +6136,5 @@
     "voice": "active",
     "pos": "verb",
     "sense_group": "el:κρατάω:verb"
-  },
-  {
-    "id": "el:tilefono:verb",
-    "word": "τηλεφωνάω",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "language": "el",
-    "status": "needs_review",
-    "emoji": "📞",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Μιλάω με κάποιον μέσω συσκευής επικοινωνίας."
-        ],
-        "examples": [
-          "Τηλεφωνάω στη μητέρα μου κάθε βράδυ."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "transliteration": "tilefonáo",
-    "transitivity": "intransitive",
-    "voice": "active",
-    "pos": "verb",
-    "sense_group": "el:τηλεφωνάω:verb"
-  },
-  {
-    "id": "el:legomai:verb",
-    "word": "λέγομαι",
-    "level": "A1",
-    "introduced_at": "A1",
-    "form": "verb",
-    "language": "el",
-    "status": "needs_review",
-    "emoji": "🙋",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Έχω αυτό το όνομα."
-        ],
-        "examples": [
-          "Λέγομαι Μαρία και μένω στην Αθήνα."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "greetings",
-    "updated": "2026-12-11",
-    "transliteration": "légomai",
-    "transitivity": "copular",
-    "valency": [
-      "sb"
-    ],
-    "governs_case": "nominative",
-    "voice": "passive",
-    "pos": "verb",
-    "sense_group": "el:λέγομαι:verb"
   }
 ]

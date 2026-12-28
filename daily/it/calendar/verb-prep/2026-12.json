@@ -111,22 +111,19 @@
     },
     "2026-12-06": {
       "A1": {
-        "id": "it:alzarsi:verb",
-        "word": "alzarsi",
+        "id": "it:fare:verb",
+        "word": "fare",
         "level": "A1",
-        "definition": "Uscire dal letto dopo essersi svegliati.",
-        "example": "Mi alzai dal letto.",
-        "transcription": "/alˈtsar.si/",
-        "emoji": "🌅",
-        "preposition": "da",
+        "definition": "Realizzare, produrre o compiere un'azione.",
+        "example": "Faccio i compiti.",
+        "transcription": "/ˈfaː.re/",
+        "emoji": "🛠️",
+        "preposition": "none",
         "prepositions": [
-          "da"
+          "none"
         ],
-        "pattern": "alzarsi + da + [sedia/letto]",
-        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
-        "antonyms": [
-          "coricarsi"
-        ],
+        "pattern": "fare + [azione]",
+        "common_mistake": "❌ Faccio di i compiti. ➜ ✅ Faccio i compiti.",
         "slot_level": "A1",
         "review": false
       }
@@ -550,6 +547,50 @@
     },
     "2026-12-28": {
       "A1": {
+        "id": "it:alzarsi:verb",
+        "word": "alzarsi",
+        "level": "A1",
+        "definition": "Uscire dal letto dopo essersi svegliati.",
+        "example": "Mi alzai dal letto.",
+        "transcription": "/alˈtsar.si/",
+        "emoji": "🌅",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "alzarsi + da + [sedia/letto]",
+        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
+        "antonyms": [
+          "coricarsi"
+        ],
+        "slot_level": "A1",
+        "review": false
+      }
+    },
+    "2026-12-29": {
+      "A1": {
+        "id": "it:svegliarsi:verb",
+        "word": "svegliarsi",
+        "level": "A1",
+        "definition": "Uscire dal sonno e riaprire gli occhi al mattino.",
+        "example": "Mi sveglio alle sette.",
+        "transcription": "/zveˈʎar.si/",
+        "emoji": "⏰",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "svegliarsi + [a orario]",
+        "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
+        "antonyms": [
+          "addormentarsi"
+        ],
+        "slot_level": "A1",
+        "review": false
+      }
+    },
+    "2026-12-30": {
+      "A1": {
         "id": "it:dimenticare:verb",
         "word": "dimenticare",
         "level": "A1",
@@ -570,7 +611,7 @@
         "review": false
       }
     },
-    "2026-12-29": {
+    "2026-12-31": {
       "A1": {
         "id": "it:aspettare:verb",
         "word": "aspettare",
@@ -585,47 +626,6 @@
         ],
         "pattern": "aspettare + [persona/evento]",
         "common_mistake": "❌ Aspetto per l'autobus. ➜ ✅ Aspetto l'autobus.",
-        "slot_level": "A1",
-        "review": false
-      }
-    },
-    "2026-12-30": {
-      "A1": {
-        "id": "it:odiare:verb",
-        "word": "odiare",
-        "level": "A1",
-        "definition": "Provare una forte avversione per qualcuno o qualcosa.",
-        "example": "Odio il freddo intenso.",
-        "transcription": "/oˈdi.a.re/",
-        "emoji": "😡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "odiare + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
-        "slot_level": "A1",
-        "review": false
-      }
-    },
-    "2026-12-31": {
-      "A1": {
-        "id": "it:chiudere:verb",
-        "word": "chiudere",
-        "level": "A1",
-        "definition": "Rendere chiuso uno spazio o un accesso.",
-        "example": "Chiudi la porta.",
-        "transcription": "/ˈkjuː.de.re/",
-        "emoji": "🔒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "chiudere + [porta/libro]",
-        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
-        "antonyms": [
-          "aprire"
-        ],
         "slot_level": "A1",
         "review": false
       }

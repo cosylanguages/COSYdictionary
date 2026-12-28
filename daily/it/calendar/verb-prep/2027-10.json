@@ -5,6 +5,25 @@
   "days": {
     "2027-10-01": {
       "A1": {
+        "id": "it:potere:verb",
+        "word": "potere",
+        "level": "A1",
+        "definition": "Avere la possibilità o la capacità di compiere un'azione.",
+        "example": "Posso uscire stasera con i miei amici?",
+        "transcription": "/poˈteː.re/",
+        "emoji": "💪",
+        "preposition": "none",
+        "prepositions": [
+          "none"
+        ],
+        "pattern": "potere + [infinito]",
+        "common_mistake": "❌ Posso di parlare con lei? ➜ ✅ Posso parlare con lei?",
+        "slot_level": "A1",
+        "review": false
+      }
+    },
+    "2027-10-02": {
+      "A1": {
         "id": "it:esistere:verb",
         "word": "esistere",
         "level": "A1",
@@ -22,7 +41,7 @@
         "review": false
       }
     },
-    "2027-10-02": {
+    "2027-10-03": {
       "A1": {
         "id": "it:volere:verb",
         "word": "volere",
@@ -41,7 +60,7 @@
         "review": false
       }
     },
-    "2027-10-03": {
+    "2027-10-04": {
       "A1": {
         "id": "it:cercare:verb",
         "word": "cercare",
@@ -63,7 +82,7 @@
         "review": false
       }
     },
-    "2027-10-04": {
+    "2027-10-05": {
       "A1": {
         "id": "it:iniziare:verb",
         "word": "iniziare",
@@ -86,7 +105,7 @@
         "review": false
       }
     },
-    "2027-10-05": {
+    "2027-10-06": {
       "A1": {
         "id": "it:restare:verb",
         "word": "restare",
@@ -102,28 +121,6 @@
         ],
         "pattern": "restare + a/in + [luogo]",
         "common_mistake": "❌ Resto in casa stasera. ➜ ✅ Resto a casa stasera.",
-        "slot_level": "A1",
-        "review": false
-      }
-    },
-    "2027-10-06": {
-      "A1": {
-        "id": "it:alzarsi:verb",
-        "word": "alzarsi",
-        "level": "A1",
-        "definition": "Uscire dal letto dopo essersi svegliati.",
-        "example": "Mi alzai dal letto.",
-        "transcription": "/alˈtsar.si/",
-        "emoji": "🌅",
-        "preposition": "da",
-        "prepositions": [
-          "da"
-        ],
-        "pattern": "alzarsi + da + [sedia/letto]",
-        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
-        "antonyms": [
-          "coricarsi"
-        ],
         "slot_level": "A1",
         "review": false
       }
@@ -547,6 +544,50 @@
     },
     "2027-10-28": {
       "A1": {
+        "id": "it:alzarsi:verb",
+        "word": "alzarsi",
+        "level": "A1",
+        "definition": "Uscire dal letto dopo essersi svegliati.",
+        "example": "Mi alzai dal letto.",
+        "transcription": "/alˈtsar.si/",
+        "emoji": "🌅",
+        "preposition": "da",
+        "prepositions": [
+          "da"
+        ],
+        "pattern": "alzarsi + da + [sedia/letto]",
+        "common_mistake": "❌ Mi alzai dal il letto. ➜ ✅ Mi alzai dal letto.",
+        "antonyms": [
+          "coricarsi"
+        ],
+        "slot_level": "A1",
+        "review": false
+      }
+    },
+    "2027-10-29": {
+      "A1": {
+        "id": "it:svegliarsi:verb",
+        "word": "svegliarsi",
+        "level": "A1",
+        "definition": "Uscire dal sonno e riaprire gli occhi al mattino.",
+        "example": "Mi sveglio alle sette.",
+        "transcription": "/zveˈʎar.si/",
+        "emoji": "⏰",
+        "preposition": "a",
+        "prepositions": [
+          "a"
+        ],
+        "pattern": "svegliarsi + [a orario]",
+        "common_mistake": "❌ Mi sveglio in le sette. ➜ ✅ Mi sveglio alle sette.",
+        "antonyms": [
+          "addormentarsi"
+        ],
+        "slot_level": "A1",
+        "review": false
+      }
+    },
+    "2027-10-30": {
+      "A1": {
         "id": "it:dimenticare:verb",
         "word": "dimenticare",
         "level": "A1",
@@ -567,7 +608,7 @@
         "review": false
       }
     },
-    "2027-10-29": {
+    "2027-10-31": {
       "A1": {
         "id": "it:aspettare:verb",
         "word": "aspettare",
@@ -582,47 +623,6 @@
         ],
         "pattern": "aspettare + [persona/evento]",
         "common_mistake": "❌ Aspetto per l'autobus. ➜ ✅ Aspetto l'autobus.",
-        "slot_level": "A1",
-        "review": false
-      }
-    },
-    "2027-10-30": {
-      "A1": {
-        "id": "it:odiare:verb",
-        "word": "odiare",
-        "level": "A1",
-        "definition": "Provare una forte avversione per qualcuno o qualcosa.",
-        "example": "Odio il freddo intenso.",
-        "transcription": "/oˈdi.a.re/",
-        "emoji": "😡",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "odiare + [qualcuno/qualcosa]",
-        "common_mistake": "❌ Odio di il freddo. ➜ ✅ Odio il freddo.",
-        "slot_level": "A1",
-        "review": false
-      }
-    },
-    "2027-10-31": {
-      "A1": {
-        "id": "it:chiudere:verb",
-        "word": "chiudere",
-        "level": "A1",
-        "definition": "Rendere chiuso uno spazio o un accesso.",
-        "example": "Chiudi la porta.",
-        "transcription": "/ˈkjuː.de.re/",
-        "emoji": "🔒",
-        "preposition": "none",
-        "prepositions": [
-          "none"
-        ],
-        "pattern": "chiudere + [porta/libro]",
-        "common_mistake": "❌ Chiudi a la porta. ➜ ✅ Chiudi la porta.",
-        "antonyms": [
-          "aprire"
-        ],
         "slot_level": "A1",
         "review": false
       }

@@ -1,0 +1,232 @@
+[
+  {
+    "id": "ru:blizko:adverb",
+    "word": "близко",
+    "language": "ru",
+    "form": "adverb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "на небольшом расстоянии"
+        ],
+        "examples": [
+          "Магазин находится близко."
+        ]
+      }
+    },
+    "theme": "navigation",
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "ru:близко:adverb",
+    "status": "needs_review",
+    "updated": "2026-12-28",
+    "transliteration": "blizko",
+    "emoji": "📍"
+  },
+  {
+    "id": "ru:daleko:adverb",
+    "word": "далеко",
+    "language": "ru",
+    "form": "adverb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "на большом расстоянии"
+        ],
+        "examples": [
+          "Аэропорт находится далеко."
+        ]
+      }
+    },
+    "theme": "navigation",
+    "sub_theme": "general",
+    "pos": "adverb",
+    "sense_group": "ru:далеко:adverb",
+    "status": "needs_review",
+    "updated": "2026-12-28",
+    "transliteration": "daleko",
+    "emoji": "🗺️"
+  },
+  {
+    "id": "ru:napravo:adverb",
+    "word": "направо",
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "povernite napravo",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "В правую сторону."
+        ],
+        "examples": [
+          "Поверните направо возле магазина."
+        ]
+      }
+    },
+    "theme": "navigation",
+    "sub_theme": "asking_giving_directions",
+    "updated": "2026-12-28",
+    "emoji": "➡️",
+    "pos": "adverb",
+    "sense_group": "ru:направо:adverb",
+    "unresolved_antonyms": [
+      "поверните налево"
+    ]
+  },
+  {
+    "id": "ru:nalevo:adverb",
+    "word": "налево",
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "povernite nalevo",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "В левую сторону."
+        ],
+        "examples": [
+          "Поверните налево на перекрёстке."
+        ]
+      }
+    },
+    "theme": "navigation",
+    "sub_theme": "asking_giving_directions",
+    "updated": "2026-12-28",
+    "emoji": "⬅️",
+    "pos": "adverb",
+    "sense_group": "ru:налево:adverb",
+    "unresolved_antonyms": [
+      "поверните направо"
+    ]
+  },
+  {
+    "id": "ru:sever:noun",
+    "word": "север",
+    "form": "noun",
+    "theme": "navigation",
+    "sub_theme": "asking_giving_directions",
+    "transliteration": "sever",
+    "gender": "masculine",
+    "countability": "uncountable",
+    "emoji": "🧭",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Сторона света, противоположная югу и тёплым странам."
+        ],
+        "examples": [
+          "Перелётные птицы улетают на холодный север весной."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:север:noun",
+    "antonym_ids": [
+      "ru:yug:noun"
+    ]
+  },
+  {
+    "id": "ru:yug:noun",
+    "word": "юг",
+    "form": "noun",
+    "theme": "navigation",
+    "sub_theme": "asking_giving_directions",
+    "transliteration": "yug",
+    "gender": "masculine",
+    "countability": "uncountable",
+    "emoji": "☀️",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Сторона света, противоположная северу, где тепло."
+        ],
+        "examples": [
+          "Летом многие люди едут отдыхать на тёплый юг."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:юг:noun",
+    "antonym_ids": [
+      "ru:sever:noun"
+    ]
+  },
+  {
+    "id": "ru:vostok:noun",
+    "word": "восток",
+    "form": "noun",
+    "theme": "navigation",
+    "sub_theme": "asking_giving_directions",
+    "transliteration": "vostok",
+    "gender": "masculine",
+    "countability": "uncountable",
+    "emoji": "🌅",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Сторона света, где каждое утро восходит солнце."
+        ],
+        "examples": [
+          "Солнце медленно встаёт на востоке ранним летним утром."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:восток:noun",
+    "antonym_ids": [
+      "ru:zapad:noun"
+    ]
+  },
+  {
+    "id": "ru:zapad:noun",
+    "word": "запад",
+    "form": "noun",
+    "theme": "navigation",
+    "sub_theme": "asking_giving_directions",
+    "transliteration": "zapad",
+    "gender": "masculine",
+    "countability": "uncountable",
+    "emoji": "🌇",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Сторона света, где вечером заходит яркое солнце."
+        ],
+        "examples": [
+          "Солнце красиво садится на западе поздним тёплым вечером."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:запад:noun",
+    "antonym_ids": [
+      "ru:vostok:noun"
+    ]
+  }
+]

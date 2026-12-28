@@ -152,8 +152,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | ID | Level | Form | Transitivity |
 | --- | --- | --- | --- |
-| `ba:heperteu:verb` | A1 | `verb` | `transitive` |
 | `ba:hoyou:verb` | A1 | `verb` | `transitive` |
+| `ba:heperteu:verb` | A1 | `verb` | `transitive` |
 | `ba:oyrateu:verb` | A1 | `verb` | `transitive` |
 | `br:kontan-2:verb` | A1 | `verb` | `transitive` |
 | `br:ouzhpennan-2:verb` | A1 | `verb` | `transitive` |
@@ -164,13 +164,9 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv:payla:verb` | A1 | `verb` | `transitive` |
 | `cv:tereslev-tuma:verb` | A1 | `verb` | `transitive` |
 | `cv:suylama:verb` | A1 | `verb` | `transitive` |
-| `de:addieren:verb` | A1 | `verb` | `transitive` |
-| `de:subtrahieren:verb` | A1 | `verb` | `transitive` |
 | `de:entschuldigen:verb` | A1 | `verb` | `transitive` |
-| `de:kennen:verb` | A1 | `verb` | `transitive` |
 | `de:achten:verb` | A1 | `verb` | `prepositional` |
 | `de:bedanken:verb` | A1 | `verb` | `prepositional` |
-| `de:einverstanden-sein:verb` | A1 | `verb` | `copular` |
 | `de:freuen:verb` | A1 | `verb` | `prepositional` |
 | `de:gratulieren:verb` | A1 | `verb` | `prepositional` |
 | `de:interessieren:verb` | A1 | `verb` | `prepositional` |
@@ -180,6 +176,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `de:verlieben:verb` | A1 | `verb` | `prepositional` |
 | `de:zusammenpassen:verb` | A1 | `verb` | `prepositional` |
 | `de:aergern:verb` | A1 | `verb` | `prepositional` |
+| `de:addieren:verb` | A1 | `verb` | `transitive` |
+| `de:subtrahieren:verb` | A1 | `verb` | `transitive` |
+| `de:kennen:verb` | A1 | `verb` | `transitive` |
+| `de:einverstanden-sein:verb` | A1 | `verb` | `copular` |
 | `de:ablehnen:verb` | A2 | `verb` | `transitive` |
 | `de:bitten:verb` | A2 | `verb` | `transitive` |
 | `de:gebrauchen:verb` | A2 | `verb` | `transitive` |
@@ -518,8 +518,8 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:sumar:verb` | A1 | `verb` | `transitive` |
 | `es:restar:verb` | A1 | `verb` | `transitive` |
 | `es:contar-1:verb` | A1 | `verb` | `transitive` |
-| `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:detestar:verb` | A1 | `verb` | `transitive` |
+| `es:comprender:verb` | A1 | `verb` | `transitive` |
 | `es:buscar:verb` | A1 | `verb` | `transitive` |
 | `es:fabricar:verb` | A2 | `verb` | `transitive` |
 | `es:convencer:verb` | B1 | `verb` | `transitive` |

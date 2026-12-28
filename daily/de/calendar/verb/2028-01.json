@@ -29,13 +29,16 @@
     },
     "2028-01-02": {
       "A1": {
-        "id": "de:finden:verb",
-        "word": "finden",
+        "id": "de:lesen:verb",
+        "word": "lesen",
         "level": "A1",
-        "definition": "Etwas entdecken oder ausfindig machen.",
-        "example": "Ich finde meinen Schlüssel nicht.",
-        "transcription": "/ˈfɪndn̩/",
-        "emoji": "🔍",
+        "definition": "Geschriebene Worte ansehen und verstehen.",
+        "example": "Ich lese abends ein Buch.",
+        "transcription": "/ˈleːzn̩/",
+        "emoji": "📖",
+        "antonyms": [
+          "schreiben"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -53,16 +56,13 @@
     },
     "2028-01-03": {
       "A1": {
-        "id": "de:sitzen:verb",
-        "word": "sitzen",
+        "id": "de:malen:verb",
+        "word": "malen",
         "level": "A1",
-        "definition": "Auf einem Stuhl sein.",
-        "example": "Wir sitzen im Café und trinken Kaffee.",
-        "transcription": "/ˈzɪt͡sn̩/",
-        "emoji": "🪑",
-        "antonyms": [
-          "stehen"
-        ],
+        "definition": "Mit Farben Bilder zu machen.",
+        "example": "Die Kinder malen ein Bild.",
+        "transcription": "/ˈmaːlən/",
+        "emoji": "🎨",
         "slot_level": "A1",
         "review": false
       },
@@ -155,15 +155,15 @@
     },
     "2028-01-07": {
       "A1": {
-        "id": "de:lesen:verb",
-        "word": "lesen",
+        "id": "de:sitzen:verb",
+        "word": "sitzen",
         "level": "A1",
-        "definition": "Geschriebene Worte ansehen und verstehen.",
-        "example": "Ich lese abends ein Buch.",
-        "transcription": "/ˈleːzn̩/",
-        "emoji": "📖",
+        "definition": "Auf einem Stuhl sein.",
+        "example": "Wir sitzen im Café und trinken Kaffee.",
+        "transcription": "/ˈzɪt͡sn̩/",
+        "emoji": "🪑",
         "antonyms": [
-          "schreiben"
+          "stehen"
         ],
         "slot_level": "A1",
         "review": false
@@ -182,13 +182,13 @@
     },
     "2028-01-08": {
       "A1": {
-        "id": "de:warten:verb",
-        "word": "warten",
+        "id": "de:lernen:verb",
+        "word": "lernen",
         "level": "A1",
-        "definition": "An einem Ort bleiben, bis etwas passiert.",
-        "example": "Ich warte auf den Bus.",
-        "transcription": "/ˈvaʁtn̩/",
-        "emoji": "⏳",
+        "definition": "Wissen oder Fähigkeiten erwerben.",
+        "example": "Ich lerne jeden Tag neue Wörter.",
+        "transcription": "/ˈlɛʁnən/",
+        "emoji": "📚",
         "slot_level": "A1",
         "review": false
       },
@@ -230,13 +230,13 @@
     },
     "2028-01-10": {
       "A1": {
-        "id": "de:hoeren:verb",
-        "word": "hören",
+        "id": "de:kosten:verb",
+        "word": "kosten",
         "level": "A1",
-        "definition": "Auf Geräusche oder Sprache achten.",
-        "example": "Ich höre gerne Musik.",
-        "transcription": "/ˈhøːʁən/",
-        "emoji": "🎧",
+        "definition": "Einen Preis haben von.",
+        "example": "Das Brot kostet zwei Euro.",
+        "transcription": "/ˈkɔstn̩/",
+        "emoji": "💰",
         "slot_level": "A1",
         "review": false
       },
@@ -254,13 +254,13 @@
     },
     "2028-01-11": {
       "A1": {
-        "id": "de:kosten:verb",
-        "word": "kosten",
+        "id": "de:wandern:verb",
+        "word": "wandern",
         "level": "A1",
-        "definition": "Einen Preis haben von.",
-        "example": "Das Brot kostet zwei Euro.",
-        "transcription": "/ˈkɔstn̩/",
-        "emoji": "💰",
+        "definition": "Lange in der Natur zu gehen.",
+        "example": "Im Sommer wandern wir in den Bergen.",
+        "transcription": "/ˈvandɐn/",
+        "emoji": "🥾",
         "slot_level": "A1",
         "review": false
       },
@@ -380,13 +380,13 @@
     },
     "2028-01-16": {
       "A1": {
-        "id": "de:erzaehlen:verb",
-        "word": "erzählen",
+        "id": "de:hassen:verb",
+        "word": "hassen",
         "level": "A1",
-        "definition": "Jemandem Informationen oder Anweisungen geben.",
-        "example": "Oma erzählt uns eine Geschichte.",
-        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
-        "emoji": "🗣️",
+        "definition": "Starke Abneigung empfinden.",
+        "example": "Ich hasse es, früh aufzustehen.",
+        "transcription": "/ˈhasn̩/",
+        "emoji": "😡",
         "slot_level": "A1",
         "review": false
       },
@@ -404,13 +404,13 @@
     },
     "2028-01-17": {
       "A1": {
-        "id": "de:hassen:verb",
-        "word": "hassen",
+        "id": "de:bestellen:verb",
+        "word": "bestellen",
         "level": "A1",
-        "definition": "Starke Abneigung empfinden.",
-        "example": "Ich hasse es, früh aufzustehen.",
-        "transcription": "/ˈhasn̩/",
-        "emoji": "😡",
+        "definition": "Etwas formell anfordern, besonders Essen oder Waren.",
+        "example": "Wir bestellen heute Pizza.",
+        "transcription": "/bəˈʃtɛlən/",
+        "emoji": "📦",
         "slot_level": "A1",
         "review": false
       },
@@ -428,13 +428,13 @@
     },
     "2028-01-18": {
       "A1": {
-        "id": "de:malen:verb",
-        "word": "malen",
+        "id": "de:arbeiten:verb",
+        "word": "arbeiten",
         "level": "A1",
-        "definition": "Mit Farben Bilder zu machen.",
-        "example": "Die Kinder malen ein Bild.",
-        "transcription": "/ˈmaːlən/",
-        "emoji": "🎨",
+        "definition": "Etwas tun, um Geld zu bekommen.",
+        "example": "Ich arbeite von Montag bis Freitag.",
+        "transcription": "/ˈaʁbaɪ̯tn̩/",
+        "emoji": "💼",
         "slot_level": "A1",
         "review": false
       },
@@ -452,13 +452,13 @@
     },
     "2028-01-19": {
       "A1": {
-        "id": "de:uebersetzen:verb",
-        "word": "übersetzen",
+        "id": "de:kochen:verb",
+        "word": "kochen",
         "level": "A1",
-        "definition": "Einen Text in eine andere Sprache zu bringen.",
-        "example": "Er kann den Text nicht übersetzen.",
-        "transcription": "/yːbɐˈzɛtsən/",
-        "emoji": "🌐",
+        "definition": "Essen durch Erhitzen zubereiten.",
+        "example": "Meine Mutter kocht heute Suppe.",
+        "transcription": "/ˈkɔxn̩/",
+        "emoji": "🍳",
         "slot_level": "A1",
         "review": false
       },
@@ -476,13 +476,13 @@
     },
     "2028-01-20": {
       "A1": {
-        "id": "de:sollen:verb",
-        "word": "sollen",
+        "id": "de:uebersetzen:verb",
+        "word": "übersetzen",
         "level": "A1",
-        "definition": "Dass etwas erwartet oder verlangt wird.",
-        "example": "Du sollst mehr Wasser trinken.",
-        "transcription": "/ˈzɔlən/",
-        "emoji": "📌",
+        "definition": "Einen Text in eine andere Sprache zu bringen.",
+        "example": "Er kann den Text nicht übersetzen.",
+        "transcription": "/yːbɐˈzɛtsən/",
+        "emoji": "🌐",
         "slot_level": "A1",
         "review": false
       },
@@ -500,13 +500,13 @@
     },
     "2028-01-21": {
       "A1": {
-        "id": "de:wandern:verb",
-        "word": "wandern",
+        "id": "de:sollen:verb",
+        "word": "sollen",
         "level": "A1",
-        "definition": "Lange in der Natur zu gehen.",
-        "example": "Im Sommer wandern wir in den Bergen.",
-        "transcription": "/ˈvandɐn/",
-        "emoji": "🥾",
+        "definition": "Dass etwas erwartet oder verlangt wird.",
+        "example": "Du sollst mehr Wasser trinken.",
+        "transcription": "/ˈzɔlən/",
+        "emoji": "📌",
         "slot_level": "A1",
         "review": false
       },
