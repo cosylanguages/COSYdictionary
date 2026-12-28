@@ -5,21 +5,20 @@
   "days": {
     "2027-05-01": {
       "A1": {
-        "id": "en:hear:verb",
-        "word": "hear",
+        "id": "en:choose:verb",
+        "word": "choose",
         "level": "A1",
-        "definition": "to perceive sound with ears",
-        "example": "I hear music in the distance.",
-        "transcription": "/hɪə/",
-        "emoji": "👂",
-        "preposition": "none",
+        "definition": "to select from options",
+        "example": "Choose between option A and B.",
+        "transcription": "/tʃuːz/",
+        "emoji": "👉",
+        "preposition": "between",
         "prepositions": [
-          "none",
-          "about",
+          "between",
           "from"
         ],
-        "pattern": "hear [something] / hear about/from [someone]",
-        "common_mistake": "❌ I hear to the noise. ➔ ✅ I hear the noise.",
+        "pattern": "choose between / from [options]",
+        "common_mistake": "❌ Choose between many options. ➔ ✅ Choose from many options.",
         "slot_level": "A1",
         "review": false
       },
@@ -88,19 +87,19 @@
     },
     "2027-05-02": {
       "A1": {
-        "id": "en:take-care-of:verb",
-        "word": "take care of",
+        "id": "en:need:verb",
+        "word": "need",
         "level": "A1",
-        "definition": "looking after family member",
-        "example": "She takes care of her elderly parents.",
-        "transcription": "/teɪk keə r əv/",
-        "emoji": "🤗",
-        "preposition": "of",
+        "definition": "to require something important",
+        "example": "I need a glass of water.",
+        "transcription": "/niːd/",
+        "emoji": "🆘",
+        "preposition": "none",
         "prepositions": [
-          "of"
+          "none"
         ],
-        "pattern": "take care of [someone / something]",
-        "common_mistake": "❌ Take care for him. ➔ ✅ Take care of him.",
+        "pattern": "need [something / to do]",
+        "common_mistake": "❌ I need to a glass of water. ➔ ✅ I need a glass of water.",
         "slot_level": "A1",
         "review": false
       },
@@ -164,23 +163,22 @@
     },
     "2027-05-03": {
       "A1": {
-        "id": "en:start:verb",
-        "word": "start",
+        "id": "en:go:verb",
+        "word": "go",
         "level": "A1",
-        "definition": "to begin doing something or begin an activity",
-        "example": "We start with a warm-up.",
-        "transcription": "/stɑːt/",
-        "emoji": "▶️",
-        "preposition": "with",
+        "definition": "to move away from speaker",
+        "example": "I go to school by bus every morning.",
+        "transcription": "/ɡəʊ/",
+        "emoji": "🚶➡️",
+        "preposition": "to",
         "prepositions": [
-          "with",
-          "by"
+          "to"
         ],
-        "pattern": "start [work] with/by [action]",
-        "common_mistake": "❌ Start for reading. ➔ ✅ Start reading.",
+        "pattern": "go to [place]",
+        "common_mistake": "❌ I go at school every day. ➔ ✅ I go to school every day.",
         "antonyms": [
-          "stop",
-          "finish"
+          "come",
+          "stop"
         ],
         "slot_level": "A1",
         "review": false
@@ -250,19 +248,22 @@
     },
     "2027-05-04": {
       "A1": {
-        "id": "en:wash:verb",
-        "word": "wash",
+        "id": "en:listen:verb",
+        "word": "listen",
         "level": "A1",
-        "definition": "to clean using water soap",
-        "example": "He washed with warm water.",
-        "transcription": "/wɒʃ/",
-        "emoji": "🧼",
-        "preposition": "with",
+        "definition": "to pay attention to sounds",
+        "example": "I love listening to jazz music in the evening.",
+        "transcription": "/ˈlɪs.ən/",
+        "emoji": "👂",
+        "preposition": "to",
         "prepositions": [
-          "with"
+          "to"
         ],
-        "pattern": "wash [hands/face] with [soap/water]",
-        "common_mistake": "❌ Wash hands by soap. ➔ ✅ Wash hands with soap.",
+        "pattern": "listen to [someone / something]",
+        "common_mistake": "❌ Listen me! ➔ ✅ Listen to me!",
+        "antonyms": [
+          "speak"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -331,22 +332,20 @@
     },
     "2027-05-05": {
       "A1": {
-        "id": "en:laugh:verb",
-        "word": "laugh",
+        "id": "en:be:verb",
+        "word": "be",
         "level": "A1",
-        "definition": "to make happy sounds with your voice when amused",
-        "example": "Everyone laughed at his hilarious joke.",
-        "transcription": "/lɑːf/",
-        "emoji": "😂",
+        "definition": "to exist or have a state",
+        "example": "I am at home.",
+        "transcription": "/bi/",
+        "emoji": "👤",
         "preposition": "at",
         "prepositions": [
-          "at"
+          "at",
+          "in"
         ],
-        "pattern": "laugh at [someone / joke / situation]",
-        "common_mistake": "❌ Don't laugh on him. ➔ ✅ Don't laugh at him.",
-        "antonyms": [
-          "cry"
-        ],
+        "pattern": "be + at/in + place",
+        "common_mistake": "Incorrect usage ➔ Correct: I am at home.",
         "slot_level": "A1",
         "review": false
       },
@@ -414,22 +413,21 @@
     },
     "2027-05-06": {
       "A1": {
-        "id": "en:borrow:verb",
-        "word": "borrow",
+        "id": "en:hear:verb",
+        "word": "hear",
         "level": "A1",
-        "definition": "to use something belonging to another person",
-        "example": "Can I borrow a pen from you?",
-        "transcription": "/ˈbɒr.əʊ/",
-        "emoji": "🤲",
-        "preposition": "from",
+        "definition": "to perceive sound with ears",
+        "example": "I hear music in the distance.",
+        "transcription": "/hɪə/",
+        "emoji": "👂",
+        "preposition": "none",
         "prepositions": [
+          "none",
+          "about",
           "from"
         ],
-        "pattern": "borrow [something] from [someone]",
-        "common_mistake": "❌ Can I borrow money to you? ➔ ✅ Can I borrow money from you?",
-        "antonyms": [
-          "lend"
-        ],
+        "pattern": "hear [something] / hear about/from [someone]",
+        "common_mistake": "❌ I hear to the noise. ➔ ✅ I hear the noise.",
         "slot_level": "A1",
         "review": false
       },
@@ -493,23 +491,19 @@
     },
     "2027-05-07": {
       "A1": {
-        "id": "en:answer:verb",
-        "word": "answer",
+        "id": "en:take-care-of:verb",
+        "word": "take care of",
         "level": "A1",
-        "definition": "to reply to a question",
-        "example": "Please answer the phone.",
-        "transcription": "/ˈɑːn.sə/",
-        "emoji": "💬",
-        "preposition": "none",
+        "definition": "looking after family member",
+        "example": "She takes care of her elderly parents.",
+        "transcription": "/teɪk keə r əv/",
+        "emoji": "🤗",
+        "preposition": "of",
         "prepositions": [
-          "none",
-          "to"
+          "of"
         ],
-        "pattern": "answer [a question / person / door] (direct object)",
-        "common_mistake": "❌ She answered to my email. ➔ ✅ She answered my email. (OR: She sent an answer to my email.)",
-        "antonyms": [
-          "ask"
-        ],
+        "pattern": "take care of [someone / something]",
+        "common_mistake": "❌ Take care for him. ➔ ✅ Take care of him.",
         "slot_level": "A1",
         "review": false
       },
@@ -566,21 +560,21 @@
     },
     "2027-05-08": {
       "A1": {
-        "id": "en:turn-off:verb",
-        "word": "turn off",
+        "id": "en:borrow:verb",
+        "word": "borrow",
         "level": "A1",
-        "definition": "to stop light or device",
-        "example": "Don't forget to turn off the computer before leaving.",
-        "transcription": "/tɜːn ɒf/",
-        "emoji": "🔴",
-        "preposition": "off",
+        "definition": "to use something belonging to another person",
+        "example": "Can I borrow a pen from you?",
+        "transcription": "/ˈbɒr.əʊ/",
+        "emoji": "🤲",
+        "preposition": "from",
         "prepositions": [
-          "off"
+          "from"
         ],
-        "pattern": "turn off [device / light] OR turn [it] off",
-        "common_mistake": "❌ Turn off it before bedtime. ➔ ✅ Turn it off before bedtime.",
+        "pattern": "borrow [something] from [someone]",
+        "common_mistake": "❌ Can I borrow money to you? ➔ ✅ Can I borrow money from you?",
         "antonyms": [
-          "turn on"
+          "lend"
         ],
         "slot_level": "A1",
         "review": false
@@ -651,25 +645,22 @@
     },
     "2027-05-09": {
       "A1": {
-        "id": "en:make:verb",
-        "word": "make",
+        "id": "en:answer:verb",
+        "word": "answer",
         "level": "A1",
-        "definition": "to create or build something",
-        "example": "She made a cake for her brother.",
-        "transcription": "/meɪk/",
-        "emoji": "🛠️",
+        "definition": "to reply to a question",
+        "example": "Please answer the phone.",
+        "transcription": "/ˈɑːn.sə/",
+        "emoji": "💬",
         "preposition": "none",
         "prepositions": [
           "none",
-          "of",
-          "from",
-          "for"
+          "to"
         ],
-        "pattern": "make [something] / make [something] of/from/for [someone]",
-        "common_mistake": "❌ She made to a cake. ➔ ✅ She made a cake.",
+        "pattern": "answer [a question / person / door] (direct object)",
+        "common_mistake": "❌ She answered to my email. ➔ ✅ She answered my email. (OR: She sent an answer to my email.)",
         "antonyms": [
-          "destroy",
-          "unmake"
+          "ask"
         ],
         "slot_level": "A1",
         "review": false
@@ -727,20 +718,22 @@
     },
     "2027-05-10": {
       "A1": {
-        "id": "en:tell:verb",
-        "word": "tell",
+        "id": "en:turn-off:verb",
+        "word": "turn off",
         "level": "A1",
-        "definition": "to speak information to person",
-        "example": "Tell me a story before bed.",
-        "transcription": "/tel/",
-        "emoji": "💬",
-        "preposition": "none",
+        "definition": "to stop light or device",
+        "example": "Don't forget to turn off the computer before leaving.",
+        "transcription": "/tɜːn ɒf/",
+        "emoji": "🔴",
+        "preposition": "off",
         "prepositions": [
-          "none",
-          "about"
+          "off"
         ],
-        "pattern": "tell [someone] [something] / tell [someone] about [something]",
-        "common_mistake": "❌ She told to me the truth. ➔ ✅ She told me the truth.",
+        "pattern": "turn off [device / light] OR turn [it] off",
+        "common_mistake": "❌ Turn off it before bedtime. ➔ ✅ Turn it off before bedtime.",
+        "antonyms": [
+          "turn on"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -796,21 +789,25 @@
     },
     "2027-05-11": {
       "A1": {
-        "id": "en:smile:verb",
-        "word": "smile",
+        "id": "en:make:verb",
+        "word": "make",
         "level": "A1",
-        "definition": "to make a happy face with your mouth",
-        "example": "The baby smiled at her mother.",
-        "transcription": "/smaɪl/",
-        "emoji": "😊",
-        "preposition": "at",
+        "definition": "to create or build something",
+        "example": "She made a cake for her brother.",
+        "transcription": "/meɪk/",
+        "emoji": "🛠️",
+        "preposition": "none",
         "prepositions": [
-          "at"
+          "none",
+          "of",
+          "from",
+          "for"
         ],
-        "pattern": "smile at [someone]",
-        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
+        "pattern": "make [something] / make [something] of/from/for [someone]",
+        "common_mistake": "❌ She made to a cake. ➔ ✅ She made a cake.",
         "antonyms": [
-          "frown"
+          "destroy",
+          "unmake"
         ],
         "slot_level": "A1",
         "review": false
@@ -868,20 +865,20 @@
     },
     "2027-05-12": {
       "A1": {
-        "id": "en:say:verb",
-        "word": "say",
+        "id": "en:tell:verb",
+        "word": "tell",
         "level": "A1",
-        "definition": "to express words with voice",
-        "example": "He said hello to everyone.",
-        "transcription": "/seɪ/",
+        "definition": "to speak information to person",
+        "example": "Tell me a story before bed.",
+        "transcription": "/tel/",
         "emoji": "💬",
         "preposition": "none",
         "prepositions": [
           "none",
-          "to"
+          "about"
         ],
-        "pattern": "say [something] to [someone]",
-        "common_mistake": "❌ He said me the news. ➔ ✅ He said the news to me. (or: He told me the news.)",
+        "pattern": "tell [someone] [something] / tell [someone] about [something]",
+        "common_mistake": "❌ She told to me the truth. ➔ ✅ She told me the truth.",
         "slot_level": "A1",
         "review": false
       },
@@ -940,19 +937,20 @@
     },
     "2027-05-13": {
       "A1": {
-        "id": "en:see:verb",
-        "word": "see",
+        "id": "en:say:verb",
+        "word": "say",
         "level": "A1",
-        "definition": "to notice things with eyes",
-        "example": "I see a rainbow in the sky.",
-        "transcription": "/siː/",
-        "emoji": "👀",
+        "definition": "to express words with voice",
+        "example": "He said hello to everyone.",
+        "transcription": "/seɪ/",
+        "emoji": "💬",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "to"
         ],
-        "pattern": "see [someone / something]",
-        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
+        "pattern": "say [something] to [someone]",
+        "common_mistake": "❌ He said me the news. ➔ ✅ He said the news to me. (or: He told me the news.)",
         "slot_level": "A1",
         "review": false
       },
@@ -1013,20 +1011,19 @@
     },
     "2027-05-14": {
       "A1": {
-        "id": "en:watch:verb",
-        "word": "watch",
+        "id": "en:see:verb",
+        "word": "see",
         "level": "A1",
-        "definition": "to look at something for a period of time",
-        "example": "We watch movies on Friday nights.",
-        "transcription": "/wɒtʃ/",
-        "emoji": "📺",
+        "definition": "to notice things with eyes",
+        "example": "I see a rainbow in the sky.",
+        "transcription": "/siː/",
+        "emoji": "👀",
         "preposition": "none",
         "prepositions": [
-          "none",
-          "for"
+          "none"
         ],
-        "pattern": "watch [someone / something]",
-        "common_mistake": "❌ I watch to TV every evening. ➔ ✅ I watch TV every evening.",
+        "pattern": "see [someone / something]",
+        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
         "slot_level": "A1",
         "review": false
       },
@@ -2177,21 +2174,21 @@
     },
     "2027-05-29": {
       "A1": {
-        "id": "en:worry:verb",
-        "word": "worry",
+        "id": "en:smile:verb",
+        "word": "smile",
         "level": "A1",
-        "definition": "to feel anxious about problems",
-        "example": "Don't worry about the future.",
-        "transcription": "/ˈwʌr.i/",
-        "emoji": "😟",
-        "preposition": "about",
+        "definition": "to make a happy face with your mouth",
+        "example": "The baby smiled at her mother.",
+        "transcription": "/smaɪl/",
+        "emoji": "😊",
+        "preposition": "at",
         "prepositions": [
-          "about"
+          "at"
         ],
-        "pattern": "worry about [someone / something]",
-        "common_mistake": "❌ Don't worry for this. ➔ ✅ Don't worry about this.",
+        "pattern": "smile at [someone]",
+        "common_mistake": "❌ She smiled to me friendly. ➔ ✅ She smiled at me in a friendly way.",
         "antonyms": [
-          "relax"
+          "frown"
         ],
         "slot_level": "A1",
         "review": false
@@ -2260,19 +2257,19 @@
     },
     "2027-05-30": {
       "A1": {
-        "id": "en:change:verb",
-        "word": "change",
+        "id": "en:wash:verb",
+        "word": "wash",
         "level": "A1",
-        "definition": "to make or become different",
-        "example": "Caterpillars change into butterflies.",
-        "transcription": "/tʃeɪndʒ/",
-        "emoji": "🔄",
-        "preposition": "into",
+        "definition": "to clean using water soap",
+        "example": "He washed with warm water.",
+        "transcription": "/wɒʃ/",
+        "emoji": "🧼",
+        "preposition": "with",
         "prepositions": [
-          "into"
+          "with"
         ],
-        "pattern": "change / change into [clothes]",
-        "common_mistake": "❌ Change into your mind. ➔ ✅ Change your mind.",
+        "pattern": "wash [hands/face] with [soap/water]",
+        "common_mistake": "❌ Wash hands by soap. ➔ ✅ Wash hands with soap.",
         "slot_level": "A1",
         "review": false
       },
@@ -2333,21 +2330,22 @@
     },
     "2027-05-31": {
       "A1": {
-        "id": "en:turn-on:verb",
-        "word": "turn on",
+        "id": "en:leave:verb",
+        "word": "leave",
         "level": "A1",
-        "definition": "to start light or device",
-        "example": "Please turn on the lights when it gets dark.",
-        "transcription": "/tɜːn ɒn/",
-        "emoji": "🟢",
-        "preposition": "on",
+        "definition": "to go away from place",
+        "example": "The train leaves for Rome at 9.",
+        "transcription": "/liːv/",
+        "emoji": "🛫",
+        "preposition": "for",
         "prepositions": [
-          "on"
+          "for"
         ],
-        "pattern": "turn on [device / light] OR turn [it] on",
-        "common_mistake": "❌ Turn on it please. ➔ ✅ Turn it on please.",
+        "pattern": "leave [place] for [destination]",
+        "common_mistake": "❌ Leave to Rome. ➔ ✅ Leave for Rome.",
         "antonyms": [
-          "turn off"
+          "arrive",
+          "stay"
         ],
         "slot_level": "A1",
         "review": false

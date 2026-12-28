@@ -5,27 +5,124 @@
   "days": {
     "2028-03-01": {
       "A1": {
-        "id": "en:scared:adjective",
-        "word": "scared",
+        "id": "en:nervous:adjective",
+        "word": "nervous",
         "pos": "adjective",
-        "definition": "feeling frightened or afraid",
-        "example": "The scared dog hid under bed.",
-        "transcription": "/skeəd/",
-        "emoji": "😱",
+        "definition": "easily agitated or worried before test",
+        "example": "She felt nervous before exam started.",
+        "transcription": "/ˈnɜː.vəs/",
+        "emoji": "😬",
         "antonyms": [
-          "brave"
+          "calm",
+          "relaxed"
         ]
       },
       "A2": {
-        "id": "en:unhealthy:adjective",
-        "word": "unhealthy",
+        "id": "en:polluted:adjective",
+        "word": "polluted",
         "pos": "adjective",
-        "definition": "Not good for health or in poor health.",
-        "example": "Eating fast food daily is very unhealthy.",
-        "transcription": "/ʌnˈhel.θi/",
-        "emoji": "🍔",
+        "definition": "Contaminated with harmful or poisonous substances.",
+        "example": "The river was too polluted for swimming.",
+        "transcription": "/pəˈluː.tɪd/",
+        "emoji": "🏭",
         "antonyms": [
-          "healthy"
+          "clean",
+          "unpolluted"
+        ]
+      },
+      "B1": {
+        "id": "en:passive:adjective",
+        "word": "passive",
+        "pos": "adjective",
+        "definition": "Accepting or allowing what happens or what others do without active response.",
+        "example": "He took a passive role in the group project instead of contributing.",
+        "transcription": "/ˈpæs.ɪv/",
+        "emoji": "🛋️",
+        "antonyms": [
+          "active",
+          "assertive"
+        ],
+        "synonyms": [
+          "submissive",
+          "yielding",
+          "unresisting"
+        ],
+        "derivatives": [
+          "passivity (noun)",
+          "passively (adverb)"
+        ]
+      },
+      "B2": {
+        "id": "en:well-rounded:adjective",
+        "word": "well-rounded",
+        "pos": "adjective",
+        "definition": "having a personality or education that includes a balanced range of skills and interests",
+        "example": "Universities seek well-rounded applicants who combine high academic achievements with active extracurricular leadership.",
+        "transcription": "/ˌwelˈraʊndɪd/",
+        "emoji": "💼",
+        "antonyms": [
+          "narrow",
+          "one-dimensional"
+        ],
+        "synonyms": [
+          "versatile",
+          "balanced",
+          "adaptable"
+        ]
+      },
+      "C1": {
+        "id": "en:computational:adjective",
+        "word": "computational",
+        "pos": "adjective",
+        "definition": "Relating to or performed by automatic computing machines, complex algorithms, or mathematical modeling.",
+        "example": "Utilizing computational fluid dynamics allowed aerospace engineers to simulate air resistance on experimental wing designs accurately.",
+        "transcription": "/ˌkɒm.pjəˈteɪ.ʃən.əl/",
+        "emoji": "💻",
+        "synonyms": [
+          "algorithmic",
+          "digital",
+          "quantitative"
+        ],
+        "derivatives": [
+          "computation (noun)"
+        ]
+      },
+      "C2": {
+        "id": "en:exquisite:adjective",
+        "word": "exquisite",
+        "pos": "adjective",
+        "definition": "extremely beautiful and delicate",
+        "example": "She wore an exquisite silk dress.",
+        "transcription": "/ɪkˈskwɪz.ɪt/",
+        "emoji": "💎",
+        "antonyms": [
+          "crude"
+        ]
+      }
+    },
+    "2028-03-02": {
+      "A1": {
+        "id": "en:main:adjective",
+        "word": "main",
+        "pos": "adjective",
+        "definition": "most important or largest",
+        "example": "This is the main road into town.",
+        "transcription": "/meɪn/",
+        "emoji": "🎯",
+        "antonyms": [
+          "minor"
+        ]
+      },
+      "A2": {
+        "id": "en:effective:adjective",
+        "word": "effective",
+        "pos": "adjective",
+        "definition": "Successful in producing a desired result.",
+        "example": "This medicine is effective against headaches.",
+        "transcription": "/ɪˈfek.tɪv/",
+        "emoji": "🎯",
+        "antonyms": [
+          "ineffective"
         ]
       },
       "B1": {
@@ -74,87 +171,6 @@
         ]
       },
       "C1": {
-        "id": "en:computational:adjective",
-        "word": "computational",
-        "pos": "adjective",
-        "definition": "Relating to or performed by automatic computing machines, complex algorithms, or mathematical modeling.",
-        "example": "Utilizing computational fluid dynamics allowed aerospace engineers to simulate air resistance on experimental wing designs accurately.",
-        "transcription": "/ˌkɒm.pjəˈteɪ.ʃən.əl/",
-        "emoji": "💻",
-        "synonyms": [
-          "algorithmic",
-          "digital",
-          "quantitative"
-        ],
-        "derivatives": [
-          "computation (noun)"
-        ]
-      },
-      "C2": {
-        "id": "en:exquisite:adjective",
-        "word": "exquisite",
-        "pos": "adjective",
-        "definition": "extremely beautiful and delicate",
-        "example": "She wore an exquisite silk dress.",
-        "transcription": "/ɪkˈskwɪz.ɪt/",
-        "emoji": "💎",
-        "antonyms": [
-          "crude"
-        ]
-      }
-    },
-    "2028-03-02": {
-      "A1": {
-        "id": "en:square:adjective",
-        "word": "square",
-        "pos": "adjective",
-        "definition": "shaped with four equal sides",
-        "example": "He bought a square table.",
-        "transcription": "/skweə/",
-        "emoji": "⏹️",
-        "antonyms": [
-          "round"
-        ]
-      },
-      "A2": {
-        "id": "en:additional:adjective",
-        "word": "additional",
-        "pos": "adjective",
-        "definition": "Extra or added to what already exists.",
-        "example": "You need to pay additional charges.",
-        "transcription": "/əˈdɪʃ.ən.əl/",
-        "emoji": "➕"
-      },
-      "B1": {
-        "id": "en:concrete:adjective",
-        "word": "concrete",
-        "pos": "adjective",
-        "definition": "Existing in a material or physical form; real and solid.",
-        "example": "'Apple' is a concrete noun, while 'love' is abstract.",
-        "transcription": "/ˈkɒnkriːt/",
-        "emoji": "🧱",
-        "derivatives": [
-          "concreteness (noun)"
-        ]
-      },
-      "B2": {
-        "id": "en:codependent:adjective",
-        "word": "codependent",
-        "pos": "adjective",
-        "definition": "characterized by excessive emotional or psychological reliance on a partner in a relationship",
-        "example": "Counselors warned that their codependent relationship prevented both individuals from developing independence.",
-        "transcription": "/ˌkəʊ.dɪˈpen.dənt/",
-        "emoji": "🤝",
-        "antonyms": [
-          "independent",
-          "autonomous"
-        ],
-        "synonyms": [
-          "overly reliant",
-          "enmeshed"
-        ]
-      },
-      "C1": {
         "id": "en:staunch:adjective",
         "word": "staunch",
         "pos": "adjective",
@@ -188,24 +204,111 @@
     },
     "2028-03-03": {
       "A1": {
-        "id": "en:own:adjective",
-        "word": "own",
+        "id": "en:west:adjective",
+        "word": "west",
         "pos": "adjective",
-        "definition": "belonging to oneself or itself",
-        "example": "He has his own room now.",
-        "transcription": "/əʊn/",
-        "emoji": "🔑"
+        "definition": "on the side where the sun goes down",
+        "example": "The west side of the house is cool.",
+        "transcription": "/wɛst/",
+        "emoji": "🧭",
+        "antonyms": [
+          "east"
+        ]
       },
       "A2": {
-        "id": "en:grateful:adjective",
-        "word": "grateful",
+        "id": "en:active:adjective",
+        "word": "active",
         "pos": "adjective",
-        "definition": "Feeling thankful for help or kindness received.",
-        "example": "I am grateful for your kind assistance.",
-        "transcription": "/ˈɡreɪt.fəl/",
-        "emoji": "🙏",
+        "definition": "busy and moving a lot",
+        "example": "She leads an active lifestyle with daily sports.",
+        "transcription": "/ˈæk.tɪv/",
+        "emoji": "🏃",
         "antonyms": [
-          "ungrateful"
+          "passive",
+          "inactive"
+        ]
+      },
+      "B1": {
+        "id": "en:concrete:adjective",
+        "word": "concrete",
+        "pos": "adjective",
+        "definition": "Existing in a material or physical form; real and solid.",
+        "example": "'Apple' is a concrete noun, while 'love' is abstract.",
+        "transcription": "/ˈkɒnkriːt/",
+        "emoji": "🧱",
+        "derivatives": [
+          "concreteness (noun)"
+        ]
+      },
+      "B2": {
+        "id": "en:codependent:adjective",
+        "word": "codependent",
+        "pos": "adjective",
+        "definition": "characterized by excessive emotional or psychological reliance on a partner in a relationship",
+        "example": "Counselors warned that their codependent relationship prevented both individuals from developing independence.",
+        "transcription": "/ˌkəʊ.dɪˈpen.dənt/",
+        "emoji": "🤝",
+        "antonyms": [
+          "independent",
+          "autonomous"
+        ],
+        "synonyms": [
+          "overly reliant",
+          "enmeshed"
+        ]
+      },
+      "C1": {
+        "id": "en:means-tested:adjective",
+        "word": "means-tested",
+        "pos": "adjective",
+        "definition": "conditional upon the recipient's income or wealth being below a specified level",
+        "example": "Child support subsidies in the country are strictly means-tested based on annual tax filings.",
+        "transcription": "/ˈmiːnz ˌtes.tɪd/",
+        "emoji": "📊",
+        "antonyms": [
+          "universal"
+        ],
+        "synonyms": [
+          "income-dependent",
+          "needs-based"
+        ]
+      },
+      "C2": {
+        "id": "en:foremost:adjective",
+        "word": "foremost",
+        "pos": "adjective",
+        "definition": "most important or best",
+        "example": "She is the foremost expert on the subject.",
+        "transcription": "/ˈfɔː.məʊst/",
+        "emoji": "🥇",
+        "antonyms": [
+          "minor"
+        ]
+      }
+    },
+    "2028-03-04": {
+      "A1": {
+        "id": "en:ancient:adjective",
+        "word": "ancient",
+        "pos": "adjective",
+        "definition": "from a very long time ago in history",
+        "example": "We saw an ancient city.",
+        "transcription": "/ˈeɪn.ʃənt/",
+        "emoji": "🏛️",
+        "antonyms": [
+          "modern"
+        ]
+      },
+      "A2": {
+        "id": "en:single:adjective",
+        "word": "single",
+        "pos": "adjective",
+        "definition": "only one, or not married",
+        "example": "He is single and lives alone.",
+        "transcription": "/ˈsɪŋ.ɡəl/",
+        "emoji": "👤",
+        "antonyms": [
+          "married"
         ]
       },
       "B1": {
@@ -242,91 +345,6 @@
         ]
       },
       "C1": {
-        "id": "en:means-tested:adjective",
-        "word": "means-tested",
-        "pos": "adjective",
-        "definition": "conditional upon the recipient's income or wealth being below a specified level",
-        "example": "Child support subsidies in the country are strictly means-tested based on annual tax filings.",
-        "transcription": "/ˈmiːnz ˌtes.tɪd/",
-        "emoji": "📊",
-        "antonyms": [
-          "universal"
-        ],
-        "synonyms": [
-          "income-dependent",
-          "needs-based"
-        ]
-      },
-      "C2": {
-        "id": "en:foremost:adjective",
-        "word": "foremost",
-        "pos": "adjective",
-        "definition": "most important or best",
-        "example": "She is the foremost expert on the subject.",
-        "transcription": "/ˈfɔː.məʊst/",
-        "emoji": "🥇",
-        "antonyms": [
-          "minor"
-        ]
-      }
-    },
-    "2028-03-04": {
-      "A1": {
-        "id": "en:wet:adjective",
-        "word": "wet",
-        "pos": "adjective",
-        "definition": "covered or soaked with water or liquid",
-        "example": "His coat got wet in rain.",
-        "emoji": "🌧️",
-        "antonyms": [
-          "dry"
-        ]
-      },
-      "A2": {
-        "id": "en:faulty:adjective",
-        "word": "faulty",
-        "pos": "adjective",
-        "definition": "not working correctly because of a fault",
-        "example": "The landlord promised to repair the faulty heater.",
-        "transcription": "/ˈfɒl.ti/",
-        "emoji": "⚠️",
-        "antonyms": [
-          "working"
-        ]
-      },
-      "B1": {
-        "id": "en:oily:adjective",
-        "word": "oily",
-        "pos": "adjective",
-        "definition": "covered with oil",
-        "example": "The mechanic had oily hands.",
-        "transcription": "/ˈɔɪli/",
-        "emoji": "🛢️",
-        "antonyms": [
-          "dry"
-        ]
-      },
-      "B2": {
-        "id": "en:tentative:adjective",
-        "word": "tentative",
-        "pos": "adjective",
-        "definition": "not certain, fixed, or finalized; done provisionally subject to future revision",
-        "example": "A tentative agreement was reached by negotiators, but final approval requires board confirmation.",
-        "transcription": "/ˈten.tə.tɪv/",
-        "antonyms": [
-          "definite",
-          "firm"
-        ],
-        "synonyms": [
-          "provisional",
-          "uncertain",
-          "hesitant"
-        ],
-        "derivatives": [
-          "tentatively (adverb)"
-        ]
-      },
-      "C1": {
         "id": "en:sublime:adjective",
         "word": "sublime",
         "pos": "adjective",
@@ -360,57 +378,59 @@
     },
     "2028-03-05": {
       "A1": {
-        "id": "en:large:adjective",
-        "word": "large",
+        "id": "en:interesting:adjective",
+        "word": "interesting",
         "pos": "adjective",
-        "definition": "big in size, amount, or extent",
-        "example": "He ordered a large cup of coffee.",
-        "transcription": "/lɑːdʒ/",
-        "emoji": "🐘",
+        "definition": "making you want to know more",
+        "example": "She read an interesting new book.",
+        "transcription": "/ˈɪn.tres.tɪŋ/",
+        "emoji": "💡",
         "antonyms": [
-          "small"
+          "boring"
         ]
       },
       "A2": {
-        "id": "en:favourite:adjective",
-        "word": "favourite",
+        "id": "en:unhealthy:adjective",
+        "word": "unhealthy",
         "pos": "adjective",
-        "definition": "The one that you like the most.",
-        "example": "What is your favourite colour?",
-        "transcription": "/ˈfeɪvərɪt/",
-        "emoji": "⭐",
+        "definition": "Not good for health or in poor health.",
+        "example": "Eating fast food daily is very unhealthy.",
+        "transcription": "/ʌnˈhel.θi/",
+        "emoji": "🍔",
         "antonyms": [
-          "hated"
+          "healthy"
         ]
       },
       "B1": {
-        "id": "en:run-down:adjective",
-        "word": "run-down",
+        "id": "en:oily:adjective",
+        "word": "oily",
         "pos": "adjective",
-        "definition": "tired and slightly ill",
-        "example": "I've been feeling run-down since I started the new job.",
-        "transcription": "/rʌn/ /daʊn/"
+        "definition": "covered with oil",
+        "example": "The mechanic had oily hands.",
+        "transcription": "/ˈɔɪli/",
+        "emoji": "🛢️",
+        "antonyms": [
+          "dry"
+        ]
       },
       "B2": {
-        "id": "en:proficient:adjective",
-        "word": "proficient",
+        "id": "en:tentative:adjective",
+        "word": "tentative",
         "pos": "adjective",
-        "definition": "competent, skilled, and adept in doing or using something through training and practice",
-        "example": "She became highly proficient in data analysis software after completing an intensive professional certification course.",
-        "transcription": "/prəˈfɪʃ.ənt/",
-        "emoji": "💼",
+        "definition": "not certain, fixed, or finalized; done provisionally subject to future revision",
+        "example": "A tentative agreement was reached by negotiators, but final approval requires board confirmation.",
+        "transcription": "/ˈten.tə.tɪv/",
         "antonyms": [
-          "inept",
-          "unskilled"
+          "definite",
+          "firm"
         ],
         "synonyms": [
-          "skilled",
-          "adept",
-          "competent"
+          "provisional",
+          "uncertain",
+          "hesitant"
         ],
         "derivatives": [
-          "proficiency (noun)",
-          "proficiently (adverb)"
+          "tentatively (adverb)"
         ]
       },
       "C1": {
@@ -457,50 +477,54 @@
     },
     "2028-03-06": {
       "A1": {
-        "id": "en:healthy:adjective",
-        "word": "healthy",
+        "id": "en:cheap:adjective",
+        "word": "cheap",
         "pos": "adjective",
-        "definition": "strong and not sick",
-        "example": "Eating fruit keeps you healthy.",
-        "transcription": "/ˈhel.θi/",
-        "emoji": "🥗",
+        "definition": "costing only a small amount of money",
+        "example": "Buy cheap apples at the market.",
+        "transcription": "/tʃiːp/",
+        "emoji": "🏷️",
         "antonyms": [
-          "sick",
-          "unhealthy"
+          "expensive"
         ]
       },
       "A2": {
-        "id": "en:brave:adjective",
-        "word": "brave",
+        "id": "en:additional:adjective",
+        "word": "additional",
         "pos": "adjective",
-        "definition": "Ready to face danger or pain without fear.",
-        "example": "The brave firefighter rescued the trapped cat.",
-        "transcription": "/breɪv/",
-        "emoji": "🦁",
-        "antonyms": [
-          "cowardly"
-        ]
+        "definition": "Extra or added to what already exists.",
+        "example": "You need to pay additional charges.",
+        "transcription": "/əˈdɪʃ.ən.əl/",
+        "emoji": "➕"
       },
       "B1": {
-        "id": "en:conservative:adjective",
-        "word": "conservative",
+        "id": "en:run-down:adjective",
+        "word": "run-down",
         "pos": "adjective",
-        "definition": "preferring traditional ideas and not liking sudden change",
-        "example": "My grandfather is quite conservative.",
-        "transcription": "/kənˈsɜː.və.tɪv/"
+        "definition": "tired and slightly ill",
+        "example": "I've been feeling run-down since I started the new job.",
+        "transcription": "/rʌn/ /daʊn/"
       },
       "B2": {
-        "id": "en:connected:adjective",
-        "word": "connected",
+        "id": "en:proficient:adjective",
+        "word": "proficient",
         "pos": "adjective",
-        "definition": "Brought together or into contact so that a real link is established.",
-        "example": "Being digitally connected 24/7 doesn't guarantee feeling genuinely understood.",
-        "transcription": "/kəˈnɛktɪd/",
+        "definition": "competent, skilled, and adept in doing or using something through training and practice",
+        "example": "She became highly proficient in data analysis software after completing an intensive professional certification course.",
+        "transcription": "/prəˈfɪʃ.ənt/",
+        "emoji": "💼",
         "antonyms": [
-          "unconnected"
+          "inept",
+          "unskilled"
+        ],
+        "synonyms": [
+          "skilled",
+          "adept",
+          "competent"
         ],
         "derivatives": [
-          "connectedness (noun)"
+          "proficiency (noun)",
+          "proficiently (adverb)"
         ]
       },
       "C1": {
@@ -540,59 +564,50 @@
     },
     "2028-03-07": {
       "A1": {
-        "id": "en:bad:adjective",
-        "word": "bad",
+        "id": "en:straight:adjective",
+        "word": "straight",
         "pos": "adjective",
-        "definition": "of low quality, unpleasant, or harmful",
-        "example": "The bad weather kept us inside.",
-        "transcription": "/bæd/",
-        "emoji": "👎",
+        "definition": "without any curves or bends",
+        "example": "Draw a straight line with a ruler.",
+        "transcription": "/streɪt/",
+        "emoji": "⬆️",
         "antonyms": [
-          "good"
+          "curved",
+          "crooked"
         ]
       },
       "A2": {
-        "id": "en:invalid:adjective",
-        "word": "invalid",
+        "id": "en:grateful:adjective",
+        "word": "grateful",
         "pos": "adjective",
-        "definition": "not allowed by law or rules",
-        "example": "Your ticket is invalid because the date has passed.",
-        "transcription": "/ɪnˈvæl.ɪd/",
-        "emoji": "🚫",
+        "definition": "Feeling thankful for help or kindness received.",
+        "example": "I am grateful for your kind assistance.",
+        "transcription": "/ˈɡreɪt.fəl/",
+        "emoji": "🙏",
         "antonyms": [
-          "valid"
+          "ungrateful"
         ]
       },
       "B1": {
-        "id": "en:oval:adjective",
-        "word": "oval",
+        "id": "en:conservative:adjective",
+        "word": "conservative",
         "pos": "adjective",
-        "definition": "like an egg in shape",
-        "example": "The table is oval.",
-        "transcription": "/ˈəʊvəl/",
-        "emoji": "🥚"
+        "definition": "preferring traditional ideas and not liking sudden change",
+        "example": "My grandfather is quite conservative.",
+        "transcription": "/kənˈsɜː.və.tɪv/"
       },
       "B2": {
-        "id": "en:inevitable:adjective",
-        "word": "inevitable",
+        "id": "en:connected:adjective",
+        "word": "connected",
         "pos": "adjective",
-        "definition": "certain to happen; unavoidable regardless of efforts to prevent or delay it",
-        "example": "With population growth accelerating, structural changes to public transportation systems became entirely inevitable.",
-        "transcription": "/ɪnˈev.ɪ.tə.bəl/",
-        "emoji": "⏳",
+        "definition": "Brought together or into contact so that a real link is established.",
+        "example": "Being digitally connected 24/7 doesn't guarantee feeling genuinely understood.",
+        "transcription": "/kəˈnɛktɪd/",
         "antonyms": [
-          "avoidable",
-          "preventable"
-        ],
-        "synonyms": [
-          "unavoidable",
-          "certain",
-          "inescapable"
+          "unconnected"
         ],
         "derivatives": [
-          "inevitability (noun)",
-          "inevitableness (noun)",
-          "inevitably (adverb)"
+          "connectedness (noun)"
         ]
       },
       "C1": {
@@ -628,62 +643,59 @@
     },
     "2028-03-08": {
       "A1": {
-        "id": "en:safe:adjective",
-        "word": "safe",
+        "id": "en:true:adjective",
+        "word": "true",
         "pos": "adjective",
-        "definition": "protected from danger or harm",
-        "example": "This quiet street is very safe.",
-        "transcription": "/seɪf/",
-        "emoji": "🛡️",
+        "definition": "agreeing with facts; real and accurate",
+        "example": "His story was true and honest.",
+        "transcription": "/truː/",
+        "emoji": "✅",
         "antonyms": [
-          "dangerous"
+          "false"
         ]
       },
       "A2": {
-        "id": "en:comfortable:adjective",
-        "word": "comfortable",
+        "id": "en:faulty:adjective",
+        "word": "faulty",
         "pos": "adjective",
-        "definition": "Giving physical ease and relaxation.",
-        "example": "This sofa is very soft and comfortable.",
-        "transcription": "/ˈkʌm.fə.tə.bəl/",
-        "emoji": "🛋️",
+        "definition": "not working correctly because of a fault",
+        "example": "The landlord promised to repair the faulty heater.",
+        "transcription": "/ˈfɒl.ti/",
+        "emoji": "⚠️",
         "antonyms": [
-          "uncomfortable"
+          "working"
         ]
       },
       "B1": {
-        "id": "en:budget-friendly:adjective",
-        "word": "budget-friendly",
+        "id": "en:oval:adjective",
+        "word": "oval",
         "pos": "adjective",
-        "definition": "Inexpensive and suitable for people who do not have much money to spend.",
-        "example": "The hotel offers comfortable budget-friendly rooms for holiday travelers in town.",
-        "transcription": "/ˈbʌdʒ.ɪt ˌfrend.li/",
-        "emoji": "🪙",
-        "antonyms": [
-          "expensive",
-          "costly"
-        ],
-        "synonyms": [
-          "cheap",
-          "inexpensive"
-        ]
+        "definition": "like an egg in shape",
+        "example": "The table is oval.",
+        "transcription": "/ˈəʊvəl/",
+        "emoji": "🥚"
       },
       "B2": {
-        "id": "en:rookie:adjective",
-        "word": "rookie",
+        "id": "en:inevitable:adjective",
+        "word": "inevitable",
         "pos": "adjective",
-        "definition": "a person in their first year of a sport, profession, or organized activity; inexperienced",
-        "example": "The rookie officer handled the stressful situation calmly, earning praise from senior department supervisors.",
-        "transcription": "/ˈrʊki/",
-        "emoji": "💼",
+        "definition": "certain to happen; unavoidable regardless of efforts to prevent or delay it",
+        "example": "With population growth accelerating, structural changes to public transportation systems became entirely inevitable.",
+        "transcription": "/ɪnˈev.ɪ.tə.bəl/",
+        "emoji": "⏳",
         "antonyms": [
-          "veteran",
-          "seasoned worker"
+          "avoidable",
+          "preventable"
         ],
         "synonyms": [
-          "novice",
-          "beginner",
-          "greenhorn"
+          "unavoidable",
+          "certain",
+          "inescapable"
+        ],
+        "derivatives": [
+          "inevitability (noun)",
+          "inevitableness (noun)",
+          "inevitably (adverb)"
         ]
       },
       "C1": {
@@ -737,54 +749,51 @@
         ]
       },
       "A2": {
-        "id": "en:conscious:adjective",
-        "word": "conscious",
+        "id": "en:favourite:adjective",
+        "word": "favourite",
         "pos": "adjective",
-        "definition": "Awake, thinking, and knowing what is happening around you.",
-        "example": "He was still conscious after the accident.",
-        "transcription": "/ˈkɒnʃəs/",
-        "emoji": "🧠"
+        "definition": "The one that you like the most.",
+        "example": "What is your favourite colour?",
+        "transcription": "/ˈfeɪvərɪt/",
+        "emoji": "⭐",
+        "antonyms": [
+          "hated"
+        ]
       },
       "B1": {
-        "id": "en:diverse:adjective",
-        "word": "diverse",
+        "id": "en:budget-friendly:adjective",
+        "word": "budget-friendly",
         "pos": "adjective",
-        "definition": "showing a great deal of variety; very different from one another",
-        "example": "The international school boasts a culturally diverse student body representing forty countries.",
-        "transcription": "/daɪˈvɜːs/",
-        "emoji": "🌐",
+        "definition": "Inexpensive and suitable for people who do not have much money to spend.",
+        "example": "The hotel offers comfortable budget-friendly rooms for holiday travelers in town.",
+        "transcription": "/ˈbʌdʒ.ɪt ˌfrend.li/",
+        "emoji": "🪙",
         "antonyms": [
-          "uniform",
-          "homogeneous"
+          "expensive",
+          "costly"
         ],
         "synonyms": [
-          "varied",
-          "heterogeneous",
-          "multifarious"
-        ],
-        "derivatives": [
-          "diversity (noun)",
-          "diversely (adverb)"
+          "affordable",
+          "cheap",
+          "inexpensive"
         ]
       },
       "B2": {
-        "id": "en:patronizing:adjective",
-        "word": "patronizing",
+        "id": "en:rookie:adjective",
+        "word": "rookie",
         "pos": "adjective",
-        "definition": "apparently kind or helpful but betraying a feeling of condescending superiority",
-        "example": "The politician patronizing remarks offended voters who felt insulted by his oversimplified answers.",
-        "transcription": "/ˈpæt.rə.naɪ.zɪŋ/",
-        "emoji": "👤",
+        "definition": "a person in their first year of a sport, profession, or organized activity; inexperienced",
+        "example": "The rookie officer handled the stressful situation calmly, earning praise from senior department supervisors.",
+        "transcription": "/ˈrʊki/",
+        "emoji": "💼",
         "antonyms": [
-          "respectful",
-          "humble"
+          "veteran",
+          "seasoned worker"
         ],
         "synonyms": [
-          "condescending",
-          "supercilious"
-        ],
-        "derivatives": [
-          "patronizingly (adverb)"
+          "novice",
+          "beginner",
+          "greenhorn"
         ]
       },
       "C1": {
@@ -831,25 +840,127 @@
     },
     "2028-03-10": {
       "A1": {
-        "id": "en:snowy:adjective",
-        "word": "snowy",
+        "id": "en:afraid:adjective",
+        "word": "afraid",
         "pos": "adjective",
-        "definition": "having a lot of falling snow",
-        "example": "They walked on snowy road.",
-        "transcription": "/ˈsnəʊ.i/",
-        "emoji": "❄️",
+        "definition": "feeling fear or worry about something",
+        "example": "She was afraid of dark rooms.",
+        "transcription": "/əˈfreɪd/",
+        "emoji": "😨",
         "antonyms": [
-          "sunny"
+          "brave",
+          "fearless"
         ]
       },
       "A2": {
-        "id": "en:bossy:adjective",
-        "word": "bossy",
+        "id": "en:brave:adjective",
+        "word": "brave",
         "pos": "adjective",
-        "definition": "Fond of giving people orders; domineering.",
-        "example": "Nobody likes working with a bossy leader.",
-        "transcription": "/ˈbɒsi/",
-        "emoji": "🗣️"
+        "definition": "Ready to face danger or pain without fear.",
+        "example": "The brave firefighter rescued the trapped cat.",
+        "transcription": "/breɪv/",
+        "emoji": "🦁",
+        "antonyms": [
+          "cowardly"
+        ]
+      },
+      "B1": {
+        "id": "en:diverse:adjective",
+        "word": "diverse",
+        "pos": "adjective",
+        "definition": "showing a great deal of variety; very different from one another",
+        "example": "The international school boasts a culturally diverse student body representing forty countries.",
+        "transcription": "/daɪˈvɜːs/",
+        "emoji": "🌐",
+        "antonyms": [
+          "uniform",
+          "homogeneous"
+        ],
+        "synonyms": [
+          "varied",
+          "heterogeneous",
+          "multifarious"
+        ],
+        "derivatives": [
+          "diversity (noun)",
+          "diversely (adverb)"
+        ]
+      },
+      "B2": {
+        "id": "en:patronizing:adjective",
+        "word": "patronizing",
+        "pos": "adjective",
+        "definition": "apparently kind or helpful but betraying a feeling of condescending superiority",
+        "example": "The politician patronizing remarks offended voters who felt insulted by his oversimplified answers.",
+        "transcription": "/ˈpæt.rə.naɪ.zɪŋ/",
+        "emoji": "👤",
+        "antonyms": [
+          "respectful",
+          "humble"
+        ],
+        "synonyms": [
+          "condescending",
+          "supercilious"
+        ],
+        "derivatives": [
+          "patronizingly (adverb)"
+        ]
+      },
+      "C1": {
+        "id": "en:interdepartmental:adjective",
+        "word": "interdepartmental",
+        "pos": "adjective",
+        "definition": "occurring between or involving two or more distinct departments",
+        "example": "The company created an interdepartmental task force to streamline international relocation.",
+        "transcription": "/ˌɪn.təˌdiː.pɑːtˈmen.təl/",
+        "emoji": "🏢",
+        "synonyms": [
+          "cross-departmental",
+          "inter-office"
+        ]
+      },
+      "C2": {
+        "id": "en:unassailable:adjective",
+        "word": "unassailable",
+        "pos": "adjective",
+        "definition": "Unable to be attacked, questioned, or defeated due to absolute perfection or strength; differs from strong by implying total invulnerability.",
+        "example": "The defense attorney presented an unassailable alibi supported by bank camera footage, forcing prosecutors to drop all charges.",
+        "transcription": "/ˌʌn.əˈseɪ.lə.bəl/",
+        "antonyms": [
+          "vulnerable",
+          "refutable"
+        ],
+        "synonyms": [
+          "indisputable",
+          "irrefutable",
+          "invulnerable"
+        ]
+      }
+    },
+    "2028-03-11": {
+      "A1": {
+        "id": "en:friendly:adjective",
+        "word": "friendly",
+        "pos": "adjective",
+        "definition": "kind and pleasant toward other people",
+        "example": "Our friendly neighbor said hello today.",
+        "transcription": "/ˈfrend.li/",
+        "emoji": "😊",
+        "antonyms": [
+          "unfriendly"
+        ]
+      },
+      "A2": {
+        "id": "en:invalid:adjective",
+        "word": "invalid",
+        "pos": "adjective",
+        "definition": "not allowed by law or rules",
+        "example": "Your ticket is invalid because the date has passed.",
+        "transcription": "/ɪnˈvæl.ɪd/",
+        "emoji": "🚫",
+        "antonyms": [
+          "valid"
+        ]
       },
       "B1": {
         "id": "en:sophisticated:adjective",
@@ -891,107 +1002,6 @@
         "derivatives": [
           "hypocrisy (noun)",
           "hypocritically (adverb)"
-        ]
-      },
-      "C1": {
-        "id": "en:interdepartmental:adjective",
-        "word": "interdepartmental",
-        "pos": "adjective",
-        "definition": "occurring between or involving two or more distinct departments",
-        "example": "The company created an interdepartmental task force to streamline international relocation.",
-        "transcription": "/ˌɪn.təˌdiː.pɑːtˈmen.təl/",
-        "emoji": "🏢",
-        "synonyms": [
-          "cross-departmental",
-          "inter-office"
-        ]
-      },
-      "C2": {
-        "id": "en:unassailable:adjective",
-        "word": "unassailable",
-        "pos": "adjective",
-        "definition": "Unable to be attacked, questioned, or defeated due to absolute perfection or strength; differs from strong by implying total invulnerability.",
-        "example": "The defense attorney presented an unassailable alibi supported by bank camera footage, forcing prosecutors to drop all charges.",
-        "transcription": "/ˌʌn.əˈseɪ.lə.bəl/",
-        "antonyms": [
-          "vulnerable",
-          "refutable"
-        ],
-        "synonyms": [
-          "indisputable",
-          "irrefutable",
-          "invulnerable"
-        ]
-      }
-    },
-    "2028-03-11": {
-      "A1": {
-        "id": "en:spicy:adjective",
-        "word": "spicy",
-        "pos": "adjective",
-        "definition": "having a strong hot taste",
-        "example": "Indian curry can be spicy.",
-        "transcription": "/ˈspaɪ.si/",
-        "emoji": "🌶️",
-        "antonyms": [
-          "mild"
-        ]
-      },
-      "A2": {
-        "id": "en:youthful:adjective",
-        "word": "youthful",
-        "pos": "adjective",
-        "definition": "Having the energy or appearance of a young person.",
-        "example": "She maintained a youthful appearance for years.",
-        "transcription": "/ˈjuːθ.fəl/",
-        "emoji": "🧒",
-        "antonyms": [
-          "elderly",
-          "old"
-        ]
-      },
-      "B1": {
-        "id": "en:definite:adjective",
-        "word": "definite",
-        "pos": "adjective",
-        "definition": "clearly stated, decided, or established beyond doubt",
-        "example": "We have a definite moving date set for the middle of next month.",
-        "transcription": "/ˈdef.ɪ.nət/",
-        "emoji": "📌",
-        "antonyms": [
-          "uncertain",
-          "indefinite"
-        ],
-        "synonyms": [
-          "certain",
-          "clear",
-          "decisive"
-        ],
-        "derivatives": [
-          "definiteness (noun)",
-          "definitely (adverb)"
-        ]
-      },
-      "B2": {
-        "id": "en:subsequent:adjective",
-        "word": "subsequent",
-        "pos": "adjective",
-        "definition": "coming or happening after something else in time or order",
-        "example": "Although the initial trial failed, subsequent experiments revealed valuable insights that led to a major breakthrough.",
-        "transcription": "/ˈsʌb.sɪ.kwənt/",
-        "emoji": "➡️",
-        "antonyms": [
-          "prior",
-          "previous"
-        ],
-        "synonyms": [
-          "following",
-          "consecutive",
-          "succeeding"
-        ],
-        "derivatives": [
-          "subsequently (adverb)",
-          "subsequentness (noun)"
         ]
       },
       "C1": {
@@ -1040,63 +1050,71 @@
     },
     "2028-03-12": {
       "A1": {
-        "id": "en:calm:adjective",
-        "word": "calm",
+        "id": "en:dead:adjective",
+        "word": "dead",
         "pos": "adjective",
-        "definition": "not showing excitement or anger",
-        "example": "Keep calm during the class test.",
-        "transcription": "/kɑːm/",
-        "emoji": "😌",
+        "definition": "no longer living",
+        "example": "The dry leaf is dead.",
+        "transcription": "/ded/",
+        "emoji": "💀",
         "antonyms": [
-          "nervous",
-          "angry"
+          "alive"
         ]
       },
       "A2": {
-        "id": "en:legal:adjective",
-        "word": "legal",
+        "id": "en:comfortable:adjective",
+        "word": "comfortable",
         "pos": "adjective",
-        "definition": "Relating to the law.",
-        "example": "You should seek legal advice.",
-        "transcription": "/ˈliːɡl/",
-        "emoji": "⚖️"
+        "definition": "Giving physical ease and relaxation.",
+        "example": "This sofa is very soft and comfortable.",
+        "transcription": "/ˈkʌm.fə.tə.bəl/",
+        "emoji": "🛋️",
+        "antonyms": [
+          "uncomfortable"
+        ]
       },
       "B1": {
-        "id": "en:symmetric:adjective",
-        "word": "symmetric",
+        "id": "en:definite:adjective",
+        "word": "definite",
         "pos": "adjective",
-        "definition": "Made up of exactly similar parts facing each other on an axis.",
-        "example": "Having a perfectly symmetric face apparently carries immense emotional weight.",
-        "transcription": "/sɪˈmɛt.rɪk/",
+        "definition": "clearly stated, decided, or established beyond doubt",
+        "example": "We have a definite moving date set for the middle of next month.",
+        "transcription": "/ˈdef.ɪ.nət/",
+        "emoji": "📌",
         "antonyms": [
-          "asymmetrical"
+          "uncertain",
+          "indefinite"
         ],
         "synonyms": [
-          "symmetrical"
+          "certain",
+          "clear",
+          "decisive"
         ],
         "derivatives": [
-          "symmetry (noun)"
+          "definiteness (noun)",
+          "definitely (adverb)"
         ]
       },
       "B2": {
-        "id": "en:ambivalent:adjective",
-        "word": "ambivalent",
+        "id": "en:subsequent:adjective",
+        "word": "subsequent",
         "pos": "adjective",
-        "definition": "having mixed or contradictory feelings about a person, relationship, or course of action",
-        "example": "He felt ambivalent about moving abroad because he loved his job at home.",
-        "transcription": "/æmˈbɪv.ə.lənt/",
-        "emoji": "🤝",
+        "definition": "coming or happening after something else in time or order",
+        "example": "Although the initial trial failed, subsequent experiments revealed valuable insights that led to a major breakthrough.",
+        "transcription": "/ˈsʌb.sɪ.kwənt/",
+        "emoji": "➡️",
         "antonyms": [
-          "decisive",
-          "certain"
+          "prior",
+          "previous"
         ],
         "synonyms": [
-          "conflicted",
-          "uncertain",
-          "undecided"
+          "following",
+          "consecutive",
+          "succeeding"
         ],
         "derivatives": [
-          "ambivalence (noun)"
+          "subsequently (adverb)",
+          "subsequentness (noun)"
         ]
       },
       "C1": {
@@ -1135,55 +1153,62 @@
     },
     "2028-03-13": {
       "A1": {
-        "id": "en:complicated:adjective",
-        "word": "complicated",
+        "id": "en:south:adjective",
+        "word": "south",
         "pos": "adjective",
-        "definition": "hard to understand or solve because of many parts",
-        "example": "This math rule is complicated.",
-        "transcription": "/ˈkɒm.plɪ.keɪ.tɪd/",
-        "emoji": "🧩",
+        "definition": "at the bottom of a map",
+        "example": "The south part of the country is warm.",
+        "transcription": "/ˈsaʊ̯θ/",
+        "emoji": "🧭",
         "antonyms": [
-          "simple"
+          "north"
         ]
       },
       "A2": {
-        "id": "en:amused:adjective",
-        "word": "amused",
+        "id": "en:conscious:adjective",
+        "word": "conscious",
         "pos": "adjective",
-        "definition": "Finding something funny and entertaining.",
-        "example": "The funny video kept us amused for hours.",
-        "transcription": "/əˈmjuːzd/",
-        "emoji": "😄",
-        "antonyms": [
-          "bored"
-        ]
+        "definition": "Awake, thinking, and knowing what is happening around you.",
+        "example": "He was still conscious after the accident.",
+        "transcription": "/ˈkɒnʃəs/",
+        "emoji": "🧠"
       },
       "B1": {
-        "id": "en:technological:adjective",
-        "word": "technological",
+        "id": "en:symmetric:adjective",
+        "word": "symmetric",
         "pos": "adjective",
-        "definition": "relating to machines and science",
-        "example": "The company invests in technological innovation.",
-        "transcription": "/ˌteknəˈlɒdʒɪkəl/"
-      },
-      "B2": {
-        "id": "en:vague:adjective",
-        "word": "vague",
-        "pos": "adjective",
-        "definition": "of uncertain, indefinite, or unclear character or detail",
-        "example": "The instructions provided were so vague that workers made several formatting errors.",
-        "transcription": "/veɪɡ/",
-        "emoji": "🌫️",
+        "definition": "Made up of exactly similar parts facing each other on an axis.",
+        "example": "Having a perfectly symmetric face apparently carries immense emotional weight.",
+        "transcription": "/sɪˈmɛt.rɪk/",
         "antonyms": [
-          "precise"
+          "asymmetrical"
         ],
         "synonyms": [
-          "unclear",
-          "indefinite"
+          "symmetrical"
         ],
         "derivatives": [
-          "vaguely (adverb)",
-          "vagueness (noun)"
+          "symmetry (noun)"
+        ]
+      },
+      "B2": {
+        "id": "en:ambivalent:adjective",
+        "word": "ambivalent",
+        "pos": "adjective",
+        "definition": "having mixed or contradictory feelings about a person, relationship, or course of action",
+        "example": "He felt ambivalent about moving abroad because he loved his job at home.",
+        "transcription": "/æmˈbɪv.ə.lənt/",
+        "emoji": "🤝",
+        "antonyms": [
+          "decisive",
+          "certain"
+        ],
+        "synonyms": [
+          "conflicted",
+          "uncertain",
+          "undecided"
+        ],
+        "derivatives": [
+          "ambivalence (noun)"
         ]
       },
       "C1": {
@@ -1232,26 +1257,108 @@
     },
     "2028-03-14": {
       "A1": {
-        "id": "en:huge:adjective",
-        "word": "huge",
+        "id": "en:silver:adjective",
+        "word": "silver",
         "pos": "adjective",
-        "definition": "extremely large in size",
-        "example": "We saw a huge elephant.",
-        "transcription": "/hjuːdʒ/",
-        "emoji": "🐘",
+        "definition": "Like shiny grey metal.",
+        "example": "My phone is silver.",
+        "transcription": "/ˈsɪl.və/",
+        "emoji": "🥈"
+      },
+      "A2": {
+        "id": "en:bossy:adjective",
+        "word": "bossy",
+        "pos": "adjective",
+        "definition": "Fond of giving people orders; domineering.",
+        "example": "Nobody likes working with a bossy leader.",
+        "transcription": "/ˈbɒsi/",
+        "emoji": "🗣️"
+      },
+      "B1": {
+        "id": "en:technological:adjective",
+        "word": "technological",
+        "pos": "adjective",
+        "definition": "relating to machines and science",
+        "example": "The company invests in technological innovation.",
+        "transcription": "/ˌteknəˈlɒdʒɪkəl/"
+      },
+      "B2": {
+        "id": "en:vague:adjective",
+        "word": "vague",
+        "pos": "adjective",
+        "definition": "of uncertain, indefinite, or unclear character or detail",
+        "example": "The instructions provided were so vague that workers made several formatting errors.",
+        "transcription": "/veɪɡ/",
+        "emoji": "🌫️",
         "antonyms": [
-          "tiny",
-          "small"
+          "precise"
+        ],
+        "synonyms": [
+          "unclear",
+          "indefinite"
+        ],
+        "derivatives": [
+          "vaguely (adverb)",
+          "vagueness (noun)"
+        ]
+      },
+      "C1": {
+        "id": "en:unwavering:adjective",
+        "word": "unwavering",
+        "pos": "adjective",
+        "definition": "Firm, steady, and resolute, refusing to falter, yield, or change despite severe pressure or hardship.",
+        "example": "Demonstrating unwavering commitment to human rights, the activist continued campaigning despite facing constant threats from authorities.",
+        "transcription": "/ʌnˈweɪ.vər.ɪŋ/",
+        "emoji": "🛡️",
+        "antonyms": [
+          "faltering",
+          "vacillating",
+          "wavering"
+        ],
+        "synonyms": [
+          "steadfast",
+          "resolute",
+          "unflagging"
+        ]
+      },
+      "C2": {
+        "id": "en:undue:adjective",
+        "word": "undue",
+        "pos": "adjective",
+        "definition": "more than is reasonable or necessary",
+        "example": "He showed undue concern.",
+        "transcription": "/ʌnˈdjuː/",
+        "emoji": "⚠️",
+        "antonyms": [
+          "appropriate"
+        ]
+      }
+    },
+    "2028-03-15": {
+      "A1": {
+        "id": "en:false:adjective",
+        "word": "false",
+        "pos": "adjective",
+        "definition": "not true, real, or correct",
+        "example": "That false report was completely wrong.",
+        "transcription": "/fɒls/",
+        "emoji": "❌",
+        "antonyms": [
+          "true"
         ]
       },
       "A2": {
-        "id": "en:certain:adjective",
-        "word": "certain",
+        "id": "en:youthful:adjective",
+        "word": "youthful",
         "pos": "adjective",
-        "definition": "Having no doubt or knowing exactly that something is true, or known to be true, correct, or real.",
-        "example": "Are you certain about the time?",
-        "transcription": "/ˈsɜːrtn/",
-        "emoji": "🎯"
+        "definition": "Having the energy or appearance of a young person.",
+        "example": "She maintained a youthful appearance for years.",
+        "transcription": "/ˈjuːθ.fəl/",
+        "emoji": "🧒",
+        "antonyms": [
+          "elderly",
+          "old"
+        ]
       },
       "B1": {
         "id": "en:processed:adjective",
@@ -1290,94 +1397,6 @@
         "synonyms": [
           "outgoing",
           "sociable"
-        ]
-      },
-      "C1": {
-        "id": "en:unwavering:adjective",
-        "word": "unwavering",
-        "pos": "adjective",
-        "definition": "Firm, steady, and resolute, refusing to falter, yield, or change despite severe pressure or hardship.",
-        "example": "Demonstrating unwavering commitment to human rights, the activist continued campaigning despite facing constant threats from authorities.",
-        "transcription": "/ʌnˈweɪ.vər.ɪŋ/",
-        "emoji": "🛡️",
-        "antonyms": [
-          "faltering",
-          "vacillating",
-          "wavering"
-        ],
-        "synonyms": [
-          "steadfast",
-          "resolute",
-          "unflagging"
-        ]
-      },
-      "C2": {
-        "id": "en:undue:adjective",
-        "word": "undue",
-        "pos": "adjective",
-        "definition": "more than is reasonable or necessary",
-        "example": "He showed undue concern.",
-        "transcription": "/ʌnˈdjuː/",
-        "emoji": "⚠️",
-        "antonyms": [
-          "appropriate"
-        ]
-      }
-    },
-    "2028-03-15": {
-      "A1": {
-        "id": "en:similar:adjective",
-        "word": "similar",
-        "pos": "adjective",
-        "definition": "almost the same as another thing",
-        "example": "They wear similar red coats today.",
-        "transcription": "/ˈsɪm.ɪ.lə/",
-        "emoji": "🟰",
-        "antonyms": [
-          "different"
-        ]
-      },
-      "A2": {
-        "id": "en:following:adjective",
-        "word": "following",
-        "pos": "adjective",
-        "definition": "coming next after something",
-        "example": "The following day was sunny.",
-        "transcription": "/ˈfɒl.əʊ.ɪŋ/",
-        "emoji": "⏭️",
-        "antonyms": [
-          "previous"
-        ]
-      },
-      "B1": {
-        "id": "en:catchy:adjective",
-        "word": "catchy",
-        "pos": "adjective",
-        "definition": "easy to remember and pleasant",
-        "example": "The song has a catchy tune.",
-        "transcription": "/ˈkætʃi/"
-      },
-      "B2": {
-        "id": "en:competitive:adjective",
-        "word": "competitive",
-        "pos": "adjective",
-        "definition": "relating to or characterized by rivalry; offered at prices that compare favorably with rivals",
-        "example": "To remain competitive, local manufacturers adopted automation technologies across their assembly lines.",
-        "transcription": "/kəmˈpet.ɪ.tɪv/",
-        "emoji": "🏆",
-        "antonyms": [
-          "cooperative",
-          "uncompetitive"
-        ],
-        "synonyms": [
-          "ambitious",
-          "aggressive",
-          "rivalrous"
-        ],
-        "derivatives": [
-          "compete (verb)",
-          "competitively (adverb)",
-          "competitiveness (noun)"
         ]
       },
       "C1": {
@@ -1422,61 +1441,57 @@
     },
     "2028-03-16": {
       "A1": {
-        "id": "en:shut:adjective",
-        "word": "shut",
+        "id": "en:healthy:adjective",
+        "word": "healthy",
         "pos": "adjective",
-        "definition": "closed or fastened tightly",
-        "example": "The shop is shut now.",
-        "transcription": "/ʃʌt/",
-        "emoji": "🔒",
+        "definition": "strong and not sick",
+        "example": "Eating fruit keeps you healthy.",
+        "transcription": "/ˈhel.θi/",
+        "emoji": "🥗",
         "antonyms": [
-          "open"
+          "sick",
+          "unhealthy"
         ]
       },
       "A2": {
-        "id": "en:content:adjective",
-        "word": "content",
+        "id": "en:legal:adjective",
+        "word": "legal",
         "pos": "adjective",
-        "definition": "Happy and satisfied with your situation.",
-        "example": "She felt peaceful and content at home.",
-        "transcription": "/kənˈtent/",
-        "emoji": "😊",
-        "antonyms": [
-          "unhappy",
-          "discontented"
-        ]
+        "definition": "Relating to the law.",
+        "example": "You should seek legal advice.",
+        "transcription": "/ˈliːɡl/",
+        "emoji": "⚖️"
       },
       "B1": {
-        "id": "en:hesitant:adjective",
-        "word": "hesitant",
+        "id": "en:catchy:adjective",
+        "word": "catchy",
         "pos": "adjective",
-        "definition": "Tentative, unsure, or slow in acting or speaking due to uncertainty.",
-        "example": "She was hesitant to answer the question because she lacked complete confidence.",
-        "transcription": "/ˈhez.ɪ.tənt/",
-        "emoji": "😟",
-        "antonyms": [
-          "decisive",
-          "confident"
-        ],
-        "synonyms": [
-          "uncertain",
-          "reluctant",
-          "indecisive"
-        ],
-        "derivatives": [
-          "hesitation (noun)",
-          "hesitantly (adverb)",
-          "hesitate (verb)"
-        ]
+        "definition": "easy to remember and pleasant",
+        "example": "The song has a catchy tune.",
+        "transcription": "/ˈkætʃi/"
       },
       "B2": {
-        "id": "en:mammalian:adjective",
-        "word": "mammalian",
+        "id": "en:competitive:adjective",
+        "word": "competitive",
         "pos": "adjective",
-        "definition": "Relating to mammals, who generally possess very limited healing powers.",
-        "example": "Mammalian skin lacks the blastema-forming capacity of amphibians.",
-        "transcription": "/məˈmeɪl.jən/",
-        "emoji": "🐾"
+        "definition": "relating to or characterized by rivalry; offered at prices that compare favorably with rivals",
+        "example": "To remain competitive, local manufacturers adopted automation technologies across their assembly lines.",
+        "transcription": "/kəmˈpet.ɪ.tɪv/",
+        "emoji": "🏆",
+        "antonyms": [
+          "cooperative",
+          "uncompetitive"
+        ],
+        "synonyms": [
+          "ambitious",
+          "aggressive",
+          "rivalrous"
+        ],
+        "derivatives": [
+          "compete (verb)",
+          "competitively (adverb)",
+          "competitiveness (noun)"
+        ]
       },
       "C1": {
         "id": "en:unspoken:adjective",
@@ -1521,59 +1536,60 @@
     },
     "2028-03-17": {
       "A1": {
-        "id": "en:sunny:adjective",
-        "word": "sunny",
+        "id": "en:rich:adjective",
+        "word": "rich",
         "pos": "adjective",
-        "definition": "bright with light from sun",
-        "example": "It is a sunny day outside.",
-        "transcription": "/ˈsʌn.i/",
-        "emoji": "☀️",
+        "definition": "having a lot of money or valuable possessions",
+        "example": "A rich man bought a boat.",
+        "transcription": "/rɪtʃ/",
+        "emoji": "💰",
         "antonyms": [
-          "cloudy",
-          "rainy"
+          "poor"
         ]
       },
       "A2": {
-        "id": "en:temporary:adjective",
-        "word": "temporary",
+        "id": "en:amused:adjective",
+        "word": "amused",
         "pos": "adjective",
-        "definition": "Lasting for only a limited period of time.",
-        "example": "They found temporary accommodation while traveling.",
-        "transcription": "/ˈtem.pər.ər.i/",
-        "emoji": "⏳",
+        "definition": "Finding something funny and entertaining.",
+        "example": "The funny video kept us amused for hours.",
+        "transcription": "/əˈmjuːzd/",
+        "emoji": "😄",
         "antonyms": [
-          "permanent"
+          "bored"
         ]
       },
       "B1": {
-        "id": "en:monosyllabic:adjective",
-        "word": "monosyllabic",
+        "id": "en:hesitant:adjective",
+        "word": "hesitant",
         "pos": "adjective",
-        "definition": "Consisting of one syllable (often used to describe short, unhelpful answers).",
-        "example": "He gave a monosyllabic reply when I asked how his day was.",
-        "transcription": "/ˌmɒnəʊsɪˈlabɪk/",
-        "emoji": "🔤",
+        "definition": "Tentative, unsure, or slow in acting or speaking due to uncertainty.",
+        "example": "She was hesitant to answer the question because she lacked complete confidence.",
+        "transcription": "/ˈhez.ɪ.tənt/",
+        "emoji": "😟",
+        "antonyms": [
+          "decisive",
+          "confident"
+        ],
+        "synonyms": [
+          "uncertain",
+          "reluctant",
+          "indecisive"
+        ],
         "derivatives": [
-          "monosyllable (noun)"
+          "hesitation (noun)",
+          "hesitantly (adverb)",
+          "hesitate (verb)"
         ]
       },
       "B2": {
-        "id": "en:unconvincing:adjective",
-        "word": "unconvincing",
+        "id": "en:mammalian:adjective",
+        "word": "mammalian",
         "pos": "adjective",
-        "definition": "failing to make someone believe that something is true, plausible, or valid",
-        "example": "His explanation for missing the financial deadline was deemed unconvincing by executive board members.",
-        "transcription": "/ˌʌn.kənˈvɪn.sɪŋ/",
-        "emoji": "🗣️",
-        "antonyms": [
-          "convincing",
-          "persuasive"
-        ],
-        "synonyms": [
-          "weak",
-          "flawed",
-          "specious"
-        ]
+        "definition": "Relating to mammals, who generally possess very limited healing powers.",
+        "example": "Mammalian skin lacks the blastema-forming capacity of amphibians.",
+        "transcription": "/məˈmeɪl.jən/",
+        "emoji": "🐾"
       },
       "C1": {
         "id": "en:dejected:adjective",
@@ -1609,25 +1625,115 @@
     },
     "2028-03-18": {
       "A1": {
-        "id": "en:hard:adjective",
-        "word": "hard",
+        "id": "en:few:adjective",
+        "word": "few",
         "pos": "adjective",
-        "definition": "solid and firm, not soft",
-        "example": "The bed was too hard to sleep on.",
-        "transcription": "/hɑːd/",
-        "emoji": "🪨",
+        "definition": "a small number of people or things",
+        "example": "Few people came to the party.",
+        "transcription": "/fjuː/",
+        "emoji": "🔢",
         "antonyms": [
-          "soft"
+          "many"
         ]
       },
       "A2": {
-        "id": "en:humid:adjective",
-        "word": "humid",
+        "id": "en:certain:adjective",
+        "word": "certain",
         "pos": "adjective",
-        "definition": "Having a high level of water vapor in the atmosphere.",
-        "example": "The weather here is very hot and humid.",
-        "transcription": "/ˈhjuːmɪd/",
-        "emoji": "💦"
+        "definition": "Having no doubt or knowing exactly that something is true, or known to be true, correct, or real.",
+        "example": "Are you certain about the time?",
+        "transcription": "/ˈsɜːrtn/",
+        "emoji": "🎯"
+      },
+      "B1": {
+        "id": "en:monosyllabic:adjective",
+        "word": "monosyllabic",
+        "pos": "adjective",
+        "definition": "Consisting of one syllable (often used to describe short, unhelpful answers).",
+        "example": "He gave a monosyllabic reply when I asked how his day was.",
+        "transcription": "/ˌmɒnəʊsɪˈlabɪk/",
+        "emoji": "🔤",
+        "derivatives": [
+          "monosyllable (noun)"
+        ]
+      },
+      "B2": {
+        "id": "en:unconvincing:adjective",
+        "word": "unconvincing",
+        "pos": "adjective",
+        "definition": "failing to make someone believe that something is true, plausible, or valid",
+        "example": "His explanation for missing the financial deadline was deemed unconvincing by executive board members.",
+        "transcription": "/ˌʌn.kənˈvɪn.sɪŋ/",
+        "emoji": "🗣️",
+        "antonyms": [
+          "convincing",
+          "persuasive"
+        ],
+        "synonyms": [
+          "weak",
+          "flawed",
+          "specious"
+        ]
+      },
+      "C1": {
+        "id": "en:indisputable:adjective",
+        "word": "indisputable",
+        "pos": "adjective",
+        "definition": "Unable to be challenged or denied; incontrovertible and unquestionably true.",
+        "example": "DNA evidence provided indisputable proof that led to the exoneration of a wrongfully convicted individual.",
+        "transcription": "/ˌɪn.dɪˈspjuː.tə.bəl/",
+        "emoji": "✅",
+        "antonyms": [
+          "questionable",
+          "dubious",
+          "disputable"
+        ],
+        "synonyms": [
+          "undeniable",
+          "incontrovertible",
+          "unquestionable"
+        ],
+        "derivatives": [
+          "indisputability (noun)"
+        ]
+      },
+      "C2": {
+        "id": "en:contradictory:adjective",
+        "word": "contradictory",
+        "pos": "adjective",
+        "definition": "containing statements that do not agree",
+        "example": "His answers were contradictory.",
+        "transcription": "/ˌkɒn.trəˈdɪk.tər.i/",
+        "emoji": "↔️",
+        "antonyms": [
+          "consistent"
+        ]
+      }
+    },
+    "2028-03-19": {
+      "A1": {
+        "id": "en:late:adjective",
+        "word": "late",
+        "pos": "adjective",
+        "definition": "happening after the usual time",
+        "example": "Do not arrive late class.",
+        "transcription": "/leɪt/",
+        "emoji": "🌇",
+        "antonyms": [
+          "early"
+        ]
+      },
+      "A2": {
+        "id": "en:following:adjective",
+        "word": "following",
+        "pos": "adjective",
+        "definition": "coming next after something",
+        "example": "The following day was sunny.",
+        "transcription": "/ˈfɒl.əʊ.ɪŋ/",
+        "emoji": "⏭️",
+        "antonyms": [
+          "previous"
+        ]
       },
       "B1": {
         "id": "en:humble:adjective",
@@ -1675,63 +1781,62 @@
         ]
       },
       "C1": {
-        "id": "en:indisputable:adjective",
-        "word": "indisputable",
+        "id": "en:immense:adjective",
+        "word": "immense",
         "pos": "adjective",
-        "definition": "Unable to be challenged or denied; incontrovertible and unquestionably true.",
-        "example": "DNA evidence provided indisputable proof that led to the exoneration of a wrongfully convicted individual.",
-        "transcription": "/ˌɪn.dɪˈspjuː.tə.bəl/",
-        "emoji": "✅",
+        "definition": "Extremely large, vast, or great, especially in scale, degree, or physical measurement.",
+        "example": "The new hydroelectric dam generated immense power, providing clean energy to millions of households across the province.",
+        "transcription": "/ɪˈmens/",
+        "emoji": "🏔️",
         "antonyms": [
-          "questionable",
-          "dubious",
-          "disputable"
+          "minute",
+          "tiny",
+          "infinitesimal"
         ],
         "synonyms": [
-          "undeniable",
-          "incontrovertible",
-          "unquestionable"
+          "colossal",
+          "vast",
+          "monumental"
         ],
         "derivatives": [
-          "indisputability (noun)"
+          "immenseness (noun)",
+          "immensity (noun)"
         ]
       },
       "C2": {
-        "id": "en:contradictory:adjective",
-        "word": "contradictory",
+        "id": "en:dated:adjective",
+        "word": "dated",
         "pos": "adjective",
-        "definition": "containing statements that do not agree",
-        "example": "His answers were contradictory.",
-        "transcription": "/ˌkɒn.trəˈdɪk.tər.i/",
-        "emoji": "↔️",
+        "definition": "old-fashioned and no longer modern",
+        "example": "The kitchen looks dated.",
+        "transcription": "/ˈdeɪ.tɪd/",
+        "emoji": "📅",
         "antonyms": [
-          "consistent"
+          "modern"
         ]
       }
     },
-    "2028-03-19": {
+    "2028-03-20": {
       "A1": {
-        "id": "en:rich:adjective",
-        "word": "rich",
+        "id": "en:own:adjective",
+        "word": "own",
         "pos": "adjective",
-        "definition": "having a lot of money or valuable possessions",
-        "example": "A rich man bought a boat.",
-        "transcription": "/rɪtʃ/",
-        "emoji": "💰",
-        "antonyms": [
-          "poor"
-        ]
+        "definition": "belonging to oneself or itself",
+        "example": "He has his own room now.",
+        "transcription": "/əʊn/",
+        "emoji": "🔑"
       },
       "A2": {
-        "id": "en:thankful:adjective",
-        "word": "thankful",
+        "id": "en:content:adjective",
+        "word": "content",
         "pos": "adjective",
-        "definition": "Pleased and relieved about something good.",
-        "example": "We are thankful that everyone arrived safely.",
-        "transcription": "/ˈθæŋk.fəl/",
-        "emoji": "🙏",
+        "definition": "Happy and satisfied with your situation.",
+        "example": "She felt peaceful and content at home.",
+        "transcription": "/kənˈtent/",
+        "emoji": "😊",
         "antonyms": [
-          "ungrateful"
+          "unhappy",
+          "discontented"
         ]
       },
       "B1": {
@@ -1774,96 +1879,6 @@
         ]
       },
       "C1": {
-        "id": "en:immense:adjective",
-        "word": "immense",
-        "pos": "adjective",
-        "definition": "Extremely large, vast, or great, especially in scale, degree, or physical measurement.",
-        "example": "The new hydroelectric dam generated immense power, providing clean energy to millions of households across the province.",
-        "transcription": "/ɪˈmens/",
-        "emoji": "🏔️",
-        "antonyms": [
-          "minute",
-          "tiny",
-          "infinitesimal"
-        ],
-        "synonyms": [
-          "colossal",
-          "vast",
-          "monumental"
-        ],
-        "derivatives": [
-          "immenseness (noun)",
-          "immensity (noun)"
-        ]
-      },
-      "C2": {
-        "id": "en:dated:adjective",
-        "word": "dated",
-        "pos": "adjective",
-        "definition": "old-fashioned and no longer modern",
-        "example": "The kitchen looks dated.",
-        "transcription": "/ˈdeɪ.tɪd/",
-        "emoji": "📅",
-        "antonyms": [
-          "modern"
-        ]
-      }
-    },
-    "2028-03-20": {
-      "A1": {
-        "id": "en:public:adjective",
-        "word": "public",
-        "pos": "adjective",
-        "definition": "open to or shared by all people in a community",
-        "example": "This is a public park.",
-        "transcription": "/ˈpʌb.lɪk/",
-        "emoji": "🌐",
-        "antonyms": [
-          "private"
-        ]
-      },
-      "A2": {
-        "id": "en:cute:adjective",
-        "word": "cute",
-        "pos": "adjective",
-        "definition": "Attractive and charming, especially young or small.",
-        "example": "What a cute little puppy you have!",
-        "transcription": "/kjuːt/",
-        "emoji": "🥺"
-      },
-      "B1": {
-        "id": "en:committed:adjective",
-        "word": "committed",
-        "pos": "adjective",
-        "definition": "Dedicated and loyally pledged to a cause, job, relationship, or long-term objective.",
-        "example": "Our team remains fully committed to assisting relocating families through every step of transition.",
-        "transcription": "/kəˈmɪt.ɪd/",
-        "emoji": "🤝",
-        "antonyms": [
-          "uncommitted"
-        ],
-        "synonyms": [
-          "dedicated",
-          "devoted"
-        ],
-        "derivatives": [
-          "commitment (noun)",
-          "commit (verb)"
-        ]
-      },
-      "B2": {
-        "id": "en:linguistic:adjective",
-        "word": "linguistic",
-        "pos": "adjective",
-        "definition": "Relating to language, grammar, dialects, or the scientific study of linguistics.",
-        "example": "Our linguistic identity is deeply intertwined with our subconscious sense of cultural belonging.",
-        "transcription": "/lɪŋˈgwɪstɪk/",
-        "emoji": "🗣️",
-        "derivatives": [
-          "lingua (noun)"
-        ]
-      },
-      "C1": {
         "id": "en:patent-pending:adjective",
         "word": "patent-pending",
         "pos": "adjective",
@@ -1896,68 +1911,59 @@
     },
     "2028-03-21": {
       "A1": {
-        "id": "en:quiet:adjective",
-        "word": "quiet",
+        "id": "en:sure:adjective",
+        "word": "sure",
         "pos": "adjective",
-        "definition": "making little or no noise",
-        "example": "Please be quiet in the library.",
-        "transcription": "/ˈkwaɪ.ət/",
-        "emoji": "🤫",
+        "definition": "feeling confident in the truth of something",
+        "example": "I am sure of my answer.",
+        "transcription": "/ʃɔː/",
+        "emoji": "👍",
         "antonyms": [
-          "loud",
-          "noisy"
+          "unsure"
         ]
       },
       "A2": {
-        "id": "en:depressed:adjective",
-        "word": "depressed",
+        "id": "en:temporary:adjective",
+        "word": "temporary",
         "pos": "adjective",
-        "definition": "Very sad and lacking hope for long.",
-        "example": "He felt depressed after losing his job.",
-        "transcription": "/dɪˈprest/",
-        "emoji": "😞",
+        "definition": "Lasting for only a limited period of time.",
+        "example": "They found temporary accommodation while traveling.",
+        "transcription": "/ˈtem.pər.ər.i/",
+        "emoji": "⏳",
         "antonyms": [
-          "cheerful",
-          "happy"
+          "permanent"
         ]
       },
       "B1": {
-        "id": "en:worthwhile:adjective",
-        "word": "worthwhile",
+        "id": "en:committed:adjective",
+        "word": "committed",
         "pos": "adjective",
-        "definition": "worth the time, money, or effort spent; rewarding",
-        "example": "Learning local cultural customs is a worthwhile investment for international residents.",
-        "transcription": "/ˌwɜːθˈwaɪl/",
-        "emoji": "🌟",
+        "definition": "Dedicated and loyally pledged to a cause, job, relationship, or long-term objective.",
+        "example": "Our team remains fully committed to assisting relocating families through every step of transition.",
+        "transcription": "/kəˈmɪt.ɪd/",
+        "emoji": "🤝",
         "antonyms": [
-          "worthless",
-          "pointless"
+          "uncommitted"
         ],
         "synonyms": [
-          "rewarding",
-          "valuable",
-          "beneficial"
+          "dedicated",
+          "devoted"
         ],
         "derivatives": [
-          "worthwhileness (noun)"
+          "commitment (noun)",
+          "commit (verb)"
         ]
       },
       "B2": {
-        "id": "en:flustered:adjective",
-        "word": "flustered",
+        "id": "en:linguistic:adjective",
+        "word": "linguistic",
         "pos": "adjective",
-        "definition": "agitated, confused, or nervous, especially as a result of being rushed or overwhelmed",
-        "example": "She became flustered during the presentation when technical difficulties interrupted her prepared slides.",
-        "transcription": "/ˈflʌs.təd/",
-        "emoji": "💡",
-        "antonyms": [
-          "calm",
-          "composed"
-        ],
-        "synonyms": [
-          "agitated",
-          "flurried",
-          "rattled"
+        "definition": "Relating to language, grammar, dialects, or the scientific study of linguistics.",
+        "example": "Our linguistic identity is deeply intertwined with our subconscious sense of cultural belonging.",
+        "transcription": "/lɪŋˈgwɪstɪk/",
+        "emoji": "🗣️",
+        "derivatives": [
+          "lingua (noun)"
         ]
       },
       "C1": {
@@ -2004,28 +2010,123 @@
     },
     "2028-03-22": {
       "A1": {
-        "id": "en:great:adjective",
-        "word": "great",
+        "id": "en:left:adjective",
+        "word": "left",
         "pos": "adjective",
-        "definition": "very good or remarkable in quality",
-        "example": "We had a great time today.",
-        "transcription": "/ɡreɪt/",
-        "emoji": "🌟",
+        "definition": "on the side of your body where your heart is",
+        "example": "He broke his left arm.",
+        "transcription": "/ˈlɛft/",
+        "emoji": "⬅️",
         "antonyms": [
-          "terrible",
-          "bad"
+          "right"
         ]
       },
       "A2": {
-        "id": "en:industrial:adjective",
-        "word": "industrial",
+        "id": "en:humid:adjective",
+        "word": "humid",
         "pos": "adjective",
-        "definition": "Connected with factories and manufacturing.",
-        "example": "Many workers commute to the industrial area.",
-        "transcription": "/ɪnˈdʌs.tri.əl/",
-        "emoji": "🏭",
+        "definition": "Having a high level of water vapor in the atmosphere.",
+        "example": "The weather here is very hot and humid.",
+        "transcription": "/ˈhjuːmɪd/",
+        "emoji": "💦"
+      },
+      "B1": {
+        "id": "en:worthwhile:adjective",
+        "word": "worthwhile",
+        "pos": "adjective",
+        "definition": "worth the time, money, or effort spent; rewarding",
+        "example": "Learning local cultural customs is a worthwhile investment for international residents.",
+        "transcription": "/ˌwɜːθˈwaɪl/",
+        "emoji": "🌟",
         "antonyms": [
-          "residential"
+          "worthless",
+          "pointless"
+        ],
+        "synonyms": [
+          "rewarding",
+          "valuable",
+          "beneficial"
+        ],
+        "derivatives": [
+          "worthwhileness (noun)"
+        ]
+      },
+      "B2": {
+        "id": "en:flustered:adjective",
+        "word": "flustered",
+        "pos": "adjective",
+        "definition": "agitated, confused, or nervous, especially as a result of being rushed or overwhelmed",
+        "example": "She became flustered during the presentation when technical difficulties interrupted her prepared slides.",
+        "transcription": "/ˈflʌs.təd/",
+        "emoji": "💡",
+        "antonyms": [
+          "calm",
+          "composed"
+        ],
+        "synonyms": [
+          "agitated",
+          "flurried",
+          "rattled"
+        ]
+      },
+      "C1": {
+        "id": "en:illusory:adjective",
+        "word": "illusory",
+        "pos": "adjective",
+        "definition": "Based on or producing an illusion; deceptive or misleading.",
+        "example": "Short-term economic gains proved entirely illusory when long-term structural debt triggered severe national financial insolvency.",
+        "transcription": "/ɪˈluː.sər.i/",
+        "emoji": "🪞",
+        "antonyms": [
+          "real",
+          "genuine",
+          "tangible"
+        ],
+        "synonyms": [
+          "deceptive",
+          "misleading",
+          "chimerical"
+        ],
+        "derivatives": [
+          "illusion (noun)"
+        ]
+      },
+      "C2": {
+        "id": "en:uninhabited:adjective",
+        "word": "uninhabited",
+        "pos": "adjective",
+        "definition": "with no people living there",
+        "example": "They found an uninhabited island.",
+        "transcription": "/ˌʌn.ɪnˈhæb.ɪ.tɪd/",
+        "emoji": "🏝️",
+        "antonyms": [
+          "populated"
+        ]
+      }
+    },
+    "2028-03-23": {
+      "A1": {
+        "id": "en:hot:adjective",
+        "word": "hot",
+        "pos": "adjective",
+        "definition": "having high temperature heat",
+        "example": "Drink this hot tea now.",
+        "transcription": "/hɒt/",
+        "emoji": "🔥",
+        "antonyms": [
+          "cold"
+        ]
+      },
+      "A2": {
+        "id": "en:thankful:adjective",
+        "word": "thankful",
+        "pos": "adjective",
+        "definition": "Pleased and relieved about something good.",
+        "example": "We are thankful that everyone arrived safely.",
+        "transcription": "/ˈθæŋk.fəl/",
+        "emoji": "🙏",
+        "antonyms": [
+          "ungrateful"
         ]
       },
       "B1": {
@@ -2070,98 +2171,6 @@
         ]
       },
       "C1": {
-        "id": "en:illusory:adjective",
-        "word": "illusory",
-        "pos": "adjective",
-        "definition": "Based on or producing an illusion; deceptive or misleading.",
-        "example": "Short-term economic gains proved entirely illusory when long-term structural debt triggered severe national financial insolvency.",
-        "transcription": "/ɪˈluː.sər.i/",
-        "emoji": "🪞",
-        "antonyms": [
-          "real",
-          "genuine",
-          "tangible"
-        ],
-        "synonyms": [
-          "deceptive",
-          "misleading",
-          "chimerical"
-        ],
-        "derivatives": [
-          "illusion (noun)"
-        ]
-      },
-      "C2": {
-        "id": "en:uninhabited:adjective",
-        "word": "uninhabited",
-        "pos": "adjective",
-        "definition": "with no people living there",
-        "example": "They found an uninhabited island.",
-        "transcription": "/ˌʌn.ɪnˈhæb.ɪ.tɪd/",
-        "emoji": "🏝️",
-        "antonyms": [
-          "populated"
-        ]
-      }
-    },
-    "2028-03-23": {
-      "A1": {
-        "id": "en:cheap:adjective",
-        "word": "cheap",
-        "pos": "adjective",
-        "definition": "costing only a small amount of money",
-        "example": "Buy cheap apples at the market.",
-        "transcription": "/tʃiːp/",
-        "emoji": "🏷️",
-        "antonyms": [
-          "expensive"
-        ]
-      },
-      "A2": {
-        "id": "en:valuable:adjective",
-        "word": "valuable",
-        "pos": "adjective",
-        "definition": "Worth a lot of money or very useful.",
-        "example": "She kept valuable jewelry in a safe.",
-        "transcription": "/ˈvæl.ju.ə.bəl/",
-        "emoji": "💎",
-        "antonyms": [
-          "worthless"
-        ]
-      },
-      "B1": {
-        "id": "en:down-to-earth:adjective",
-        "word": "down-to-earth",
-        "pos": "adjective",
-        "definition": "Practical, realistic, and unpretentious in character and everyday behavior.",
-        "example": "Despite his wealth and fame, he remains a very down-to-earth person.",
-        "transcription": "/ˌdaʊn.tuˈɜːθ/",
-        "emoji": "🌱",
-        "antonyms": [
-          "pretentious"
-        ],
-        "synonyms": [
-          "practical",
-          "unpretentious"
-        ]
-      },
-      "B2": {
-        "id": "en:neurological:adjective",
-        "word": "neurological",
-        "pos": "adjective",
-        "definition": "relating to the anatomy, functions, and organic disorders of nerves and the nervous system",
-        "example": "The specialist conducted comprehensive neurological examinations to evaluate memory loss following the head injury.",
-        "transcription": "/ˌnjʊə.rəˈlɒdʒ.ɪ.kəl/",
-        "emoji": "🧠",
-        "synonyms": [
-          "neural",
-          "nervous-system"
-        ],
-        "derivatives": [
-          "neurology (noun)"
-        ]
-      },
-      "C1": {
         "id": "en:planetary:adjective",
         "word": "planetary",
         "pos": "adjective",
@@ -2197,25 +2206,113 @@
     },
     "2028-03-24": {
       "A1": {
-        "id": "en:feel:adjective",
-        "word": "feel",
+        "id": "en:lazy:adjective",
+        "word": "lazy",
         "pos": "adjective",
-        "definition": "having a physical or emotional feeling",
-        "example": "I feel happy today friend.",
-        "transcription": "/fiːl/",
-        "emoji": "🖐️"
+        "definition": "not wanting to work or move",
+        "example": "The lazy dog slept on couch all afternoon.",
+        "transcription": "/ˈleɪ.zi/",
+        "emoji": "🦥",
+        "antonyms": [
+          "hardworking"
+        ]
       },
       "A2": {
-        "id": "en:extreme:adjective",
-        "word": "extreme",
+        "id": "en:cute:adjective",
+        "word": "cute",
         "pos": "adjective",
-        "definition": "Very great in degree or severe.",
-        "example": "They experienced extreme cold on mountain.",
-        "transcription": "/ɪkˈstriːm/",
-        "emoji": "💥",
+        "definition": "Attractive and charming, especially young or small.",
+        "example": "What a cute little puppy you have!",
+        "transcription": "/kjuːt/",
+        "emoji": "🥺"
+      },
+      "B1": {
+        "id": "en:down-to-earth:adjective",
+        "word": "down-to-earth",
+        "pos": "adjective",
+        "definition": "Practical, realistic, and unpretentious in character and everyday behavior.",
+        "example": "Despite his wealth and fame, he remains a very down-to-earth person.",
+        "transcription": "/ˌdaʊn.tuˈɜːθ/",
+        "emoji": "🌱",
         "antonyms": [
-          "moderate",
-          "mild"
+          "pretentious"
+        ],
+        "synonyms": [
+          "practical",
+          "unpretentious"
+        ]
+      },
+      "B2": {
+        "id": "en:neurological:adjective",
+        "word": "neurological",
+        "pos": "adjective",
+        "definition": "relating to the anatomy, functions, and organic disorders of nerves and the nervous system",
+        "example": "The specialist conducted comprehensive neurological examinations to evaluate memory loss following the head injury.",
+        "transcription": "/ˌnjʊə.rəˈlɒdʒ.ɪ.kəl/",
+        "emoji": "🧠",
+        "synonyms": [
+          "neural",
+          "nervous-system"
+        ],
+        "derivatives": [
+          "neurology (noun)"
+        ]
+      },
+      "C1": {
+        "id": "en:deep-seated:adjective",
+        "word": "deep-seated",
+        "pos": "adjective",
+        "definition": "firmly established at a deep level and difficult to alter or dismantle",
+        "example": "Overcoming deep-seated cultural prejudices requires sustained community education and inclusive dialogue.",
+        "transcription": "/ˌdiːp ˈsiː.tɪd/",
+        "emoji": "⚓",
+        "antonyms": [
+          "superficial"
+        ],
+        "synonyms": [
+          "entrenched",
+          "ingrained",
+          "deep-rooted"
+        ]
+      },
+      "C2": {
+        "id": "en:analogous:adjective",
+        "word": "analogous",
+        "pos": "adjective",
+        "definition": "similar in some way",
+        "example": "The two systems are analogous in structure.",
+        "transcription": "/əˈnæl.ə.gəs/",
+        "emoji": "🔗",
+        "antonyms": [
+          "different"
+        ]
+      }
+    },
+    "2028-03-25": {
+      "A1": {
+        "id": "en:kind:adjective",
+        "word": "kind",
+        "pos": "adjective",
+        "definition": "helpful and caring toward others",
+        "example": "The kind teacher helped the child.",
+        "transcription": "/kaɪnd/",
+        "emoji": "❤️",
+        "antonyms": [
+          "unkind",
+          "mean"
+        ]
+      },
+      "A2": {
+        "id": "en:depressed:adjective",
+        "word": "depressed",
+        "pos": "adjective",
+        "definition": "Very sad and lacking hope for long.",
+        "example": "He felt depressed after losing his job.",
+        "transcription": "/dɪˈprest/",
+        "emoji": "😞",
+        "antonyms": [
+          "cheerful",
+          "happy"
         ]
       },
       "B1": {
@@ -2259,94 +2356,6 @@
         ]
       },
       "C1": {
-        "id": "en:deep-seated:adjective",
-        "word": "deep-seated",
-        "pos": "adjective",
-        "definition": "firmly established at a deep level and difficult to alter or dismantle",
-        "example": "Overcoming deep-seated cultural prejudices requires sustained community education and inclusive dialogue.",
-        "transcription": "/ˌdiːp ˈsiː.tɪd/",
-        "emoji": "⚓",
-        "antonyms": [
-          "superficial"
-        ],
-        "synonyms": [
-          "entrenched",
-          "ingrained",
-          "deep-rooted"
-        ]
-      },
-      "C2": {
-        "id": "en:analogous:adjective",
-        "word": "analogous",
-        "pos": "adjective",
-        "definition": "similar in some way",
-        "example": "The two systems are analogous in structure.",
-        "transcription": "/əˈnæl.ə.gəs/",
-        "emoji": "🔗",
-        "antonyms": [
-          "different"
-        ]
-      }
-    },
-    "2028-03-25": {
-      "A1": {
-        "id": "en:colorful:adjective",
-        "word": "colorful",
-        "pos": "adjective",
-        "definition": "having many different bright colors",
-        "example": "She wore a colorful summer dress.",
-        "transcription": "/ˈkʌl.ə.fəl/",
-        "emoji": "🌈",
-        "antonyms": [
-          "colorless"
-        ]
-      },
-      "A2": {
-        "id": "en:inconvenient:adjective",
-        "word": "inconvenient",
-        "pos": "adjective",
-        "definition": "Causing trouble, difficulty, or delay.",
-        "example": "The road closure was very inconvenient.",
-        "transcription": "/ˌɪn.kənˈviː.ni.ənt/",
-        "emoji": "👎",
-        "antonyms": [
-          "convenient"
-        ]
-      },
-      "B1": {
-        "id": "en:unrealistic:adjective",
-        "word": "unrealistic",
-        "pos": "adjective",
-        "definition": "Not showing or considering things as they are in reality; impractical.",
-        "example": "Expecting to learn a new language fluently in a week is unrealistic.",
-        "transcription": "/ˌʌn.rɪəˈlɪs.tɪk/",
-        "emoji": "💭",
-        "antonyms": [
-          "realistic",
-          "practical"
-        ],
-        "synonyms": [
-          "impractical",
-          "fanciful",
-          "unreachable"
-        ],
-        "derivatives": [
-          "unrealistically (adverb)"
-        ]
-      },
-      "B2": {
-        "id": "en:contextual:adjective",
-        "word": "contextual",
-        "pos": "adjective",
-        "definition": "Depending on the surrounding environment or specific situation.",
-        "example": "The meaning of primate gestures is highly contextual and fluid.",
-        "transcription": "/ˌkɑnˈtɛksˌtʃuəl/",
-        "emoji": "🧭",
-        "derivatives": [
-          "context (noun)"
-        ]
-      },
-      "C1": {
         "id": "en:transcendent:adjective",
         "word": "transcendent",
         "pos": "adjective",
@@ -2385,25 +2394,116 @@
     },
     "2028-03-26": {
       "A1": {
-        "id": "en:hot:adjective",
-        "word": "hot",
+        "id": "en:proud:adjective",
+        "word": "proud",
         "pos": "adjective",
-        "definition": "having high temperature heat",
-        "example": "Drink this hot tea now.",
-        "transcription": "/hɒt/",
-        "emoji": "🔥",
+        "definition": "feeling deep pleasure for achievements",
+        "example": "His parents were proud of him.",
+        "transcription": "/praʊd/",
+        "emoji": "🦚",
         "antonyms": [
-          "cold"
+          "ashamed"
         ]
       },
       "A2": {
-        "id": "en:tourist:adjective",
-        "word": "tourist",
+        "id": "en:industrial:adjective",
+        "word": "industrial",
         "pos": "adjective",
-        "definition": "Designed for or frequented by people visiting for pleasure.",
-        "example": "The town center has many tourist shops.",
-        "transcription": "/ˈtʊə.rɪst/",
-        "emoji": "📸"
+        "definition": "Connected with factories and manufacturing.",
+        "example": "Many workers commute to the industrial area.",
+        "transcription": "/ɪnˈdʌs.tri.əl/",
+        "emoji": "🏭",
+        "antonyms": [
+          "residential"
+        ]
+      },
+      "B1": {
+        "id": "en:unrealistic:adjective",
+        "word": "unrealistic",
+        "pos": "adjective",
+        "definition": "Not showing or considering things as they are in reality; impractical.",
+        "example": "Expecting to learn a new language fluently in a week is unrealistic.",
+        "transcription": "/ˌʌn.rɪəˈlɪs.tɪk/",
+        "emoji": "💭",
+        "antonyms": [
+          "realistic",
+          "practical"
+        ],
+        "synonyms": [
+          "impractical",
+          "fanciful",
+          "unreachable"
+        ],
+        "derivatives": [
+          "unrealistically (adverb)"
+        ]
+      },
+      "B2": {
+        "id": "en:contextual:adjective",
+        "word": "contextual",
+        "pos": "adjective",
+        "definition": "Depending on the surrounding environment or specific situation.",
+        "example": "The meaning of primate gestures is highly contextual and fluid.",
+        "transcription": "/ˌkɑnˈtɛksˌtʃuəl/",
+        "emoji": "🧭",
+        "derivatives": [
+          "context (noun)"
+        ]
+      },
+      "C1": {
+        "id": "en:autoimmune:adjective",
+        "word": "autoimmune",
+        "pos": "adjective",
+        "definition": "relating to disease caused by antibodies attacking the body's own tissues",
+        "example": "Patients with autoimmune disorders require continuous specialized medical supervision.",
+        "transcription": "/ˌɔː.təʊ.ɪˈmjuːn/",
+        "emoji": "🩺",
+        "synonyms": [
+          "self-immunizing",
+          "immunological"
+        ],
+        "derivatives": [
+          "autoimmunity (noun)"
+        ]
+      },
+      "C2": {
+        "id": "en:ignorant:adjective",
+        "word": "ignorant",
+        "pos": "adjective",
+        "definition": "not knowing about something",
+        "example": "He was ignorant of the new rules.",
+        "transcription": "/ˈɪg.nər.ənt/",
+        "emoji": "🙈",
+        "antonyms": [
+          "informed"
+        ]
+      }
+    },
+    "2028-03-27": {
+      "A1": {
+        "id": "en:correct:adjective",
+        "word": "correct",
+        "pos": "adjective",
+        "definition": "free from errors or mistakes; right",
+        "example": "Her answer was correct.",
+        "transcription": "/kəˈrekt/",
+        "emoji": "✅",
+        "antonyms": [
+          "incorrect",
+          "wrong"
+        ]
+      },
+      "A2": {
+        "id": "en:valuable:adjective",
+        "word": "valuable",
+        "pos": "adjective",
+        "definition": "Worth a lot of money or very useful.",
+        "example": "She kept valuable jewelry in a safe.",
+        "transcription": "/ˈvæl.ju.ə.bəl/",
+        "emoji": "💎",
+        "antonyms": [
+          "worthless"
+        ]
       },
       "B1": {
         "id": "en:luxurious:adjective",
@@ -2447,94 +2547,6 @@
         ]
       },
       "C1": {
-        "id": "en:autoimmune:adjective",
-        "word": "autoimmune",
-        "pos": "adjective",
-        "definition": "relating to disease caused by antibodies attacking the body's own tissues",
-        "example": "Patients with autoimmune disorders require continuous specialized medical supervision.",
-        "transcription": "/ˌɔː.təʊ.ɪˈmjuːn/",
-        "emoji": "🩺",
-        "synonyms": [
-          "self-immunizing",
-          "immunological"
-        ],
-        "derivatives": [
-          "autoimmunity (noun)"
-        ]
-      },
-      "C2": {
-        "id": "en:ignorant:adjective",
-        "word": "ignorant",
-        "pos": "adjective",
-        "definition": "not knowing about something",
-        "example": "He was ignorant of the new rules.",
-        "transcription": "/ˈɪg.nər.ənt/",
-        "emoji": "🙈",
-        "antonyms": [
-          "informed"
-        ]
-      }
-    },
-    "2028-03-27": {
-      "A1": {
-        "id": "en:glad:adjective",
-        "word": "glad",
-        "pos": "adjective",
-        "definition": "feeling pleased and happy",
-        "example": "I am glad you came today.",
-        "transcription": "/ɡlæd/",
-        "emoji": "😊",
-        "antonyms": [
-          "sad",
-          "sorry"
-        ]
-      },
-      "A2": {
-        "id": "en:bald:adjective",
-        "word": "bald",
-        "pos": "adjective",
-        "definition": "Having little or no hair on the head.",
-        "example": "My uncle went bald in his thirties.",
-        "transcription": "/bɔːld/",
-        "emoji": "👨‍🦲",
-        "antonyms": [
-          "hairy"
-        ]
-      },
-      "B1": {
-        "id": "en:left-hand:adjective",
-        "word": "left-hand",
-        "pos": "adjective",
-        "definition": "on the left side",
-        "example": "Use the left-hand door.",
-        "transcription": "/ˌleftˈhænd/",
-        "emoji": "⬅️",
-        "antonyms": [
-          "right-hand"
-        ]
-      },
-      "B2": {
-        "id": "en:captivating:adjective",
-        "word": "captivating",
-        "pos": "adjective",
-        "definition": "capable of attracting and holding interest or charm through elegance or beauty",
-        "example": "Her captivating performance on stage earned a standing ovation from the enthralled theater audience.",
-        "transcription": "/ˈkæp.tɪ.veɪ.tɪŋ/",
-        "emoji": "✨",
-        "antonyms": [
-          "boring",
-          "repulsive"
-        ],
-        "synonyms": [
-          "charming",
-          "enchanting",
-          "alluring"
-        ],
-        "derivatives": [
-          "captivatingly (adverb)"
-        ]
-      },
-      "C1": {
         "id": "en:salient:adjective",
         "word": "salient",
         "pos": "adjective",
@@ -2571,56 +2583,61 @@
     },
     "2028-03-28": {
       "A1": {
-        "id": "en:sure:adjective",
-        "word": "sure",
+        "id": "en:big:adjective",
+        "word": "big",
         "pos": "adjective",
-        "definition": "feeling confident in the truth of something",
-        "example": "I am sure of my answer.",
-        "transcription": "/ʃɔː/",
-        "emoji": "👍",
+        "definition": "large in physical size, extent, or degree",
+        "example": "Think of something big.",
+        "transcription": "/bɪɡ/",
+        "emoji": "🐘",
         "antonyms": [
-          "unsure"
+          "small"
         ]
       },
       "A2": {
-        "id": "en:pregnant:adjective",
-        "word": "pregnant",
+        "id": "en:extreme:adjective",
+        "word": "extreme",
         "pos": "adjective",
-        "definition": "Having a child developing inside the womb.",
-        "example": "My sister is six months pregnant now.",
-        "transcription": "/ˈpreɡ.nənt/",
-        "emoji": "🤰"
+        "definition": "Very great in degree or severe.",
+        "example": "They experienced extreme cold on mountain.",
+        "transcription": "/ɪkˈstriːm/",
+        "emoji": "💥",
+        "antonyms": [
+          "moderate",
+          "mild"
+        ]
       },
       "B1": {
-        "id": "en:overbooked:adjective",
-        "word": "overbooked",
+        "id": "en:left-hand:adjective",
+        "word": "left-hand",
         "pos": "adjective",
-        "definition": "having sold more tickets than available passenger seats",
-        "example": "The flight was overbooked so three volunteers took a later plane.",
-        "transcription": "/ˌəʊ.vəˈbʊkt/",
-        "emoji": "🎟️",
-        "synonyms": [
-          "oversold",
-          "fully reserved"
-        ],
-        "derivatives": [
-          "overbook (verb)"
+        "definition": "on the left side",
+        "example": "Use the left-hand door.",
+        "transcription": "/ˌleftˈhænd/",
+        "emoji": "⬅️",
+        "antonyms": [
+          "right-hand"
         ]
       },
       "B2": {
-        "id": "en:mortified:adjective",
-        "word": "mortified",
+        "id": "en:captivating:adjective",
+        "word": "captivating",
         "pos": "adjective",
-        "definition": "Extremely embarrassed or humiliated.",
-        "example": "She was mortified when she spilled coffee all over the executive's desk.",
-        "transcription": "/ˈmɔː.tɪ.faɪd/",
-        "emoji": "😳",
+        "definition": "capable of attracting and holding interest or charm through elegance or beauty",
+        "example": "Her captivating performance on stage earned a standing ovation from the enthralled theater audience.",
+        "transcription": "/ˈkæp.tɪ.veɪ.tɪŋ/",
+        "emoji": "✨",
         "antonyms": [
-          "delighted"
+          "boring",
+          "repulsive"
         ],
         "synonyms": [
-          "humiliated",
-          "deeply embarrassed"
+          "charming",
+          "enchanting",
+          "alluring"
+        ],
+        "derivatives": [
+          "captivatingly (adverb)"
         ]
       },
       "C1": {
@@ -2669,26 +2686,117 @@
     },
     "2028-03-29": {
       "A1": {
-        "id": "en:easy:adjective",
-        "word": "easy",
+        "id": "en:bad:adjective",
+        "word": "bad",
         "pos": "adjective",
-        "definition": "not difficult to do or understand",
-        "example": "This English test was very easy.",
-        "transcription": "/ˈiː.zi/",
-        "emoji": "🟢",
+        "definition": "of low quality, unpleasant, or harmful",
+        "example": "The bad weather kept us inside.",
+        "transcription": "/bæd/",
+        "emoji": "👎",
         "antonyms": [
-          "difficult",
-          "hard"
+          "good"
         ]
       },
       "A2": {
-        "id": "en:astonished:adjective",
-        "word": "astonished",
+        "id": "en:inconvenient:adjective",
+        "word": "inconvenient",
         "pos": "adjective",
-        "definition": "Very surprised and shocked by something unexpected.",
-        "example": "He was astonished to win first prize.",
-        "transcription": "/əˈstɒn.ɪʃt/",
-        "emoji": "😲"
+        "definition": "Causing trouble, difficulty, or delay.",
+        "example": "The road closure was very inconvenient.",
+        "transcription": "/ˌɪn.kənˈviː.ni.ənt/",
+        "emoji": "👎",
+        "antonyms": [
+          "convenient"
+        ]
+      },
+      "B1": {
+        "id": "en:overbooked:adjective",
+        "word": "overbooked",
+        "pos": "adjective",
+        "definition": "having sold more tickets than available passenger seats",
+        "example": "The flight was overbooked so three volunteers took a later plane.",
+        "transcription": "/ˌəʊ.vəˈbʊkt/",
+        "emoji": "🎟️",
+        "synonyms": [
+          "oversold",
+          "fully reserved"
+        ],
+        "derivatives": [
+          "overbook (verb)"
+        ]
+      },
+      "B2": {
+        "id": "en:mortified:adjective",
+        "word": "mortified",
+        "pos": "adjective",
+        "definition": "Extremely embarrassed or humiliated.",
+        "example": "She was mortified when she spilled coffee all over the executive's desk.",
+        "transcription": "/ˈmɔː.tɪ.faɪd/",
+        "emoji": "😳",
+        "antonyms": [
+          "delighted"
+        ],
+        "synonyms": [
+          "humiliated",
+          "deeply embarrassed"
+        ]
+      },
+      "C1": {
+        "id": "en:opulent:adjective",
+        "word": "opulent",
+        "pos": "adjective",
+        "definition": "Ostentatiously costly and luxurious; wealthy and lavish.",
+        "example": "The ambassador entertained foreign dignitaries in opulent reception halls adorned with gilded mirrors and priceless antique tapestries.",
+        "transcription": "/ˈɒp.jə.lənt/",
+        "emoji": "🏰",
+        "antonyms": [
+          "austere",
+          "spartan",
+          "impoverished"
+        ],
+        "synonyms": [
+          "luxurious",
+          "sumptuous",
+          "palatial"
+        ],
+        "derivatives": [
+          "opulence (noun)"
+        ]
+      },
+      "C2": {
+        "id": "en:predominant:adjective",
+        "word": "predominant",
+        "pos": "adjective",
+        "definition": "most common or most important",
+        "example": "Rice is the predominant crop in the region.",
+        "transcription": "/prɪˈdɒm.ɪ.nənt/",
+        "emoji": "📊",
+        "antonyms": [
+          "minor"
+        ]
+      }
+    },
+    "2028-03-30": {
+      "A1": {
+        "id": "en:pretty:adjective",
+        "word": "pretty",
+        "pos": "adjective",
+        "definition": "pleasant and nice to look at",
+        "example": "She wore a pretty flower dress.",
+        "transcription": "/ˈprɪt.i/",
+        "emoji": "🌺",
+        "antonyms": [
+          "ugly"
+        ]
+      },
+      "A2": {
+        "id": "en:tourist:adjective",
+        "word": "tourist",
+        "pos": "adjective",
+        "definition": "Designed for or frequented by people visiting for pleasure.",
+        "example": "The town center has many tourist shops.",
+        "transcription": "/ˈtʊə.rɪst/",
+        "emoji": "📸"
       },
       "B1": {
         "id": "en:digital:adjective",
@@ -2733,97 +2841,6 @@
         ]
       },
       "C1": {
-        "id": "en:opulent:adjective",
-        "word": "opulent",
-        "pos": "adjective",
-        "definition": "Ostentatiously costly and luxurious; wealthy and lavish.",
-        "example": "The ambassador entertained foreign dignitaries in opulent reception halls adorned with gilded mirrors and priceless antique tapestries.",
-        "transcription": "/ˈɒp.jə.lənt/",
-        "emoji": "🏰",
-        "antonyms": [
-          "austere",
-          "spartan",
-          "impoverished"
-        ],
-        "synonyms": [
-          "luxurious",
-          "sumptuous",
-          "palatial"
-        ],
-        "derivatives": [
-          "opulence (noun)"
-        ]
-      },
-      "C2": {
-        "id": "en:predominant:adjective",
-        "word": "predominant",
-        "pos": "adjective",
-        "definition": "most common or most important",
-        "example": "Rice is the predominant crop in the region.",
-        "transcription": "/prɪˈdɒm.ɪ.nənt/",
-        "emoji": "📊",
-        "antonyms": [
-          "minor"
-        ]
-      }
-    },
-    "2028-03-30": {
-      "A1": {
-        "id": "en:poor:adjective",
-        "word": "poor",
-        "pos": "adjective",
-        "definition": "having little money or few possessions",
-        "example": "The poor family needed fresh food.",
-        "transcription": "/pɔː/",
-        "emoji": "🪙",
-        "antonyms": [
-          "rich"
-        ]
-      },
-      "A2": {
-        "id": "en:anonymous:adjective",
-        "word": "anonymous",
-        "pos": "adjective",
-        "definition": "Not identified by name; of unknown name.",
-        "example": "An anonymous donor gave a million dollars.",
-        "transcription": "/əˈnɒnɪməs/",
-        "emoji": "👤"
-      },
-      "B1": {
-        "id": "en:imperfect:adjective",
-        "word": "imperfect",
-        "pos": "adjective",
-        "definition": "Not faultless or complete; containing flaws or minor defects.",
-        "example": "Human nature is naturally imperfect, so everyone makes occasional mistakes.",
-        "transcription": "/ɪmˈpɜː.fekt/",
-        "emoji": "🧩",
-        "antonyms": [
-          "perfect",
-          "flawless"
-        ],
-        "synonyms": [
-          "flawed",
-          "defective",
-          "faulty"
-        ],
-        "derivatives": [
-          "imperfection (noun)",
-          "imperfectly (adverb)"
-        ]
-      },
-      "B2": {
-        "id": "en:seductive:adjective",
-        "word": "seductive",
-        "pos": "adjective",
-        "definition": "Tempting and attractive; enticing.",
-        "example": "The promise of endless streaming on a rainy evening is extraordinarily seductive.",
-        "transcription": "/sɪˈdʌktɪv/",
-        "emoji": "😍",
-        "antonyms": [
-          "unseductive"
-        ]
-      },
-      "C1": {
         "id": "en:fanatical:adjective",
         "word": "fanatical",
         "pos": "adjective",
@@ -2865,52 +2882,58 @@
     },
     "2028-03-31": {
       "A1": {
-        "id": "en:bright:adjective",
-        "word": "bright",
+        "id": "en:surprised:adjective",
+        "word": "surprised",
         "pos": "adjective",
-        "definition": "giving off much light",
-        "example": "A bright sun shines today.",
-        "transcription": "/braɪt/",
-        "emoji": "💡",
-        "antonyms": [
-          "dark",
-          "dim"
-        ]
+        "definition": "feeling wonder at an unexpected event",
+        "example": "He looked surprised by the gift.",
+        "transcription": "/səˈpraɪzd/",
+        "emoji": "😲"
       },
       "A2": {
-        "id": "en:chubby:adjective",
-        "word": "chubby",
+        "id": "en:bald:adjective",
+        "word": "bald",
         "pos": "adjective",
-        "definition": "Slightly fat in a charming or attractive way.",
-        "example": "The chubby baby smiled at everyone.",
-        "transcription": "/ˈtʃʌbi/",
-        "emoji": "👶"
+        "definition": "Having little or no hair on the head.",
+        "example": "My uncle went bald in his thirties.",
+        "transcription": "/bɔːld/",
+        "emoji": "👨‍🦲",
+        "antonyms": [
+          "hairy"
+        ]
       },
       "B1": {
-        "id": "en:magical:adjective",
-        "word": "magical",
+        "id": "en:imperfect:adjective",
+        "word": "imperfect",
         "pos": "adjective",
-        "definition": "having special power like in stories",
-        "example": "The garden looked magical in the snow.",
-        "transcription": "/ˈmædʒɪkəl/"
-      },
-      "B2": {
-        "id": "en:endogenous:adjective",
-        "word": "endogenous",
-        "pos": "adjective",
-        "definition": "Having an internal cause or originating from within an organism.",
-        "example": "The synthesized compound is far more stable than the endogenous peptide.",
-        "transcription": "/ɛnˈdɒdʒ.ɪ.nəs/",
-        "emoji": "🧬",
+        "definition": "Not faultless or complete; containing flaws or minor defects.",
+        "example": "Human nature is naturally imperfect, so everyone makes occasional mistakes.",
+        "transcription": "/ɪmˈpɜː.fekt/",
+        "emoji": "🧩",
         "antonyms": [
-          "exogenous",
-          "exogenic"
+          "perfect",
+          "flawless"
         ],
         "synonyms": [
-          "endogenic"
+          "flawed",
+          "defective",
+          "faulty"
         ],
         "derivatives": [
-          "endogen (noun)"
+          "imperfection (noun)",
+          "imperfectly (adverb)"
+        ]
+      },
+      "B2": {
+        "id": "en:seductive:adjective",
+        "word": "seductive",
+        "pos": "adjective",
+        "definition": "Tempting and attractive; enticing.",
+        "example": "The promise of endless streaming on a rainy evening is extraordinarily seductive.",
+        "transcription": "/sɪˈdʌktɪv/",
+        "emoji": "😍",
+        "antonyms": [
+          "unseductive"
         ]
       },
       "C1": {

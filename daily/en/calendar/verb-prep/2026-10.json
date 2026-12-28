@@ -5,22 +5,23 @@
   "days": {
     "2026-10-01": {
       "A1": {
-        "id": "en:leave:verb",
-        "word": "leave",
+        "id": "en:talk:verb",
+        "word": "talk",
         "level": "A1",
-        "definition": "to go away from place",
-        "example": "The train leaves for Rome at 9.",
-        "transcription": "/liːv/",
-        "emoji": "🛫",
-        "preposition": "for",
+        "definition": "to speak words to someone or have a conversation",
+        "example": "I need to talk to my manager about my schedule.",
+        "transcription": "/tɔːk/",
+        "emoji": "💬",
+        "preposition": "to",
         "prepositions": [
-          "for"
+          "to",
+          "with",
+          "about"
         ],
-        "pattern": "leave [place] for [destination]",
-        "common_mistake": "❌ Leave to Rome. ➔ ✅ Leave for Rome.",
+        "pattern": "talk to/with [someone] / talk about [topic]",
+        "common_mistake": "❌ We talked the problem. ➔ ✅ We talked about the problem.",
         "antonyms": [
-          "arrive",
-          "stay"
+          "listen"
         ],
         "slot_level": "A1",
         "review": false
@@ -816,19 +817,19 @@
     },
     "2026-10-10": {
       "A1": {
-        "id": "en:shave:verb",
-        "word": "shave",
+        "id": "en:thank:verb",
+        "word": "thank",
         "level": "A1",
-        "definition": "to remove beard hair with razor",
-        "example": "Shave with care.",
-        "transcription": "/ʃeɪv/",
-        "emoji": "🪒",
-        "preposition": "with",
+        "definition": "expressing gratitude to a person",
+        "example": "We thanked our host for the wonderful dinner.",
+        "transcription": "/θæŋk/",
+        "emoji": "🙏",
+        "preposition": "for",
         "prepositions": [
-          "with"
+          "for"
         ],
-        "pattern": "shave [face/legs] with [razor]",
-        "common_mistake": "❌ Shave by razor. ➔ ✅ Shave with a razor.",
+        "pattern": "thank [someone] for [something]",
+        "common_mistake": "❌ Thank to you for coming. ➔ ✅ Thank you for coming.",
         "slot_level": "A1",
         "review": false
       },
@@ -908,19 +909,23 @@
     },
     "2026-10-11": {
       "A1": {
-        "id": "en:email:verb",
-        "word": "email",
+        "id": "en:come:verb",
+        "word": "come",
         "level": "A1",
-        "definition": "to send a message electronically using a computer or phone",
-        "example": "Please email the office if you have any questions.",
-        "transcription": "/ˈiː.meɪl/",
-        "emoji": "📧",
-        "preposition": "none",
+        "definition": "to move towards speaker",
+        "example": "She comes to work at eight o'clock.",
+        "transcription": "/kʌm/",
+        "emoji": "🚶➡️",
+        "preposition": "to",
         "prepositions": [
-          "none"
+          "to",
+          "from"
         ],
-        "pattern": "email [someone] (direct object)",
-        "common_mistake": "❌ Please email to me the file. ➔ ✅ Please email me the file.",
+        "pattern": "come to [place] / come from [origin]",
+        "common_mistake": "❌ She comes in my house. ➔ ✅ She comes to my house.",
+        "antonyms": [
+          "go"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1092,23 +1097,19 @@
     },
     "2026-10-13": {
       "A1": {
-        "id": "en:get-up:verb",
-        "word": "get up",
+        "id": "en:have:verb",
+        "word": "have",
         "level": "A1",
-        "definition": "to rise from bed after sleep",
-        "example": "I get up at six-thirty every morning.",
-        "transcription": "/ɡet ʌp/",
-        "emoji": "🌅",
-        "preposition": "at",
+        "definition": "to possess or hold something",
+        "example": "I have a new book.",
+        "transcription": "/hæv/",
+        "emoji": "🤲",
+        "preposition": "none",
         "prepositions": [
-          "at",
-          "from"
+          "none"
         ],
-        "pattern": "get up (at [time] / from [bed])",
-        "common_mistake": "❌ I get up at bed. ➔ ✅ I get up from bed.",
-        "antonyms": [
-          "go to bed"
-        ],
+        "pattern": "have [something]",
+        "common_mistake": "❌ I have to a car. ➔ ✅ I have a car.",
         "slot_level": "A1",
         "review": false
       },
@@ -1464,19 +1465,19 @@
     },
     "2026-10-17": {
       "A1": {
-        "id": "en:brush:verb",
-        "word": "brush",
+        "id": "en:see:verb",
+        "word": "see",
         "level": "A1",
-        "definition": "to clean hair or teeth with tool",
-        "example": "Brush your teeth twice a day.",
-        "transcription": "/brʌʃ/",
-        "emoji": "🪥",
-        "preposition": "with",
+        "definition": "to notice things with eyes",
+        "example": "I see a rainbow in the sky.",
+        "transcription": "/siː/",
+        "emoji": "👀",
+        "preposition": "none",
         "prepositions": [
-          "with"
+          "none"
         ],
-        "pattern": "brush [teeth/hair] with [brush]",
-        "common_mistake": "❌ Brush teeth by a toothbrush. ➔ ✅ Brush teeth with a toothbrush.",
+        "pattern": "see [someone / something]",
+        "common_mistake": "❌ I see to him at school. ➔ ✅ I see him at school.",
         "slot_level": "A1",
         "review": false
       },
@@ -2264,22 +2265,23 @@
     },
     "2026-10-26": {
       "A1": {
-        "id": "en:leave:verb",
-        "word": "leave",
+        "id": "en:live:verb",
+        "word": "live",
         "level": "A1",
-        "definition": "to go away from place",
-        "example": "The train leaves for Rome at 9.",
-        "transcription": "/liːv/",
-        "emoji": "🛫",
-        "preposition": "for",
+        "definition": "to make home in place",
+        "example": "I live in London with my family.",
+        "transcription": "/lɪv/",
+        "emoji": "🏠",
+        "preposition": "in",
         "prepositions": [
-          "for"
+          "in",
+          "at",
+          "with"
         ],
-        "pattern": "leave [place] for [destination]",
-        "common_mistake": "❌ Leave to Rome. ➔ ✅ Leave for Rome.",
+        "pattern": "live in [city / country] / live at [address] / live with [people]",
+        "common_mistake": "❌ I live at London. ➔ ✅ I live in London.",
         "antonyms": [
-          "arrive",
-          "stay"
+          "die"
         ],
         "slot_level": "A1",
         "review": false
@@ -2355,19 +2357,22 @@
     },
     "2026-10-27": {
       "A1": {
-        "id": "en:visit:verb",
-        "word": "visit",
+        "id": "en:prefer:verb",
+        "word": "prefer",
         "level": "A1",
-        "definition": "to go to see a person or place",
-        "example": "We visited our grandparents last weekend.",
-        "transcription": "/ˈvɪz.ɪt/",
-        "emoji": "🏖️",
-        "preposition": "none",
+        "definition": "To like one thing better than another.",
+        "example": "I prefer tea to coffee.",
+        "transcription": "/prɪˈfɜːr/",
+        "emoji": "❤️",
+        "preposition": "to",
         "prepositions": [
-          "none"
+          "to"
         ],
-        "pattern": "visit [a place / person] (direct object)",
-        "common_mistake": "❌ I visited to London. ➔ ✅ I visited London. (OR: I went on a visit to London.)",
+        "pattern": "prefer [A] to [B]",
+        "common_mistake": "❌ I prefer tea than coffee. ➔ ✅ I prefer tea to coffee.",
+        "antonyms": [
+          "dislike"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -2539,19 +2544,22 @@
     },
     "2026-10-29": {
       "A1": {
-        "id": "en:wash:verb",
-        "word": "wash",
+        "id": "en:listen:verb",
+        "word": "listen",
         "level": "A1",
-        "definition": "to clean using water soap",
-        "example": "He washed with warm water.",
-        "transcription": "/wɒʃ/",
-        "emoji": "🧼",
-        "preposition": "with",
+        "definition": "to pay attention to sounds",
+        "example": "I love listening to jazz music in the evening.",
+        "transcription": "/ˈlɪs.ən/",
+        "emoji": "👂",
+        "preposition": "to",
         "prepositions": [
-          "with"
+          "to"
         ],
-        "pattern": "wash [hands/face] with [soap/water]",
-        "common_mistake": "❌ Wash hands by soap. ➔ ✅ Wash hands with soap.",
+        "pattern": "listen to [someone / something]",
+        "common_mistake": "❌ Listen me! ➔ ✅ Listen to me!",
+        "antonyms": [
+          "speak"
+        ],
         "slot_level": "A1",
         "review": false
       },

@@ -5,19 +5,23 @@
   "days": {
     "2026-11-01": {
       "A1": {
-        "id": "en:email:verb",
-        "word": "email",
+        "id": "en:answer:verb",
+        "word": "answer",
         "level": "A1",
-        "definition": "to send a message electronically using a computer or phone",
-        "example": "Please email the office if you have any questions.",
-        "transcription": "/ˈiː.meɪl/",
-        "emoji": "📧",
+        "definition": "to reply to a question",
+        "example": "Please answer the phone.",
+        "transcription": "/ˈɑːn.sə/",
+        "emoji": "💬",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "to"
         ],
-        "pattern": "email [someone] (direct object)",
-        "common_mistake": "❌ Please email to me the file. ➔ ✅ Please email me the file.",
+        "pattern": "answer [a question / person / door] (direct object)",
+        "common_mistake": "❌ She answered to my email. ➔ ✅ She answered my email. (OR: She sent an answer to my email.)",
+        "antonyms": [
+          "ask"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -234,20 +238,20 @@
     },
     "2026-11-04": {
       "A1": {
-        "id": "en:drink:verb",
-        "word": "drink",
+        "id": "en:care:verb",
+        "word": "care",
         "level": "A1",
-        "definition": "to take liquid into your body",
-        "example": "I drink water every morning.",
-        "transcription": "/drɪŋk/",
-        "emoji": "🥤",
-        "preposition": "none",
+        "definition": "to feel concern or interest for someone or something",
+        "example": "He cares deeply about environmental issues.",
+        "transcription": "/keə/",
+        "emoji": "❤️",
+        "preposition": "about",
         "prepositions": [
-          "none",
-          "to"
+          "about",
+          "for"
         ],
-        "pattern": "drink [something] / drink to [someone/something]",
-        "common_mistake": "❌ I drink to coffee. ➔ ✅ I drink coffee.",
+        "pattern": "care about [topic / person] / care for [someone]",
+        "common_mistake": "❌ I don't care of your opinion. ➔ ✅ I don't care about your opinion.",
         "slot_level": "A1",
         "review": false
       },
@@ -670,22 +674,20 @@
     },
     "2026-11-10": {
       "A1": {
-        "id": "en:laugh:verb",
-        "word": "laugh",
+        "id": "en:say:verb",
+        "word": "say",
         "level": "A1",
-        "definition": "to make happy sounds with your voice when amused",
-        "example": "Everyone laughed at his hilarious joke.",
-        "transcription": "/lɑːf/",
-        "emoji": "😂",
-        "preposition": "at",
+        "definition": "to express words with voice",
+        "example": "He said hello to everyone.",
+        "transcription": "/seɪ/",
+        "emoji": "💬",
+        "preposition": "none",
         "prepositions": [
-          "at"
+          "none",
+          "to"
         ],
-        "pattern": "laugh at [someone / joke / situation]",
-        "common_mistake": "❌ Don't laugh on him. ➔ ✅ Don't laugh at him.",
-        "antonyms": [
-          "cry"
-        ],
+        "pattern": "say [something] to [someone]",
+        "common_mistake": "❌ He said me the news. ➔ ✅ He said the news to me. (or: He told me the news.)",
         "slot_level": "A1",
         "review": false
       },
@@ -884,19 +886,22 @@
     },
     "2026-11-13": {
       "A1": {
-        "id": "en:wash:verb",
-        "word": "wash",
+        "id": "en:know:verb",
+        "word": "know",
         "level": "A1",
-        "definition": "to clean using water soap",
-        "example": "He washed with warm water.",
-        "transcription": "/wɒʃ/",
-        "emoji": "🧼",
-        "preposition": "with",
+        "definition": "to hold facts in mind",
+        "example": "Do you know about the new project?",
+        "transcription": "/nəʊ/",
+        "emoji": "💡",
+        "preposition": "about",
         "prepositions": [
-          "with"
+          "about"
         ],
-        "pattern": "wash [hands/face] with [soap/water]",
-        "common_mistake": "❌ Wash hands by soap. ➔ ✅ Wash hands with soap.",
+        "pattern": "know / know about [something]",
+        "common_mistake": "❌ I know about the answer. ➔ ✅ I know the answer.",
+        "antonyms": [
+          "ignore"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1186,21 +1191,22 @@
     },
     "2026-11-17": {
       "A1": {
-        "id": "en:dress:verb",
-        "word": "dress",
+        "id": "en:like:verb",
+        "word": "like",
         "level": "A1",
-        "definition": "to put on clothes on body",
-        "example": "She was dressed in white.",
-        "transcription": "/dres/",
-        "emoji": "👗",
-        "preposition": "in",
+        "definition": "to find a person or thing pleasant",
+        "example": "I like chocolate ice cream.",
+        "transcription": "/laɪk/",
+        "emoji": "❤️",
+        "preposition": "none",
         "prepositions": [
-          "in"
+          "none"
         ],
-        "pattern": "dress in [clothes]",
-        "common_mistake": "❌ Get dressed by fast. ➔ ✅ Get dressed quickly.",
+        "pattern": "like [someone / something]",
+        "common_mistake": "❌ I like to chocolate ice cream. ➔ ✅ I like chocolate ice cream.",
         "antonyms": [
-          "undress"
+          "dislike",
+          "hate"
         ],
         "slot_level": "A1",
         "review": false
@@ -1271,20 +1277,20 @@
     },
     "2026-11-18": {
       "A1": {
-        "id": "en:eat:verb",
-        "word": "eat",
+        "id": "en:tell:verb",
+        "word": "tell",
         "level": "A1",
-        "definition": "to put food in your mouth and swallow it",
-        "example": "I eat lunch at 1 PM.",
-        "transcription": "/iːt/",
-        "emoji": "🍽️",
-        "preposition": "at",
+        "definition": "to speak information to person",
+        "example": "Tell me a story before bed.",
+        "transcription": "/tel/",
+        "emoji": "💬",
+        "preposition": "none",
         "prepositions": [
-          "at",
-          "with"
+          "none",
+          "about"
         ],
-        "pattern": "eat at [place] / eat with [someone]",
-        "common_mistake": "❌ Eat to a restaurant. ➔ ✅ Eat at a restaurant.",
+        "pattern": "tell [someone] [something] / tell [someone] about [something]",
+        "common_mistake": "❌ She told to me the truth. ➔ ✅ She told me the truth.",
         "slot_level": "A1",
         "review": false
       },
@@ -1515,25 +1521,19 @@
     },
     "2026-11-21": {
       "A1": {
-        "id": "en:work:verb",
-        "word": "work",
+        "id": "en:want:verb",
+        "word": "want",
         "level": "A1",
-        "definition": "to perform a job or physical effort",
-        "example": "She works for a multinational IT company.",
-        "transcription": "/wɜːk/",
-        "emoji": "💼",
-        "preposition": "for",
+        "definition": "to feel desire for something",
+        "example": "I want a new bicycle.",
+        "transcription": "/wɒnt/",
+        "emoji": "🙋",
+        "preposition": "none",
         "prepositions": [
-          "for",
-          "at",
-          "in"
+          "none"
         ],
-        "pattern": "work for [company] / work at [location] / work in [field]",
-        "common_mistake": "❌ I work to Google. ➔ ✅ I work for Google.",
-        "antonyms": [
-          "rest",
-          "play"
-        ],
+        "pattern": "want [something / to do]",
+        "common_mistake": "❌ I want for a coffee. ➔ ✅ I want a coffee.",
         "slot_level": "A1",
         "review": false
       },
@@ -1770,19 +1770,21 @@
     },
     "2026-11-24": {
       "A1": {
-        "id": "en:phone:verb",
-        "word": "phone",
+        "id": "en:hear:verb",
+        "word": "hear",
         "level": "A1",
-        "definition": "to call someone using a telephone",
-        "example": "I will phone you when I arrive at the station.",
-        "transcription": "/fəʊn/",
-        "emoji": "📞",
+        "definition": "to perceive sound with ears",
+        "example": "I hear music in the distance.",
+        "transcription": "/hɪə/",
+        "emoji": "👂",
         "preposition": "none",
         "prepositions": [
-          "none"
+          "none",
+          "about",
+          "from"
         ],
-        "pattern": "phone [someone] (direct object)",
-        "common_mistake": "❌ I will phone to you tonight. ➔ ✅ I will phone you tonight.",
+        "pattern": "hear [something] / hear about/from [someone]",
+        "common_mistake": "❌ I hear to the noise. ➔ ✅ I hear the noise.",
         "slot_level": "A1",
         "review": false
       },

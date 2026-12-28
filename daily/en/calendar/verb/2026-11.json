@@ -39,6 +39,7 @@
           "withhold"
         ],
         "synonyms": [
+          "air",
           "transmit",
           "televise"
         ],
@@ -624,16 +625,13 @@
     },
     "2026-11-14": {
       "A1": {
-        "id": "en:wake:verb",
-        "word": "wake",
+        "id": "en:light:verb",
+        "word": "light",
         "level": "A1",
-        "definition": "to become awake from sleep",
-        "example": "Wake early for school.",
-        "transcription": "/weɪk/",
-        "emoji": "👁️",
-        "antonyms": [
-          "sleep"
-        ],
+        "definition": "to make something start burning or produce flame",
+        "example": "She will light a candle on the table.",
+        "transcription": "/laɪt/",
+        "emoji": "🕯️",
         "slot_level": "A1",
         "review": false
       },
@@ -765,13 +763,16 @@
     },
     "2026-11-17": {
       "A1": {
-        "id": "en:drink:verb",
-        "word": "drink",
+        "id": "en:put:verb",
+        "word": "put",
         "level": "A1",
-        "definition": "to take liquid into your body",
-        "example": "I drink a glass of water with lunch.",
-        "transcription": "/drɪŋk/",
-        "emoji": "🥤",
+        "definition": "to place something in position",
+        "example": "Put your coat on hook.",
+        "transcription": "/pʊt/",
+        "emoji": "📥",
+        "antonyms": [
+          "take"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -947,13 +948,16 @@
     },
     "2026-11-21": {
       "A1": {
-        "id": "en:read:verb",
-        "word": "read",
+        "id": "en:run:verb",
+        "word": "run",
         "level": "A1",
-        "definition": "to look at written words and understand them",
-        "example": "I read a book every evening in bed.",
-        "transcription": "/riːd/",
-        "emoji": "📖",
+        "definition": "to move fast using your legs",
+        "example": "They run in the park every morning.",
+        "transcription": "/rʌn/",
+        "emoji": "🏃",
+        "antonyms": [
+          "walk"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1003,13 +1007,16 @@
     },
     "2026-11-22": {
       "A1": {
-        "id": "en:hang:verb",
-        "word": "hang",
+        "id": "en:sit:verb",
+        "word": "sit",
         "level": "A1",
-        "definition": "to attach something from above",
-        "example": "Hang your coat on the hook.",
-        "transcription": "/hæŋ/",
-        "emoji": "🖼️",
+        "definition": "to rest body on chair",
+        "example": "Sit down on soft chair.",
+        "transcription": "/sɪt/",
+        "emoji": "🪑",
+        "antonyms": [
+          "stand"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1280,13 +1287,13 @@
     },
     "2026-11-28": {
       "A1": {
-        "id": "en:sweep:verb",
-        "word": "sweep",
+        "id": "en:tell:verb",
+        "word": "tell",
         "level": "A1",
-        "definition": "to clean floor using a broom",
-        "example": "Sweep the kitchen floor today.",
-        "transcription": "/swiːp/",
-        "emoji": "🧹",
+        "definition": "to speak information to person",
+        "example": "Tell me a funny story.",
+        "transcription": "/tel/",
+        "emoji": "💬",
         "slot_level": "A1",
         "review": false
       },

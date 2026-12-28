@@ -76,10 +76,32 @@ function vocabFiles(lang) {
   const base = path.join(root, 'vocabulary', lang);
   if (!fs.existsSync(base)) return [];
   const out = [];
+  const walk = (dir, level, relativeDir = '') => {
+    for (const item of fs.readdirSync(dir, { withFileTypes: true })) {
+      const fullPath = path.join(dir, item.name);
+      if (item.isDirectory()) {
+        walk(fullPath, level, path.join(relativeDir, item.name));
+        continue;
+      }
+      if (item.name.endsWith('.json') && !/index|search/.test(item.name)) {
+        out.push({
+          dir: level,
+          file: fullPath,
+          name: path.join(relativeDir, item.name)
+        });
+      }
+    }
+  };
   for (const dir of fs.readdirSync(base, { withFileTypes: true })) {
     if (!dir.isDirectory()) continue;
-    for (const f of fs.readdirSync(path.join(base, dir.name))) {
-      if (f.endsWith('.json') && !/index|search/.test(f)) out.push({ dir: dir.name, file: path.join(base, dir.name, f), name: f });
+    const levelDir = path.join(base, dir.name);
+    if (lang === 'en') {
+      walk(levelDir, dir.name);
+      continue;
+    }
+    for (const item of fs.readdirSync(levelDir, { withFileTypes: true })) {
+      if (item.isDirectory() || !item.name.endsWith('.json') || /index|search/.test(item.name)) continue;
+      out.push({ dir: dir.name, file: path.join(levelDir, item.name), name: item.name });
     }
   }
   return out.sort((a, b) => (a.file < b.file ? -1 : 1));

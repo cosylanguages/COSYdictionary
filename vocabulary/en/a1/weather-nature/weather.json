@@ -1,0 +1,853 @@
+[
+  {
+    "id": "en:rain:verb",
+    "word": "rain",
+    "language": "en",
+    "form": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "is_irregular": false,
+    "transcription": "/reɪn/",
+    "emoji": "🌧️",
+    "no_antonym": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "to fall as drops of water from clouds"
+        ],
+        "examples": [
+          "It starts to rain outside."
+        ]
+      }
+    },
+    "theme": "weather",
+    "sub_theme": "precipitation_sky",
+    "concept": "weather.precipitation_sky.rain",
+    "updated": "2026-12-28",
+    "related_forms": [
+      "to rain"
+    ],
+    "transitivity": "impersonal",
+    "pos": "verb",
+    "sense_group": "en:rain:verb"
+  },
+  {
+    "id": "en:snow:verb",
+    "word": "snow",
+    "language": "en",
+    "form": "verb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "is_irregular": false,
+    "transcription": "/snəʊ/",
+    "transcription_variants": {
+      "us": "/snoʊ/"
+    },
+    "emoji": "❄️",
+    "no_antonym": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "to fall as frozen white ice from clouds"
+        ],
+        "examples": [
+          "It began to snow in the evening."
+        ]
+      }
+    },
+    "theme": "weather",
+    "sub_theme": "precipitation_sky",
+    "concept": "weather.precipitation_sky.snow",
+    "updated": "2026-12-28",
+    "related_forms": [
+      "to snow"
+    ],
+    "transitivity": "impersonal",
+    "pos": "verb",
+    "sense_group": "en:snow:verb"
+  },
+  {
+    "id": "en:temperature:noun",
+    "word": "temperature",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "how hot or cold air feels outside"
+        ],
+        "examples": [
+          "The temperature fell below zero."
+        ]
+      },
+      "A2": {
+        "definitions": [
+          "how hot or cold air feels outside"
+        ],
+        "examples": [
+          "The temperature fell below zero."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "plural_form": "temperatures",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/ˈtem.prə.tʃə/",
+    "transcription_variants": {
+      "us": "/ˈtem.pɚ.ə.tʃɚ/"
+    },
+    "no_antonym": true,
+    "emoji": "🌡️",
+    "countability": "countable",
+    "article": "a",
+    "sub_theme": "temperature_climate",
+    "pos": "noun",
+    "sense_group": "en:temperature:noun"
+  },
+  {
+    "id": "en:degree:noun",
+    "word": "degree",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "a unit for measuring temperature"
+        ],
+        "examples": [
+          "It is twenty degrees outside."
+        ]
+      },
+      "A2": {
+        "definitions": [
+          "a unit for measuring temperature"
+        ],
+        "examples": [
+          "It is twenty degrees outside."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "plural_form": "degrees",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/dɪˈɡriː/",
+    "no_antonym": true,
+    "emoji": "🌡️",
+    "countability": "countable",
+    "article": "a",
+    "sub_theme": "temperature_climate",
+    "sense": "temperature-unit",
+    "sense_label": "unit of temperature",
+    "sense_group": "en:degree:noun",
+    "sense_index": 1,
+    "collocations": [
+      "higher degree of",
+      "varying degree",
+      "a high degree of",
+      "the degree of",
+      "the degree to which"
+    ],
+    "pos": "noun"
+  },
+  {
+    "id": "en:climate:noun",
+    "word": "climate",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "the regular weather pattern of an area"
+        ],
+        "examples": [
+          "Spain has a warm climate."
+        ]
+      },
+      "A2": {
+        "definitions": [
+          "the regular weather pattern of an area"
+        ],
+        "examples": [
+          "Spain has a warm climate."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "plural_form": "climates",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/ˈklaɪ.mət/",
+    "no_antonym": true,
+    "emoji": "🌍",
+    "countability": "countable",
+    "article": "a",
+    "sub_theme": "temperature_climate",
+    "pos": "noun",
+    "sense_group": "en:climate:noun"
+  },
+  {
+    "id": "en:weather:noun",
+    "word": "weather",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "the condition of air and sky outside"
+        ],
+        "examples": [
+          "Cold weather started this week."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "countability": "uncountable",
+    "transcription": "/ˈweð.ə/",
+    "transcription_variants": {
+      "us": "/ˈweð.ɚ/"
+    },
+    "no_antonym": true,
+    "emoji": "🌤️",
+    "sub_theme": "precipitation_sky",
+    "collocations": [
+      "good weather",
+      "bad weather",
+      "weather forecast"
+    ],
+    "pos": "noun",
+    "sense_group": "en:weather:noun"
+  },
+  {
+    "id": "en:moon:noun",
+    "word": "moon",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "the round thing that shines in the night sky"
+        ],
+        "examples": [
+          "The moon shines in the dark sky."
+        ]
+      },
+      "A2": {
+        "definitions": [
+          "the round thing that shines in the night sky"
+        ],
+        "examples": [
+          "The moon shines in the dark sky."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "plural_form": "moons",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/muːn/",
+    "emoji": "🌙",
+    "no_antonym": true,
+    "countability": "countable",
+    "sub_theme": "precipitation_sky",
+    "article": "a",
+    "pos": "noun",
+    "sense_group": "en:moon:noun"
+  },
+  {
+    "id": "en:cloud:noun",
+    "word": "cloud",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "a white shape floating in sky"
+        ],
+        "examples": [
+          "A white cloud covers the sun."
+        ]
+      },
+      "A2": {
+        "definitions": [
+          "a white shape floating in sky"
+        ],
+        "examples": [
+          "A white cloud covers the sun."
+        ]
+      },
+      "B1": {
+        "definitions": [
+          "a white shape floating in sky"
+        ],
+        "examples": [
+          "A white cloud covers the sun."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "plural_form": "clouds",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/klaʊd/",
+    "no_antonym": true,
+    "emoji": "☁️",
+    "countability": "countable",
+    "sub_theme": "precipitation_sky",
+    "article": "a",
+    "sense": "sky",
+    "sense_label": "cloud in the sky",
+    "sense_group": "en:cloud:noun",
+    "sense_index": 1,
+    "pos": "noun"
+  },
+  {
+    "id": "en:sky:noun",
+    "word": "sky",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "the space above earth atmosphere"
+        ],
+        "examples": [
+          "The sky is bright blue today."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "plural_form": "skies",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/skaɪ/",
+    "no_antonym": true,
+    "emoji": "🌌",
+    "countability": "countable",
+    "sub_theme": "precipitation_sky",
+    "article": "a",
+    "pos": "noun",
+    "sense_group": "en:sky:noun"
+  },
+  {
+    "id": "en:sun:noun",
+    "word": "sun",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "the star providing light to earth"
+        ],
+        "examples": [
+          "The sun gives light and heat."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "plural_form": "suns",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/sʌn/",
+    "emoji": "☀️",
+    "no_antonym": true,
+    "countability": "countable",
+    "sub_theme": "precipitation_sky",
+    "article": "a",
+    "pos": "noun",
+    "sense_group": "en:sun:noun"
+  },
+  {
+    "id": "en:star:noun",
+    "word": "star",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "a point of light in night"
+        ],
+        "examples": [
+          "A bright star shines at night."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "plural_form": "stars",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/stɑː/",
+    "transcription_variants": {
+      "us": "/stɑːr/"
+    },
+    "no_antonym": true,
+    "emoji": "⭐",
+    "countability": "countable",
+    "sub_theme": "precipitation_sky",
+    "article": "a",
+    "pos": "noun",
+    "sense_group": "en:star:noun"
+  },
+  {
+    "id": "en:rain:noun",
+    "word": "rain",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "water drops falling from clouds"
+        ],
+        "examples": [
+          "Cold rain fell on the street."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/reɪn/",
+    "no_antonym": true,
+    "emoji": "🌧️",
+    "countability": "uncountable",
+    "sub_theme": "precipitation_sky",
+    "pos": "noun",
+    "sense_group": "en:rain:noun"
+  },
+  {
+    "id": "en:snow:noun",
+    "word": "snow",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "frozen white ice falling from sky"
+        ],
+        "examples": [
+          "White snow covers the cold road."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/snəʊ/",
+    "transcription_variants": {
+      "us": "/snoʊ/"
+    },
+    "no_antonym": true,
+    "emoji": "❄️",
+    "countability": "uncountable",
+    "sub_theme": "precipitation_sky",
+    "pos": "noun",
+    "sense_group": "en:snow:noun"
+  },
+  {
+    "id": "en:wind:noun",
+    "word": "wind",
+    "language": "en",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "moving air outside on earth"
+        ],
+        "examples": [
+          "Strong wind blew through trees."
+        ]
+      },
+      "A2": {
+        "definitions": [
+          "moving air outside on earth"
+        ],
+        "examples": [
+          "Strong wind blew through trees."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/wɪnd/",
+    "no_antonym": true,
+    "emoji": "💨",
+    "countability": "uncountable",
+    "sub_theme": "precipitation_sky",
+    "pos": "noun",
+    "sense_group": "en:wind:noun"
+  },
+  {
+    "id": "en:hot:adjective",
+    "word": "hot",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "having high temperature heat"
+        ],
+        "examples": [
+          "Drink this hot tea now."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/hɒt/",
+    "transcription_variants": {
+      "us": "/hɑːt/"
+    },
+    "emoji": "🔥",
+    "sub_theme": "temperature_climate",
+    "morphology": {
+      "comparative": "hotter",
+      "superlative": "hottest"
+    },
+    "pos": "adjective",
+    "sense_group": "en:hot:adjective",
+    "antonym_ids": [
+      "en:cold:adjective"
+    ]
+  },
+  {
+    "id": "en:cold:adjective",
+    "word": "cold",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "having low temperature heat"
+        ],
+        "examples": [
+          "I feel cold in winter time."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/kəʊld/",
+    "transcription_variants": {
+      "us": "/koʊld/"
+    },
+    "emoji": "🥶",
+    "sub_theme": "temperature_climate",
+    "morphology": {
+      "comparative": "colder",
+      "superlative": "coldest"
+    },
+    "pos": "adjective",
+    "sense_group": "en:cold:adjective",
+    "antonym_ids": [
+      "en:hot:adjective",
+      "en:warm:adjective"
+    ]
+  },
+  {
+    "id": "en:warm:adjective",
+    "word": "warm",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "having a comfortable temperature with a little heat"
+        ],
+        "examples": [
+          "The sun feels warm today."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/wɔːm/",
+    "transcription_variants": {
+      "us": "/wɔːrm/"
+    },
+    "emoji": "🌤️",
+    "sub_theme": "temperature_climate",
+    "morphology": {
+      "comparative": "warmer",
+      "superlative": "warmest"
+    },
+    "pos": "adjective",
+    "sense_group": "en:warm:adjective",
+    "antonym_ids": [
+      "en:cool:adjective",
+      "en:cold:adjective"
+    ]
+  },
+  {
+    "id": "en:cool:adjective",
+    "word": "cool",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "slightly cold in pleasant way"
+        ],
+        "examples": [
+          "A cool wind blew this morning."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/kuːl/",
+    "emoji": "😎",
+    "sub_theme": "temperature_climate",
+    "morphology": {
+      "comparative": "cooler",
+      "superlative": "coolest"
+    },
+    "pos": "adjective",
+    "sense_group": "en:cool:adjective",
+    "antonym_ids": [
+      "en:warm:adjective"
+    ]
+  },
+  {
+    "id": "en:sunny:adjective",
+    "word": "sunny",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "bright with light from sun"
+        ],
+        "examples": [
+          "It is a sunny day outside."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/ˈsʌn.i/",
+    "emoji": "☀️",
+    "sub_theme": "temperature_climate",
+    "morphology": {
+      "comparative": "sunnier",
+      "superlative": "sunniest"
+    },
+    "pos": "adjective",
+    "sense_group": "en:sunny:adjective",
+    "antonym_ids": [
+      "en:cloudy:adjective",
+      "en:rainy:adjective"
+    ]
+  },
+  {
+    "id": "en:rainy:adjective",
+    "word": "rainy",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "having a lot of falling rain"
+        ],
+        "examples": [
+          "We stayed inside on rainy days."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/ˈreɪ.ni/",
+    "emoji": "🌧️",
+    "sub_theme": "temperature_climate",
+    "morphology": {
+      "comparative": "rainier",
+      "superlative": "rainiest"
+    },
+    "pos": "adjective",
+    "sense_group": "en:rainy:adjective",
+    "antonym_ids": [
+      "en:sunny:adjective"
+    ]
+  },
+  {
+    "id": "en:cloudy:adjective",
+    "word": "cloudy",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "covered with white or grey clouds"
+        ],
+        "examples": [
+          "The sky was cloudy all morning."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/ˈklaʊ.di/",
+    "emoji": "☁️",
+    "sub_theme": "temperature_climate",
+    "morphology": {
+      "comparative": "cloudier",
+      "superlative": "cloudiest"
+    },
+    "pos": "adjective",
+    "sense_group": "en:cloudy:adjective",
+    "antonym_ids": [
+      "en:sunny:adjective",
+      "en:clear:adjective"
+    ]
+  },
+  {
+    "id": "en:windy:adjective",
+    "word": "windy",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "having strong moving air outside"
+        ],
+        "examples": [
+          "It was windy near the sea."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/ˈwɪn.di/",
+    "emoji": "💨",
+    "sub_theme": "temperature_climate",
+    "morphology": {
+      "comparative": "windier",
+      "superlative": "windiest"
+    },
+    "pos": "adjective",
+    "sense_group": "en:windy:adjective",
+    "antonym_ids": [
+      "en:calm:adjective"
+    ]
+  },
+  {
+    "id": "en:snowy:adjective",
+    "word": "snowy",
+    "language": "en",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "having a lot of falling snow"
+        ],
+        "examples": [
+          "They walked on snowy road."
+        ]
+      }
+    },
+    "theme": "weather",
+    "updated": "2026-12-28",
+    "tags": [
+      "spoken"
+    ],
+    "transcription": "/ˈsnəʊ.i/",
+    "transcription_variants": {
+      "us": "/ˈsnoʊ.i/"
+    },
+    "emoji": "❄️",
+    "sub_theme": "temperature_climate",
+    "morphology": {
+      "comparative": "snowier",
+      "superlative": "snowiest"
+    },
+    "pos": "adjective",
+    "sense_group": "en:snowy:adjective",
+    "antonym_ids": [
+      "en:sunny:adjective"
+    ]
+  }
+]

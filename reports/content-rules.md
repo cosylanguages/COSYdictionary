@@ -14,34 +14,34 @@ The CEFR check is a heuristic. It looks up content words in the same language di
 
 | Check | Entries/strings |
 | --- | ---: |
-| Entries scanned | 58854 |
-| Definitions containing the headword | 0 |
+| Entries scanned | 58888 |
+| Definitions containing the headword | 11 |
 | Definitions equal to the headword | 0 |
 | Wrong-script strings | 6 |
-| Chuvash Latin substitutions | 32 |
+| Chuvash Latin substitutions | 30 |
 | English-looking strings in non-English entries | 0 |
-| Strings with above-level content words | 3426 |
-| Strings with many unknown words | 15745 |
+| Strings with above-level content words | 3410 |
+| Strings with many unknown words | 15693 |
 | Sentences above the level length limit | 19 |
 
 ## By language
 
 | Language | Entries | Def. contains headword | Wrong script | Chuvash Latin | English markers | Above-level | Unknown-heavy | Long sentences |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2297 | 0 | 0 | 0 | 0 | 17 | 1272 | 0 |
-| br | 765 | 0 | 0 | 0 | 0 | 0 | 413 | 3 |
-| cv | 846 | 0 | 0 | 32 | 0 | 0 | 14 | 0 |
-| de | 3385 | 0 | 0 | 0 | 0 | 115 | 188 | 6 |
-| el | 3801 | 0 | 3 | 0 | 0 | 55 | 2885 | 0 |
-| en | 18469 | 0 | 0 | 0 | 0 | 2189 | 26 | 5 |
-| es | 2930 | 0 | 0 | 0 | 0 | 113 | 958 | 1 |
-| fr | 7910 | 0 | 0 | 0 | 0 | 281 | 23 | 0 |
-| hy | 1534 | 0 | 1 | 0 | 0 | 6 | 1564 | 0 |
-| it | 4848 | 0 | 0 | 0 | 0 | 460 | 2949 | 4 |
-| ka | 2950 | 0 | 2 | 0 | 0 | 5 | 17 | 0 |
-| pt | 2779 | 0 | 0 | 0 | 0 | 120 | 952 | 0 |
-| ru | 4060 | 0 | 0 | 0 | 0 | 40 | 4480 | 0 |
-| tt | 2280 | 0 | 0 | 0 | 0 | 25 | 4 | 0 |
+| ba | 2295 | 1 | 0 | 0 | 0 | 17 | 1265 | 0 |
+| br | 765 | 2 | 0 | 0 | 0 | 0 | 406 | 3 |
+| cv | 845 | 8 | 0 | 30 | 0 | 0 | 13 | 0 |
+| de | 3395 | 0 | 0 | 0 | 0 | 116 | 188 | 6 |
+| el | 3813 | 0 | 5 | 0 | 0 | 54 | 2881 | 0 |
+| en | 18461 | 0 | 0 | 0 | 0 | 2165 | 26 | 5 |
+| es | 2937 | 0 | 0 | 0 | 0 | 121 | 957 | 1 |
+| fr | 7912 | 0 | 0 | 0 | 0 | 279 | 23 | 0 |
+| hy | 1533 | 0 | 0 | 0 | 0 | 6 | 1558 | 0 |
+| it | 4852 | 0 | 0 | 0 | 0 | 459 | 2939 | 4 |
+| ka | 2948 | 0 | 1 | 0 | 0 | 6 | 17 | 0 |
+| pt | 2789 | 0 | 0 | 0 | 0 | 122 | 946 | 0 |
+| ru | 4064 | 0 | 0 | 0 | 0 | 41 | 4470 | 0 |
+| tt | 2279 | 0 | 0 | 0 | 0 | 24 | 4 | 0 |
 
 All columns except `Entries` count definition/example strings, not unique entries. One entry can contribute both a definition and an example.
 
@@ -49,18 +49,28 @@ All columns except `Entries` count definition/example strings, not unique entrie
 
 These are exact token-sequence matches after accent folding. They are the clearest violations of the rule and should be fixed first.
 
-None.
+- `ba:yaqshy:phrase (A1, definitions)`: Бөтөнесе яҡшы булыуын белдереү.
+- `br:ken-ar-c-hoazh:phrase (A1, definitions)`: Ger evit lavaret ken ar c’hoazh.
+- `br:ken-al-loar:phrase (A1, definitions)`: Ger evit lavaret ken al loar.
+- `cv:salam-1:interjection (A1, definitions)`: Салам сӑмах.
+- `cv:chukhnepekh-kurashar:phrase (A1, definitions)`: Чухнепех курӑшӑр.
+- `cv:khashanta-kurashar:phrase (A1, definitions)`: Хӑшӑнта курӑшӑр.
+- `cv:yra-kun-pultar:phrase (A1, definitions)`: Ырӑ кун пултӑр.
+- `cv:yra-kas-pultar:phrase (A1, definitions)`: Ырӑ каҫ пултӑр.
+- `cv:kayan:interjection (A1, definitions)`: Каян.
+- `cv:kashkarma:phrase (A1, definitions)`: Кӑшкӑрма.
+- `cv:sapla:phrase (A1, definitions)`: Ҫапла.
 
 ## 2. Monolingual check
 
 ### 2.1 Wrong script
 
+- `el:email:noun (A1, examples)`: Σας έστειλα ένα email.
+- `el:diefthynsi-email:noun (A1, examples)`: Η διεύθυνση email μου είναι εδώ.
 - `el:ypolambano:verb (C1, examples)`: Υπολαμβάνω ότι έχεις ήδη διαβάσει το email.
 - `el:pantachouparon:adjective (C1, examples)`: Τα smartphones έχουν γίνει πανταχού παρόντα, ακόμη και στα πιο απομακρυσμένα χωριά.
 - `el:pantachou-paron:phrase (C1, examples)`: Τα smartphones έγιναν πανταχού παρόντα.
-- `hy:postayin-indeqs:noun (A1, definitions)`: Փոստային доставման կոդ.
 - `ka:asaki:noun (A1, definitions)`: პირის прожිතი წლების რაოდენობა.
-- `ka:saposto-indeksi:noun (A1, definitions)`: კოდი საფოსტო доставისთვის.
 
 Accepted exceptions:
 - `ru:stavit-tochki-nad-i:idiom` (The Latin i is part of the idiom.)
@@ -90,8 +100,6 @@ Chuvash Cyrillic uses `ӑ ӗ ҫ ӳ`. These strings use the Latin lookalikes `ă 
 - `cv:pallashni:phrase (A1, examples)`: Паллашнипе савӑнӑç!
 - `cv:pallashni:phrase (A1, examples)`: Паллашнипе савӑнӑç, Анна!
 - `cv:pallashni:phrase (A1, examples)`: —Ку Анна. —Паллашнипе савӑнӑç!
-- `cv:syva-pul:interjection (A1, examples)`: сывă пул!
-- `cv:tarkhasshan:phrase (A1, examples)`: тархасшăн.
 - `cv:kachcha:noun (A1, definitions)`: юрату хутшӑнӑвӗ пур ҫамрӑк арçын
 - `cv:chei:noun (A1, examples)`: Чей, тархасшăн.
 - `cv:kofe:noun (A1, examples)`: Кофе, тархасшăн.
@@ -134,7 +142,9 @@ A string is listed when it has at least two content words above the entry level 
 - `ba:tegense:noun (A1, definitions)`: Кейем тегеүсе оҫта. [кейем:A2, оҫта:A2]
 - `de:rot:adjective (A1, definitions)`: Wie Blut oder eine Tomate. [blut:A2, tomate:A2]
 - `de:tut-mir-leid:phrase (A1, definitions)`: Ausdruck von Bedauern. [ausdruck:B1, bedauern:B1]
-- `de:bitte:interjection (A1, definitions)`: ein höfliches Wort zum Bitten und als Antwort auf danke [bitten:A2, antwort:A2]
+- `de:hallo:interjection (A1, definitions)`: Ein freundlicher Gruß unter Bekannten. [gruß:B1, bekannten:A2]
+- `de:tschuess:interjection (A1, definitions)`: Ein kurzer Gruß an Freunde beim Gehen. [kurzer:A2, gruß:B1]
+- `de:bis-bald:phrase (A1, definitions)`: Gruß, wenn man sich in kurzer Zeit wieder trifft. [gruß:B1, kurzer:A2]
 - `de:dienstag:noun (A1, examples)`: Ich spiele oft am Dienstag Fußball. [spiele:A2, fußball:A2]
 - `de:krank:adjective (A1, definitions)`: Leidet an einer Krankheit oder fühlt sich unwohl. [leidet:B1, krankheit:B1]
 - `de:hoch:adjective (A1, definitions)`: Über dem Durchschnitt an Höhe. [durchschnitt:B1, hohe:A2]
@@ -200,7 +210,6 @@ A string is listed when it has at least two content words above the entry level 
 - `de:stiege:noun (A1, definitions)`: Eine Folge von Stufen, die von einem Stockwerk zum anderen führt. [folge:B1, fuhrt:B1]
 - `de:zaehlen:verb (A1, definitions)`: Nummern der Reihe nach nennen oder eine Menge ermitteln. [nummern:A2, nennen:A2, ermitteln:C1]
 - `de:aus:phrase (A1, definitions)`: Eine Wendung, die die Herkunft nennt. [herkunft:A2, nennt:A2]
-- `de:telefonnummer:noun (A1, definitions)`: Eine Nummer für einen Anruf. [nummer:A2, anruf:A2]
 - `de:haben:verb (A1, definitions)`: Etwas besitzen; etwas erleben. [besitzen:A2, erleben:B1]
 - `de:rufen:verb (A1, definitions)`: Mit lauter Stimme nach jemandem verlangen. [stimme:A2, verlangen:B1]
 - `de:sollen:verb (A1, definitions)`: Dass etwas erwartet oder verlangt wird. [erwartet:B1, verlangt:B1]
@@ -214,7 +223,6 @@ A string is listed when it has at least two content words above the entry level 
 - `de:rechnen:verb (A1, definitions)`: Mathematische Aufgaben lösen. [aufgaben:A2, losen:B1]
 - `de:achten:verb (A1, examples)`: Beim Einkaufen achtet sie immer auf die Qualität. [einkaufen:A2, qualitat:B1]
 - `de:einverstanden-sein:verb (A1, definitions)`: Eine Entscheidung oder Meinung zustimmend akzeptieren. [entscheidung:B1, meinung:B1, akzeptieren:B1]
-- `de:freuen:verb (A1, definitions)`: Freude bezüglich eines zukünftigen («auf») oder vergangenen/gegenwärtigen Ereignisses («über») empfinden. [freude:A2, ereignisses:B1]
 
 ### 3.2 Strings with many unknown words
 
