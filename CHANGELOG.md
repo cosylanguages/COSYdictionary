@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- French A1 additional cleanup: moved 58 unambiguous question-word and pronoun entries into `question-words.json` and the `pronouns/` folders, kept relative pronouns and non-pronoun grammar entries in `additional.json`, and made the A1 audit recurse through nested theme folders.
 - A1 theme structure (other languages): reorganized 15,443 entries across 13 languages into the proposed main-theme folders and sub-theme files, moved 204 ordinal entries from A2 to A1, and kept 2,774 unmatched entries in each language's `additional.json` for review. No entries were added or removed.
 - English A1 theme structure: reorganized 1,988 entries into 23 proposed main-theme folders/files, kept 226 unmatched entries in `additional.json`, and moved 21 ordinal-number entries from A2 to A1.
 - English A1 theme cleanup: removed the nine A1-only entries from legacy themes excluded by the new hierarchy (arts, religion, science, society and internet), and added null aliases for their retired IDs.
