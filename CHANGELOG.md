@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Chuvash A1 additional cleanup: moved 9 existing question-word and personal-pronoun entries into `question-words.json` and `pronouns/personal.json`, and kept the 18 determiner entries and other grammar entries in `additional.json` for separate review.
 - Breton A1 additional cleanup: moved 7 existing question-word entries from the pronoun and adverb buckets into `question-words.json`, and kept the 14 determiner entries and other grammar entries in `additional.json` for separate review.
 - Bashkir A1 additional cleanup: moved 10 existing question-word and pronoun entries into `question-words.json` and the `pronouns/` folders, and kept the 19 determiners and other grammar entries in `additional.json` for separate review.
 - French A1 additional cleanup: moved 58 unambiguous question-word and pronoun entries into `question-words.json` and the `pronouns/` folders, kept relative pronouns and non-pronoun grammar entries in `additional.json`, and made the A1 audit recurse through nested theme folders.
