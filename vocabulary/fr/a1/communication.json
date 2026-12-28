@@ -165,17 +165,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Mot de salutation informelle utilisé quand on rencontre quelqu'un."
+          "Un mot amical entre personnes qui se connaissent."
         ],
         "examples": [
-          "Salut, comment vas-tu aujourd'hui ?"
+          "Salut, Thomas !"
         ],
         "usage_note": "S'emploie comme salutation familière quand on rencontre quelqu'un."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👋",
     "sense": "hi",
     "sense_label": "salut",
@@ -186,7 +186,9 @@
     "sense_index": 1,
     "synonym_ids": [
       "fr:bonjour:interjection",
-      "fr:he:interjection"
+      "fr:he:interjection",
+      "fr:bonjour-1:phrase",
+      "fr:au-revoir:phrase"
     ],
     "antonym_ids": [
       "fr:au-revoir:phrase",
@@ -243,18 +245,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "un mot quand on part"
+          "Les mots quand on part."
         ],
         "examples": [
-          "Au revoir !",
-          "Au revoir, Anna !",
-          "Au revoir, à demain !"
+          "Au revoir, monsieur."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👋",
     "image": "images/words/greeting-2-goodbye.png",
     "pos": "interjection",
@@ -267,12 +267,14 @@
     "sense": "goodbye",
     "sense_label": "au revoir",
     "synonym_ids": [
-      "fr:salut-farewell:interjection"
+      "fr:salut-farewell:interjection",
+      "fr:salut:interjection"
     ],
     "antonym_ids": [
       "fr:bonjour:interjection",
       "fr:salut:interjection",
-      "fr:he:interjection"
+      "fr:he:interjection",
+      "fr:bonjour-1:phrase"
     ]
   },
   {
@@ -286,18 +288,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "un mot poli pour demander"
+          "La formule polie pour demander quelque chose."
         ],
         "examples": [
-          "S'il vous plaît !",
-          "S'il vous plaît, Anna.",
-          "Un café, s'il vous plaît."
+          "Un café, s’il vous plaît."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🙏",
     "no_antonym": true,
     "pos": "interjection",
@@ -321,19 +321,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "un mot pour remercier"
+          "Le mot quand quelqu’un vous aide."
         ],
         "examples": [
-          "Merci !",
-          "Merci, Anna !",
-          "Merci pour le café !"
+          "Merci pour le message."
         ],
         "usage_note": "S'emploie pour remercier quelqu'un."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🙏",
     "pos": "interjection",
     "unit_type": "word",
@@ -346,7 +344,8 @@
     "sense": "thank-you",
     "sense_label": "merci",
     "synonym_ids": [
-      "fr:merci-1:interjection"
+      "fr:merci-1:interjection",
+      "fr:merci-beaucoup:phrase"
     ],
     "antonym_ids": [
       "fr:de-rien:phrase"
@@ -364,18 +363,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "une réponse polie à merci"
+          "La réponse polie à un remerciement."
         ],
         "examples": [
-          "De rien !",
-          "De rien, Anna !",
-          "— Merci ! — De rien !"
+          "De rien, c’était facile."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🤝",
     "pos": "interjection",
     "unit_type": "formula",
@@ -389,7 +386,8 @@
     "sense_label": "de rien",
     "antonym_ids": [
       "fr:merci:interjection",
-      "fr:merci-1:interjection"
+      "fr:merci-1:interjection",
+      "fr:merci-beaucoup:phrase"
     ]
   },
   {
@@ -402,19 +400,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "un mot pour accepter"
+          "La réponse pour accepter."
         ],
         "examples": [
-          "Oui !",
-          "Oui, s'il vous plaît.",
-          "Oui, je veux un café."
+          "Oui, je travaille ici."
         ],
         "usage_note": "S'emploie pour exprimer l'accord ou une réponse affirmative."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👍",
     "pos": "interjection",
     "unit_type": "word",
@@ -440,19 +436,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "un mot pour refuser"
+          "La réponse pour refuser."
         ],
         "examples": [
-          "Non !",
-          "Non, merci.",
-          "Non, je ne veux pas de thé."
+          "Non, je ne suis pas étudiant."
         ],
         "usage_note": "S'emploie pour exprimer le désaccord ou une réponse négative."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👎",
     "pos": "interjection",
     "unit_type": "word",
@@ -478,17 +472,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Phrase polie pour demander pardon ou faire venir quelqu'un."
+          "La formule polie pour passer ou demander de l’attention."
         ],
         "examples": [
-          "Excusez-moi, où se trouve la gare ?"
+          "Excusez-moi, où est la gare ?"
         ],
         "usage_note": "S'emploie pour s'excuser ou attirer poliment l'attention."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🙋‍♂️",
     "no_antonym": true,
     "pos": "interjection",
@@ -508,17 +502,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Mot pour dire qu'on est triste d'avoir fait quelque chose."
+          "Le mot quand on a fait une erreur."
         ],
         "examples": [
-          "Désolé, je suis en retard de cinq minutes."
+          "Désolé, je suis en retard."
         ],
         "usage_note": "S'emploie pour s'excuser ou demander pardon."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "😔",
     "no_antonym": true,
     "pos": "interjection",
@@ -585,17 +579,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un mot pour dire bonjour le soir."
+          "Le mot poli pour saluer quand le jour finit."
         ],
         "examples": [
-          "Bonsoir à tous et bienvenue à la réunion !"
+          "Bonsoir, une table pour deux ?"
         ],
         "usage_note": "S'emploie comme salutation du soir."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🌆",
     "pos": "interjection",
     "unit_type": "word",
@@ -616,16 +610,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Souhait adressé à quelqu'un au moment d'aller dormir."
+          "Les mots avant de dormir."
         ],
         "examples": [
-          "Bonne nuit, fais de beaux rêves !"
+          "Bonne nuit, à demain."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🌙",
     "no_antonym": true,
     "pos": "interjection",
@@ -1229,16 +1223,20 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Question ou réponse sur l'état."
+          "Une question ou une réponse pour dire que tout va bien."
         ],
         "examples": [
-          "Bonjour, ça va ?"
+          "Oui, ça va, j’en ai un autre."
         ]
       }
     },
     "pos": "sentence",
     "unit_type": "sentence",
-    "sense_group": "fr:ça-va:sentence"
+    "sense_group": "fr:ça-va:sentence",
+    "synonym_ids": [
+      "fr:pas-de-probleme:phrase",
+      "fr:ne-vous-inquietez-pas:phrase"
+    ]
   },
   {
     "id": "fr:journal:noun",
@@ -1777,10 +1775,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Aide à faire venir quelqu'un."
+          "Un appel très familier."
         ],
         "examples": [
-          "Hé, attends-moi !"
+          "Hé, tu viens ?"
         ],
         "usage_note": "S'emploie pour attirer l'attention de quelqu'un."
       }
@@ -1792,13 +1790,14 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "sense_group": "fr:hé:interjection",
     "sense": "hey",
     "sense_label": "hé",
     "synonym_ids": [
       "fr:bonjour:interjection",
-      "fr:salut:interjection"
+      "fr:salut:interjection",
+      "fr:bonjour-1:phrase"
     ],
     "antonym_ids": [
       "fr:au-revoir:phrase",
@@ -1934,16 +1933,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Expression polie d'accord rassurante."
+          "La réponse pour dire que c’est facile et que tout va bien."
         ],
         "examples": [
-          "Merci pour votre aide ! — Pas de problème."
+          "Pas de problème, je peux attendre."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👌",
     "pos": "interjection",
     "unit_type": "formula",
@@ -1956,7 +1955,8 @@
     "sense_label": "pas de problème",
     "synonym_ids": [
       "fr:ne-vous-inquietez-pas:phrase",
-      "fr:d-accord-1:phrase"
+      "fr:d-accord-1:phrase",
+      "fr:ca-va:phrase"
     ],
     "no_antonym": true
   },
@@ -1969,28 +1969,34 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Une formule pour saluer le matin."
+          "Le mot poli pour saluer pendant la journée."
         ],
         "examples": [
-          "Bonjour !"
+          "Bonjour, je m’appelle Anna."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
     "sense": "good-morning",
     "sense_label": "bonjour",
-    "no_antonym": true,
     "form": "phrase",
     "transcription": "/bonjour/",
     "status": "needs_review",
     "sense_group": "fr:bonjour:interjection",
-    "sense_index": 2
+    "sense_index": 2,
+    "synonym_ids": [
+      "fr:salut:interjection",
+      "fr:he:interjection"
+    ],
+    "antonym_ids": [
+      "fr:au-revoir:phrase"
+    ]
   },
   {
     "id": "fr:bon-apres-midi:phrase",
@@ -2001,16 +2007,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Une formule pour saluer l’après-midi."
+          "Les mots pour saluer après midi."
         ],
         "examples": [
-          "Bon après-midi !"
+          "Bon après-midi, madame."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -2032,16 +2038,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un mot ou une formule pour dire adieu."
+          "Les mots quand on va se revoir après un moment."
         ],
         "examples": [
-          "à plus tard."
+          "À plus tard au bureau."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -2063,16 +2069,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un souhait pour une soirée agréable."
+          "Un souhait gentil quand quelqu’un part en fin de jour."
         ],
         "examples": [
-          "bonne soirée."
+          "Au revoir, bonne soirée."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -2130,16 +2136,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Une formule pour rassurer quelqu’un."
+          "Les mots pour calmer une personne."
         ],
         "examples": [
-          "Ne vous inquiétez pas."
+          "Ne vous inquiétez pas, nous avons le temps."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -2151,7 +2157,8 @@
     "status": "needs_review",
     "synonym_ids": [
       "fr:pas-de-probleme:phrase",
-      "fr:d-accord-1:phrase"
+      "fr:d-accord-1:phrase",
+      "fr:ca-va:phrase"
     ],
     "sense_group": "fr:ne-vous-inquiétez-pas:interjection",
     "no_antonym": true
@@ -2203,16 +2210,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Formule de prise de congé amicale."
+          "Les mots quand on va se revoir dans peu de temps."
         ],
         "examples": [
-          "Au revoir et à bientôt la semaine prochaine !"
+          "À bientôt, Marie."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👋",
     "no_antonym": true,
     "pos": "interjection",
@@ -2234,16 +2241,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Souhait agréable pour le reste du jour."
+          "Un souhait gentil quand quelqu’un part le matin."
         ],
         "examples": [
-          "Au revoir et passez une très bonne journée !"
+          "Merci, bonne journée."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "☀️",
     "no_antonym": true,
     "pos": "interjection",
@@ -2265,16 +2272,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Formule d'affirmation forte signifiant évidemment."
+          "Un oui très sûr et gentil."
         ],
         "examples": [
-          "Bien sûr, vous pouvez vous asseoir ici."
+          "Bien sûr, asseyez-vous."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👍",
     "no_antonym": true,
     "pos": "interjection",
@@ -2284,5 +2291,37 @@
     "sense_index": 1,
     "sense": "of-course",
     "sense_label": "bien sûr"
+  },
+  {
+    "id": "fr:merci-beaucoup:phrase",
+    "word": "merci beaucoup",
+    "language": "fr",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "La façon de remercier très fort."
+        ],
+        "examples": [
+          "Merci beaucoup pour votre aide."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "sense_group": "fr:merci-beaucoup:phrase",
+    "transcription": "/mɛʁ.si bo.ku/",
+    "synonym_ids": [
+      "fr:merci:interjection"
+    ],
+    "antonym_ids": [
+      "fr:de-rien:phrase"
+    ],
+    "form": "phrase",
+    "unit_type": "formula"
   }
 ]

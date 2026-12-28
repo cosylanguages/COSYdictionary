@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1011,
+  "count": 1019,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -313,10 +313,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "una palabra para despedirse"
+        "text": "La palabra para despedirse."
       },
       "answer": "adiós",
-      "explain": "« adiós » means: una palabra para despedirse Example: ¡Adiós!",
+      "explain": "« adiós » means: La palabra para despedirse. Example: Adiós, señora García.",
       "source": {
         "entry": "es:adios:interjection",
         "repo": "COSYdictionary",
@@ -2770,10 +2770,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un saludo usado por la noche."
+        "text": "Saludo y despedida cuando ya no hay luz."
       },
       "answer": "buenas noches",
-      "explain": "« buenas noches » means: Un saludo usado por la noche. Example: Buenas noches.",
+      "explain": "« buenas noches » means: Saludo y despedida cuando ya no hay luz. Example: Buenas noches, hasta mañana.",
       "source": {
         "entry": "es:buenas-noches:phrase",
         "repo": "COSYdictionary",
@@ -2797,10 +2797,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un saludo usado por la tarde."
+        "text": "Saludo después de comer."
       },
       "answer": "buenas tardes",
-      "explain": "« buenas tardes » means: Un saludo usado por la tarde. Example: Buenas tardes.",
+      "explain": "« buenas tardes » means: Saludo después de comer. Example: Buenas tardes, ¿qué desea?",
       "source": {
         "entry": "es:buenas-tardes:phrase",
         "repo": "COSYdictionary",
@@ -2808,6 +2808,33 @@
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=buenas%20tardes"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:buenas:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Un saludo corto e informal."
+      },
+      "answer": "buenas",
+      "explain": "« buenas » means: Un saludo corto e informal. Example: ¡Buenas! ¿Qué tal?",
+      "source": {
+        "entry": "es:buenas:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=buenas"
       },
       "tags": [
         "communication",
@@ -2878,10 +2905,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un saludo usado por la mañana."
+        "text": "Saludo antes de las doce."
       },
       "answer": "buenos días",
-      "explain": "« buenos días » means: Un saludo usado por la mañana. Example: Buenos días.",
+      "explain": "« buenos días » means: Saludo antes de las doce. Example: Buenos días, señor López.",
       "source": {
         "entry": "es:buenos-dias:phrase",
         "repo": "COSYdictionary",
@@ -4247,6 +4274,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:chao:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Despedida corta e informal."
+      },
+      "answer": "chao",
+      "explain": "« chao » means: Despedida corta e informal. Example: ¡Chao, Luis!",
+      "source": {
+        "entry": "es:chao:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=chao"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:chaqueta:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -4729,6 +4783,33 @@
       "tags": [
         "colors",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:claro:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Un sí muy seguro y amable."
+      },
+      "answer": "claro",
+      "explain": "« claro » means: Un sí muy seguro y amable. Example: Claro, siéntese aquí.",
+      "source": {
+        "entry": "es:claro:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=claro"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -6604,10 +6685,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "una respuesta cortés a gracias"
+        "text": "Respuesta educada a quien te agradece algo."
       },
       "answer": "de nada",
-      "explain": "« de nada » means: una respuesta cortés a gracias Example: ¡De nada!",
+      "explain": "« de nada » means: Respuesta educada a quien te agradece algo. Example: De nada, fue fácil.",
       "source": {
         "entry": "es:de-nada:phrase",
         "repo": "COSYdictionary",
@@ -9061,10 +9142,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una frase para aceptar algo."
+        "text": "Palabras que significan que todo va bien."
       },
       "answer": "está bien",
-      "explain": "« está bien » means: Una frase para aceptar algo. Example: Está bien.",
+      "explain": "« está bien » means: Palabras que significan que todo va bien. Example: Está bien, tengo otro.",
       "source": {
         "entry": "es:esta-bien:phrase",
         "repo": "COSYdictionary",
@@ -10870,10 +10951,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "una palabra para agradecer."
+        "text": "La palabra cuando alguien te ayuda."
       },
       "answer": "gracias",
-      "explain": "« gracias » means: una palabra para agradecer. Example: ¡Gracias!",
+      "explain": "« gracias » means: La palabra cuando alguien te ayuda. Example: Gracias por el mensaje.",
       "source": {
         "entry": "es:gracias:interjection",
         "repo": "COSYdictionary",
@@ -11464,10 +11545,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una despedida para verse más tarde."
+        "text": "Despedida cuando vais a veros más tarde."
       },
       "answer": "hasta luego",
-      "explain": "« hasta luego » means: Una despedida para verse más tarde. Example: Hasta luego.",
+      "explain": "« hasta luego » means: Despedida cuando vais a veros más tarde. Example: Hasta luego, nos vemos en la oficina.",
       "source": {
         "entry": "es:hasta-luego:phrase",
         "repo": "COSYdictionary",
@@ -11491,10 +11572,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una despedida para verse pronto."
+        "text": "Despedida cuando vais a veros en poco tiempo."
       },
       "answer": "hasta pronto",
-      "explain": "« hasta pronto » means: Una despedida para verse pronto. Example: Hasta pronto.",
+      "explain": "« hasta pronto » means: Despedida cuando vais a veros en poco tiempo. Example: Hasta pronto, María.",
       "source": {
         "entry": "es:hasta-pronto:phrase",
         "repo": "COSYdictionary",
@@ -11761,10 +11842,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "una palabra para saludar"
+        "text": "La palabra para saludar a una persona."
       },
       "answer": "hola",
-      "explain": "« hola » means: una palabra para saludar Example: ¡Hola!",
+      "explain": "« hola » means: La palabra para saludar a una persona. Example: Hola, me llamo Ana.",
       "source": {
         "entry": "es:hola:interjection",
         "repo": "COSYdictionary",
@@ -13967,6 +14048,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:lo-siento:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Palabras cuando has hecho algo mal."
+      },
+      "answer": "lo siento",
+      "explain": "« lo siento » means: Palabras cuando has hecho algo mal. Example: Lo siento, llego tarde.",
+      "source": {
+        "entry": "es:lo-siento:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=lo%20siento"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:lobo:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -15533,6 +15641,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:muchas-gracias:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "La forma de agradecer mucho."
+      },
+      "answer": "muchas gracias",
+      "explain": "« muchas gracias » means: La forma de agradecer mucho. Example: Muchas gracias por su ayuda.",
+      "source": {
+        "entry": "es:muchas-gracias:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=muchas%20gracias"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:mucho-gusto:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -16216,10 +16351,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "una respuesta cortés cuando alguien pide algo o da las gracias"
+        "text": "Respuesta que significa que es fácil ayudar."
       },
       "answer": "no hay problema",
-      "explain": "« no hay problema » means: una respuesta cortés cuando alguien pide algo o da las gracias Example: ¡No hay problema!",
+      "explain": "« no hay problema » means: Respuesta que significa que es fácil ayudar. Example: No hay problema, puedo esperar.",
       "source": {
         "entry": "es:no-hay-problema:phrase",
         "repo": "COSYdictionary",
@@ -16243,10 +16378,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Una frase para tranquilizar a alguien."
+        "text": "Palabras para calmar a una persona."
       },
       "answer": "no te preocupes",
-      "explain": "« no te preocupes » means: Una frase para tranquilizar a alguien. Example: No te preocupes.",
+      "explain": "« no te preocupes » means: Palabras para calmar a una persona. Example: No te preocupes, hay tiempo.",
       "source": {
         "entry": "es:no-te-preocupes:phrase",
         "repo": "COSYdictionary",
@@ -16270,10 +16405,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "una palabra para negar"
+        "text": "Respuesta para negar."
       },
       "answer": "no",
-      "explain": "« no » means: una palabra para negar Example: ¡No!",
+      "explain": "« no » means: Respuesta para negar. Example: No, no soy estudiante.",
       "source": {
         "entry": "es:no:interjection",
         "repo": "COSYdictionary",
@@ -18206,6 +18341,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:oye:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Palabra informal para llamar a un amigo."
+      },
+      "answer": "oye",
+      "explain": "« oye » means: Palabra informal para llamar a un amigo. Example: Oye, ¿vienes?",
+      "source": {
+        "entry": "es:oye:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=oye"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:padre:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -19105,10 +19267,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "La palabra que se usa para disculparse."
+        "text": "Palabra educada para pasar o llamar la atención."
       },
       "answer": "perdón",
-      "explain": "« perdón » means: La palabra que se usa para disculparse. Example: Perdón, no escuché lo que dijiste.",
+      "explain": "« perdón » means: Palabra educada para pasar o llamar la atención. Example: Perdón, ¿dónde está la estación?",
       "source": {
         "entry": "es:perdon:interjection",
         "repo": "COSYdictionary",
@@ -19969,10 +20131,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "una palabra cortés para pedir"
+        "text": "La forma educada de pedir algo."
       },
       "answer": "por favor",
-      "explain": "« por favor » means: una palabra cortés para pedir Example: ¡Por favor!",
+      "explain": "« por favor » means: La forma educada de pedir algo. Example: Un café, por favor.",
       "source": {
         "entry": "es:por-favor:phrase",
         "repo": "COSYdictionary",
@@ -20617,10 +20779,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un deseo para una buena jornada."
+        "text": "Deseo amable cuando alguien se va por la mañana."
       },
       "answer": "que tengas un buen día",
-      "explain": "« que tengas un buen día » means: Un deseo para una buena jornada. Example: Que tengas un buen día.",
+      "explain": "« que tengas un buen día » means: Deseo amable cuando alguien se va por la mañana. Example: Gracias, que tengas un buen día.",
       "source": {
         "entry": "es:que-tengas-un-buen-dia:phrase",
         "repo": "COSYdictionary",
@@ -20655,6 +20817,33 @@
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=que%20tengas%20una%20buena%20noche"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:que-tengas-una-buena-tarde:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Deseo amable cuando alguien se va después de comer."
+      },
+      "answer": "que tengas una buena tarde",
+      "explain": "« que tengas una buena tarde » means: Deseo amable cuando alguien se va después de comer. Example: Adiós, que tengas una buena tarde.",
+      "source": {
+        "entry": "es:que-tengas-una-buena-tarde:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=que%20tengas%20una%20buena%20tarde"
       },
       "tags": [
         "communication",
@@ -20848,6 +21037,33 @@
       "tags": [
         "numbers",
         "cardinal_numbers"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:quizas:adverb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Puede ser que sí o que no."
+      },
+      "answer": "quizás",
+      "explain": "« quizás » means: Puede ser que sí o que no. Example: Quizás el viernes.",
+      "source": {
+        "entry": "es:quizas:adverb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=quiz%C3%A1s"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -23155,10 +23371,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "una palabra para afirmar"
+        "text": "Respuesta para aceptar."
       },
       "answer": "sí",
-      "explain": "« sí » means: una palabra para afirmar Example: ¡Sí!",
+      "explain": "« sí » means: Respuesta para aceptar. Example: Sí, trabajo aquí.",
       "source": {
         "entry": "es:si-afirmativo:particle",
         "repo": "COSYdictionary",

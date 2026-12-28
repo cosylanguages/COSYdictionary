@@ -129,19 +129,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "слово отказа"
+          "Ответ, когда не согласны."
         ],
         "examples": [
-          "Нет!",
-          "Нет, спасибо.",
-          "Нет, я не хочу чай."
+          "Нет, я не студент."
         ],
         "usage_note": "Negation particle used as a negative answer."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "particle",
     "unit_type": "word",
     "morphology": {},
@@ -296,18 +294,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "слово приветствия при встрече"
+          "Вежливое приветствие."
         ],
         "examples": [
-          "Здравствуйте!",
-          "Здравствуйте, Анна!",
-          "Здравствуйте, как дела?"
+          "Здравствуйте, меня зовут Анна."
         ],
         "usage_note": "Используется при встрече."
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -339,16 +335,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Дружеское приветствие при встрече близких людей."
+          "Дружеское приветствие знакомому."
         ],
         "examples": [
-          "Привет, мой дорогой друг, рад встрече!"
+          "Привет, Том!"
         ],
         "usage_note": "Используется при встрече с близкими."
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
@@ -378,17 +374,15 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "слово прощания"
+          "Вежливые слова, когда уходишь."
         ],
         "examples": [
-          "До свидания!",
-          "До свидания, Анна!",
-          "До свидания, до завтра!"
+          "До свидания, Анна Ивановна."
         ]
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -420,16 +414,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Неформальное прощание с друзьями."
+          "Короткое прощание с другом."
         ],
         "examples": [
-          "Пока, увидимся вечером в нашем парке!"
+          "Пока, Саша!"
         ],
         "usage_note": "Используется при прощании."
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "sense": "bye",
     "sense_label": "пока",
     "pos": "interjection",
@@ -457,18 +451,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "вежливое слово для просьбы и ответа на спасибо"
+          "Вежливое слово для просьбы."
         ],
         "examples": [
-          "Пожалуйста!",
-          "Пожалуйста, Анна.",
-          "—Спасибо! —Пожалуйста!"
+          "Кофе, пожалуйста."
         ],
         "usage_note": "Используется для вежливой просьбы."
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -493,18 +485,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "слово благодарности"
+          "Слово, когда вам помогли."
         ],
         "examples": [
-          "Спасибо!",
-          "Спасибо, Анна!",
-          "Спасибо за кофе!"
+          "Спасибо за письмо."
         ],
         "usage_note": "Используется для благодарности."
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -513,13 +503,11 @@
     "related_content": [
       "COSYplatform:lesson:general-russian-a1:ru-a1-w1-l1-zdravstvuyte-kofe-ili-chay"
     ],
-    "unresolved_synonyms": [
-      "большое спасибо"
-    ],
     "sense": "thank-you",
     "sense_label": "спасибо",
     "synonym_ids": [
-      "ru:spasibo-1:interjection"
+      "ru:spasibo-1:interjection",
+      "ru:bolshoe-spasibo:phrase"
     ],
     "antonym_ids": [
       "ru:ne-za-chto:phrase"
@@ -539,15 +527,15 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Вежливый ответ на выражение благодарности."
+          "Вежливый ответ на благодарность."
         ],
         "examples": [
-          "Не за что, я всегда рад помочь."
+          "Не за что, это легко."
         ]
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -556,7 +544,8 @@
     "sense_label": "не за что",
     "antonym_ids": [
       "ru:spasibo:interjection",
-      "ru:spasibo-1:interjection"
+      "ru:spasibo-1:interjection",
+      "ru:bolshoe-spasibo:phrase"
     ]
   },
   {
@@ -571,18 +560,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "слово согласия"
+          "Ответ, когда согласны."
         ],
         "examples": [
-          "Да!",
-          "Да, пожалуйста.",
-          "Да, я хочу кофе."
+          "Да, я здесь работаю."
         ],
         "usage_note": "Используется для согласия или утвердительного ответа."
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -610,16 +597,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Вежливое выражение для извинения за неудобство."
+          "Вежливое слово, чтобы спросить или пройти."
         ],
         "examples": [
-          "Извините, где находится ближайшая станция метро?"
+          "Извините, где вокзал?"
         ],
         "usage_note": "Используется для извинения или просьбы о прощении."
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -640,16 +627,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Слово для обращения с просьбой о прощении."
+          "Слово, когда вы сделали ошибку."
         ],
         "examples": [
-          "Простите, я немного опоздал на урок."
+          "Простите, я опоздал."
         ],
         "usage_note": "Используется для извинения или просьбы о прощении."
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -671,15 +658,15 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Приветствие, которое используют в утреннее время."
+          "Приветствие утром."
         ],
         "examples": [
-          "Доброе утро, желаю вам хорошего дня!"
+          "Доброе утро, Иван Петрович."
         ]
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -701,15 +688,15 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Приветствие, которое используют в вечернее время."
+          "Приветствие в конце дня."
         ],
         "examples": [
-          "Добрый вечер, добро пожаловать в ресторан!"
+          "Добрый вечер, столик на двоих?"
         ]
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -731,15 +718,15 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Пожелание хорошего сна перед сном."
+          "Слова перед сном."
         ],
         "examples": [
-          "Спокойной ночи, засыпай скорее, мой малыш!"
+          "Спокойной ночи, до завтра."
         ]
       }
     },
     "language": "ru",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -1134,10 +1121,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Оклик, чтобы привлечь внимание."
+          "Очень простой оклик друга."
         ],
         "examples": [
-          "Эй, подожди меня!"
+          "Эй, ты идёшь?"
         ],
         "usage_note": "Используется, чтобы привлечь внимание."
       }
@@ -1149,7 +1136,7 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "sense_group": "ru:эй:interjection",
     "sense": "hey",
     "sense_label": "эй",
@@ -1174,18 +1161,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "вежливый ответ на просьбу или благодарность"
+          "Ответ: помочь легко, всё хорошо."
         ],
         "examples": [
-          "Нет проблем!",
-          "—Спасибо! —Нет проблем.",
-          "Нет проблем, Анна."
+          "Нет проблем, я подожду."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "ru:нет-проблем:interjection",
@@ -1209,16 +1194,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Слово или фраза для приветствия."
+          "Приветствие после обеда."
         ],
         "examples": [
-          "добрый день."
+          "Добрый день, чем помочь?"
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1271,16 +1256,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Пожелание хорошего дня или вечера."
+          "Доброе пожелание тому, кто уходит в конце дня."
         ],
         "examples": [
-          "хорошего вечера."
+          "До свидания, хорошего вечера."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1338,16 +1323,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Фраза для успокоения."
+          "Слова, чтобы успокоить человека."
         ],
         "examples": [
-          "Не волнуйтесь!"
+          "Не волнуйтесь, время есть."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1373,16 +1358,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Фраза для принятия ситуации."
+          "Это значит, что всё хорошо."
         ],
         "examples": [
-          "Всё в порядке!"
+          "Всё в порядке, у меня есть другой."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1408,16 +1393,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Слово для полного согласия."
+          "Очень уверенное и дружеское согласие."
         ],
         "examples": [
-          "конечно."
+          "Конечно, садитесь."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1473,17 +1458,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Вежливое пожелание успешного утреннего дня."
+          "Доброе пожелание тому, кто уходит утром."
         ],
         "examples": [
-          "Желаю вам очень хорошего дня и отличного настроения."
+          "Спасибо, хорошего дня."
         ]
       }
     },
     "language": "ru",
     "level": "A1",
     "introduced_at": "A1",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -1491,5 +1476,91 @@
     "sense_index": 1,
     "sense": "have-a-good-day",
     "sense_label": "хорошего дня"
+  },
+  {
+    "id": "ru:do-skoroi-vstrechi:phrase",
+    "word": "до скорой встречи",
+    "language": "ru",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Прощание, если вы встретитесь через короткое время."
+        ],
+        "examples": [
+          "До скорой встречи, Мария."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "ru:do-skoroi-vstrechi:phrase",
+    "transliteration": "do-skoroi-vstrechi",
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "ru:uvidimsya-pozzhe:phrase",
+    "word": "увидимся позже",
+    "language": "ru",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Прощание, если вы встретитесь через некоторое время."
+        ],
+        "examples": [
+          "Увидимся позже в офисе."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "ru:uvidimsya-pozzhe:phrase",
+    "transliteration": "uvidimsya-pozzhe",
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "ru:bolshoe-spasibo:phrase",
+    "word": "большое спасибо",
+    "language": "ru",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Так очень сильно благодарят."
+        ],
+        "examples": [
+          "Большое спасибо за помощь."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "sense_group": "ru:bolshoe-spasibo:phrase",
+    "transliteration": "bolshoe-spasibo",
+    "synonym_ids": [
+      "ru:spasibo:interjection"
+    ],
+    "antonym_ids": [
+      "ru:ne-za-chto:phrase"
+    ],
+    "form": "phrase",
+    "unit_type": "formula"
   }
 ]

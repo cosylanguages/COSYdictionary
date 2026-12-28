@@ -36,7 +36,8 @@
     "sense": "hello",
     "sense_label": "გამარჯობა",
     "synonym_ids": [
-      "ka:gamarjoba-1:interjection"
+      "ka:gamarjoba-1:interjection",
+      "ka:hei:interjection"
     ],
     "antonym_ids": [
       "ka:nakvamdis:interjection",
@@ -82,7 +83,8 @@
     ],
     "antonym_ids": [
       "ka:gamarjoba:interjection",
-      "ka:gamarjoba-1:interjection"
+      "ka:gamarjoba-1:interjection",
+      "ka:hei:interjection"
     ],
     "sense_index": 1
   },
@@ -1462,11 +1464,16 @@
     "pos": "interjection",
     "unit_type": "word",
     "updated": "2026-12-27",
-    "no_antonym": true,
     "status": "needs_review",
     "sense_group": "ka:ჰეი:interjection",
     "sense_index": 1,
     "sense": "hey",
-    "sense_label": "ჰეი"
+    "sense_label": "ჰეი",
+    "synonym_ids": [
+      "ka:gamarjoba:interjection"
+    ],
+    "antonym_ids": [
+      "ka:nakvamdis:interjection"
+    ]
   }
 ]

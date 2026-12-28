@@ -10,19 +10,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "una palabra para despedirse"
+          "La palabra para despedirse."
         ],
         "examples": [
-          "¡Adiós!",
-          "¡Adiós, Ana!",
-          "¡Adiós, hasta mañana!"
+          "Adiós, señora García."
         ],
         "usage_note": "Se usa al despedirse o al marcharse."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -30,18 +28,18 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "unresolved_synonyms": [
-      "chao"
-    ],
     "sense": "goodbye",
     "sense_label": "adiós",
     "synonym_ids": [
-      "es:adios-1:interjection"
+      "es:adios-1:interjection",
+      "es:chao:interjection"
     ],
     "antonym_ids": [
       "es:hola:interjection",
       "es:hola-1:interjection",
-      "es:ey:interjection"
+      "es:ey:interjection",
+      "es:buenas:interjection",
+      "es:oye:interjection"
     ],
     "sense_index": 1
   },
@@ -114,19 +112,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "una palabra para agradecer."
+          "La palabra cuando alguien te ayuda."
         ],
         "examples": [
-          "¡Gracias!",
-          "¡Gracias, Ana!",
-          "¡Gracias por el café!"
+          "Gracias por el mensaje."
         ],
         "usage_note": "Se usa para dar las gracias a alguien."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -134,13 +130,11 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "unresolved_synonyms": [
-      "muchas gracias"
-    ],
     "sense": "thank-you",
     "sense_label": "gracias",
     "synonym_ids": [
-      "es:gracias-1:interjection"
+      "es:gracias-1:interjection",
+      "es:muchas-gracias:phrase"
     ],
     "antonym_ids": [
       "es:de-nada:phrase"
@@ -158,19 +152,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "una palabra para saludar"
+          "La palabra para saludar a una persona."
         ],
         "examples": [
-          "¡Hola!",
-          "¡Hola, Ana!",
-          "¡Hola! ¿Cómo estás?"
+          "Hola, me llamo Ana."
         ],
         "usage_note": "Se usa al encontrarse con alguien."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -178,18 +170,18 @@
     "related_content": [
       "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
     ],
-    "unresolved_synonyms": [
-      "buenas"
-    ],
     "sense": "hello",
     "sense_label": "hola",
     "synonym_ids": [
       "es:hola-1:interjection",
-      "es:ey:interjection"
+      "es:ey:interjection",
+      "es:buenas:interjection",
+      "es:oye:interjection"
     ],
     "antonym_ids": [
       "es:adios:interjection",
-      "es:adios-1:interjection"
+      "es:adios-1:interjection",
+      "es:chao:interjection"
     ],
     "sense_index": 1
   },
@@ -284,17 +276,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "La palabra que se usa para disculparse."
+          "Palabra educada para pasar o llamar la atención."
         ],
         "examples": [
-          "Perdón, no escuché lo que dijiste."
+          "Perdón, ¿dónde está la estación?"
         ],
         "usage_note": "Se usa para disculparse o pedir perdón."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
@@ -315,18 +307,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "una palabra cortés para pedir"
+          "La forma educada de pedir algo."
         ],
         "examples": [
-          "¡Por favor!",
-          "Por favor, Ana.",
           "Un café, por favor."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -616,18 +606,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "una respuesta cortés a gracias"
+          "Respuesta educada a quien te agradece algo."
         ],
         "examples": [
-          "¡De nada!",
-          "¡De nada, Ana!",
-          "—¡Gracias! —¡De nada!"
+          "De nada, fue fácil."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "es:de-nada:interjection",
@@ -638,7 +626,8 @@
     "sense_label": "de nada",
     "antonym_ids": [
       "es:gracias:interjection",
-      "es:gracias-1:interjection"
+      "es:gracias-1:interjection",
+      "es:muchas-gracias:phrase"
     ]
   },
   {
@@ -653,18 +642,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "una respuesta cortés cuando alguien pide algo o da las gracias"
+          "Respuesta que significa que es fácil ayudar."
         ],
         "examples": [
-          "¡No hay problema!",
-          "—Gracias. —No hay problema.",
-          "No hay problema, Ana."
+          "No hay problema, puedo esperar."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "es:no-hay-problema:interjection",
@@ -795,16 +782,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un saludo usado por la mañana."
+          "Saludo antes de las doce."
         ],
         "examples": [
-          "Buenos días."
+          "Buenos días, señor López."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -826,16 +813,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un saludo usado por la tarde."
+          "Saludo después de comer."
         ],
         "examples": [
-          "Buenas tardes."
+          "Buenas tardes, ¿qué desea?"
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -857,16 +844,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un saludo usado por la noche."
+          "Saludo y despedida cuando ya no hay luz."
         ],
         "examples": [
-          "Buenas noches."
+          "Buenas noches, hasta mañana."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -959,16 +946,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una despedida para verse pronto."
+          "Despedida cuando vais a veros en poco tiempo."
         ],
         "examples": [
-          "Hasta pronto."
+          "Hasta pronto, María."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -990,16 +977,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una despedida para verse más tarde."
+          "Despedida cuando vais a veros más tarde."
         ],
         "examples": [
-          "Hasta luego."
+          "Hasta luego, nos vemos en la oficina."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1021,16 +1008,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un deseo para una buena jornada."
+          "Deseo amable cuando alguien se va por la mañana."
         ],
         "examples": [
-          "Que tengas un buen día."
+          "Gracias, que tengas un buen día."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1150,16 +1137,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una frase para tranquilizar a alguien."
+          "Palabras para calmar a una persona."
         ],
         "examples": [
-          "No te preocupes."
+          "No te preocupes, hay tiempo."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1185,16 +1172,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Una frase para aceptar algo."
+          "Palabras que significan que todo va bien."
         ],
         "examples": [
-          "Está bien."
+          "Está bien, tengo otro."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1272,5 +1259,240 @@
     "sense_index": 1,
     "sense": "of-course",
     "sense_label": "por supuesto"
+  },
+  {
+    "id": "es:buenas:interjection",
+    "word": "buenas",
+    "language": "es",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un saludo corto e informal."
+        ],
+        "examples": [
+          "¡Buenas! ¿Qué tal?"
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "sense_group": "es:buenas:interjection",
+    "transcription": "/ˈbwenas/",
+    "synonym_ids": [
+      "es:hola:interjection",
+      "es:oye:interjection"
+    ],
+    "antonym_ids": [
+      "es:adios:interjection",
+      "es:chao:interjection"
+    ]
+  },
+  {
+    "id": "es:chao:interjection",
+    "word": "chao",
+    "language": "es",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Despedida corta e informal."
+        ],
+        "examples": [
+          "¡Chao, Luis!"
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "sense_group": "es:chao:interjection",
+    "transcription": "/ˈtʃao/",
+    "synonym_ids": [
+      "es:adios:interjection"
+    ],
+    "antonym_ids": [
+      "es:hola:interjection",
+      "es:buenas:interjection",
+      "es:oye:interjection"
+    ]
+  },
+  {
+    "id": "es:que-tengas-una-buena-tarde:phrase",
+    "word": "que tengas una buena tarde",
+    "language": "es",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Deseo amable cuando alguien se va después de comer."
+        ],
+        "examples": [
+          "Adiós, que tengas una buena tarde."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "es:que-tengas-una-buena-tarde:phrase",
+    "transcription": "/ke ˈtengas ˈuna ˈbwena ˈtaɾðe/",
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "es:muchas-gracias:phrase",
+    "word": "muchas gracias",
+    "language": "es",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "La forma de agradecer mucho."
+        ],
+        "examples": [
+          "Muchas gracias por su ayuda."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "sense_group": "es:muchas-gracias:phrase",
+    "transcription": "/ˈmutʃas ˈɡɾaθjas/",
+    "synonym_ids": [
+      "es:gracias:interjection"
+    ],
+    "antonym_ids": [
+      "es:de-nada:phrase"
+    ],
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "es:lo-siento:phrase",
+    "word": "lo siento",
+    "language": "es",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Palabras cuando has hecho algo mal."
+        ],
+        "examples": [
+          "Lo siento, llego tarde."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "es:lo-siento:phrase",
+    "transcription": "/lo ˈsjento/",
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "es:quizas:adverb",
+    "word": "quizás",
+    "language": "es",
+    "pos": "adverb",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Puede ser que sí o que no."
+        ],
+        "examples": [
+          "Quizás el viernes."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "es:quizas:adverb",
+    "transcription": "/kiˈθas/"
+  },
+  {
+    "id": "es:claro:interjection",
+    "word": "claro",
+    "language": "es",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Un sí muy seguro y amable."
+        ],
+        "examples": [
+          "Claro, siéntese aquí."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "es:claro:interjection",
+    "transcription": "/ˈklaɾo/"
+  },
+  {
+    "id": "es:oye:interjection",
+    "word": "oye",
+    "language": "es",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Palabra informal para llamar a un amigo."
+        ],
+        "examples": [
+          "Oye, ¿vienes?"
+        ],
+        "usage_note": "Se usa para llamar la atención de alguien."
+      }
+    },
+    "transcription": "/ˈo.ʝe/",
+    "emoji": "👋",
+    "theme": "communication",
+    "sub_theme": "general",
+    "register": "informal",
+    "pos": "interjection",
+    "unit_type": "word",
+    "updated": "2026-12-28",
+    "sense_group": "es:oye:interjection",
+    "synonym_ids": [
+      "es:hola:interjection",
+      "es:buenas:interjection"
+    ],
+    "antonym_ids": [
+      "es:adios:interjection",
+      "es:chao:interjection"
+    ]
   }
 ]

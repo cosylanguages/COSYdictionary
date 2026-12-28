@@ -10,17 +10,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Λέξη χαιρετισμού όταν συναντάμε κάποιον."
+          "Φιλικός χαιρετισμός σε γνωστό."
         ],
         "examples": [
-          "Γεια, τι κάνεις;"
+          "Γεια, Νίκο!"
         ],
         "usage_note": "Χρησιμοποιείται ως ανεπίσημος χαιρετισμός όταν συναντάμε κάποιον."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "informal",
@@ -29,11 +29,13 @@
     "sense_label": "γεια",
     "synonym_ids": [
       "el:geia-1:interjection",
-      "el:ei:interjection"
+      "el:ei:interjection",
+      "el:chairete:interjection"
     ],
     "antonym_ids": [
       "el:antio:interjection",
-      "el:antio-1:interjection"
+      "el:antio-1:interjection",
+      "el:geia-sou:phrase"
     ],
     "sense_index": 1
   },
@@ -50,18 +52,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "μια λέξη για χαιρετισμό"
+          "Απλός χαιρετισμός σε φίλο."
         ],
         "examples": [
-          "Γεια σου!",
-          "Γεια σου, Άννα!",
-          "Γεια σου, τι κάνεις;"
+          "Γεια σου, Ελένη!"
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "general",
-    "updated": "2026-12-18",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "informal",
@@ -73,10 +73,14 @@
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l1-geia-sou-kafes-i-tsai"
     ],
     "synonym_ids": [
-      "el:geia:interjection"
+      "el:geia:interjection",
+      "el:antio:interjection"
     ],
     "antonym_ids": [
-      "el:antio:interjection"
+      "el:antio:interjection",
+      "el:chairete:interjection",
+      "el:geia:interjection",
+      "el:ei:interjection"
     ]
   },
   {
@@ -91,19 +95,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "μια λέξη για αποχαιρετισμό"
+          "Λέξη όταν φεύγουμε."
         ],
         "examples": [
-          "Αντίο!",
-          "Αντίο, Άννα!",
-          "Αντίο, τα λέμε αύριο!"
+          "Αντίο, κυρία Μαρία."
         ],
         "usage_note": "Χρησιμοποιείται όταν φεύγουμε ή αποχαιρετάμε κάποιον."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -114,12 +116,14 @@
     "sense": "goodbye",
     "sense_label": "αντίο",
     "synonym_ids": [
-      "el:antio-1:interjection"
+      "el:antio-1:interjection",
+      "el:geia-sou:phrase"
     ],
     "antonym_ids": [
       "el:geia:interjection",
       "el:geia-1:interjection",
-      "el:ei:interjection"
+      "el:ei:interjection",
+      "el:chairete:interjection"
     ],
     "sense_index": 1
   },
@@ -134,11 +138,9 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "μια ευγενική λέξη για αίτημα"
+          "Ευγενική λέξη όταν ζητάμε κάτι."
         ],
         "examples": [
-          "Παρακαλώ!",
-          "Παρακαλώ, Άννα.",
           "Έναν καφέ, παρακαλώ."
         ],
         "usage_note": "Χρησιμοποιείται για ευγενικό αίτημα."
@@ -146,7 +148,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "sense": "please",
     "sense_label": "παρακαλώ",
@@ -171,19 +173,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "μια λέξη για ευχαριστία"
+          "Λέξη όταν κάποιος μας βοηθά."
         ],
         "examples": [
-          "Ευχαριστώ!",
-          "Ευχαριστώ, Άννα!",
-          "Ευχαριστώ για τον καφέ!"
+          "Ευχαριστώ για το μήνυμα."
         ],
         "usage_note": "Χρησιμοποιείται για να ευχαριστήσουμε κάποιον."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -192,16 +192,15 @@
     "related_content": [
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l1-geia-sou-kafes-i-tsai"
     ],
-    "unresolved_synonyms": [
-      "ευχαριστώ πολύ"
-    ],
     "sense": "thank-you",
     "sense_label": "ευχαριστώ",
     "synonym_ids": [
-      "el:efcharisto-1:interjection"
+      "el:efcharisto-1:interjection",
+      "el:efcharisto-poly:phrase"
     ],
     "antonym_ids": [
-      "el:parakalo-welcome:interjection"
+      "el:parakalo-welcome:interjection",
+      "el:tipota:interjection"
     ],
     "sense_index": 1
   },
@@ -256,19 +255,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "μια λέξη για κατάφαση"
+          "Απάντηση όταν συμφωνούμε."
         ],
         "examples": [
-          "Ναι!",
-          "Ναι, παρακαλώ.",
-          "Ναι, θέλω καφέ."
+          "Ναι, δουλεύω εδώ."
         ],
         "usage_note": "Χρησιμοποιείται για συμφωνία ή καταφατική απάντηση."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -294,19 +291,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "μια λέξη για άρνηση"
+          "Απάντηση όταν δεν συμφωνούμε."
         ],
         "examples": [
-          "Όχι!",
-          "Όχι, ευχαριστώ.",
-          "Όχι, δεν θέλω τσάι."
+          "Όχι, δεν είμαι φοιτητής."
         ],
         "usage_note": "Χρησιμοποιείται για διαφωνία ή αρνητική απάντηση."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -333,7 +328,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "έκφραση για να ζητήσουμε συγγνώμη ή την προσοχή"
+          "Ευγενική έκφραση για να ρωτήσουμε κάτι."
         ],
         "examples": [
           "Με συγχωρείτε, πού είναι ο σταθμός;"
@@ -342,7 +337,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -362,17 +357,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "λέξη απολογίας για ένα λάθος"
+          "Λέξη όταν κάνουμε λάθος."
         ],
         "examples": [
-          "Συγγνώμη για την καθυστέρηση."
+          "Συγγνώμη, άργησα."
         ],
         "usage_note": "Χρησιμοποιείται για να ζητήσουμε συγγνώμη."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "sense": "sorry",
     "sense_label": "συγγνώμη",
@@ -392,17 +387,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "πρωινός χαιρετισμός"
+          "Χαιρετισμός πριν το μεσημέρι."
         ],
         "examples": [
-          "Καλημέρα, τι κάνετε σήμερα;"
+          "Καλημέρα, κύριε Παπαδόπουλε."
         ],
         "usage_note": "Χρησιμοποιείται όταν συναντάμε κάποιον."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
@@ -422,17 +417,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "απογευματινός ή βραδινός χαιρετισμός"
+          "Χαιρετισμός όταν τελειώνει η ημέρα."
         ],
         "examples": [
-          "Καλησπέρα σε όλους τους φίλους."
+          "Καλησπέρα, ένα τραπέζι για δύο;"
         ],
         "usage_note": "Χρησιμοποιείται όταν συναντάμε κάποιον."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
@@ -452,17 +447,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ευχή πριν τον ύπνο"
+          "Λέξη πριν τον ύπνο."
         ],
         "examples": [
-          "Καληνύχτα, γλυκά όνειρα!"
+          "Καληνύχτα, τα λέμε αύριο."
         ],
         "usage_note": "Χρησιμοποιείται όταν αποχαιρετάμε κάποιον πριν κοιμηθεί."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "word",
@@ -678,10 +673,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Χρησιμοποιείται για να τραβήξει την προσοχή."
+          "Πολύ απλό κάλεσμα σε φίλο."
         ],
         "examples": [
-          "Έι, περίμενέ με!"
+          "Έι, έρχεσαι;"
         ],
         "usage_note": "Χρησιμοποιείται για να τραβήξουμε την προσοχή κάποιου."
       }
@@ -693,18 +688,20 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "status": "needs_review",
     "sense_group": "el:έι:interjection",
     "sense": "hey",
     "sense_label": "έι",
     "synonym_ids": [
       "el:geia:interjection",
-      "el:geia-1:interjection"
+      "el:geia-1:interjection",
+      "el:chairete:interjection"
     ],
     "antonym_ids": [
       "el:antio:interjection",
-      "el:antio-1:interjection"
+      "el:antio-1:interjection",
+      "el:geia-sou:phrase"
     ]
   },
   {
@@ -777,18 +774,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ευγενική απάντηση σε αίτημα ή ευχαριστία"
+          "Απάντηση: είναι εύκολο και όλα καλά."
         ],
         "examples": [
-          "Κανένα πρόβλημα!",
-          "—Ευχαριστώ! —Κανένα πρόβλημα.",
-          "Κανένα πρόβλημα, Άννα."
+          "Κανένα πρόβλημα, θα περιμένω."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "el:κανένα-πρόβλημα:interjection",
@@ -850,16 +845,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Ένας χαιρετισμός το μεσημέρι."
+          "Χαιρετισμός μετά το μεσημέρι."
         ],
         "examples": [
-          "Καλό απόγευμα!"
+          "Καλό απόγευμα σε όλους."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -919,16 +914,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Μια φράση για σύντομη επανασύνδεση."
+          "Όταν θα βρεθούμε σε λίγο καιρό."
         ],
         "examples": [
-          "Τα λέμε σύντομα!"
+          "Τα λέμε σύντομα, Μαρία."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -950,16 +945,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Μια φράση για μεταγενέστερη επανασύνδεση."
+          "Όταν θα βρεθούμε πιο μετά."
         ],
         "examples": [
-          "Τα λέμε αργότερα!"
+          "Τα λέμε αργότερα στο γραφείο."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1079,16 +1074,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Μια φράση για ηρεμία."
+          "Λόγια για να ηρεμήσει κάποιος."
         ],
         "examples": [
-          "Μην ανησυχείς!"
+          "Μην ανησυχείς, έχουμε χρόνο."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1114,16 +1109,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Μια φράση για αποδοχή."
+          "Σημαίνει ότι όλα είναι καλά."
         ],
         "examples": [
-          "Εντάξει!"
+          "Εντάξει, έχω κι άλλο."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1149,16 +1144,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Μια λέξη για πλήρη συμφωνία."
+          "Ένα πολύ σίγουρο και φιλικό «ναι»."
         ],
         "examples": [
-          "φυσικά."
+          "Φυσικά, καθίστε εδώ."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1170,5 +1165,151 @@
     "transliteration": "fysiká",
     "status": "needs_review",
     "sense_group": "el:φυσικά:interjection"
+  },
+  {
+    "id": "el:chairete:interjection",
+    "word": "χαίρετε",
+    "language": "el",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Επίσημος χαιρετισμός."
+        ],
+        "examples": [
+          "Χαίρετε, με λένε Άννα."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "sense_group": "el:chairete:interjection",
+    "transliteration": "chairete",
+    "synonym_ids": [
+      "el:geia:interjection",
+      "el:ei:interjection"
+    ],
+    "antonym_ids": [
+      "el:antio:interjection",
+      "el:geia-sou:phrase"
+    ]
+  },
+  {
+    "id": "el:kali-sas-mera:phrase",
+    "word": "καλή σας μέρα",
+    "language": "el",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ευγενική ευχή το πρωί σε κάποιον που φεύγει."
+        ],
+        "examples": [
+          "Ευχαριστώ, καλή σας μέρα."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "el:kali-sas-mera:phrase",
+    "transliteration": "kali-sas-mera",
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "el:kalo-vrady:phrase",
+    "word": "καλό βράδυ",
+    "language": "el",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ευγενική ευχή αργά σε κάποιον που φεύγει."
+        ],
+        "examples": [
+          "Αντίο, καλό βράδυ."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "el:kalo-vrady:phrase",
+    "transliteration": "kalo-vrady",
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "el:efcharisto-poly:phrase",
+    "word": "ευχαριστώ πολύ",
+    "language": "el",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Έτσι λέμε ένα μεγάλο «ευχαριστώ»."
+        ],
+        "examples": [
+          "Ευχαριστώ πολύ για τη βοήθεια."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "sense_group": "el:efcharisto-poly:phrase",
+    "transliteration": "efcharisto-poly",
+    "synonym_ids": [
+      "el:efcharisto:interjection"
+    ],
+    "antonym_ids": [
+      "el:tipota:interjection"
+    ],
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "el:tipota:interjection",
+    "word": "τίποτα",
+    "language": "el",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ευγενική απάντηση σε «ευχαριστώ»."
+        ],
+        "examples": [
+          "Τίποτα, ήταν εύκολο."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "sense_group": "el:tipota:interjection",
+    "transliteration": "τίποτα",
+    "antonym_ids": [
+      "el:efcharisto-poly:phrase",
+      "el:efcharisto:interjection"
+    ]
   }
 ]

@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1138,
+  "count": 1143,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1474,10 +1474,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ein Wort zum Abschied"
+        "text": "Der höfliche Gruß beim Gehen."
       },
       "answer": "Auf Wiedersehen",
-      "explain": "« Auf Wiedersehen » means: ein Wort zum Abschied Example: Auf Wiedersehen!",
+      "explain": "« Auf Wiedersehen » means: Der höfliche Gruß beim Gehen. Example: Auf Wiedersehen, Frau Grün.",
       "source": {
         "entry": "de:auf-wiedersehen:phrase",
         "repo": "COSYdictionary",
@@ -3445,10 +3445,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ein Abschied für kurze Zeit."
+        "text": "Gruß, wenn man sich in kurzer Zeit wieder trifft."
       },
       "answer": "Bis bald",
-      "explain": "« Bis bald » means: Ein Abschied für kurze Zeit. Example: Bis bald am Montag.",
+      "explain": "« Bis bald » means: Gruß, wenn man sich in kurzer Zeit wieder trifft. Example: Bis bald, Maria.",
       "source": {
         "entry": "de:bis-bald:phrase",
         "repo": "COSYdictionary",
@@ -3472,10 +3472,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ein Wort oder eine Formel zum Abschied."
+        "text": "Gruß, wenn man sich nach einer Weile wieder trifft."
       },
       "answer": "Bis später",
-      "explain": "« Bis später » means: Ein Wort oder eine Formel zum Abschied. Example: Bis später.",
+      "explain": "« Bis später » means: Gruß, wenn man sich nach einer Weile wieder trifft. Example: Bis später im Büro.",
       "source": {
         "entry": "de:bis-spater:phrase",
         "repo": "COSYdictionary",
@@ -3553,10 +3553,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ein höfliches Wort zum Bitten und als Antwort auf danke"
+        "text": "Das höfliche Wort, wenn man etwas möchte."
       },
       "answer": "bitte",
-      "explain": "« bitte » means: ein höfliches Wort zum Bitten und als Antwort auf danke Example: Bitte!",
+      "explain": "« bitte » means: Das höfliche Wort, wenn man etwas möchte. Example: Einen Kaffee, bitte.",
       "source": {
         "entry": "de:bitte:interjection",
         "repo": "COSYdictionary",
@@ -4633,10 +4633,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ein Wort, um zu danken"
+        "text": "Das Wort, wenn jemand hilft."
       },
       "answer": "danke",
-      "explain": "« danke » means: ein Wort, um zu danken Example: Danke!",
+      "explain": "« danke » means: Das Wort, wenn jemand hilft. Example: Danke für die Nachricht.",
       "source": {
         "entry": "de:danke:interjection",
         "repo": "COSYdictionary",
@@ -7244,6 +7244,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:entschuldigen-sie:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Höfliche Worte, um nach etwas zu fragen."
+      },
+      "answer": "Entschuldigen Sie",
+      "explain": "« Entschuldigen Sie » means: Höfliche Worte, um nach etwas zu fragen. Example: Entschuldigen Sie, wo ist der Bahnhof?",
+      "source": {
+        "entry": "de:entschuldigen-sie:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Entschuldigen%20Sie"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:entschuldigen:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -7279,10 +7306,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Höfliche Bitte um Verzeihung."
+        "text": "Das Wort, wenn man einen Fehler macht."
       },
       "answer": "entschuldigung",
-      "explain": "« entschuldigung » means: Höfliche Bitte um Verzeihung. Example: Entschuldigung, wie spät ist es?",
+      "explain": "« entschuldigung » means: Das Wort, wenn man einen Fehler macht. Example: Entschuldigung, ich bin spät.",
       "source": {
         "entry": "de:entschuldigung:interjection",
         "repo": "COSYdictionary",
@@ -10430,6 +10457,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:gern-geschehen:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Höfliche Antwort, wenn jemand dankt."
+      },
+      "answer": "gern geschehen",
+      "explain": "« gern geschehen » means: Höfliche Antwort, wenn jemand dankt. Example: Gern geschehen, das war leicht.",
+      "source": {
+        "entry": "de:gern-geschehen:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=gern%20geschehen"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:geschaeft:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -11329,10 +11383,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Abschiedsgruß vor dem Schlafen."
+        "text": "Die Worte vor dem Schlafen."
       },
       "answer": "Gute Nacht",
-      "explain": "« Gute Nacht » means: Abschiedsgruß vor dem Schlafen. Example: Gute Nacht und schlaf gut!",
+      "explain": "« Gute Nacht » means: Die Worte vor dem Schlafen. Example: Gute Nacht, bis morgen.",
       "source": {
         "entry": "de:gute-nacht:phrase",
         "repo": "COSYdictionary",
@@ -11356,10 +11410,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Begrüßung am Abend."
+        "text": "Der Gruß, wenn der Tag endet."
       },
       "answer": "Guten Abend",
-      "explain": "« Guten Abend » means: Begrüßung am Abend. Example: Guten Abend, herzlich willkommen!",
+      "explain": "« Guten Abend » means: Der Gruß, wenn der Tag endet. Example: Guten Abend, ein Tisch für zwei?",
       "source": {
         "entry": "de:guten-abend:phrase",
         "repo": "COSYdictionary",
@@ -11383,10 +11437,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Begrüßung am Morgen."
+        "text": "Der Gruß vor zwölf Uhr."
       },
       "answer": "Guten Morgen",
-      "explain": "« Guten Morgen » means: Begrüßung am Morgen. Example: Guten Morgen, gut geschlafen?",
+      "explain": "« Guten Morgen » means: Der Gruß vor zwölf Uhr. Example: Guten Morgen, Herr Braun.",
       "source": {
         "entry": "de:guten-morgen:phrase",
         "repo": "COSYdictionary",
@@ -11410,10 +11464,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Begrüßung tagsüber."
+        "text": "Die höfliche Begrüßung am Tag."
       },
       "answer": "Guten Tag",
-      "explain": "« Guten Tag » means: Begrüßung tagsüber. Example: Guten Tag, wie kann ich Ihnen helfen?",
+      "explain": "« Guten Tag » means: Die höfliche Begrüßung am Tag. Example: Guten Tag, ich heiße Anna.",
       "source": {
         "entry": "de:guten-tag:phrase",
         "repo": "COSYdictionary",
@@ -11545,10 +11599,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ein Wort zur Begrüßung"
+        "text": "Ein freundlicher Gruß unter Bekannten."
       },
       "answer": "hallo",
-      "explain": "« hallo » means: ein Wort zur Begrüßung Example: Hallo!",
+      "explain": "« hallo » means: Ein freundlicher Gruß unter Bekannten. Example: Hallo, Tom!",
       "source": {
         "entry": "de:hallo:interjection",
         "repo": "COSYdictionary",
@@ -12085,10 +12139,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Wird verwendet, um Aufmerksamkeit zu erregen."
+        "text": "Ein sehr lockerer Ruf an Freunde."
       },
       "answer": "hey",
-      "explain": "« hey » means: Wird verwendet, um Aufmerksamkeit zu erregen. Example: Hey, warte auf mich!",
+      "explain": "« hey » means: Ein sehr lockerer Ruf an Freunde. Example: Hey, kommst du?",
       "source": {
         "entry": "de:hey:interjection",
         "repo": "COSYdictionary",
@@ -13543,10 +13597,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ein Wort für Zustimmung"
+        "text": "Die Antwort, wenn man zustimmt."
       },
       "answer": "ja",
-      "explain": "« ja » means: ein Wort für Zustimmung Example: Ja!",
+      "explain": "« ja » means: Die Antwort, wenn man zustimmt. Example: Ja, ich arbeite hier.",
       "source": {
         "entry": "de:ja:interjection",
         "repo": "COSYdictionary",
@@ -14515,10 +14569,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "eine höfliche Antwort auf danke oder auf eine Bitte"
+        "text": "Antwort: Das ist leicht und in Ordnung."
       },
       "answer": "kein Problem",
-      "explain": "« kein Problem » means: eine höfliche Antwort auf danke oder auf eine Bitte Example: Kein Problem!",
+      "explain": "« kein Problem » means: Antwort: Das ist leicht und in Ordnung. Example: Kein Problem, ich kann warten.",
       "source": {
         "entry": "de:kein-problem:phrase",
         "repo": "COSYdictionary",
@@ -14569,10 +14623,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Eine beruhigende Antwort."
+        "text": "Worte, die eine Person beruhigen."
       },
       "answer": "Keine Sorge",
-      "explain": "« Keine Sorge » means: Eine beruhigende Antwort. Example: Keine Sorge!",
+      "explain": "« Keine Sorge » means: Worte, die eine Person beruhigen. Example: Keine Sorge, wir haben Zeit.",
       "source": {
         "entry": "de:keine-sorge:phrase",
         "repo": "COSYdictionary",
@@ -18025,10 +18079,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ein Wort für volle Zustimmung."
+        "text": "Eine sehr sichere und freundliche Zustimmung."
       },
       "answer": "natürlich",
-      "explain": "« natürlich » means: Ein Wort für volle Zustimmung. Example: natürlich.",
+      "explain": "« natürlich » means: Eine sehr sichere und freundliche Zustimmung. Example: Natürlich, setzen Sie sich.",
       "source": {
         "entry": "de:naturlich:phrase",
         "repo": "COSYdictionary",
@@ -18106,10 +18160,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ein Wort für Ablehnung"
+        "text": "Die Antwort, wenn man nicht zustimmt."
       },
       "answer": "nein",
-      "explain": "« nein » means: ein Wort für Ablehnung Example: Nein!",
+      "explain": "« nein » means: Die Antwort, wenn man nicht zustimmt. Example: Nein, ich bin kein Student.",
       "source": {
         "entry": "de:nein:interjection",
         "repo": "COSYdictionary",
@@ -22040,6 +22094,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:schoenen-abend-noch:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein netter Wunsch, wenn jemand spät am Tag geht."
+      },
+      "answer": "schönen Abend noch",
+      "explain": "« schönen Abend noch » means: Ein netter Wunsch, wenn jemand spät am Tag geht. Example: Tschüss, schönen Abend noch.",
+      "source": {
+        "entry": "de:schoenen-abend-noch:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=sch%C3%B6nen%20Abend%20noch"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:schoenen-tag-noch:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ein netter Wunsch, wenn jemand am Morgen geht."
+      },
+      "answer": "schönen Tag noch",
+      "explain": "« schönen Tag noch » means: Ein netter Wunsch, wenn jemand am Morgen geht. Example: Danke, schönen Tag noch.",
+      "source": {
+        "entry": "de:schoenen-tag-noch:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=sch%C3%B6nen%20Tag%20noch"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:schokolade:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -22063,6 +22171,33 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:schon-gut:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Das heißt: Alles ist in Ordnung."
+      },
+      "answer": "schon gut",
+      "explain": "« schon gut » means: Das heißt: Alles ist in Ordnung. Example: Schon gut, ich habe noch einen.",
+      "source": {
+        "entry": "de:schon-gut:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=schon%20gut"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -26071,10 +26206,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Freundlicher Abschiedsgruß."
+        "text": "Ein kurzer Gruß an Freunde beim Gehen."
       },
       "answer": "tschüss",
-      "explain": "« tschüss » means: Freundlicher Abschiedsgruß. Example: Tschüss, bis morgen!",
+      "explain": "« tschüss » means: Ein kurzer Gruß an Freunde beim Gehen. Example: Tschüss, Sam!",
       "source": {
         "entry": "de:tschuess:interjection",
         "repo": "COSYdictionary",
@@ -27421,10 +27556,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ein höflicher Ausdruck für ein Danke."
+        "text": "So dankt man sehr."
       },
       "answer": "Vielen Dank",
-      "explain": "« Vielen Dank » means: Ein höflicher Ausdruck für ein Danke. Example: Vielen Dank für die Hilfe.",
+      "explain": "« Vielen Dank » means: So dankt man sehr. Example: Vielen Dank für Ihre Hilfe.",
       "source": {
         "entry": "de:vielen-dank:phrase",
         "repo": "COSYdictionary",
@@ -27448,10 +27583,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Es ist möglich."
+        "text": "Es kann sein oder auch nicht."
       },
       "answer": "vielleicht",
-      "explain": "« vielleicht » means: Es ist möglich. Example: Vielleicht komme ich.",
+      "explain": "« vielleicht » means: Es kann sein oder auch nicht. Example: Vielleicht am Freitag.",
       "source": {
         "entry": "de:vielleicht:adverb",
         "repo": "COSYdictionary",

@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Social language: added an A1 deck in all 14 languages with synonyms and opposites, new greetings and courtesy entries in en, fr, es, it, de, pt, ru, el, and A1 definitions and examples in those eight.
 - Repaired links to missing entries, Tatar and Bashkir transliterations, sense numbering, and two definitions that repeated their word.
 - Personal information: completed the A1 Personal information set in all 14 languages — 17 concepts per language, 189 new entries and 49 existing entries re-themed or linked. Added full/first/middle/last/surname/family-name, age, birthday, date of birth, born-in, years-old, from, phone-number, email/email-address, address and postcode concepts. The 189 new forms, transliterations and translations await native review in reports/needs-review/personal-information-2026-12-27.md.
 - Social language: completed the A1 Social language set in all 14 languages — 26 concepts per language, 183 new entries and 181 existing entries re-themed or linked. Added reciprocal hello/hi/hey and goodbye/bye pairs, thank-you/thanks and you're welcome, no-problem/don't-worry/that's ok, and yes/no relations. The 183 new forms, transliterations and translations await native review in reports/needs-review/social-language-2026-12-27.md.

@@ -10,19 +10,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ein Wort für Zustimmung"
+          "Die Antwort, wenn man zustimmt."
         ],
         "examples": [
-          "Ja!",
-          "Ja, bitte.",
-          "Ja, ich möchte Kaffee."
+          "Ja, ich arbeite hier."
         ],
         "usage_note": "Drückt Zustimmung oder eine bejahende Antwort aus."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -47,19 +45,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ein Wort für Ablehnung"
+          "Die Antwort, wenn man nicht zustimmt."
         ],
         "examples": [
-          "Nein!",
-          "Nein, danke.",
-          "Nein, ich möchte keinen Tee."
+          "Nein, ich bin kein Student."
         ],
         "usage_note": "Drückt Ablehnung oder eine verneinende Antwort aus."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -112,19 +108,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ein Wort zur Begrüßung"
+          "Ein freundlicher Gruß unter Bekannten."
         ],
         "examples": [
-          "Hallo!",
-          "Hallo, Anna!",
-          "Hallo, wie geht es dir?"
+          "Hallo, Tom!"
         ],
         "usage_note": "Wird zur Begrüßung verwendet."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👋",
     "pos": "interjection",
     "unit_type": "word",
@@ -140,7 +134,8 @@
     "sense_label": "hallo",
     "synonym_ids": [
       "de:hallo-1:interjection",
-      "de:hey:interjection"
+      "de:hey:interjection",
+      "de:guten-tag:phrase"
     ],
     "antonym_ids": [
       "de:auf-wiedersehen:phrase",
@@ -159,16 +154,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Begrüßung am Morgen."
+          "Der Gruß vor zwölf Uhr."
         ],
         "examples": [
-          "Guten Morgen, gut geschlafen?"
+          "Guten Morgen, Herr Braun."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🌅",
     "no_antonym": true,
     "pos": "interjection",
@@ -189,24 +184,31 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Begrüßung tagsüber."
+          "Die höfliche Begrüßung am Tag."
         ],
         "examples": [
-          "Guten Tag, wie kann ich Ihnen helfen?"
+          "Guten Tag, ich heiße Anna."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "☀️",
-    "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
     "sense_group": "de:guten-tag:interjection",
     "sense": "good-afternoon",
-    "sense_label": "Guten Tag"
+    "sense_label": "Guten Tag",
+    "synonym_ids": [
+      "de:hallo:interjection",
+      "de:hey:interjection"
+    ],
+    "antonym_ids": [
+      "de:auf-wiedersehen:phrase",
+      "de:tschuess:interjection"
+    ]
   },
   {
     "id": "de:guten-abend:phrase",
@@ -219,16 +221,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Begrüßung am Abend."
+          "Der Gruß, wenn der Tag endet."
         ],
         "examples": [
-          "Guten Abend, herzlich willkommen!"
+          "Guten Abend, ein Tisch für zwei?"
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🌆",
     "no_antonym": true,
     "pos": "interjection",
@@ -249,16 +251,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Abschiedsgruß vor dem Schlafen."
+          "Die Worte vor dem Schlafen."
         ],
         "examples": [
-          "Gute Nacht und schlaf gut!"
+          "Gute Nacht, bis morgen."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🌙",
     "no_antonym": true,
     "pos": "interjection",
@@ -279,18 +281,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ein Wort zum Abschied"
+          "Der höfliche Gruß beim Gehen."
         ],
         "examples": [
-          "Auf Wiedersehen!",
-          "Auf Wiedersehen, Anna!",
-          "Auf Wiedersehen, bis morgen!"
+          "Auf Wiedersehen, Frau Grün."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👋",
     "pos": "interjection",
     "unit_type": "formula",
@@ -307,7 +307,8 @@
     "antonym_ids": [
       "de:hallo:interjection",
       "de:hallo-1:interjection",
-      "de:hey:interjection"
+      "de:hey:interjection",
+      "de:guten-tag:phrase"
     ]
   },
   {
@@ -320,19 +321,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ein Wort, um zu danken"
+          "Das Wort, wenn jemand hilft."
         ],
         "examples": [
-          "Danke!",
-          "Danke, Anna!",
-          "Danke für den Kaffee!"
+          "Danke für die Nachricht."
         ],
         "usage_note": "Wird verwendet, um sich zu bedanken."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🙏",
     "pos": "interjection",
     "unit_type": "word",
@@ -347,10 +346,12 @@
     "sense": "thank-you",
     "sense_label": "danke",
     "synonym_ids": [
-      "de:danke-1:interjection"
+      "de:danke-1:interjection",
+      "de:vielen-dank:phrase"
     ],
     "antonym_ids": [
-      "de:bitte-1:phrase"
+      "de:bitte-1:phrase",
+      "de:gern-geschehen:phrase"
     ],
     "sense_index": 1
   },
@@ -364,19 +365,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "ein höfliches Wort zum Bitten und als Antwort auf danke"
+          "Das höfliche Wort, wenn man etwas möchte."
         ],
         "examples": [
-          "Bitte!",
-          "Bitte, Anna.",
-          "—Danke! —Bitte!"
+          "Einen Kaffee, bitte."
         ],
         "usage_note": "Wird verwendet, um höflich um etwas zu bitten."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🤝",
     "pos": "interjection",
     "unit_type": "word",
@@ -400,17 +399,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Freundlicher Abschiedsgruß."
+          "Ein kurzer Gruß an Freunde beim Gehen."
         ],
         "examples": [
-          "Tschüss, bis morgen!"
+          "Tschüss, Sam!"
         ],
         "usage_note": "Wird beim Abschied verwendet."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "👋",
     "pos": "interjection",
     "unit_type": "word",
@@ -424,7 +423,8 @@
     "antonym_ids": [
       "de:hallo:interjection",
       "de:hallo-1:interjection",
-      "de:hey:interjection"
+      "de:hey:interjection",
+      "de:guten-tag:phrase"
     ]
   },
   {
@@ -437,17 +437,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Höfliche Bitte um Verzeihung."
+          "Das Wort, wenn man einen Fehler macht."
         ],
         "examples": [
-          "Entschuldigung, wie spät ist es?"
+          "Entschuldigung, ich bin spät."
         ],
         "usage_note": "Wird verwendet, um sich zu entschuldigen oder um Verzeihung zu bitten."
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "emoji": "🙇",
     "no_antonym": true,
     "pos": "interjection",
@@ -469,21 +469,26 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Ein höflicher Ausdruck für ein Danke."
+          "So dankt man sehr."
         ],
         "examples": [
-          "Vielen Dank für die Hilfe."
+          "Vielen Dank für Ihre Hilfe."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
-    "no_antonym": true,
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
-    "sense_group": "de:vielen-dank:interjection"
+    "sense_group": "de:vielen-dank:interjection",
+    "synonym_ids": [
+      "de:danke:interjection"
+    ],
+    "antonym_ids": [
+      "de:gern-geschehen:phrase"
+    ]
   },
   {
     "id": "de:bis-bald:phrase",
@@ -497,16 +502,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Ein Abschied für kurze Zeit."
+          "Gruß, wenn man sich in kurzer Zeit wieder trifft."
         ],
         "examples": [
-          "Bis bald am Montag."
+          "Bis bald, Maria."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -700,10 +705,10 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Wird verwendet, um Aufmerksamkeit zu erregen."
+          "Ein sehr lockerer Ruf an Freunde."
         ],
         "examples": [
-          "Hey, warte auf mich!"
+          "Hey, kommst du?"
         ],
         "usage_note": "Wird verwendet, um Aufmerksamkeit zu erregen oder jemanden locker zu begrüßen."
       }
@@ -715,13 +720,14 @@
     "register": "informal",
     "pos": "interjection",
     "unit_type": "word",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "sense_group": "de:hey:interjection",
     "sense": "hey",
     "sense_label": "hey",
     "synonym_ids": [
       "de:hallo:interjection",
-      "de:hallo-1:interjection"
+      "de:hallo-1:interjection",
+      "de:guten-tag:phrase"
     ],
     "antonym_ids": [
       "de:auf-wiedersehen:phrase",
@@ -828,18 +834,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "eine höfliche Antwort auf danke oder auf eine Bitte"
+          "Antwort: Das ist leicht und in Ordnung."
         ],
         "examples": [
-          "Kein Problem!",
-          "—Danke! —Kein Problem.",
-          "Kein Problem, Anna."
+          "Kein Problem, ich kann warten."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "pos": "interjection",
     "unit_type": "formula",
     "sense_group": "de:kein-problem:interjection",
@@ -850,7 +854,8 @@
     "sense_label": "kein Problem",
     "synonym_ids": [
       "de:keine-sorge:phrase",
-      "de:in-ordnung:phrase"
+      "de:in-ordnung:phrase",
+      "de:schon-gut:phrase"
     ],
     "no_antonym": true
   },
@@ -933,16 +938,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Ein Wort oder eine Formel zum Abschied."
+          "Gruß, wenn man sich nach einer Weile wieder trifft."
         ],
         "examples": [
-          "Bis später."
+          "Bis später im Büro."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1097,16 +1102,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Eine beruhigende Antwort."
+          "Worte, die eine Person beruhigen."
         ],
         "examples": [
-          "Keine Sorge!"
+          "Keine Sorge, wir haben Zeit."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1118,7 +1123,8 @@
     "status": "needs_review",
     "synonym_ids": [
       "de:kein-problem:phrase",
-      "de:in-ordnung:phrase"
+      "de:in-ordnung:phrase",
+      "de:schon-gut:phrase"
     ],
     "sense_group": "de:keine-sorge:interjection",
     "no_antonym": true
@@ -1167,16 +1173,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Ein Wort für volle Zustimmung."
+          "Eine sehr sichere und freundliche Zustimmung."
         ],
         "examples": [
-          "natürlich."
+          "Natürlich, setzen Sie sich."
         ]
       }
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-27",
+    "updated": "2026-12-28",
     "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
@@ -1188,5 +1194,147 @@
     "transcription": "/natürlich/",
     "status": "needs_review",
     "sense_group": "de:natürlich:interjection"
+  },
+  {
+    "id": "de:schoenen-tag-noch:phrase",
+    "word": "schönen Tag noch",
+    "language": "de",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein netter Wunsch, wenn jemand am Morgen geht."
+        ],
+        "examples": [
+          "Danke, schönen Tag noch."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "de:schoenen-tag-noch:phrase",
+    "transcription": "/ˈʃøːnən taːk nɔx/",
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "de:schoenen-abend-noch:phrase",
+    "word": "schönen Abend noch",
+    "language": "de",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein netter Wunsch, wenn jemand spät am Tag geht."
+        ],
+        "examples": [
+          "Tschüss, schönen Abend noch."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "de:schoenen-abend-noch:phrase",
+    "transcription": "/ˈʃøːnən ˈaːbn̩t nɔx/",
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "de:gern-geschehen:phrase",
+    "word": "gern geschehen",
+    "language": "de",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Höfliche Antwort, wenn jemand dankt."
+        ],
+        "examples": [
+          "Gern geschehen, das war leicht."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "sense_group": "de:gern-geschehen:phrase",
+    "transcription": "/ɡɛʁn ɡəˈʃeːən/",
+    "antonym_ids": [
+      "de:vielen-dank:phrase",
+      "de:danke:interjection"
+    ],
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "de:entschuldigen-sie:phrase",
+    "word": "Entschuldigen Sie",
+    "language": "de",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Höfliche Worte, um nach etwas zu fragen."
+        ],
+        "examples": [
+          "Entschuldigen Sie, wo ist der Bahnhof?"
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "de:entschuldigen-sie:phrase",
+    "transcription": "/ɛntˈʃʊldɪɡn̩ ziː/",
+    "form": "phrase",
+    "unit_type": "formula"
+  },
+  {
+    "id": "de:schon-gut:phrase",
+    "word": "schon gut",
+    "language": "de",
+    "pos": "interjection",
+    "level": "A1",
+    "introduced_at": "A1",
+    "theme": "communication",
+    "sub_theme": "social_expressions",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Das heißt: Alles ist in Ordnung."
+        ],
+        "examples": [
+          "Schon gut, ich habe noch einen."
+        ]
+      }
+    },
+    "updated": "2026-12-28",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "de:schon-gut:phrase",
+    "transcription": "/ʃoːn ɡuːt/",
+    "synonym_ids": [
+      "de:kein-problem:phrase",
+      "de:keine-sorge:phrase"
+    ],
+    "form": "phrase",
+    "unit_type": "formula"
   }
 ]

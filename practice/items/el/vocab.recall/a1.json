@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1241,
+  "count": 1246,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1798,10 +1798,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "μια λέξη για αποχαιρετισμό"
+        "text": "Λέξη όταν φεύγουμε."
       },
       "answer": "αντίο",
-      "explain": "« αντίο » means: μια λέξη για αποχαιρετισμό Example: Αντίο!",
+      "explain": "« αντίο » means: Λέξη όταν φεύγουμε. Example: Αντίο, κυρία Μαρία.",
       "source": {
         "entry": "el:antio:interjection",
         "repo": "COSYdictionary",
@@ -3541,6 +3541,33 @@
       "tags": [
         "grammar",
         "adverbs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:chairete:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Επίσημος χαιρετισμός."
+      },
+      "answer": "χαίρετε",
+      "explain": "« χαίρετε » means: Επίσημος χαιρετισμός. Example: Χαίρετε, με λένε Άννα.",
+      "source": {
+        "entry": "el:chairete:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%87%CE%B1%CE%AF%CF%81%CE%B5%CF%84%CE%B5"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {
@@ -6704,6 +6731,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:efcharisto-poly:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Έτσι λέμε ένα μεγάλο «ευχαριστώ»."
+      },
+      "answer": "ευχαριστώ πολύ",
+      "explain": "« ευχαριστώ πολύ » means: Έτσι λέμε ένα μεγάλο «ευχαριστώ». Example: Ευχαριστώ πολύ για τη βοήθεια.",
+      "source": {
+        "entry": "el:efcharisto-poly:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%85%CF%87%CE%B1%CF%81%CE%B9%CF%83%CF%84%CF%8E%20%CF%80%CE%BF%CE%BB%CF%8D"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:efcharisto:interjection#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -6712,10 +6766,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "μια λέξη για ευχαριστία"
+        "text": "Λέξη όταν κάποιος μας βοηθά."
       },
       "answer": "ευχαριστώ",
-      "explain": "« ευχαριστώ » means: μια λέξη για ευχαριστία Example: Ευχαριστώ!",
+      "explain": "« ευχαριστώ » means: Λέξη όταν κάποιος μας βοηθά. Example: Ευχαριστώ για το μήνυμα.",
       "source": {
         "entry": "el:efcharisto:interjection",
         "repo": "COSYdictionary",
@@ -6793,10 +6847,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Χρησιμοποιείται για να τραβήξει την προσοχή."
+        "text": "Πολύ απλό κάλεσμα σε φίλο."
       },
       "answer": "έι",
-      "explain": "« έι » means: Χρησιμοποιείται για να τραβήξει την προσοχή. Example: Έι, περίμενέ με!",
+      "explain": "« έι » means: Πολύ απλό κάλεσμα σε φίλο. Example: Έι, έρχεσαι;",
       "source": {
         "entry": "el:ei:interjection",
         "repo": "COSYdictionary",
@@ -8251,10 +8305,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια φράση για αποδοχή."
+        "text": "Σημαίνει ότι όλα είναι καλά."
       },
       "answer": "εντάξει",
-      "explain": "« εντάξει » means: Μια φράση για αποδοχή. Example: Εντάξει!",
+      "explain": "« εντάξει » means: Σημαίνει ότι όλα είναι καλά. Example: Εντάξει, έχω κι άλλο.",
       "source": {
         "entry": "el:entaksei:phrase",
         "repo": "COSYdictionary",
@@ -11005,10 +11059,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια λέξη για πλήρη συμφωνία."
+        "text": "Ένα πολύ σίγουρο και φιλικό «ναι»."
       },
       "answer": "φυσικά",
-      "explain": "« φυσικά » means: Μια λέξη για πλήρη συμφωνία. Example: φυσικά.",
+      "explain": "« φυσικά » means: Ένα πολύ σίγουρο και φιλικό «ναι». Example: Φυσικά, καθίστε εδώ.",
       "source": {
         "entry": "el:fysika:phrase",
         "repo": "COSYdictionary",
@@ -11194,10 +11248,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "μια λέξη για χαιρετισμό"
+        "text": "Απλός χαιρετισμός σε φίλο."
       },
       "answer": "γεια σου",
-      "explain": "« γεια σου » means: μια λέξη για χαιρετισμό Example: Γεια σου!",
+      "explain": "« γεια σου » means: Απλός χαιρετισμός σε φίλο. Example: Γεια σου, Ελένη!",
       "source": {
         "entry": "el:geia-sou:phrase",
         "repo": "COSYdictionary",
@@ -11221,10 +11275,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Λέξη χαιρετισμού όταν συναντάμε κάποιον."
+        "text": "Φιλικός χαιρετισμός σε γνωστό."
       },
       "answer": "γεια",
-      "explain": "« γεια » means: Λέξη χαιρετισμού όταν συναντάμε κάποιον. Example: Γεια, τι κάνεις;",
+      "explain": "« γεια » means: Φιλικός χαιρετισμός σε γνωστό. Example: Γεια, Νίκο!",
       "source": {
         "entry": "el:geia:interjection",
         "repo": "COSYdictionary",
@@ -13111,10 +13165,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ενδεχομένως, μπορεί"
+        "text": "Μπορεί ναι, μπορεί όχι."
       },
       "answer": "ίσως",
-      "explain": "« ίσως » means: ενδεχομένως, μπορεί Example: Ίσως πάμε βόλτα το απόγευμα.",
+      "explain": "« ίσως » means: Μπορεί ναι, μπορεί όχι. Example: Ίσως την Παρασκευή.",
       "source": {
         "entry": "el:isos:adverb",
         "repo": "COSYdictionary",
@@ -13535,6 +13589,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:kali-sas-mera:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ευγενική ευχή το πρωί σε κάποιον που φεύγει."
+      },
+      "answer": "καλή σας μέρα",
+      "explain": "« καλή σας μέρα » means: Ευγενική ευχή το πρωί σε κάποιον που φεύγει. Example: Ευχαριστώ, καλή σας μέρα.",
+      "source": {
+        "entry": "el:kali-sas-mera:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CE%BB%CE%AE%20%CF%83%CE%B1%CF%82%20%CE%BC%CE%AD%CF%81%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:kalimera:interjection#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -13543,10 +13624,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "πρωινός χαιρετισμός"
+        "text": "Χαιρετισμός πριν το μεσημέρι."
       },
       "answer": "καλημέρα",
-      "explain": "« καλημέρα » means: πρωινός χαιρετισμός Example: Καλημέρα, τι κάνετε σήμερα;",
+      "explain": "« καλημέρα » means: Χαιρετισμός πριν το μεσημέρι. Example: Καλημέρα, κύριε Παπαδόπουλε.",
       "source": {
         "entry": "el:kalimera:interjection",
         "repo": "COSYdictionary",
@@ -13570,10 +13651,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "απογευματινός ή βραδινός χαιρετισμός"
+        "text": "Χαιρετισμός όταν τελειώνει η ημέρα."
       },
       "answer": "καλησπέρα",
-      "explain": "« καλησπέρα » means: απογευματινός ή βραδινός χαιρετισμός Example: Καλησπέρα σε όλους τους φίλους.",
+      "explain": "« καλησπέρα » means: Χαιρετισμός όταν τελειώνει η ημέρα. Example: Καλησπέρα, ένα τραπέζι για δύο;",
       "source": {
         "entry": "el:kalispera:interjection",
         "repo": "COSYdictionary",
@@ -13597,10 +13678,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ένας χαιρετισμός το μεσημέρι."
+        "text": "Χαιρετισμός μετά το μεσημέρι."
       },
       "answer": "καλό απόγευμα",
-      "explain": "« καλό απόγευμα » means: Ένας χαιρετισμός το μεσημέρι. Example: Καλό απόγευμα!",
+      "explain": "« καλό απόγευμα » means: Χαιρετισμός μετά το μεσημέρι. Example: Καλό απόγευμα σε όλους.",
       "source": {
         "entry": "el:kalo-apogeuma:phrase",
         "repo": "COSYdictionary",
@@ -13608,6 +13689,33 @@
       },
       "links": {
         "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CE%BB%CF%8C%20%CE%B1%CF%80%CF%8C%CE%B3%CE%B5%CF%85%CE%BC%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:kalo-vrady:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ευγενική ευχή αργά σε κάποιον που φεύγει."
+      },
+      "answer": "καλό βράδυ",
+      "explain": "« καλό βράδυ » means: Ευγενική ευχή αργά σε κάποιον που φεύγει. Example: Αντίο, καλό βράδυ.",
+      "source": {
+        "entry": "el:kalo-vrady:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%B1%CE%BB%CF%8C%20%CE%B2%CF%81%CE%AC%CE%B4%CF%85"
       },
       "tags": [
         "communication",
@@ -13786,10 +13894,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ευχή πριν τον ύπνο"
+        "text": "Λέξη πριν τον ύπνο."
       },
       "answer": "καληνύχτα",
-      "explain": "« καληνύχτα » means: ευχή πριν τον ύπνο Example: Καληνύχτα, γλυκά όνειρα!",
+      "explain": "« καληνύχτα » means: Λέξη πριν τον ύπνο. Example: Καληνύχτα, τα λέμε αύριο.",
       "source": {
         "entry": "el:kalynychta:interjection",
         "repo": "COSYdictionary",
@@ -13921,10 +14029,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "ευγενική απάντηση σε αίτημα ή ευχαριστία"
+        "text": "Απάντηση: είναι εύκολο και όλα καλά."
       },
       "answer": "κανένα πρόβλημα",
-      "explain": "« κανένα πρόβλημα » means: ευγενική απάντηση σε αίτημα ή ευχαριστία Example: Κανένα πρόβλημα!",
+      "explain": "« κανένα πρόβλημα » means: Απάντηση: είναι εύκολο και όλα καλά. Example: Κανένα πρόβλημα, θα περιμένω.",
       "source": {
         "entry": "el:kanena-problema:phrase",
         "repo": "COSYdictionary",
@@ -17755,10 +17863,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "έκφραση για να ζητήσουμε συγγνώμη ή την προσοχή"
+        "text": "Ευγενική έκφραση για να ρωτήσουμε κάτι."
       },
       "answer": "με συγχωρείτε",
-      "explain": "« με συγχωρείτε » means: έκφραση για να ζητήσουμε συγγνώμη ή την προσοχή Example: Με συγχωρείτε, πού είναι ο σταθμός;",
+      "explain": "« με συγχωρείτε » means: Ευγενική έκφραση για να ρωτήσουμε κάτι. Example: Με συγχωρείτε, πού είναι ο σταθμός;",
       "source": {
         "entry": "el:me-synchoreite:phrase",
         "repo": "COSYdictionary",
@@ -18862,10 +18970,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια φράση για ηρεμία."
+        "text": "Λόγια για να ηρεμήσει κάποιος."
       },
       "answer": "μην ανησυχείς",
-      "explain": "« μην ανησυχείς » means: Μια φράση για ηρεμία. Example: Μην ανησυχείς!",
+      "explain": "« μην ανησυχείς » means: Λόγια για να ηρεμήσει κάποιος. Example: Μην ανησυχείς, έχουμε χρόνο.",
       "source": {
         "entry": "el:min-anisyheis:phrase",
         "repo": "COSYdictionary",
@@ -19861,10 +19969,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "μια λέξη για κατάφαση"
+        "text": "Απάντηση όταν συμφωνούμε."
       },
       "answer": "ναι",
-      "explain": "« ναι » means: μια λέξη για κατάφαση Example: Ναι!",
+      "explain": "« ναι » means: Απάντηση όταν συμφωνούμε. Example: Ναι, δουλεύω εδώ.",
       "source": {
         "entry": "el:nai:interjection",
         "repo": "COSYdictionary",
@@ -20563,10 +20671,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "μια λέξη για άρνηση"
+        "text": "Απάντηση όταν δεν συμφωνούμε."
       },
       "answer": "όχι",
-      "explain": "« όχι » means: μια λέξη για άρνηση Example: Όχι!",
+      "explain": "« όχι » means: Απάντηση όταν δεν συμφωνούμε. Example: Όχι, δεν είμαι φοιτητής.",
       "source": {
         "entry": "el:ochi:interjection",
         "repo": "COSYdictionary",
@@ -22399,10 +22507,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "μια ευγενική λέξη για αίτημα"
+        "text": "Ευγενική λέξη όταν ζητάμε κάτι."
       },
       "answer": "παρακαλώ",
-      "explain": "« παρακαλώ » means: μια ευγενική λέξη για αίτημα Example: Παρακαλώ!",
+      "explain": "« παρακαλώ » means: Ευγενική λέξη όταν ζητάμε κάτι. Example: Έναν καφέ, παρακαλώ.",
       "source": {
         "entry": "el:parakalo:interjection",
         "repo": "COSYdictionary",
@@ -28987,10 +29095,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "λέξη απολογίας για ένα λάθος"
+        "text": "Λέξη όταν κάνουμε λάθος."
       },
       "answer": "συγγνώμη",
-      "explain": "« συγγνώμη » means: λέξη απολογίας για ένα λάθος Example: Συγγνώμη για την καθυστέρηση.",
+      "explain": "« συγγνώμη » means: Λέξη όταν κάνουμε λάθος. Example: Συγγνώμη, άργησα.",
       "source": {
         "entry": "el:syggnomi:interjection",
         "repo": "COSYdictionary",
@@ -29473,10 +29581,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια φράση για μεταγενέστερη επανασύνδεση."
+        "text": "Όταν θα βρεθούμε πιο μετά."
       },
       "answer": "τα λέμε αργότερα",
-      "explain": "« τα λέμε αργότερα » means: Μια φράση για μεταγενέστερη επανασύνδεση. Example: Τα λέμε αργότερα!",
+      "explain": "« τα λέμε αργότερα » means: Όταν θα βρεθούμε πιο μετά. Example: Τα λέμε αργότερα στο γραφείο.",
       "source": {
         "entry": "el:ta-leme-argoter:phrase",
         "repo": "COSYdictionary",
@@ -29500,10 +29608,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Μια φράση για σύντομη επανασύνδεση."
+        "text": "Όταν θα βρεθούμε σε λίγο καιρό."
       },
       "answer": "τα λέμε σύντομα",
-      "explain": "« τα λέμε σύντομα » means: Μια φράση για σύντομη επανασύνδεση. Example: Τα λέμε σύντομα!",
+      "explain": "« τα λέμε σύντομα » means: Όταν θα βρεθούμε σε λίγο καιρό. Example: Τα λέμε σύντομα, Μαρία.",
       "source": {
         "entry": "el:ta-leme-syntoma:phrase",
         "repo": "COSYdictionary",
@@ -30622,6 +30730,33 @@
       "tags": [
         "grammar",
         "pronouns"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:tipota:interjection#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ευγενική απάντηση σε «ευχαριστώ»."
+      },
+      "answer": "τίποτα",
+      "explain": "« τίποτα » means: Ευγενική απάντηση σε «ευχαριστώ». Example: Τίποτα, ήταν εύκολο.",
+      "source": {
+        "entry": "el:tipota:interjection",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%84%CE%AF%CF%80%CE%BF%CF%84%CE%B1"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
       ]
     },
     {

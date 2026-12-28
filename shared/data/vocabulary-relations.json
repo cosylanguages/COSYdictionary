@@ -2,9 +2,9 @@
  "version": 1,
  "note": "Antonym and synonym relations compiled from vocabulary/ by scripts/build-relations.cjs. Keys are lower-cased word forms; homographs are merged. Do not edit by hand.",
  "totals": {
-  "words": 12487,
-  "antonyms": 11341,
-  "synonyms": 20470,
+  "words": 12514,
+  "antonyms": 11401,
+  "synonyms": 20537,
   "languages": 14
  },
  "langs": {
@@ -1258,7 +1258,8 @@
    },
    "çук": {
     "antonyms": [
-     "çапла"
+     "çапла",
+     "ҫапла"
     ],
     "synonyms": []
    },
@@ -1492,7 +1493,9 @@
      "сывă пул"
     ],
     "synonyms": [
-     "салам"
+     "салам",
+     "ырӑ кун пултӑр",
+     "эй"
     ]
    },
    "сивӗ": {
@@ -1503,7 +1506,9 @@
    },
    "сывă пул": {
     "antonyms": [
-     "салам"
+     "салам",
+     "ырӑ кун пултӑр",
+     "эй"
     ],
     "synonyms": [
      "сывă пул"
@@ -1741,6 +1746,24 @@
     ],
     "synonyms": []
    },
+   "ырӑ кун пултӑр": {
+    "antonyms": [
+     "сывă пул"
+    ],
+    "synonyms": [
+     "салам",
+     "эй"
+    ]
+   },
+   "эй": {
+    "antonyms": [
+     "сывă пул"
+    ],
+    "synonyms": [
+     "салам",
+     "ырӑ кун пултӑр"
+    ]
+   },
    "электрон почта": {
     "antonyms": [],
     "synonyms": [
@@ -1778,7 +1801,9 @@
     "synonyms": []
    },
    "ҫапла": {
-    "antonyms": [],
+    "antonyms": [
+     "çук"
+    ],
     "synonyms": [
      "кӑшкӑрма",
      "проблема çук"
@@ -1922,6 +1947,7 @@
    },
    "auf wiedersehen": {
     "antonyms": [
+     "Guten Tag",
      "hallo",
      "hey"
     ],
@@ -2066,11 +2092,13 @@
    },
    "danke": {
     "antonyms": [
-     "bitte"
+     "bitte",
+     "gern geschehen"
     ],
     "synonyms": [
      "danke",
-     "danke schön"
+     "danke schön",
+     "Vielen Dank"
     ]
    },
    "desinteressiert": {
@@ -2244,6 +2272,13 @@
     ],
     "synonyms": []
    },
+   "gern geschehen": {
+    "antonyms": [
+     "danke",
+     "Vielen Dank"
+    ],
+    "synonyms": []
+   },
    "geschlossen": {
     "antonyms": [
      "offen"
@@ -2317,6 +2352,16 @@
     ],
     "synonyms": []
    },
+   "guten tag": {
+    "antonyms": [
+     "Auf Wiedersehen",
+     "tschüss"
+    ],
+    "synonyms": [
+     "hallo",
+     "hey"
+    ]
+   },
    "gönnend": {
     "antonyms": [
      "missgünstig",
@@ -2330,6 +2375,7 @@
      "tschüss"
     ],
     "synonyms": [
+     "Guten Tag",
      "hallo",
      "hey",
      "hi"
@@ -2353,6 +2399,7 @@
      "tschüss"
     ],
     "synonyms": [
+     "Guten Tag",
      "hallo"
     ]
    },
@@ -2427,14 +2474,16 @@
     "antonyms": [],
     "synonyms": [
      "In Ordnung",
-     "Keine Sorge"
+     "Keine Sorge",
+     "schon gut"
     ]
    },
    "keine sorge": {
     "antonyms": [],
     "synonyms": [
      "In Ordnung",
-     "kein Problem"
+     "kein Problem",
+     "schon gut"
     ]
    },
    "klagen": {
@@ -2645,6 +2694,13 @@
     ],
     "synonyms": []
    },
+   "schon gut": {
+    "antonyms": [],
+    "synonyms": [
+     "kein Problem",
+     "Keine Sorge"
+    ]
+   },
    "schreiben": {
     "antonyms": [
      "lesen"
@@ -2773,6 +2829,7 @@
    },
    "tschüss": {
     "antonyms": [
+     "Guten Tag",
      "hallo",
      "hey"
     ],
@@ -2855,6 +2912,14 @@
      "sparen"
     ],
     "synonyms": []
+   },
+   "vielen dank": {
+    "antonyms": [
+     "gern geschehen"
+    ],
+    "synonyms": [
+     "danke"
+    ]
    },
    "vollzeit": {
     "antonyms": [
@@ -2994,10 +3059,12 @@
    },
    "έι": {
     "antonyms": [
-     "αντίο"
+     "αντίο",
+     "γεια σου"
     ],
     "synonyms": [
-     "γεια"
+     "γεια",
+     "χαίρετε"
     ]
    },
    "έρχομαι": {
@@ -3128,10 +3195,12 @@
    "αντίο": {
     "antonyms": [
      "γεια",
-     "έι"
+     "έι",
+     "χαίρετε"
     ],
     "synonyms": [
-     "αντίο"
+     "αντίο",
+     "γεια σου"
     ]
    },
    "απαίσιος": {
@@ -3255,18 +3324,24 @@
    },
    "γεια": {
     "antonyms": [
-     "αντίο"
+     "αντίο",
+     "γεια σου"
     ],
     "synonyms": [
      "γεια",
-     "έι"
+     "έι",
+     "χαίρετε"
     ]
    },
    "γεια σου": {
     "antonyms": [
-     "αντίο"
+     "αντίο",
+     "γεια",
+     "έι",
+     "χαίρετε"
     ],
     "synonyms": [
+     "αντίο",
      "γεια",
      "γεια σας"
     ]
@@ -3498,11 +3573,20 @@
    },
    "ευχαριστώ": {
     "antonyms": [
-     "παρακαλώ"
+     "παρακαλώ",
+     "τίποτα"
     ],
     "synonyms": [
      "ευχαριστώ",
      "ευχαριστώ πολύ"
+    ]
+   },
+   "ευχαριστώ πολύ": {
+    "antonyms": [
+     "τίποτα"
+    ],
+    "synonyms": [
+     "ευχαριστώ"
     ]
    },
    "εύκολος": {
@@ -4191,6 +4275,13 @@
      "dataset"
     ]
    },
+   "τίποτα": {
+    "antonyms": [
+     "ευχαριστώ",
+     "ευχαριστώ πολύ"
+    ],
+    "synonyms": []
+   },
    "ταυτοποίηση δύο παραγόντων": {
     "antonyms": [],
     "synonyms": [
@@ -4299,6 +4390,16 @@
      "βρίσκω"
     ],
     "synonyms": []
+   },
+   "χαίρετε": {
+    "antonyms": [
+     "αντίο",
+     "γεια σου"
+    ],
+    "synonyms": [
+     "γεια",
+     "έι"
+    ]
    },
    "χαλαρός": {
     "antonyms": [
@@ -25226,6 +25327,13 @@
      "benefactor",
      "contributor",
      "patron"
+    ]
+   },
+   "don’t worry": {
+    "antonyms": [],
+    "synonyms": [
+     "No problem",
+     "that’s OK"
     ]
    },
    "dormant": {
@@ -50923,6 +51031,8 @@
     "antonyms": [],
     "synonyms": [
      "Don't worry",
+     "don’t worry",
+     "that’s OK",
      "That's okay"
     ]
    },
@@ -72969,6 +73079,13 @@
     ],
     "synonyms": []
    },
+   "that’s ok": {
+    "antonyms": [],
+    "synonyms": [
+     "don’t worry",
+     "No problem"
+    ]
+   },
    "the": {
     "antonyms": [
      "a"
@@ -82019,8 +82136,10 @@
    },
    "adiós": {
     "antonyms": [
+     "buenas",
      "ey",
-     "hola"
+     "hola",
+     "oye"
     ],
     "synonyms": [
      "adiós",
@@ -82069,6 +82188,16 @@
     ],
     "synonyms": []
    },
+   "buenas": {
+    "antonyms": [
+     "adiós",
+     "chao"
+    ],
+    "synonyms": [
+     "hola",
+     "oye"
+    ]
+   },
    "bueno": {
     "antonyms": [
      "malo"
@@ -82105,6 +82234,16 @@
     ],
     "synonyms": []
    },
+   "chao": {
+    "antonyms": [
+     "buenas",
+     "hola",
+     "oye"
+    ],
+    "synonyms": [
+     "adiós"
+    ]
+   },
    "claro": {
     "antonyms": [
      "oscuro"
@@ -82137,7 +82276,8 @@
    },
    "de nada": {
     "antonyms": [
-     "gracias"
+     "gracias",
+     "muchas gracias"
     ],
     "synonyms": []
    },
@@ -82359,12 +82499,14 @@
    },
    "hola": {
     "antonyms": [
-     "adiós"
+     "adiós",
+     "chao"
     ],
     "synonyms": [
      "buenas",
      "ey",
-     "hola"
+     "hola",
+     "oye"
     ]
    },
    "hombre": {
@@ -82457,6 +82599,14 @@
     ],
     "synonyms": []
    },
+   "muchas gracias": {
+    "antonyms": [
+     "de nada"
+    ],
+    "synonyms": [
+     "gracias"
+    ]
+   },
    "mujer": {
     "antonyms": [
      "hombre"
@@ -82542,6 +82692,16 @@
      "claro"
     ],
     "synonyms": []
+   },
+   "oye": {
+    "antonyms": [
+     "adiós",
+     "chao"
+    ],
+    "synonyms": [
+     "buenas",
+     "hola"
+    ]
    },
    "padre": {
     "antonyms": [
@@ -83325,7 +83485,8 @@
    },
    "de rien": {
     "antonyms": [
-     "merci"
+     "merci",
+     "merci beaucoup"
     ],
     "synonyms": []
    },
@@ -84402,6 +84563,15 @@
      "de rien"
     ],
     "synonyms": [
+     "merci",
+     "merci beaucoup"
+    ]
+   },
+   "merci beaucoup": {
+    "antonyms": [
+     "de rien"
+    ],
+    "synonyms": [
      "merci"
     ]
    },
@@ -84525,6 +84695,7 @@
    "ne vous inquiétez pas": {
     "antonyms": [],
     "synonyms": [
+     "ça va",
      "d’accord",
      "pas de problème"
     ]
@@ -84748,6 +84919,7 @@
    "pas de problème": {
     "antonyms": [],
     "synonyms": [
+     "ça va",
      "d’accord",
      "ne vous inquiétez pas"
     ]
@@ -85612,6 +85784,13 @@
     ],
     "synonyms": []
    },
+   "ça va": {
+    "antonyms": [],
+    "synonyms": [
+     "ne vous inquiétez pas",
+     "pas de problème"
+    ]
+   },
    "échouer": {
     "antonyms": [
      "réussir"
@@ -85852,6 +86031,7 @@
     ],
     "synonyms": [
      "բարև",
+     "հեյ",
      "ողջույն"
     ]
    },
@@ -86215,6 +86395,14 @@
     ],
     "synonyms": []
    },
+   "հեյ": {
+    "antonyms": [
+     "ցտեսություն"
+    ],
+    "synonyms": [
+     "բարև"
+    ]
+   },
    "հեշտ": {
     "antonyms": [
      "դժվար"
@@ -86517,7 +86705,8 @@
    },
    "ցտեսություն": {
     "antonyms": [
-     "բարև"
+     "բարև",
+     "հեյ"
     ],
     "synonyms": [
      "հաջող",
@@ -87145,7 +87334,8 @@
    "arrivederci": {
     "antonyms": [
      "ciao",
-     "ehi"
+     "ehi",
+     "salve"
     ],
     "synonyms": [
      "ciao"
@@ -88848,7 +89038,8 @@
      "ciao"
     ],
     "synonyms": [
-     "ciao"
+     "ciao",
+     "salve"
     ]
    },
    "elegante": {
@@ -89539,6 +89730,15 @@
     ]
    },
    "grazie": {
+    "antonyms": [
+     "prego"
+    ],
+    "synonyms": [
+     "grazie",
+     "grazie mille"
+    ]
+   },
+   "grazie mille": {
     "antonyms": [
      "prego"
     ],
@@ -90812,6 +91012,7 @@
     "antonyms": [],
     "synonyms": [
      "non preoccuparti",
+     "non ti preoccupare",
      "va bene"
     ]
    },
@@ -90853,6 +91054,13 @@
     "synonyms": []
    },
    "non preoccuparti": {
+    "antonyms": [],
+    "synonyms": [
+     "nessun problema",
+     "va bene"
+    ]
+   },
+   "non ti preoccupare": {
     "antonyms": [],
     "synonyms": [
      "nessun problema",
@@ -91383,7 +91591,8 @@
    },
    "prego": {
     "antonyms": [
-     "grazie"
+     "grazie",
+     "grazie mille"
     ],
     "synonyms": []
    },
@@ -92276,6 +92485,15 @@
     "synonyms": [
      "soccorrere",
      "trarre in salvo"
+    ]
+   },
+   "salve": {
+    "antonyms": [
+     "arrivederci"
+    ],
+    "synonyms": [
+     "ciao",
+     "ehi"
     ]
    },
    "sazio": {
@@ -93373,7 +93591,8 @@
     "antonyms": [],
     "synonyms": [
      "nessun problema",
-     "non preoccuparti"
+     "non preoccuparti",
+     "non ti preoccupare"
     ]
    },
    "vaccino": {
@@ -93648,7 +93867,8 @@
     ],
     "synonyms": [
      "გამარჯობა",
-     "სალამი"
+     "სალამი",
+     "ჰეი"
     ]
    },
    "გაღვიძება": {
@@ -93915,7 +94135,8 @@
    },
    "ნახვამდის": {
     "antonyms": [
-     "გამარჯობა"
+     "გამარჯობა",
+     "ჰეი"
     ],
     "synonyms": [
      "ნახვამდის"
@@ -94186,11 +94407,20 @@
      "დგომა"
     ],
     "synonyms": []
+   },
+   "ჰეი": {
+    "antonyms": [
+     "ნახვამდის"
+    ],
+    "synonyms": [
+     "გამარჯობა"
+    ]
    }
   },
   "pt": {
    "adeus": {
     "antonyms": [
+     "ei",
      "oi",
      "olá"
     ],
@@ -94237,6 +94467,7 @@
    },
    "de nada": {
     "antonyms": [
+     "muito obrigado",
      "obrigado"
     ],
     "synonyms": []
@@ -94277,6 +94508,16 @@
      "endereço de e-mail"
     ]
    },
+   "ei": {
+    "antonyms": [
+     "adeus",
+     "tchau"
+    ],
+    "synonyms": [
+     "oi",
+     "olá"
+    ]
+   },
    "endereço de e-mail": {
     "antonyms": [],
     "synonyms": [
@@ -94304,6 +94545,7 @@
    "está bem": {
     "antonyms": [],
     "synonyms": [
+     "não há problema",
      "não se preocupe",
      "sem problema"
     ]
@@ -94368,6 +94610,14 @@
     ],
     "synonyms": []
    },
+   "muito obrigado": {
+    "antonyms": [
+     "de nada"
+    ],
+    "synonyms": [
+     "obrigado"
+    ]
+   },
    "mulher": {
     "antonyms": [
      "homem"
@@ -94404,10 +94654,18 @@
     ],
     "synonyms": []
    },
+   "não há problema": {
+    "antonyms": [],
+    "synonyms": [
+     "está bem",
+     "não se preocupe"
+    ]
+   },
    "não se preocupe": {
     "antonyms": [],
     "synonyms": [
      "está bem",
+     "não há problema",
      "sem problema"
     ]
    },
@@ -94416,23 +94674,28 @@
      "de nada"
     ],
     "synonyms": [
+     "muito obrigado",
      "obrigada",
      "obrigado"
     ]
    },
    "oi": {
     "antonyms": [
-     "adeus"
+     "adeus",
+     "tchau"
     ],
     "synonyms": [
+     "ei",
      "olá"
     ]
    },
    "olá": {
     "antonyms": [
-     "adeus"
+     "adeus",
+     "tchau"
     ],
     "synonyms": [
+     "ei",
      "oi",
      "olá"
     ]
@@ -94479,6 +94742,16 @@
     "synonyms": [
      "apelido",
      "sobrenome"
+    ]
+   },
+   "tchau": {
+    "antonyms": [
+     "ei",
+     "oi",
+     "olá"
+    ],
+    "synonyms": [
+     "adeus"
     ]
    }
   },
@@ -94616,6 +94889,14 @@
      "меньше"
     ],
     "synonyms": []
+   },
+   "большое спасибо": {
+    "antonyms": [
+     "не за что"
+    ],
+    "synonyms": [
+     "спасибо"
+    ]
    },
    "большой": {
     "antonyms": [
@@ -96027,6 +96308,7 @@
    },
    "не за что": {
     "antonyms": [
+     "большое спасибо",
      "спасибо"
     ],
     "synonyms": []

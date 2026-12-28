@@ -84,7 +84,8 @@
     "antonym_ids": [
       "br:demat:interjection",
       "br:demat-1:interjection",
-      "br:eh:interjection"
+      "br:eh:interjection",
+      "br:demat-2:phrase"
     ],
     "sense_index": 1
   },
@@ -522,12 +523,14 @@
     "register": "neutral",
     "sense": "good-morning",
     "sense_label": "demat",
-    "no_antonym": true,
     "form": "phrase",
     "transcription": "/demat/",
     "status": "needs_review",
     "sense_group": "br:demat:interjection",
-    "sense_index": 3
+    "sense_index": 3,
+    "antonym_ids": [
+      "br:kenavo:interjection"
+    ]
   },
   {
     "id": "br:demat-3:phrase",

@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1252,
+  "count": 1255,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1331,6 +1331,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:bolshoe-spasibo:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Так очень сильно благодарят."
+      },
+      "answer": "большое спасибо",
+      "explain": "« большое спасибо » means: Так очень сильно благодарят. Example: Большое спасибо за помощь.",
+      "source": {
+        "entry": "ru:bolshoe-spasibo:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B5%20%D1%81%D0%BF%D0%B0%D1%81%D0%B8%D0%B1%D0%BE"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:bolshoi:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -2500,10 +2527,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "слово согласия"
+        "text": "Ответ, когда согласны."
       },
       "answer": "да",
-      "explain": "« да » means: слово согласия Example: Да!",
+      "explain": "« да » means: Ответ, когда согласны. Example: Да, я здесь работаю.",
       "source": {
         "entry": "ru:da:interjection",
         "repo": "COSYdictionary",
@@ -3761,6 +3788,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:do-skoroi-vstrechi:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Прощание, если вы встретитесь через короткое время."
+      },
+      "answer": "до скорой встречи",
+      "explain": "« до скорой встречи » means: Прощание, если вы встретитесь через короткое время. Example: До скорой встречи, Мария.",
+      "source": {
+        "entry": "ru:do-skoroi-vstrechi:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%BE%20%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D0%B9%20%D0%B2%D1%81%D1%82%D1%80%D0%B5%D1%87%D0%B8"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:do-svidaniya:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -3769,10 +3823,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "слово прощания"
+        "text": "Вежливые слова, когда уходишь."
       },
       "answer": "до свидания",
-      "explain": "« до свидания » means: слово прощания Example: До свидания!",
+      "explain": "« до свидания » means: Вежливые слова, когда уходишь. Example: До свидания, Анна Ивановна.",
       "source": {
         "entry": "ru:do-svidaniya:phrase",
         "repo": "COSYdictionary",
@@ -3904,10 +3958,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Приветствие, которое используют в утреннее время."
+        "text": "Приветствие утром."
       },
       "answer": "доброе утро",
-      "explain": "« доброе утро » means: Приветствие, которое используют в утреннее время. Example: Доброе утро, желаю вам хорошего дня!",
+      "explain": "« доброе утро » means: Приветствие утром. Example: Доброе утро, Иван Петрович.",
       "source": {
         "entry": "ru:dobroe-utro:phrase",
         "repo": "COSYdictionary",
@@ -3931,10 +3985,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Приветствие, которое используют в вечернее время."
+        "text": "Приветствие в конце дня."
       },
       "answer": "добрый вечер",
-      "explain": "« добрый вечер » means: Приветствие, которое используют в вечернее время. Example: Добрый вечер, добро пожаловать в ресторан!",
+      "explain": "« добрый вечер » means: Приветствие в конце дня. Example: Добрый вечер, столик на двоих?",
       "source": {
         "entry": "ru:dobryi-vecher:phrase",
         "repo": "COSYdictionary",
@@ -3958,10 +4012,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Слово или фраза для приветствия."
+        "text": "Приветствие после обеда."
       },
       "answer": "добрый день",
-      "explain": "« добрый день » means: Слово или фраза для приветствия. Example: добрый день.",
+      "explain": "« добрый день » means: Приветствие после обеда. Example: Добрый день, чем помочь?",
       "source": {
         "entry": "ru:dobryy-den:phrase",
         "repo": "COSYdictionary",
@@ -4957,10 +5011,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Оклик, чтобы привлечь внимание."
+        "text": "Очень простой оклик друга."
       },
       "answer": "эй",
-      "explain": "« эй » means: Оклик, чтобы привлечь внимание. Example: Эй, подожди меня!",
+      "explain": "« эй » means: Очень простой оклик друга. Example: Эй, ты идёшь?",
       "source": {
         "entry": "ru:ei:interjection",
         "repo": "COSYdictionary",
@@ -7441,10 +7495,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Вежливое выражение для извинения за неудобство."
+        "text": "Вежливое слово, чтобы спросить или пройти."
       },
       "answer": "извините",
-      "explain": "« извините » means: Вежливое выражение для извинения за неудобство. Example: Извините, где находится ближайшая станция метро?",
+      "explain": "« извините » means: Вежливое слово, чтобы спросить или пройти. Example: Извините, где вокзал?",
       "source": {
         "entry": "ru:izvinite:interjection",
         "repo": "COSYdictionary",
@@ -8278,10 +8332,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Вежливое пожелание успешного утреннего дня."
+        "text": "Доброе пожелание тому, кто уходит утром."
       },
       "answer": "хорошего дня",
-      "explain": "« хорошего дня » means: Вежливое пожелание успешного утреннего дня. Example: Желаю вам очень хорошего дня и отличного настроения.",
+      "explain": "« хорошего дня » means: Доброе пожелание тому, кто уходит утром. Example: Спасибо, хорошего дня.",
       "source": {
         "entry": "ru:khoroshego-dnya:phrase",
         "repo": "COSYdictionary",
@@ -8305,10 +8359,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Пожелание хорошего дня или вечера."
+        "text": "Доброе пожелание тому, кто уходит в конце дня."
       },
       "answer": "хорошего вечера",
-      "explain": "« хорошего вечера » means: Пожелание хорошего дня или вечера. Example: хорошего вечера.",
+      "explain": "« хорошего вечера » means: Доброе пожелание тому, кто уходит в конце дня. Example: До свидания, хорошего вечера.",
       "source": {
         "entry": "ru:khoroshego-vechera:phrase",
         "repo": "COSYdictionary",
@@ -8899,10 +8953,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Слово для полного согласия."
+        "text": "Очень уверенное и дружеское согласие."
       },
       "answer": "конечно",
-      "explain": "« конечно » means: Слово для полного согласия. Example: конечно.",
+      "explain": "« конечно » means: Очень уверенное и дружеское согласие. Example: Конечно, садитесь.",
       "source": {
         "entry": "ru:konechno:phrase",
         "repo": "COSYdictionary",
@@ -11761,10 +11815,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Выражение вероятности или предположения."
+        "text": "Возможно так, а возможно нет."
       },
       "answer": "может быть",
-      "explain": "« может быть » means: Выражение вероятности или предположения. Example: Может быть, завтра мы пойдем гулять.",
+      "explain": "« может быть » means: Возможно так, а возможно нет. Example: Может быть, в пятницу.",
       "source": {
         "entry": "ru:mozhet-byt:adverb",
         "repo": "COSYdictionary",
@@ -12895,10 +12949,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Фраза для успокоения."
+        "text": "Слова, чтобы успокоить человека."
       },
       "answer": "не волнуйтесь",
-      "explain": "« не волнуйтесь » means: Фраза для успокоения. Example: Не волнуйтесь!",
+      "explain": "« не волнуйтесь » means: Слова, чтобы успокоить человека. Example: Не волнуйтесь, время есть.",
       "source": {
         "entry": "ru:ne-volnuytes:phrase",
         "repo": "COSYdictionary",
@@ -12922,10 +12976,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Вежливый ответ на выражение благодарности."
+        "text": "Вежливый ответ на благодарность."
       },
       "answer": "не за что",
-      "explain": "« не за что » means: Вежливый ответ на выражение благодарности. Example: Не за что, я всегда рад помочь.",
+      "explain": "« не за что » means: Вежливый ответ на благодарность. Example: Не за что, это легко.",
       "source": {
         "entry": "ru:ne-za-chto:phrase",
         "repo": "COSYdictionary",
@@ -13462,10 +13516,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "вежливый ответ на просьбу или благодарность"
+        "text": "Ответ: помочь легко, всё хорошо."
       },
       "answer": "нет проблем",
-      "explain": "« нет проблем » means: вежливый ответ на просьбу или благодарность Example: Нет проблем!",
+      "explain": "« нет проблем » means: Ответ: помочь легко, всё хорошо. Example: Нет проблем, я подожду.",
       "source": {
         "entry": "ru:net-problem:phrase",
         "repo": "COSYdictionary",
@@ -13489,10 +13543,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "слово отказа"
+        "text": "Ответ, когда не согласны."
       },
       "answer": "нет",
-      "explain": "« нет » means: слово отказа Example: Нет!",
+      "explain": "« нет » means: Ответ, когда не согласны. Example: Нет, я не студент.",
       "source": {
         "entry": "ru:net:particle",
         "repo": "COSYdictionary",
@@ -17674,10 +17728,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Неформальное прощание с друзьями."
+        "text": "Короткое прощание с другом."
       },
       "answer": "пока",
-      "explain": "« пока » means: Неформальное прощание с друзьями. Example: Пока, увидимся вечером в нашем парке!",
+      "explain": "« пока » means: Короткое прощание с другом. Example: Пока, Саша!",
       "source": {
         "entry": "ru:poka:interjection",
         "repo": "COSYdictionary",
@@ -19510,10 +19564,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "вежливое слово для просьбы и ответа на спасибо"
+        "text": "Вежливое слово для просьбы."
       },
       "answer": "пожалуйста",
-      "explain": "« пожалуйста » means: вежливое слово для просьбы и ответа на спасибо Example: Пожалуйста!",
+      "explain": "« пожалуйста » means: Вежливое слово для просьбы. Example: Кофе, пожалуйста.",
       "source": {
         "entry": "ru:pozhaluista:interjection",
         "repo": "COSYdictionary",
@@ -20374,10 +20428,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Дружеское приветствие при встрече близких людей."
+        "text": "Дружеское приветствие знакомому."
       },
       "answer": "привет",
-      "explain": "« привет » means: Дружеское приветствие при встрече близких людей. Example: Привет, мой дорогой друг, рад встрече!",
+      "explain": "« привет » means: Дружеское приветствие знакомому. Example: Привет, Том!",
       "source": {
         "entry": "ru:privet:interjection",
         "repo": "COSYdictionary",
@@ -20914,10 +20968,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Слово для обращения с просьбой о прощении."
+        "text": "Слово, когда вы сделали ошибку."
       },
       "answer": "простите",
-      "explain": "« простите » means: Слово для обращения с просьбой о прощении. Example: Простите, я немного опоздал на урок.",
+      "explain": "« простите » means: Слово, когда вы сделали ошибку. Example: Простите, я опоздал.",
       "source": {
         "entry": "ru:prostite:interjection",
         "repo": "COSYdictionary",
@@ -25828,10 +25882,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "слово благодарности"
+        "text": "Слово, когда вам помогли."
       },
       "answer": "спасибо",
-      "explain": "« спасибо » means: слово благодарности Example: Спасибо!",
+      "explain": "« спасибо » means: Слово, когда вам помогли. Example: Спасибо за письмо.",
       "source": {
         "entry": "ru:spasibo:interjection",
         "repo": "COSYdictionary",
@@ -25936,10 +25990,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Пожелание хорошего сна перед сном."
+        "text": "Слова перед сном."
       },
       "answer": "спокойной ночи",
-      "explain": "« спокойной ночи » means: Пожелание хорошего сна перед сном. Example: Спокойной ночи, засыпай скорее, мой малыш!",
+      "explain": "« спокойной ночи » means: Слова перед сном. Example: Спокойной ночи, до завтра.",
       "source": {
         "entry": "ru:spokoinoy-nochi:phrase",
         "repo": "COSYdictionary",
@@ -29519,6 +29573,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:uvidimsya-pozzhe:phrase#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Прощание, если вы встретитесь через некоторое время."
+      },
+      "answer": "увидимся позже",
+      "explain": "« увидимся позже » means: Прощание, если вы встретитесь через некоторое время. Example: Увидимся позже в офисе.",
+      "source": {
+        "entry": "ru:uvidimsya-pozzhe:phrase",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/communication.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%83%D0%B2%D0%B8%D0%B4%D0%B8%D0%BC%D1%81%D1%8F%20%D0%BF%D0%BE%D0%B7%D0%B6%D0%B5"
+      },
+      "tags": [
+        "communication",
+        "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:uzhasnyy:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -31606,10 +31687,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Фраза для принятия ситуации."
+        "text": "Это значит, что всё хорошо."
       },
       "answer": "всё в порядке",
-      "explain": "« всё в порядке » means: Фраза для принятия ситуации. Example: Всё в порядке!",
+      "explain": "« всё в порядке » means: Это значит, что всё хорошо. Example: Всё в порядке, у меня есть другой.",
       "source": {
         "entry": "ru:vsyo-v-poryadke:phrase",
         "repo": "COSYdictionary",
@@ -33145,10 +33226,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "слово приветствия при встрече"
+        "text": "Вежливое приветствие."
       },
       "answer": "здравствуйте",
-      "explain": "« здравствуйте » means: слово приветствия при встрече Example: Здравствуйте!",
+      "explain": "« здравствуйте » means: Вежливое приветствие. Example: Здравствуйте, меня зовут Анна.",
       "source": {
         "entry": "ru:zdravstvuite:interjection",
         "repo": "COSYdictionary",

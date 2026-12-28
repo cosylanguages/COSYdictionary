@@ -327,7 +327,9 @@
     ],
     "antonym_ids": [
       "cv:salam:interjection",
-      "cv:salam-1:interjection"
+      "cv:salam-1:interjection",
+      "cv:yra-kun-pultar:phrase",
+      "cv:ey:interjection"
     ],
     "sense_index": 1
   },
@@ -478,7 +480,8 @@
     "sense": "no",
     "sense_label": "çук",
     "antonym_ids": [
-      "cv:shapla:particle"
+      "cv:shapla:particle",
+      "cv:sapla:phrase"
     ]
   },
   {
@@ -581,7 +584,9 @@
     "transliteration": "salam",
     "status": "needs_review",
     "synonym_ids": [
-      "cv:salam-1:interjection"
+      "cv:salam-1:interjection",
+      "cv:yra-kun-pultar:phrase",
+      "cv:ey:interjection"
     ],
     "antonym_ids": [
       "cv:syva-pul:phrase",
@@ -877,11 +882,17 @@
     "register": "neutral",
     "sense": "have-a-good-day",
     "sense_label": "ырӑ кун пултӑр",
-    "no_antonym": true,
     "form": "phrase",
     "transliteration": "yră kun pultăr",
     "status": "needs_review",
-    "sense_group": "cv:ырӑ-кун-пултӑр:interjection"
+    "sense_group": "cv:ырӑ-кун-пултӑр:interjection",
+    "synonym_ids": [
+      "cv:salam:interjection",
+      "cv:ey:interjection"
+    ],
+    "antonym_ids": [
+      "cv:syva-pul:phrase"
+    ]
   },
   {
     "id": "cv:yra-kas-pultar:phrase",
@@ -1114,7 +1125,9 @@
       "cv:kashkarma:phrase"
     ],
     "sense_group": "cv:ҫапла:interjection",
-    "no_antonym": true
+    "antonym_ids": [
+      "cv:shuk:particle"
+    ]
   },
   {
     "id": "cv:pakhalla:adverb",
@@ -1203,11 +1216,17 @@
     "pos": "interjection",
     "unit_type": "word",
     "updated": "2026-12-27",
-    "no_antonym": true,
     "status": "needs_review",
     "sense_group": "cv:эй:interjection",
     "sense_index": 1,
     "sense": "hey",
-    "sense_label": "эй"
+    "sense_label": "эй",
+    "synonym_ids": [
+      "cv:yra-kun-pultar:phrase",
+      "cv:salam:interjection"
+    ],
+    "antonym_ids": [
+      "cv:syva-pul:phrase"
+    ]
   }
 ]
