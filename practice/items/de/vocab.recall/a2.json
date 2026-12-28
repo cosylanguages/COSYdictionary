@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.vocab.recall",
   "level": "A2",
-  "count": 1383,
+  "count": 1385,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7298,6 +7298,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:dunkel:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A2",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Etwas, wo wenig Licht ist."
+      },
+      "answer": "dunkel",
+      "explain": "« dunkel » means: Etwas, wo wenig Licht ist. Example: Der Keller ist dunkel.",
+      "source": {
+        "entry": "de:dunkel:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a2/descriptors.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=dunkel"
+      },
+      "tags": [
+        "descriptors",
+        "quality_condition"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:dunkelblau:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -14125,6 +14152,33 @@
       "tags": [
         "housing",
         "home_fixtures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:hell:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A2",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Etwas, wo viel Licht ist."
+      },
+      "answer": "hell",
+      "explain": "« hell » means: Etwas, wo viel Licht ist. Example: Das Zimmer ist hell.",
+      "source": {
+        "entry": "de:hell:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a2/descriptors.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=hell"
+      },
+      "tags": [
+        "descriptors",
+        "quality_condition"
       ]
     },
     {

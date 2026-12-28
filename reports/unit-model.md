@@ -8,60 +8,60 @@ The audit measures the P0 classification fields in the vocabulary schema. Existi
 
 | Check | Count |
 | --- | ---: |
-| Entries scanned | 58854 |
-| Entries with `pos` | 58854 |
+| Entries scanned | 58845 |
+| Entries with `pos` | 58845 |
 | Entries missing `pos` where required | 0 |
-| Entries with `unit_type` | 18976 |
+| Entries with `unit_type` | 18955 |
 | Multiword entries missing `unit_type` | 118 |
 | `pos` / `form` mismatches on single tokens | 0 |
 | Single-token `phrase` entries without formula classification | 0 |
 | Single-token entries labelled `idiom` | 0 |
 | Verbs (and verb idioms) missing `transitivity` | 508 |
-| Russian nouns at A1-B2 missing `animacy` | 34 |
+| Russian nouns at A1-B2 missing `animacy` | 33 |
 | Entries with `sense` but no `sense_label` | 0 |
-| Polysemy groups with inconsistent `sense_group`/`sense_index` | 0 |
+| Polysemy groups with inconsistent `sense_group`/`sense_index` | 4 |
 | Numbers missing `number_type` | 0 |
 | Idioms/proverbs/interjections/formulas missing `register` | 38 |
 | Invalid `gender` values | 0 |
 | `plural_form` values that are articles | 0 |
-| Interjections | 269 |
+| Interjections | 266 |
 | Proverbs | 0 |
 
 ## By language
 
 | Language | Entries | Pos missing | Unit type missing | Transitivity missing | Animacy missing | Sense label missing | Sense groups missing | Number type missing | Register missing | Gender invalid | Plural article | Interjections | Proverbs |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| ba | 2297 | 0 | 15 | 1 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 12 | 0 |
-| br | 765 | 0 | 5 | 1 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 13 | 0 |
-| cv | 846 | 0 | 16 | 9 | 0 | 0 | 0 | 0 | 5 | 0 | 0 | 12 | 0 |
-| de | 3385 | 0 | 3 | 86 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 19 | 0 |
-| el | 3801 | 0 | 9 | 54 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 26 | 0 |
-| en | 18469 | 0 | 0 | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 |
+| ba | 2295 | 0 | 15 | 1 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 12 | 0 |
+| br | 765 | 0 | 5 | 1 | 0 | 0 | 1 | 0 | 4 | 0 | 0 | 13 | 0 |
+| cv | 845 | 0 | 16 | 9 | 0 | 0 | 0 | 0 | 5 | 0 | 0 | 11 | 0 |
+| de | 3386 | 0 | 3 | 86 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 19 | 0 |
+| el | 3802 | 0 | 9 | 54 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 26 | 0 |
+| en | 18468 | 0 | 0 | 11 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24 | 0 |
 | es | 2930 | 0 | 6 | 80 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 20 | 0 |
-| fr | 7910 | 0 | 8 | 46 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 30 | 0 |
-| hy | 1534 | 0 | 7 | 1 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 14 | 0 |
-| it | 4848 | 0 | 5 | 70 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 30 | 0 |
-| ka | 2950 | 0 | 6 | 4 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 17 | 0 |
-| pt | 2779 | 0 | 20 | 87 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 20 | 0 |
-| ru | 4060 | 0 | 5 | 58 | 34 | 0 | 0 | 0 | 1 | 0 | 0 | 20 | 0 |
-| tt | 2280 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 12 | 0 |
+| fr | 7909 | 0 | 8 | 46 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 30 | 0 |
+| hy | 1533 | 0 | 7 | 1 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 13 | 0 |
+| it | 4847 | 0 | 5 | 70 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 30 | 0 |
+| ka | 2948 | 0 | 6 | 4 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 16 | 0 |
+| pt | 2781 | 0 | 20 | 87 | 0 | 0 | 0 | 0 | 3 | 0 | 0 | 20 | 0 |
+| ru | 4057 | 0 | 5 | 58 | 33 | 0 | 0 | 0 | 1 | 0 | 0 | 20 | 0 |
+| tt | 2279 | 0 | 13 | 0 | 0 | 0 | 0 | 0 | 6 | 0 | 0 | 12 | 0 |
 
 ## Form counts
 
 | Form | Count |
 | --- | ---: |
-| noun | 28658 |
+| noun | 28648 |
 | verb | 8792 |
-| adjective | 8687 |
+| adjective | 8699 |
 | idiom | 3657 |
-| phrase | 3193 |
+| phrase | 3185 |
 | numeral | 1806 |
 | adverb | 1192 |
 | determiner | 673 |
 | phrasal_verb | 571 |
 | pronoun | 363 |
 | preposition | 297 |
-| interjection | 269 |
+| interjection | 266 |
 | particle | 229 |
 | clause | 164 |
 | conjunction | 155 |
@@ -192,7 +192,6 @@ None.
 - `ru:familiya-1:noun` (A1)
 - `ru:familiya-2:noun` (A1)
 - `ru:data-rozhdeniya:noun` (A1)
-- `ru:elektronnaya-pochta-1:noun` (A1)
 - `ru:adres-elektronnoy-pochty:noun` (A1)
 - `ru:pochtovyy-indeks:noun` (A1)
 - `ru:pevitsa:noun` (A1)
@@ -220,7 +219,10 @@ None.
 
 ### 8. Polysemy groups with inconsistent `sense_group` / `sense_index`
 
-None.
+- `br|bloaz|noun`: br:bloaz-1:noun, br:bloaz:noun (missing on br:bloaz:noun)
+- `el|ηλικία|noun`: el:ilikia-1:noun, el:ilikia:noun (missing on el:ilikia:noun)
+- `group:fr:daccord:interjection`: fr:d-accord-1:phrase, fr:d-accord:phrase (missing on fr:d-accord:phrase)
+- `group:it:a-dopo:interjection`: it:a-dopo:phrase, it:a-dopo:idiom (missing on it:a-dopo:idiom)
 
 ### 9. `number_type` missing on numbers
 
@@ -282,8 +284,9 @@ None.
 ## Recommended order
 
 1. Fill `transitivity` for the 508 verb(s) listed above.
-2. Fill `animacy` for the 34 Russian noun(s) at A1-B2 listed above.
-3. Fill `register` for the 38 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
+2. Fill `animacy` for the 33 Russian noun(s) at A1-B2 listed above.
+3. Fill `sense_label` and `sense_group`/`sense_index` for the polysemy groups listed above.
+4. Fill `register` for the 38 idiom(s), proverb(s), interjection(s) or formula(s) listed above.
 
 Do not make these fields required for existing entries until the backfill is complete. Make them required for new and changed entries first.
 

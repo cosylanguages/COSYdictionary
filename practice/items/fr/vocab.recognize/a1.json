@@ -16829,7 +16829,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:clair:adjective#vocab:recognize",
+      "id": "fr:clair-colour:adjective#vocab:recognize",
       "owner": "COSYdictionary",
       "lang": "fr",
       "level": "A1",
@@ -16838,17 +16838,16 @@
       "prompt": "What does this mean?",
       "stimulus": {
         "text": "clair",
-        "emoji": "🔍",
         "transcription": "/klɛʁ/"
       },
       "options": [
         {
-          "value": "Du pain blanc et doux.",
-          "label": "Du pain blanc et doux."
+          "value": "Un mot pour demander à quelle personne.",
+          "label": "Un mot pour demander à quelle personne."
         },
         {
-          "value": "Papier avec des informations.",
-          "label": "Papier avec des informations."
+          "value": "Femme qui dirige.",
+          "label": "Femme qui dirige."
         },
         {
           "value": "Pas fort, avec beaucoup de blanc.",
@@ -16858,7 +16857,7 @@
       "answer": "Pas fort, avec beaucoup de blanc.",
       "explain": "« clair » means: Pas fort, avec beaucoup de blanc. Example: Elle porte un jean bleu clair.",
       "source": {
-        "entry": "fr:clair:adjective",
+        "entry": "fr:clair-colour:adjective",
         "repo": "COSYdictionary",
         "path": "vocabulary/fr/a1/colors.json"
       },
@@ -77740,7 +77739,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:vif:adjective#vocab:recognize",
+      "id": "fr:vif-colour:adjective#vocab:recognize",
       "owner": "COSYdictionary",
       "lang": "fr",
       "level": "A1",
@@ -77753,22 +77752,22 @@
       },
       "options": [
         {
+          "value": "Aller dans un endroit fermé.",
+          "label": "Aller dans un endroit fermé."
+        },
+        {
           "value": "Très fort et facile à voir.",
           "label": "Très fort et facile à voir."
         },
         {
-          "value": "Rendre différent ou remplacer.",
-          "label": "Rendre différent ou remplacer."
-        },
-        {
-          "value": "Souhait pour le week-end.",
-          "label": "Souhait pour le week-end."
+          "value": "Un groupe de personnes qui vend des choses.",
+          "label": "Un groupe de personnes qui vend des choses."
         }
       ],
       "answer": "Très fort et facile à voir.",
       "explain": "« vif » means: Très fort et facile à voir. Example: J’aime le rouge vif.",
       "source": {
-        "entry": "fr:vif:adjective",
+        "entry": "fr:vif-colour:adjective",
         "repo": "COSYdictionary",
         "path": "vocabulary/fr/a1/colors.json"
       },

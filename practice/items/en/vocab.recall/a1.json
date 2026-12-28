@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1792,
+  "count": 1793,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4517,7 +4517,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "en:bright:adjective#vocab:recall",
+      "id": "en:bright-colour:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "en",
       "level": "A1",
@@ -4530,6 +4530,33 @@
       "answer": "bright",
       "explain": "« bright » means: Very strong and easy to see. Example: I like bright colours.",
       "source": {
+        "entry": "en:bright-colour:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/colors.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=bright"
+      },
+      "tags": [
+        "colors",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:bright:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "giving off much light"
+      },
+      "answer": "bright",
+      "explain": "« bright » means: giving off much light Example: A bright sun shines today.",
+      "source": {
         "entry": "en:bright:adjective",
         "repo": "COSYdictionary",
         "path": "vocabulary/en/a1/descriptors.json"
@@ -4538,7 +4565,7 @@
         "entry": "vocabulary/en/index.html?word=bright"
       },
       "tags": [
-        "colors",
+        "descriptors",
         "general"
       ]
     },

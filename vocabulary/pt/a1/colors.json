@@ -125,60 +125,6 @@
     "transcription": "/ˈʁɔ.zɐ/"
   },
   {
-    "id": "pt:claro:adjective",
-    "word": "claro",
-    "language": "pt",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/ˈklaɾu/",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Pouco forte, com muito branco."
-        ],
-        "examples": [
-          "Ela tem um vestido azul claro."
-        ]
-      }
-    },
-    "theme": "colors",
-    "sub_theme": "general",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "adjective",
-    "sense_group": "pt:claro:adjective",
-    "antonym_ids": [
-      "pt:escuro:adjective"
-    ]
-  },
-  {
-    "id": "pt:escuro:adjective",
-    "word": "escuro",
-    "language": "pt",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/ɨʃˈkuɾu/",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Pouco pálido, com muito preto."
-        ],
-        "examples": [
-          "Ele usa um fato azul escuro."
-        ]
-      }
-    },
-    "theme": "colors",
-    "sub_theme": "general",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "adjective",
-    "sense_group": "pt:escuro:adjective",
-    "antonym_ids": [
-      "pt:claro:adjective"
-    ]
-  },
-  {
     "id": "pt:vivo:adjective",
     "word": "vivo",
     "language": "pt",
@@ -277,5 +223,65 @@
     "no_antonym": true,
     "sense_group": "pt:bege:adjective",
     "transcription": "/ˈbɛʒ(ɨ)/"
+  },
+  {
+    "id": "pt:escuro-colour:adjective",
+    "word": "escuro",
+    "language": "pt",
+    "transcription": "/ɨʃˈkuɾu/",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Pouco pálido, com muito preto."
+        ],
+        "examples": [
+          "Ele usa um fato azul escuro."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "sense_group": "pt:escuro:adjective",
+    "antonym_ids": [
+      "pt:claro-colour:adjective"
+    ],
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
+  },
+  {
+    "id": "pt:claro-colour:adjective",
+    "word": "claro",
+    "language": "pt",
+    "transcription": "/ˈklaɾu/",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Pouco forte, com muito branco."
+        ],
+        "examples": [
+          "Ela tem um vestido azul claro."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "sense_group": "pt:claro:adjective",
+    "antonym_ids": [
+      "pt:escuro-colour:adjective"
+    ],
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
   }
 ]

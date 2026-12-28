@@ -360,33 +360,8 @@
     "sense_group": "el:σκούρος:adjective",
     "transliteration": "skouros",
     "antonym_ids": [
-      "el:anoichtos:adjective"
+      "el:anoichtos-colour:adjective"
     ]
-  },
-  {
-    "id": "el:foteinos:adjective",
-    "word": "φωτεινός",
-    "language": "el",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "foteinós",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Πολύ δυνατός και εύκολος να τον δεις."
-        ],
-        "examples": [
-          "Αυτός ο τόνος είναι φωτεινός."
-        ]
-      }
-    },
-    "theme": "colors",
-    "updated": "2026-12-27",
-    "no_antonym": true,
-    "no_emoji": true,
-    "sub_theme": "general",
-    "pos": "adjective",
-    "sense_group": "el:φωτεινός:adjective"
   },
   {
     "id": "el:asimi:adjective",
@@ -437,5 +412,63 @@
     "sub_theme": "general",
     "pos": "adjective",
     "sense_group": "el:μπεζ:adjective"
+  },
+  {
+    "id": "el:anoichtos-colour:adjective",
+    "word": "ανοιχτός",
+    "language": "el",
+    "transliteration": "anoichtós",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Όχι έντονος, με πολύ άσπρο."
+        ],
+        "examples": [
+          "Ο τόνος είναι ανοιχτός."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "sense_group": "el:ανοιχτός:adjective",
+    "antonym_ids": [
+      "el:skouros:adjective"
+    ],
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
+  },
+  {
+    "id": "el:foteinos-colour:adjective",
+    "word": "φωτεινός",
+    "language": "el",
+    "transliteration": "foteinós",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Πολύ δυνατός και εύκολος να τον δεις."
+        ],
+        "examples": [
+          "Αυτός ο τόνος είναι φωτεινός."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "el:φωτεινός:adjective",
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
   }
 ]

@@ -25,85 +25,6 @@
     "transcription": "/koloɾeˈaɾ/"
   },
   {
-    "id": "es:claro:adjective",
-    "word": "claro",
-    "language": "es",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/ˈklaɾo/",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Poco fuerte, con mucho blanco."
-        ],
-        "examples": [
-          "Lleva un vestido azul claro."
-        ]
-      }
-    },
-    "theme": "colors",
-    "sub_theme": "general",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "adjective",
-    "sense_group": "es:claro:adjective",
-    "antonym_ids": [
-      "es:oscuro:adjective"
-    ]
-  },
-  {
-    "id": "es:oscuro:adjective",
-    "word": "oscuro",
-    "language": "es",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/osˈkuɾo/",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Poco pálido, con mucho negro."
-        ],
-        "examples": [
-          "Lleva un traje azul oscuro."
-        ]
-      }
-    },
-    "theme": "colors",
-    "sub_theme": "general",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "adjective",
-    "sense_group": "es:oscuro:adjective",
-    "antonym_ids": [
-      "es:claro:adjective"
-    ]
-  },
-  {
-    "id": "es:brillante:adjective",
-    "word": "brillante",
-    "language": "es",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/bɾiˈʝante/",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Muy fuerte, que se ve muy bien."
-        ],
-        "examples": [
-          "Me gusta el rojo brillante."
-        ]
-      }
-    },
-    "theme": "colors",
-    "sub_theme": "general",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "adjective",
-    "sense_group": "es:brillante:adjective"
-  },
-  {
     "id": "es:beige:adjective",
     "word": "beige",
     "language": "es",
@@ -127,5 +48,93 @@
     "no_antonym": true,
     "sense_group": "es:beige:adjective",
     "transcription": "/beis/"
+  },
+  {
+    "id": "es:brillante-colour:adjective",
+    "word": "brillante",
+    "language": "es",
+    "transcription": "/bɾiˈʝante/",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Muy fuerte, que se ve muy bien."
+        ],
+        "examples": [
+          "Me gusta el rojo brillante."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "es:brillante:adjective",
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
+  },
+  {
+    "id": "es:oscuro-colour:adjective",
+    "word": "oscuro",
+    "language": "es",
+    "transcription": "/osˈkuɾo/",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Poco pálido, con mucho negro."
+        ],
+        "examples": [
+          "Lleva un traje azul oscuro."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "sense_group": "es:oscuro:adjective",
+    "antonym_ids": [
+      "es:claro-colour:adjective"
+    ],
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
+  },
+  {
+    "id": "es:claro-colour:adjective",
+    "word": "claro",
+    "language": "es",
+    "transcription": "/ˈklaɾo/",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Poco fuerte, con mucho blanco."
+        ],
+        "examples": [
+          "Lleva un vestido azul claro."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "sense_group": "es:claro:adjective",
+    "antonym_ids": [
+      "es:oscuro-colour:adjective"
+    ],
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
   }
 ]

@@ -10633,7 +10633,7 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "it:chiaro:adjective#vocab:recognize",
+      "id": "it:chiaro-colour:adjective#vocab:recognize",
       "owner": "COSYdictionary",
       "lang": "it",
       "level": "A1",
@@ -10642,27 +10642,26 @@
       "prompt": "What does this mean?",
       "stimulus": {
         "text": "chiaro",
-        "emoji": "🔍",
         "transcription": "/ˈkjaro/"
       },
       "options": [
+        {
+          "value": "Succo fresco di frutta.",
+          "label": "Succo fresco di frutta."
+        },
         {
           "value": "Non forte, con molto bianco.",
           "label": "Non forte, con molto bianco."
         },
         {
-          "value": "Di statura o altezza superiore alla media.",
-          "label": "Di statura o altezza superiore alla media."
-        },
-        {
-          "value": "Ristorante di pizza.",
-          "label": "Ristorante di pizza."
+          "value": "Dimorare in un luogo.",
+          "label": "Dimorare in un luogo."
         }
       ],
       "answer": "Non forte, con molto bianco.",
       "explain": "« chiaro » means: Non forte, con molto bianco. Example: Ha un vestito blu chiaro.",
       "source": {
-        "entry": "it:chiaro:adjective",
+        "entry": "it:chiaro-colour:adjective",
         "repo": "COSYdictionary",
         "path": "vocabulary/it/a1/colors.json"
       },

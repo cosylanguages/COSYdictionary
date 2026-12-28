@@ -359,60 +359,6 @@
     "transcription": "/ˈaʊ̯sˌmaːlən/"
   },
   {
-    "id": "de:hell:adjective",
-    "word": "hell",
-    "language": "de",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/hɛl/",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Nicht kräftig, mit viel Weiß."
-        ],
-        "examples": [
-          "Das Blau ist sehr hell."
-        ]
-      }
-    },
-    "theme": "colors",
-    "sub_theme": "general",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "adjective",
-    "sense_group": "de:hell:adjective",
-    "antonym_ids": [
-      "de:dunkel:adjective"
-    ]
-  },
-  {
-    "id": "de:dunkel:adjective",
-    "word": "dunkel",
-    "language": "de",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/ˈdʊŋkl̩/",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Nicht blass, mit viel Schwarz."
-        ],
-        "examples": [
-          "Der Anzug ist dunkel."
-        ]
-      }
-    },
-    "theme": "colors",
-    "sub_theme": "general",
-    "updated": "2026-12-27",
-    "no_emoji": true,
-    "pos": "adjective",
-    "sense_group": "de:dunkel:adjective",
-    "antonym_ids": [
-      "de:hell:adjective"
-    ]
-  },
-  {
     "id": "de:leuchtend:adjective",
     "word": "leuchtend",
     "language": "de",
@@ -511,5 +457,65 @@
     "no_antonym": true,
     "pos": "adjective",
     "sense_group": "de:beige:adjective"
+  },
+  {
+    "id": "de:dunkel-colour:adjective",
+    "word": "dunkel",
+    "language": "de",
+    "transcription": "/ˈdʊŋkl̩/",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Nicht blass, mit viel Schwarz."
+        ],
+        "examples": [
+          "Der Anzug ist dunkel."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "sense_group": "de:dunkel:adjective",
+    "antonym_ids": [
+      "de:hell-colour:adjective"
+    ],
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
+  },
+  {
+    "id": "de:hell-colour:adjective",
+    "word": "hell",
+    "language": "de",
+    "transcription": "/hɛl/",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Nicht kräftig, mit viel Weiß."
+        ],
+        "examples": [
+          "Das Blau ist sehr hell."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "sense_group": "de:hell:adjective",
+    "antonym_ids": [
+      "de:dunkel-colour:adjective"
+    ],
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
   }
 ]

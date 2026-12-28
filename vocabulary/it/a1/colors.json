@@ -366,39 +366,6 @@
     "sense_group": "it:triangolo:noun"
   },
   {
-    "id": "it:chiaro:adjective",
-    "word": "chiaro",
-    "language": "it",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/ˈkjaro/",
-    "feminine": "chiara",
-    "feminine_plural": "chiare",
-    "morphology": {
-      "comparative": "più chiaro",
-      "superlative": "il più chiaro"
-    },
-    "emoji": "🔍",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Non forte, con molto bianco."
-        ],
-        "examples": [
-          "Ha un vestito blu chiaro."
-        ]
-      }
-    },
-    "theme": "colors",
-    "sub_theme": "general",
-    "updated": "2026-12-27",
-    "pos": "adjective",
-    "sense_group": "it:chiaro:adjective",
-    "antonym_ids": [
-      "it:scuro:adjective"
-    ]
-  },
-  {
     "id": "it:vivace:adjective",
     "word": "vivace",
     "language": "it",
@@ -447,5 +414,35 @@
     "no_antonym": true,
     "sense_group": "it:beige:adjective",
     "transcription": "/bɛʒ/"
+  },
+  {
+    "id": "it:chiaro-colour:adjective",
+    "word": "chiaro",
+    "language": "it",
+    "transcription": "/ˈkjaro/",
+    "theme": "colors",
+    "sub_theme": "general",
+    "pos": "adjective",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Non forte, con molto bianco."
+        ],
+        "examples": [
+          "Ha un vestito blu chiaro."
+        ]
+      }
+    },
+    "updated": "2026-12-27",
+    "no_emoji": true,
+    "sense_group": "it:chiaro:adjective",
+    "antonym_ids": [
+      "it:scuro:adjective"
+    ],
+    "sense": "colour",
+    "sense_label": "colour",
+    "sense_index": 2
   }
 ]

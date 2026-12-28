@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.vocab.recall",
   "level": "A2",
-  "count": 1229,
+  "count": 1231,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7055,6 +7055,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:claro:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A2",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "O que tem muita luz."
+      },
+      "answer": "claro",
+      "explain": "« claro » means: O que tem muita luz. Example: O dia está claro.",
+      "source": {
+        "entry": "pt:claro:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a2/descriptors.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=claro"
+      },
+      "tags": [
+        "descriptors",
+        "quality_condition"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:cliente:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -12586,6 +12613,33 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:escuro:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A2",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "O que tem pouca luz."
+      },
+      "answer": "escuro",
+      "explain": "« escuro » means: O que tem pouca luz. Example: O quarto está escuro.",
+      "source": {
+        "entry": "pt:escuro:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a2/descriptors.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=escuro"
+      },
+      "tags": [
+        "descriptors",
+        "quality_condition"
       ]
     },
     {
