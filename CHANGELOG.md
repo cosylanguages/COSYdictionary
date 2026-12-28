@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- A1 theme structure (other languages): reorganized 15,443 entries across 13 languages into the proposed main-theme folders and sub-theme files, moved 204 ordinal entries from A2 to A1, and kept 2,774 unmatched entries in each language's `additional.json` for review. No entries were added or removed.
 - English A1 theme structure: reorganized 1,988 entries into 23 proposed main-theme folders/files, kept 226 unmatched entries in `additional.json`, and moved 21 ordinal-number entries from A2 to A1.
 - English A1 theme cleanup: removed the nine A1-only entries from legacy themes excluded by the new hierarchy (arts, religion, science, society and internet), and added null aliases for their retired IDs.
 - Personal information: added an A1 deck in all 14 languages with synonyms, new entries in en, fr, es, it, de, pt, ru, el, A1 wording in those eight, and fixed mixed-script words in Armenian and Georgian definitions.

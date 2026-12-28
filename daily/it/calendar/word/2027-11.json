@@ -5,15 +5,16 @@
   "days": {
     "2027-11-01": {
       "A1": {
-        "id": "it:professore:noun",
-        "word": "professore",
-        "pos": "noun",
-        "definition": "Un insegnante di scuola superiore o università.",
-        "example": "Il professore spiega la lezione di oggi.",
-        "transcription": "/profesˈsore/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "👨‍🏫"
+        "id": "it:piacevole:adjective",
+        "word": "piacevole",
+        "pos": "adjective",
+        "definition": "Che dà piacere.",
+        "example": "È stata una serata piacevole.",
+        "transcription": "/pjaˈtʃevole/",
+        "emoji": "✨",
+        "antonyms": [
+          "spiacevole"
+        ]
       },
       "A2": {
         "id": "it:bottiglia:noun",
@@ -27,44 +28,47 @@
         "emoji": "🍾"
       },
       "B1": {
-        "id": "it:assicurazione:noun",
-        "word": "assicurazione",
+        "id": "it:ricerca:noun",
+        "word": "ricerca",
         "pos": "noun",
-        "definition": "Contratto che garantisce un risarcimento in caso di danni.",
-        "example": "Pagamiamo l'assicurazione dell'automobile ogni anno.",
-        "transcription": "/as.si.ku.ratˈtsjoː.ne/",
-        "article": "l'",
+        "definition": "Attività di studio sistematico per scoprire nuove conoscenze.",
+        "example": "La ricerca medica fa grandi progressi ogni anno.",
+        "transcription": "/riˈtʃer.ka/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "🛡️",
+        "emoji": "🔍",
         "synonyms": [
-          "garanzia",
-          "polizza"
+          "studio",
+          "indagine"
         ],
         "derivatives": [
-          "assicurare (verb)",
-          "assicuratore (noun)",
-          "assicurativo (adjective)"
+          "ricercare (verb)",
+          "ricercatore (noun)",
+          "ricercato (adjective)"
         ]
       },
       "B2": {
-        "id": "it:rendita:noun",
-        "word": "rendita",
+        "id": "it:usura:noun",
+        "word": "usura",
         "pos": "noun",
-        "definition": "Un reddito che deriva da un bene.",
-        "example": "La rendita dell'immobile è stabile.",
-        "transcription": "/ˈrɛndita/",
-        "article": "la",
+        "definition": "Deterioramento dovuto all'uso nel tempo.",
+        "example": "L'usura del pavimento, causata da anni di passaggio, è ormai visibile.",
+        "transcription": "/uˈzura/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "💰"
+        "derivatives": [
+          "usuraio (noun)",
+          "usurario (adjective)"
+        ]
       },
       "C1": {
-        "id": "it:indispensabile:adjective",
-        "word": "indispensabile",
+        "id": "it:qualitativo:adjective",
+        "word": "qualitativo",
         "pos": "adjective",
-        "definition": "assolutamente necessario",
-        "example": "L’acqua pulita è indispensabile per la sopravvivenza umana.",
-        "transcription": "/indispenˈsaːbile/",
-        "emoji": "💧"
+        "definition": "basato sulla qualità più che sulla quantità",
+        "example": "La ricerca qualitativa esplora le esperienze dei partecipanti.",
+        "transcription": "/kwalitaˈtivo/",
+        "emoji": "🔍"
       },
       "C2": {
         "id": "it:shibboleth:noun",
@@ -80,15 +84,15 @@
     },
     "2027-11-02": {
       "A1": {
-        "id": "it:spalla:noun",
-        "word": "spalla",
+        "id": "it:corsa:noun",
+        "word": "corsa",
         "pos": "noun",
-        "definition": "Parte del corpo tra il collo e l'inizio del braccio.",
-        "example": "Porto lo zaino di scuola su una spalla.",
-        "transcription": "/ˈspal.la/",
+        "definition": "Attivita fisica veloce svolta a piedi",
+        "example": "Faccio una breve corsa nel parco.",
+        "transcription": "/ˈkor.sa/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🤷"
+        "emoji": "🏃"
       },
       "A2": {
         "id": "it:presto-a-breve:adverb",
@@ -114,31 +118,27 @@
         "emoji": "🧶"
       },
       "B2": {
-        "id": "it:insicurezza:noun",
-        "word": "insicurezza",
+        "id": "it:negoziazione:noun",
+        "word": "negoziazione",
         "pos": "noun",
-        "definition": "La sensazione di non essere abbastanza capaci.",
-        "example": "L'insicurezza gli impedisce di parlare.",
-        "transcription": "/in.si.kuˈret.tsa/",
-        "article": "l'",
+        "definition": "Discussione per un accordo.",
+        "example": "La negoziazione è durata ore.",
+        "transcription": "/neɡottsjaˈtsjone/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "😟",
+        "emoji": "🤝",
         "derivatives": [
-          "insicuro (adjective)"
+          "negoziare (verb)"
         ]
       },
       "C1": {
-        "id": "it:inerente:adjective",
-        "word": "inerente",
+        "id": "it:obsoleto:adjective",
+        "word": "obsoleto",
         "pos": "adjective",
-        "definition": "Esistente in qualcosa come qualità naturale e permanente.",
-        "example": "Il sistema è inerentemente difettoso e deve essere riprogettato.",
-        "transcription": "/ineˈrɛnte/",
-        "emoji": "⚛️",
-        "derivatives": [
-          "inerenza (noun)",
-          "inerentemente (adverb)"
-        ]
+        "definition": "non più usato o necessario",
+        "example": "I fax sono diventati in gran parte obsoleti nella maggior parte dei settori.",
+        "transcription": "/obsoˈlɛːto/",
+        "emoji": "📠"
       },
       "C2": {
         "id": "it:tacito:adjective",
@@ -193,30 +193,31 @@
         ]
       },
       "B2": {
-        "id": "it:formazione:noun",
-        "word": "formazione",
-        "pos": "noun",
-        "definition": "L'educazione per una professione specifica.",
-        "example": "L'azienda offre formazione ai nuovi dipendenti.",
-        "transcription": "/for.matˈtsjo.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🛠️",
+        "id": "it:incondizionato:adjective",
+        "word": "incondizionato",
+        "pos": "adjective",
+        "definition": "Assoluto, non sottoposto a condizioni.",
+        "example": "Un appoggio incondizionato alla causa della pace.",
+        "antonyms": [
+          "condizionato",
+          "limitato"
+        ],
+        "synonyms": [
+          "totale",
+          "assoluto"
+        ],
         "derivatives": [
-          "formare (verb)",
-          "formativo (adjective)",
-          "formatore (noun)"
+          "incondizionatezza (noun)"
         ]
       },
       "C1": {
-        "id": "it:contingenza:noun",
-        "word": "contingenza",
-        "pos": "noun",
-        "definition": "circostanza imprevista o possibile",
-        "example": "Il piano prevede un fondo per far fronte a ogni contingenza.",
-        "transcription": "/kontinˈdʒɛntsa/",
-        "gender": "feminine",
-        "emoji": "🎲"
+        "id": "it:altruistico:adjective",
+        "word": "altruistico",
+        "pos": "adjective",
+        "definition": "che si preoccupa degli altri in modo disinteressato",
+        "example": "La sua decisione di donare metà dello stipendio è stata davvero altruistica.",
+        "transcription": "/altruˈistiko/",
+        "emoji": "💝"
       },
       "C2": {
         "id": "it:fenomenologia:noun",
@@ -238,15 +239,13 @@
     },
     "2027-11-04": {
       "A1": {
-        "id": "it:succo:noun",
-        "word": "succo",
-        "pos": "noun",
-        "definition": "Liquido estratto dalla spremitura della frutta fresca.",
-        "example": "I bambini bevono un succo d'arancia a merenda.",
-        "transcription": "/ˈsuk.ko/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🧃"
+        "id": "it:orribile:adjective",
+        "word": "orribile",
+        "pos": "adjective",
+        "definition": "Molto cattivo o spiacevole.",
+        "example": "Il rumore nell'open space è orribile.",
+        "transcription": "/orˈribile/",
+        "emoji": "🤮"
       },
       "A2": {
         "id": "it:previsione:noun",
@@ -260,40 +259,38 @@
         "emoji": "🔮"
       },
       "B1": {
-        "id": "it:recentemente:adverb",
-        "word": "recentemente",
-        "pos": "adverb",
-        "definition": "In un momento di tempo poco lontano dal presente.",
-        "example": "Ho cambiato casa recentemente e mi trovo molto bene.",
-        "transcription": "/re.tʃen.teˈmen.te/",
-        "emoji": "🗓️",
-        "synonyms": [
-          "da poco",
-          "ultimamente"
-        ],
-        "derivatives": [
-          "recente (adjective)"
-        ]
+        "id": "it:grattacielo:noun",
+        "word": "grattacielo",
+        "pos": "noun",
+        "definition": "Edificio molto alto con molti piani.",
+        "example": "Il grattacielo domina il centro della città.",
+        "transcription": "/ɡrattaˈt͡ʃɛːlo/",
+        "article": "il",
+        "gender": "masculine"
       },
       "B2": {
-        "id": "it:mezzo:noun",
-        "word": "mezzo",
+        "id": "it:prosperita:noun",
+        "word": "prosperità",
         "pos": "noun",
-        "definition": "Lo strumento o il modo per raggiungere uno scopo.",
-        "example": "L'istruzione è un mezzo di crescita sociale.",
-        "transcription": "/ˈmɛddzo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🔧"
+        "definition": "Una condizione di successo economico e benessere.",
+        "example": "La prosperità del paese dipende dall'industria.",
+        "transcription": "/prosperiˈta/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🌅",
+        "derivatives": [
+          "prospero (adjective)",
+          "prosperare (verb)"
+        ]
       },
       "C1": {
-        "id": "it:obsoleto:adjective",
-        "word": "obsoleto",
+        "id": "it:scoraggiante:adjective",
+        "word": "scoraggiante",
         "pos": "adjective",
-        "definition": "non più usato o necessario",
-        "example": "I fax sono diventati in gran parte obsoleti nella maggior parte dei settori.",
-        "transcription": "/obsoˈlɛːto/",
-        "emoji": "📠"
+        "definition": "che sembra difficile e spaventoso",
+        "example": "Trasferirsi da solo in un nuovo paese è una prospettiva scoraggiante.",
+        "transcription": "/skoradˈdʒante/",
+        "emoji": "⛰️"
       },
       "C2": {
         "id": "it:obliquo:adjective",
@@ -311,15 +308,15 @@
     },
     "2027-11-05": {
       "A1": {
-        "id": "it:alfabeto:noun",
-        "word": "alfabeto",
+        "id": "it:berretto:noun",
+        "word": "berretto",
         "pos": "noun",
-        "definition": "L'insieme delle lettere di una lingua.",
-        "example": "L'alfabeto italiano ha 21 lettere.",
-        "transcription": "/alfaˈbɛto/",
-        "article": "l'",
+        "definition": "Cappello sportivo.",
+        "example": "Mettere un berretto.",
+        "transcription": "/berˈretto/",
+        "article": "il",
         "gender": "masculine",
-        "emoji": "🔤"
+        "emoji": "🧢"
       },
       "A2": {
         "id": "it:lavagna:noun",
@@ -333,37 +330,42 @@
         "emoji": "🖤"
       },
       "B1": {
-        "id": "it:ormai:adverb",
-        "word": "ormai",
-        "pos": "adverb",
-        "definition": "In questo momento, dopo il tempo passato; a questo punto.",
-        "example": "Ormai è troppo tardi per cambiare idea.",
-        "transcription": "/orˈmai/",
-        "emoji": "⌛"
-      },
-      "B2": {
-        "id": "it:tassazione:noun",
-        "word": "tassazione",
+        "id": "it:sondaggio:noun",
+        "word": "sondaggio",
         "pos": "noun",
-        "definition": "Il sistema di raccolta delle imposte.",
-        "example": "La tassazione colpisce i redditi.",
-        "transcription": "/tassatˈtsjone/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧾",
+        "definition": "Indagine statistica per conoscere le opinioni della popolazione.",
+        "example": "Un recente sondaggio mostra l'opinione dei cittadini italiani.",
+        "transcription": "/sonˈdad.dʒo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "📊",
+        "synonyms": [
+          "inchiesta",
+          "indagine"
+        ],
         "derivatives": [
-          "tassare (verb)",
-          "tassa (noun)"
+          "sondare (verb)"
         ]
       },
+      "B2": {
+        "id": "it:rendita:noun",
+        "word": "rendita",
+        "pos": "noun",
+        "definition": "Un reddito che deriva da un bene.",
+        "example": "La rendita dell'immobile è stabile.",
+        "transcription": "/ˈrɛndita/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "💰"
+      },
       "C1": {
-        "id": "it:altruistico:adjective",
-        "word": "altruistico",
+        "id": "it:fondamentale:adjective",
+        "word": "fondamentale",
         "pos": "adjective",
-        "definition": "che si preoccupa degli altri in modo disinteressato",
-        "example": "La sua decisione di donare metà dello stipendio è stata davvero altruistica.",
-        "transcription": "/altruˈistiko/",
-        "emoji": "💝"
+        "definition": "più importante di qualsiasi altra cosa",
+        "example": "La sicurezza dei pazienti è di importanza fondamentale.",
+        "transcription": "/fondamenˈtaːle/",
+        "emoji": "🥇"
       },
       "C2": {
         "id": "it:ubiquo:adjective",
@@ -380,15 +382,16 @@
     },
     "2027-11-06": {
       "A1": {
-        "id": "it:saldo:noun",
-        "word": "saldo",
-        "pos": "noun",
-        "definition": "Vendita promozionale a prezzo ridotto",
-        "example": "Compro le scarpe durante i saldi.",
-        "transcription": "/ˈsal.do/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🏷️"
+        "id": "it:francese:adjective",
+        "word": "francese",
+        "pos": "adjective",
+        "definition": "Della Francia o relativo alla Francia.",
+        "example": "Lei è francese.",
+        "transcription": "/franˈtʃeze/",
+        "emoji": "🇫🇷",
+        "antonyms": [
+          "straniero"
+        ]
       },
       "A2": {
         "id": "it:hobby:noun",
@@ -413,23 +416,28 @@
         "emoji": "⚔️"
       },
       "B2": {
-        "id": "it:implicazione:noun",
-        "word": "implicazione",
+        "id": "it:insicurezza:noun",
+        "word": "insicurezza",
         "pos": "noun",
-        "definition": "conseguenza o effetto di un’azione",
-        "example": "La decisione ha implicazioni importanti per tutta l’industria.",
-        "transcription": "/implikatˈtsjone/",
+        "definition": "La sensazione di non essere abbastanza capaci.",
+        "example": "L'insicurezza gli impedisce di parlare.",
+        "transcription": "/in.si.kuˈret.tsa/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "🌊"
+        "emoji": "😟",
+        "derivatives": [
+          "insicuro (adjective)"
+        ]
       },
       "C1": {
-        "id": "it:scoraggiante:adjective",
-        "word": "scoraggiante",
-        "pos": "adjective",
-        "definition": "che sembra difficile e spaventoso",
-        "example": "Trasferirsi da solo in un nuovo paese è una prospettiva scoraggiante.",
-        "transcription": "/skoradˈdʒante/",
-        "emoji": "⛰️"
+        "id": "it:serendipita:noun",
+        "word": "serendipità",
+        "pos": "noun",
+        "definition": "scoperta fortunata avvenuta per caso",
+        "example": "Incontrare il mio cofondatore a una conferenza è stata pura serendipità.",
+        "transcription": "/serendipiˈta/",
+        "gender": "feminine",
+        "emoji": "🍀"
       },
       "C2": {
         "id": "it:multiplo:adjective",
@@ -484,31 +492,30 @@
         ]
       },
       "B2": {
-        "id": "it:appagato:adjective",
-        "word": "appagato",
-        "pos": "adjective",
-        "definition": "Che si sente pienamente soddisfatto per l'esito ottenuto.",
-        "example": "Tornare a casa appagato del lavoro svolto nella giornata.",
-        "antonyms": [
-          "insoddisfatto di",
-          "scontento di"
-        ],
-        "synonyms": [
-          "soddisfatto di",
-          "pienamente appagato"
-        ],
+        "id": "it:formazione:noun",
+        "word": "formazione",
+        "pos": "noun",
+        "definition": "L'educazione per una professione specifica.",
+        "example": "L'azienda offre formazione ai nuovi dipendenti.",
+        "transcription": "/for.matˈtsjo.ne/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🛠️",
         "derivatives": [
-          "appagamento (noun)"
+          "formare (verb)",
+          "formativo (adjective)",
+          "formatore (noun)"
         ]
       },
       "C1": {
-        "id": "it:fondamentale:adjective",
-        "word": "fondamentale",
-        "pos": "adjective",
-        "definition": "più importante di qualsiasi altra cosa",
-        "example": "La sicurezza dei pazienti è di importanza fondamentale.",
-        "transcription": "/fondamenˈtaːle/",
-        "emoji": "🥇"
+        "id": "it:sconvolgimento:noun",
+        "word": "sconvolgimento",
+        "pos": "noun",
+        "definition": "cambiamento o perturbazione violenta e improvvisa",
+        "example": "Lo sconvolgimento politico ha portato mesi di instabilità.",
+        "transcription": "/skonvodʒiˈmento/",
+        "gender": "masculine",
+        "emoji": "🌪️"
       },
       "C2": {
         "id": "it:solipsismo:noun",
@@ -530,13 +537,15 @@
     },
     "2027-11-08": {
       "A1": {
-        "id": "it:stamattina:adverb",
-        "word": "stamattina",
-        "pos": "adverb",
-        "definition": "Questa mattina.",
-        "example": "Stamattina vado al lavoro.",
-        "transcription": "/sta.matˈti.na/",
-        "emoji": "🌅"
+        "id": "it:cappotto:noun",
+        "word": "cappotto",
+        "pos": "noun",
+        "definition": "Capo d'abbigliamento pesante e lungo usato in inverno.",
+        "example": "In inverno indosso un cappotto caldo per proteggermi dal freddo.",
+        "transcription": "/kapˈpot.to/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🧥"
       },
       "A2": {
         "id": "it:notifica:noun",
@@ -550,42 +559,36 @@
         "emoji": "🔔"
       },
       "B1": {
-        "id": "it:abbraccio:noun",
-        "word": "abbraccio",
+        "id": "it:chiarezza:noun",
+        "word": "chiarezza",
         "pos": "noun",
-        "definition": "Gesto di affetto stringendo qualcuno tra le braccia.",
-        "example": "Un caloroso abbraccio vale più di mille parole di conforto.",
-        "transcription": "/abˈbrat.t͡ʃo/",
-        "article": "l'",
-        "gender": "masculine",
-        "derivatives": [
-          "abbracciare (verb)"
-        ]
+        "definition": "La qualità di un testo facile da capire.",
+        "example": "Scrivi con chiarezza e frasi brevi.",
+        "transcription": "/kjaˈrettsa/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "💡"
       },
       "B2": {
-        "id": "it:autoconsapevolezza:noun",
-        "word": "autoconsapevolezza",
+        "id": "it:mezzo:noun",
+        "word": "mezzo",
         "pos": "noun",
-        "definition": "La conoscenza di se stessi.",
-        "example": "L'autoconsapevolezza è il primo passo per migliorare.",
-        "transcription": "/au.to.kon.sa.pe.voˈlet.tsa/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🪞",
-        "derivatives": [
-          "consapevole (adjective)",
-          "consapevolezza (noun)"
-        ]
+        "definition": "Lo strumento o il modo per raggiungere uno scopo.",
+        "example": "L'istruzione è un mezzo di crescita sociale.",
+        "transcription": "/ˈmɛddzo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🔧"
       },
       "C1": {
-        "id": "it:serendipita:noun",
-        "word": "serendipità",
+        "id": "it:vicinanza:noun",
+        "word": "vicinanza",
         "pos": "noun",
-        "definition": "scoperta fortunata avvenuta per caso",
-        "example": "Incontrare il mio cofondatore a una conferenza è stata pura serendipità.",
-        "transcription": "/serendipiˈta/",
-        "gender": "feminine",
-        "emoji": "🍀"
+        "definition": "Breve distanza nello spazio o nel tempo.",
+        "example": "La vicinanza dell’hotel all’aeroporto è comoda.",
+        "transcription": "/vi.tʃiˈnan.tsa/",
+        "article": "la",
+        "gender": "feminine"
       },
       "C2": {
         "id": "it:cosmopolita:adjective",
@@ -602,15 +605,16 @@
     },
     "2027-11-09": {
       "A1": {
-        "id": "it:autobus:noun",
-        "word": "autobus",
-        "pos": "noun",
-        "definition": "Veicolo pubblico di linea per il trasporto di molti passeggeri.",
-        "example": "Prendo l'autobus numero dieci per andare in centro.",
-        "transcription": "/ˈau.to.bus/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🚌"
+        "id": "it:caldo:adjective",
+        "word": "caldo",
+        "pos": "adjective",
+        "definition": "Che ha una temperatura elevata.",
+        "example": "Bevo un tè ben caldo in inverno.",
+        "transcription": "/ˈkal.do/",
+        "emoji": "🔥",
+        "antonyms": [
+          "freddo"
+        ]
       },
       "A2": {
         "id": "it:occupazione:noun",
@@ -642,29 +646,29 @@
         ]
       },
       "B2": {
-        "id": "it:immunita:noun",
-        "word": "immunità",
+        "id": "it:tassazione:noun",
+        "word": "tassazione",
         "pos": "noun",
-        "definition": "La capacità del corpo di resistere alle malattie.",
-        "example": "L'immunità si sviluppa dopo il vaccino.",
-        "transcription": "/im.mu.niˈta/",
-        "article": "l'",
+        "definition": "Il sistema di raccolta delle imposte.",
+        "example": "La tassazione colpisce i redditi.",
+        "transcription": "/tassatˈtsjone/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "🛡️",
+        "emoji": "🧾",
         "derivatives": [
-          "immune (adjective)",
-          "immunizzare (verb)"
+          "tassare (verb)",
+          "tassa (noun)"
         ]
       },
       "C1": {
-        "id": "it:disastro:noun",
-        "word": "disastro",
+        "id": "it:acquisizione:noun",
+        "word": "acquisizione",
         "pos": "noun",
-        "definition": "evento improvviso e grave che causa molti danni",
-        "example": "Il lancio del prodotto è stato un disastro: nulla funzionava come previsto.",
-        "transcription": "/diˈzastro/",
-        "gender": "masculine",
-        "emoji": "💥"
+        "definition": "processo di ottenere qualcosa; acquisto di un’azienda",
+        "example": "L’acquisizione della start-up è costata 4,2 miliardi di dollari.",
+        "transcription": "/akkwizitˈtsjone/",
+        "gender": "feminine",
+        "emoji": "🏷️"
       },
       "C2": {
         "id": "it:prolungato:adjective",
@@ -719,32 +723,23 @@
         ]
       },
       "B2": {
-        "id": "it:ancorato:adjective",
-        "word": "ancorato",
-        "pos": "adjective",
-        "definition": "Saldamente fissa o legato a un principio senza evolversi.",
-        "example": "Un pensiero ancora troppo ancorato alle vecchie abitudini.",
-        "antonyms": [
-          "svincolato da",
-          "staccato da"
-        ],
-        "synonyms": [
-          "legato a",
-          "fissato su"
-        ],
-        "derivatives": [
-          "ancoraggio (noun)"
-        ]
+        "id": "it:implicazione:noun",
+        "word": "implicazione",
+        "pos": "noun",
+        "definition": "conseguenza o effetto di un’azione",
+        "example": "La decisione ha implicazioni importanti per tutta l’industria.",
+        "transcription": "/implikatˈtsjone/",
+        "gender": "feminine",
+        "emoji": "🌊"
       },
       "C1": {
-        "id": "it:vicinanza:noun",
-        "word": "vicinanza",
-        "pos": "noun",
-        "definition": "Breve distanza nello spazio o nel tempo.",
-        "example": "La vicinanza dell’hotel all’aeroporto è comoda.",
-        "transcription": "/vi.tʃiˈnan.tsa/",
-        "article": "la",
-        "gender": "feminine"
+        "id": "it:arbitrario:adjective",
+        "word": "arbitrario",
+        "pos": "adjective",
+        "definition": "basato su una scelta casuale anziché sulla ragione",
+        "example": "Il processo di selezione sembrava completamente arbitrario.",
+        "transcription": "/arbiˈtraːrjo/",
+        "emoji": "🎲"
       },
       "C2": {
         "id": "it:prescrittivo:adjective",
@@ -795,29 +790,35 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "it:coesione:noun",
-        "word": "coesione",
-        "pos": "noun",
-        "definition": "La solidarietà che unisce un gruppo.",
-        "example": "La coesione sociale rafforza la comunità.",
-        "transcription": "/koeˈzjone/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🤝",
+        "id": "it:appagato:adjective",
+        "word": "appagato",
+        "pos": "adjective",
+        "definition": "Che si sente pienamente soddisfatto per l'esito ottenuto.",
+        "example": "Tornare a casa appagato del lavoro svolto nella giornata.",
+        "antonyms": [
+          "insoddisfatto di",
+          "scontento di"
+        ],
+        "synonyms": [
+          "soddisfatto di",
+          "pienamente appagato"
+        ],
         "derivatives": [
-          "coeso (adjective)",
-          "coesivo (adjective)"
+          "appagamento (noun)"
         ]
       },
       "C1": {
-        "id": "it:acquisizione:noun",
-        "word": "acquisizione",
-        "pos": "noun",
-        "definition": "processo di ottenere qualcosa; acquisto di un’azienda",
-        "example": "L’acquisizione della start-up è costata 4,2 miliardi di dollari.",
-        "transcription": "/akkwizitˈtsjone/",
-        "gender": "feminine",
-        "emoji": "🏷️"
+        "id": "it:tenue:adjective",
+        "word": "tenue",
+        "pos": "adjective",
+        "definition": "Molto debole o leggero; non stabilito saldamente.",
+        "example": "Il legame tra i due eventi è molto tenue.",
+        "transcription": "/ˈtɛnwe/",
+        "emoji": "🕸️",
+        "derivatives": [
+          "tenuità (noun)",
+          "tenuemente (adverb)"
+        ]
       },
       "C2": {
         "id": "it:subversivo:adjective",
@@ -857,47 +858,44 @@
         "emoji": "🌫️"
       },
       "B1": {
-        "id": "it:convinzione:noun",
-        "word": "convinzione",
-        "pos": "noun",
-        "definition": "Certezza profonda radicata nell'animo di una persona.",
-        "example": "Difende le proprie convinzioni personali con grande passione.",
-        "transcription": "/kon.vinˈtsjoː.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧠",
+        "id": "it:recentemente:adverb",
+        "word": "recentemente",
+        "pos": "adverb",
+        "definition": "In un momento di tempo poco lontano dal presente.",
+        "example": "Ho cambiato casa recentemente e mi trovo molto bene.",
+        "transcription": "/re.tʃen.teˈmen.te/",
+        "emoji": "🗓️",
         "synonyms": [
-          "certezza"
+          "da poco",
+          "ultimamente"
         ],
         "derivatives": [
-          "convincere (verb)",
-          "convinto (adjective)",
-          "convincente (adjective)"
+          "recente (adjective)"
         ]
       },
       "B2": {
-        "id": "it:parentela:noun",
-        "word": "parentela",
+        "id": "it:autoconsapevolezza:noun",
+        "word": "autoconsapevolezza",
         "pos": "noun",
-        "definition": "Insieme dei rapporti tra persone legate da vincoli familiari.",
-        "example": "La parentela unisce i membri della famiglia.",
-        "transcription": "/pa.renˈte.la/",
-        "article": "la",
+        "definition": "La conoscenza di se stessi.",
+        "example": "L'autoconsapevolezza è il primo passo per migliorare.",
+        "transcription": "/au.to.kon.sa.pe.voˈlet.tsa/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "👪",
+        "emoji": "🪞",
         "derivatives": [
-          "parente (noun)",
-          "parentale (adjective)"
+          "consapevole (adjective)",
+          "consapevolezza (noun)"
         ]
       },
       "C1": {
-        "id": "it:arbitrario:adjective",
-        "word": "arbitrario",
+        "id": "it:sfuggente:adjective",
+        "word": "sfuggente",
         "pos": "adjective",
-        "definition": "basato su una scelta casuale anziché sulla ragione",
-        "example": "Il processo di selezione sembrava completamente arbitrario.",
-        "transcription": "/arbiˈtraːrjo/",
-        "emoji": "🎲"
+        "definition": "difficile da trovare, catturare o raggiungere",
+        "example": "Un accordo di pace duraturo si è rivelato sfuggente nella regione.",
+        "transcription": "/sfudˈdʒɛnte/",
+        "emoji": "🌫️"
       },
       "C2": {
         "id": "it:inimitabile:adjective",
@@ -938,53 +936,36 @@
         "emoji": "🏛️"
       },
       "B1": {
-        "id": "it:perdita:noun",
-        "word": "perdita",
-        "pos": "noun",
-        "definition": "Diminuzione o mancanza di guadagno economico.",
-        "example": "Dobbiamo evitare perdite finanziarie nel nuovo trimestre.",
-        "transcription": "/ˈpɛr.di.ta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📉",
-        "antonyms": [
-          "profitto",
-          "guadagno"
-        ],
-        "synonyms": [
-          "passivo",
-          "danno"
-        ],
-        "derivatives": [
-          "perdere (verb)",
-          "perduto (adjective)"
-        ]
+        "id": "it:ormai:adverb",
+        "word": "ormai",
+        "pos": "adverb",
+        "definition": "In questo momento, dopo il tempo passato; a questo punto.",
+        "example": "Ormai è troppo tardi per cambiare idea.",
+        "transcription": "/orˈmai/",
+        "emoji": "⌛"
       },
       "B2": {
-        "id": "it:inerenza:noun",
-        "word": "inerenza",
+        "id": "it:immunita:noun",
+        "word": "immunità",
         "pos": "noun",
-        "definition": "Il legame intimo e diretto di pertinenza a una materia.",
-        "example": "Verificare la stretta inerenza del documento alla causa.",
-        "transcription": "/ineˈrɛntsa/",
+        "definition": "La capacità del corpo di resistere alle malattie.",
+        "example": "L'immunità si sviluppa dopo il vaccino.",
+        "transcription": "/im.mu.niˈta/",
         "article": "l'",
         "gender": "feminine",
+        "emoji": "🛡️",
         "derivatives": [
-          "riferirsi (verb)"
+          "immune (adjective)",
+          "immunizzare (verb)"
         ]
       },
       "C1": {
-        "id": "it:tenue:adjective",
-        "word": "tenue",
+        "id": "it:stringente:adjective",
+        "word": "stringente",
         "pos": "adjective",
-        "definition": "Molto debole o leggero; non stabilito saldamente.",
-        "example": "Il legame tra i due eventi è molto tenue.",
-        "transcription": "/ˈtɛnwe/",
-        "emoji": "🕸️",
-        "derivatives": [
-          "tenuità (noun)",
-          "tenuemente (adverb)"
-        ]
+        "definition": "Stretto e preciso.",
+        "example": "Il paese ha norme stringenti.",
+        "transcription": "/stringenˈte/"
       },
       "C2": {
         "id": "it:spurio:adjective",
@@ -1020,39 +1001,53 @@
         "emoji": "🎯"
       },
       "B1": {
-        "id": "it:annuncio:noun",
-        "word": "annuncio",
+        "id": "it:deforestazione:noun",
+        "word": "deforestazione",
         "pos": "noun",
-        "definition": "Un avviso pubblicato, per esempio per cercare personale.",
-        "example": "Ho letto l’annuncio di lavoro sul giornale.",
-        "transcription": "/anˈnuntʃo/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "📢"
+        "definition": "Abbattimento incontrollato degli alberi nelle foreste.",
+        "example": "La deforestazione minaccia la sopravvivenza di molte specie animali.",
+        "transcription": "/de.fo.res.tatˈtsjoː.ne/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🪓",
+        "antonyms": [
+          "riforestazione"
+        ],
+        "synonyms": [
+          "disboscamento"
+        ],
+        "derivatives": [
+          "deforestare (verb)",
+          "foresta (noun)"
+        ]
       },
       "B2": {
-        "id": "it:osservazione:noun",
-        "word": "osservazione",
-        "pos": "noun",
-        "definition": "Il controllo attento di un fenomeno.",
-        "example": "L'osservazione del cielo richiede pazienza.",
-        "transcription": "/osservatˈtsjone/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "👁️",
+        "id": "it:ancorato:adjective",
+        "word": "ancorato",
+        "pos": "adjective",
+        "definition": "Saldamente fissa o legato a un principio senza evolversi.",
+        "example": "Un pensiero ancora troppo ancorato alle vecchie abitudini.",
+        "antonyms": [
+          "svincolato da",
+          "staccato da"
+        ],
+        "synonyms": [
+          "legato a",
+          "fissato su"
+        ],
         "derivatives": [
-          "osservare (verb)",
-          "osservatore (noun)"
+          "ancoraggio (noun)"
         ]
       },
       "C1": {
-        "id": "it:sfuggente:adjective",
-        "word": "sfuggente",
-        "pos": "adjective",
-        "definition": "difficile da trovare, catturare o raggiungere",
-        "example": "Un accordo di pace duraturo si è rivelato sfuggente nella regione.",
-        "transcription": "/sfudˈdʒɛnte/",
-        "emoji": "🌫️"
+        "id": "it:mandato:noun",
+        "word": "mandato",
+        "pos": "noun",
+        "definition": "autorità o incarico ufficiale",
+        "example": "Il governo ha ricevuto un mandato chiaro dagli elettori.",
+        "transcription": "/manˈdato/",
+        "gender": "masculine",
+        "emoji": "📜"
       },
       "C2": {
         "id": "it:abrupto:adjective",
@@ -1105,29 +1100,28 @@
         ]
       },
       "B2": {
-        "id": "it:compenetrato:adjective",
-        "word": "compenetrato",
-        "pos": "adjective",
-        "definition": "Pienamente imbevuto ed entusiasta di un'idea o dovere.",
-        "example": "Un attore compenetrato del suo personaggio drammatico.",
-        "antonyms": [
-          "distaccato da"
-        ],
-        "synonyms": [
-          "imbevuto di",
-          "pieno di"
-        ],
+        "id": "it:coesione:noun",
+        "word": "coesione",
+        "pos": "noun",
+        "definition": "La solidarietà che unisce un gruppo.",
+        "example": "La coesione sociale rafforza la comunità.",
+        "transcription": "/koeˈzjone/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🤝",
         "derivatives": [
-          "compenetrazione (noun)"
+          "coeso (adjective)",
+          "coesivo (adjective)"
         ]
       },
       "C1": {
-        "id": "it:stringente:adjective",
-        "word": "stringente",
+        "id": "it:banale:adjective",
+        "word": "banale",
         "pos": "adjective",
-        "definition": "Stretto e preciso.",
-        "example": "Il paese ha norme stringenti.",
-        "transcription": "/stringenˈte/"
+        "definition": "ordinario e poco interessante",
+        "example": "La conversazione era banale e non portava da nessuna parte.",
+        "transcription": "/baˈnale/",
+        "emoji": "😐"
       },
       "C2": {
         "id": "it:thanatos:noun",
@@ -1184,32 +1178,29 @@
         ]
       },
       "B2": {
-        "id": "it:auspicabile:adjective",
-        "word": "auspicabile",
-        "pos": "adjective",
-        "definition": "Che è desiderabile e molto opportuno che si verifichi.",
-        "example": "Un rapido accordo tra le parti è fortemente auspicabile per il paese.",
-        "antonyms": [
-          "indesiderabile per",
-          "infausto per"
-        ],
-        "synonyms": [
-          "desiderabile per",
-          "augurabile per"
-        ],
+        "id": "it:parentela:noun",
+        "word": "parentela",
+        "pos": "noun",
+        "definition": "Insieme dei rapporti tra persone legate da vincoli familiari.",
+        "example": "La parentela unisce i membri della famiglia.",
+        "transcription": "/pa.renˈte.la/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "👪",
         "derivatives": [
-          "auspicio (noun)"
+          "parente (noun)",
+          "parentale (adjective)"
         ]
       },
       "C1": {
-        "id": "it:mandato:noun",
-        "word": "mandato",
+        "id": "it:discrepanza:noun",
+        "word": "discrepanza",
         "pos": "noun",
-        "definition": "autorità o incarico ufficiale",
-        "example": "Il governo ha ricevuto un mandato chiaro dagli elettori.",
-        "transcription": "/manˈdato/",
-        "gender": "masculine",
-        "emoji": "📜"
+        "definition": "differenza o incoerenza tra due cose",
+        "example": "C’è una discrepanza tra i dati del rapporto e le cifre ufficiali.",
+        "transcription": "/diskrepˈpantsa/",
+        "gender": "feminine",
+        "emoji": "📊"
       },
       "C2": {
         "id": "it:polarizzante:adjective",
@@ -1226,15 +1217,18 @@
     },
     "2027-11-17": {
       "A1": {
-        "id": "it:ricevuta:noun",
-        "word": "ricevuta",
+        "id": "it:atterraggio:noun",
+        "word": "atterraggio",
         "pos": "noun",
-        "definition": "Foglio che prova il pagamento.",
-        "example": "La ricevuta prova che hai pagato.",
-        "transcription": "/ri.tʃeˈvu.ta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📄"
+        "definition": "Arrivo dell'aereo a terra.",
+        "example": "L'atterraggio è puntuale.",
+        "transcription": "/at.terˈrad.dʒo/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "🛬",
+        "antonyms": [
+          "decollo"
+        ]
       },
       "A2": {
         "id": "it:piccante:adjective",
@@ -1264,28 +1258,26 @@
         ]
       },
       "B2": {
-        "id": "it:emarginazione:noun",
-        "word": "emarginazione",
+        "id": "it:inerenza:noun",
+        "word": "inerenza",
         "pos": "noun",
-        "definition": "L'esclusione di una persona o di un gruppo dalla società.",
-        "example": "L'emarginazione porta alla povertà.",
-        "transcription": "/emardʒinatˈtsjone/",
+        "definition": "Il legame intimo e diretto di pertinenza a una materia.",
+        "example": "Verificare la stretta inerenza del documento alla causa.",
+        "transcription": "/ineˈrɛntsa/",
         "article": "l'",
         "gender": "feminine",
-        "emoji": "🚧",
         "derivatives": [
-          "emarginare (verb)",
-          "emarginato (adjective)"
+          "riferirsi (verb)"
         ]
       },
       "C1": {
-        "id": "it:banale:adjective",
-        "word": "banale",
+        "id": "it:eloquente:adjective",
+        "word": "eloquente",
         "pos": "adjective",
-        "definition": "ordinario e poco interessante",
-        "example": "La conversazione era banale e non portava da nessuna parte.",
-        "transcription": "/baˈnale/",
-        "emoji": "😐"
+        "definition": "che parla o scrive in modo persuasivo",
+        "example": "Il suo discorso eloquente ha convinto anche i più scettici.",
+        "transcription": "/eloˈkwɛnte/",
+        "emoji": "🎤"
       },
       "C2": {
         "id": "it:sfumato:adjective",
@@ -1304,18 +1296,15 @@
     },
     "2027-11-18": {
       "A1": {
-        "id": "it:signora:noun",
-        "word": "signora",
+        "id": "it:data:noun",
+        "word": "data",
         "pos": "noun",
-        "definition": "Donna adulta.",
-        "example": "La signora abita qui.",
-        "transcription": "/siˈɲo.ra/",
+        "definition": "Il giorno, il mese e l'anno.",
+        "example": "Qual è la data di oggi?",
+        "transcription": "/ˈda.ta/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "👩",
-        "antonyms": [
-          "signore"
-        ]
+        "emoji": "📅"
       },
       "A2": {
         "id": "it:collina:noun",
@@ -1340,29 +1329,28 @@
         "emoji": "🏭"
       },
       "B2": {
-        "id": "it:estetica:noun",
-        "word": "estetica",
+        "id": "it:osservazione:noun",
+        "word": "osservazione",
         "pos": "noun",
-        "definition": "La scienza del bello e del valore artistico.",
-        "example": "L'estetica del film è sorprendente.",
-        "transcription": "/eˈstɛ.ti.ka/",
+        "definition": "Il controllo attento di un fenomeno.",
+        "example": "L'osservazione del cielo richiede pazienza.",
+        "transcription": "/osservatˈtsjone/",
         "article": "l'",
         "gender": "feminine",
-        "emoji": "🖼️",
+        "emoji": "👁️",
         "derivatives": [
-          "estetico (adjective)",
-          "esteta (noun)"
+          "osservare (verb)",
+          "osservatore (noun)"
         ]
       },
       "C1": {
-        "id": "it:discrepanza:noun",
-        "word": "discrepanza",
-        "pos": "noun",
-        "definition": "differenza o incoerenza tra due cose",
-        "example": "C’è una discrepanza tra i dati del rapporto e le cifre ufficiali.",
-        "transcription": "/diskrepˈpantsa/",
-        "gender": "feminine",
-        "emoji": "📊"
+        "id": "it:prolifico:adjective",
+        "word": "prolifico",
+        "pos": "adjective",
+        "definition": "che produce una grande quantità",
+        "example": "È un’autrice prolifica: ha pubblicato 30 romanzi in 20 anni.",
+        "transcription": "/proˈliːfiko/",
+        "emoji": "📚"
       },
       "C2": {
         "id": "it:ermeneutica:noun",
@@ -1384,15 +1372,15 @@
     },
     "2027-11-19": {
       "A1": {
-        "id": "it:tempo-1:noun",
-        "word": "tempo",
+        "id": "it:commesso:noun",
+        "word": "commesso",
         "pos": "noun",
-        "definition": "il passare delle ore, dei giorni e degli anni",
-        "example": "Non ho molto tempo oggi.",
-        "transcription": "/ˈtɛm.po/",
+        "definition": "Lavoratore che aiuta i clienti nel negozio",
+        "example": "Il commesso gentile mostra la maglietta.",
+        "transcription": "/komˈmes.so/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "⌛"
+        "emoji": "🧑‍💼"
       },
       "A2": {
         "id": "it:amichevole:adjective",
@@ -1407,42 +1395,50 @@
         ]
       },
       "B1": {
-        "id": "it:networking:noun",
-        "word": "networking",
+        "id": "it:dialogo:noun",
+        "word": "dialogo",
         "pos": "noun",
-        "definition": "Costruire relazioni professionali per aiutare la propria carriera.",
-        "example": "Il networking è essenziale in questo settore.",
-        "transcription": "/ˈnɛt.wor.kiŋ/",
+        "definition": "Conversazione a voce svolta tra due o più persone.",
+        "example": "Ascoltiamo un breve dialogo di pratica in classe.",
+        "transcription": "/diˈaː.lo.ɡo/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🤝",
+        "emoji": "💬",
+        "synonyms": [
+          "conversazione",
+          "colloquio"
+        ],
         "derivatives": [
-          "network (noun)"
+          "dialogare (verb)",
+          "dialogico (adjective)"
         ]
       },
       "B2": {
-        "id": "it:segregazione:noun",
-        "word": "segregazione",
-        "pos": "noun",
-        "definition": "La separazione imposta tra gruppi di persone.",
-        "example": "La segregazione razziale è stata abolita.",
-        "transcription": "/seɡreɡatˈtsjone/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "⛔",
+        "id": "it:compenetrato:adjective",
+        "word": "compenetrato",
+        "pos": "adjective",
+        "definition": "Pienamente imbevuto ed entusiasta di un'idea o dovere.",
+        "example": "Un attore compenetrato del suo personaggio drammatico.",
+        "antonyms": [
+          "distaccato da"
+        ],
+        "synonyms": [
+          "imbevuto di",
+          "pieno di"
+        ],
         "derivatives": [
-          "segregare (verb)",
-          "segregazionista (adjective)"
+          "compenetrazione (noun)"
         ]
       },
       "C1": {
-        "id": "it:eloquente:adjective",
-        "word": "eloquente",
-        "pos": "adjective",
-        "definition": "che parla o scrive in modo persuasivo",
-        "example": "Il suo discorso eloquente ha convinto anche i più scettici.",
-        "transcription": "/eloˈkwɛnte/",
-        "emoji": "🎤"
+        "id": "it:ripercussione:noun",
+        "word": "ripercussione",
+        "pos": "noun",
+        "definition": "conseguenza indiretta di un’azione",
+        "example": "La decisione ha avuto gravi ripercussioni su tutta l’industria.",
+        "transcription": "/riperkusˈsjone/",
+        "gender": "feminine",
+        "emoji": "🌊"
       },
       "C2": {
         "id": "it:esoterico:adjective",
@@ -1460,15 +1456,13 @@
     },
     "2027-11-20": {
       "A1": {
-        "id": "it:festa:noun",
-        "word": "festa",
-        "pos": "noun",
-        "definition": "Ricorrenza o ritrovo lieto per celebrare un evento.",
-        "example": "Ci divertiamo molto alla festa di laurea del nostro amico.",
-        "transcription": "/ˈfɛs.ta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🎉"
+        "id": "it:profondo:adjective",
+        "word": "profondo",
+        "pos": "adjective",
+        "definition": "Che si estende molto verso il basso.",
+        "example": "Il lago è molto profondo.",
+        "transcription": "/proˈfondo/",
+        "emoji": "🕳️"
       },
       "A2": {
         "id": "it:grado:noun",
@@ -1500,26 +1494,31 @@
         ]
       },
       "B2": {
-        "id": "it:persuasione:noun",
-        "word": "persuasione",
-        "pos": "noun",
-        "definition": "L'opera di convincimento efficace svolta su una persona.",
-        "example": "Un'opera di persuasione a firmare la pace.",
-        "transcription": "/persuaˈzjone/",
-        "article": "la",
-        "gender": "feminine",
+        "id": "it:auspicabile:adjective",
+        "word": "auspicabile",
+        "pos": "adjective",
+        "definition": "Che è desiderabile e molto opportuno che si verifichi.",
+        "example": "Un rapido accordo tra le parti è fortemente auspicabile per il paese.",
+        "antonyms": [
+          "indesiderabile per",
+          "infausto per"
+        ],
+        "synonyms": [
+          "desiderabile per",
+          "augurabile per"
+        ],
         "derivatives": [
-          "persuadere (verb)"
+          "auspicio (noun)"
         ]
       },
       "C1": {
-        "id": "it:prolifico:adjective",
-        "word": "prolifico",
+        "id": "it:onnipresente:adjective",
+        "word": "onnipresente",
         "pos": "adjective",
-        "definition": "che produce una grande quantità",
-        "example": "È un’autrice prolifica: ha pubblicato 30 romanzi in 20 anni.",
-        "transcription": "/proˈliːfiko/",
-        "emoji": "📚"
+        "definition": "che si trova ovunque; molto comune",
+        "example": "Gli smartphone sono diventati onnipresenti, anche nei villaggi più remoti.",
+        "transcription": "/onnipreˈzɛnte/",
+        "emoji": "🌍"
       },
       "C2": {
         "id": "it:anacronistico:adjective",
@@ -1579,29 +1578,28 @@
         ]
       },
       "B2": {
-        "id": "it:precipitazione:noun",
-        "word": "precipitazione",
+        "id": "it:emarginazione:noun",
+        "word": "emarginazione",
         "pos": "noun",
-        "definition": "Caduta di acqua, neve o grandine dall'atmosfera.",
-        "example": "La precipitazione notturna ha reso il sentiero scivoloso.",
-        "transcription": "/pre.tʃi.pi.tatˈtsjo.ne/",
-        "article": "la",
+        "definition": "L'esclusione di una persona o di un gruppo dalla società.",
+        "example": "L'emarginazione porta alla povertà.",
+        "transcription": "/emardʒinatˈtsjone/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "🌧️",
+        "emoji": "🚧",
         "derivatives": [
-          "precipitare (verb)",
-          "precipitato (adjective)"
+          "emarginare (verb)",
+          "emarginato (adjective)"
         ]
       },
       "C1": {
-        "id": "it:ripercussione:noun",
-        "word": "ripercussione",
-        "pos": "noun",
-        "definition": "conseguenza indiretta di un’azione",
-        "example": "La decisione ha avuto gravi ripercussioni su tutta l’industria.",
-        "transcription": "/riperkusˈsjone/",
-        "gender": "feminine",
-        "emoji": "🌊"
+        "id": "it:pragmatico:adjective",
+        "word": "pragmatico",
+        "pos": "adjective",
+        "definition": "che si concentra su soluzioni pratiche",
+        "example": "La sua proposta pragmatica ha risolto il problema in pochi giorni.",
+        "transcription": "/praɡˈmatiko/",
+        "emoji": "🛠️"
       },
       "C2": {
         "id": "it:specioso:adjective",
@@ -1651,27 +1649,28 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "it:valutazione:noun",
-        "word": "valutazione",
+        "id": "it:estetica:noun",
+        "word": "estetica",
         "pos": "noun",
-        "definition": "Il giudizio sulla qualità o sul rendimento.",
-        "example": "La valutazione degli studenti avviene alla fine.",
-        "transcription": "/va.lu.tatˈtsjo.ne/",
-        "article": "la",
+        "definition": "La scienza del bello e del valore artistico.",
+        "example": "L'estetica del film è sorprendente.",
+        "transcription": "/eˈstɛ.ti.ka/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "📋",
+        "emoji": "🖼️",
         "derivatives": [
-          "valutare (verb)"
+          "estetico (adjective)",
+          "esteta (noun)"
         ]
       },
       "C1": {
-        "id": "it:onnipresente:adjective",
-        "word": "onnipresente",
+        "id": "it:vendicativo:adjective",
+        "word": "vendicativo",
         "pos": "adjective",
-        "definition": "che si trova ovunque; molto comune",
-        "example": "Gli smartphone sono diventati onnipresenti, anche nei villaggi più remoti.",
-        "transcription": "/onnipreˈzɛnte/",
-        "emoji": "🌍"
+        "definition": "che ha un forte desiderio di vendetta",
+        "example": "La sua reazione vendicativa alla critica ha danneggiato la sua reputazione.",
+        "transcription": "/vendikaˈtivo/",
+        "emoji": "😠"
       },
       "C2": {
         "id": "it:nebuloso:adjective",
@@ -1689,15 +1688,16 @@
     },
     "2027-11-23": {
       "A1": {
-        "id": "it:cravatta:noun",
-        "word": "cravatta",
-        "pos": "noun",
-        "definition": "Accessorio di abbigliamento maschile che si annoda al collo della camicia.",
-        "example": "Porta una cravatta blu.",
-        "transcription": "/kraˈvatta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "👔"
+        "id": "it:debole:adjective",
+        "word": "debole",
+        "pos": "adjective",
+        "definition": "Privo di forza o di energia fisica.",
+        "example": "Dopo l'influenza mi sento ancora debole.",
+        "transcription": "/ˈdɛː.bo.le/",
+        "emoji": "🌾",
+        "antonyms": [
+          "forte"
+        ]
       },
       "A2": {
         "id": "it:direttore:noun",
@@ -1733,28 +1733,29 @@
         ]
       },
       "B2": {
-        "id": "it:depressione:noun",
-        "word": "depressione",
+        "id": "it:segregazione:noun",
+        "word": "segregazione",
         "pos": "noun",
-        "definition": "Uno stato psicologico di profonda tristezza.",
-        "example": "La depressione richiede un trattamento.",
-        "transcription": "/de.presˈsjo.ne/",
+        "definition": "La separazione imposta tra gruppi di persone.",
+        "example": "La segregazione razziale è stata abolita.",
+        "transcription": "/seɡreɡatˈtsjone/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🌧️",
+        "emoji": "⛔",
         "derivatives": [
-          "deprimere (verb)",
-          "depresso (adjective)"
+          "segregare (verb)",
+          "segregazionista (adjective)"
         ]
       },
       "C1": {
-        "id": "it:pragmatico:adjective",
-        "word": "pragmatico",
-        "pos": "adjective",
-        "definition": "che si concentra su soluzioni pratiche",
-        "example": "La sua proposta pragmatica ha risolto il problema in pochi giorni.",
-        "transcription": "/praɡˈmatiko/",
-        "emoji": "🛠️"
+        "id": "it:gerarchia:noun",
+        "word": "gerarchia",
+        "pos": "noun",
+        "definition": "sistema ordinato per status o autorità",
+        "example": "Nella gerarchia aziendale riferisce direttamente al direttore generale.",
+        "transcription": "/dʒerarˈkia/",
+        "gender": "feminine",
+        "emoji": "🏢"
       },
       "C2": {
         "id": "it:irreconciliabile:adjective",
@@ -1809,31 +1810,26 @@
         ]
       },
       "B2": {
-        "id": "it:animato:adjective",
-        "word": "animato",
-        "pos": "adjective",
-        "definition": "Mossa ed elettrizzato da un sentimento o motivazione.",
-        "example": "Un giovane ricercatore animato da una grande passione per la scienza.",
-        "antonyms": [
-          "apatico verso",
-          "spento da"
-        ],
-        "synonyms": [
-          "spinto da",
-          "mosso da"
-        ],
+        "id": "it:persuasione:noun",
+        "word": "persuasione",
+        "pos": "noun",
+        "definition": "L'opera di convincimento efficace svolta su una persona.",
+        "example": "Un'opera di persuasione a firmare la pace.",
+        "transcription": "/persuaˈzjone/",
+        "article": "la",
+        "gender": "feminine",
         "derivatives": [
-          "animazione (noun)"
+          "persuadere (verb)"
         ]
       },
       "C1": {
-        "id": "it:qualitativo:adjective",
-        "word": "qualitativo",
+        "id": "it:noncurante:adjective",
+        "word": "noncurante",
         "pos": "adjective",
-        "definition": "basato sulla qualità più che sulla quantità",
-        "example": "La ricerca qualitativa esplora le esperienze dei partecipanti.",
-        "transcription": "/kwalitaˈtivo/",
-        "emoji": "🔍"
+        "definition": "calmo e disinvolto; che sembra non preoccuparsi",
+        "example": "Ha alzato le spalle con aria noncurante, come se il risultato non gli importasse.",
+        "transcription": "/nonkuˈrante/",
+        "emoji": "😌"
       },
       "C2": {
         "id": "it:aporia:noun",
@@ -1893,27 +1889,29 @@
         ]
       },
       "B2": {
-        "id": "it:aderenza:noun",
-        "word": "aderenza",
+        "id": "it:precipitazione:noun",
+        "word": "precipitazione",
         "pos": "noun",
-        "definition": "Il tenersi strettamente fedele e conforme a principi o norme.",
-        "example": "Rispettare la rigorosa aderenza ai fatti storici.",
-        "transcription": "/adeˈrɛnt͡sa/",
-        "article": "l'",
+        "definition": "Caduta di acqua, neve o grandine dall'atmosfera.",
+        "example": "La precipitazione notturna ha reso il sentiero scivoloso.",
+        "transcription": "/pre.tʃi.pi.tatˈtsjo.ne/",
+        "article": "la",
         "gender": "feminine",
+        "emoji": "🌧️",
         "derivatives": [
-          "conformarsi (verb)"
+          "precipitare (verb)",
+          "precipitato (adjective)"
         ]
       },
       "C1": {
-        "id": "it:gerarchia:noun",
-        "word": "gerarchia",
+        "id": "it:asserzione:noun",
+        "word": "asserzione",
         "pos": "noun",
-        "definition": "sistema ordinato per status o autorità",
-        "example": "Nella gerarchia aziendale riferisce direttamente al direttore generale.",
-        "transcription": "/dʒerarˈkia/",
-        "gender": "feminine",
-        "emoji": "🏢"
+        "definition": "Affermazione presentata come vera.",
+        "example": "Il ministro ha respinto tutte le asserzioni sulla corruzione.",
+        "transcription": "/as.serˈtsjo.ne/",
+        "article": "l'",
+        "gender": "feminine"
       },
       "C2": {
         "id": "it:post-coloniale:adjective",
@@ -1968,28 +1966,27 @@
         ]
       },
       "B2": {
-        "id": "it:speculazione:noun",
-        "word": "speculazione",
+        "id": "it:valutazione:noun",
+        "word": "valutazione",
         "pos": "noun",
-        "definition": "L'acquisto o la vendita per trarre profitto dalle variazioni di prezzo.",
-        "example": "La speculazione fa salire i prezzi.",
-        "transcription": "/spekulatˈtsjone/",
+        "definition": "Il giudizio sulla qualità o sul rendimento.",
+        "example": "La valutazione degli studenti avviene alla fine.",
+        "transcription": "/va.lu.tatˈtsjo.ne/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🎲",
+        "emoji": "📋",
         "derivatives": [
-          "speculare (verb)",
-          "speculativo (adjective)"
+          "valutare (verb)"
         ]
       },
       "C1": {
-        "id": "it:noncurante:adjective",
-        "word": "noncurante",
+        "id": "it:imminente:adjective",
+        "word": "imminente",
         "pos": "adjective",
-        "definition": "calmo e disinvolto; che sembra non preoccuparsi",
-        "example": "Ha alzato le spalle con aria noncurante, come se il risultato non gli importasse.",
-        "transcription": "/nonkuˈrante/",
-        "emoji": "😌"
+        "definition": "che sta per accadere molto presto",
+        "example": "Gli scienziati avvertono che un’altra eruzione è imminente.",
+        "transcription": "/immiˈnɛnte/",
+        "emoji": "⏰"
       },
       "C2": {
         "id": "it:pronatalismo:noun",
@@ -2035,32 +2032,28 @@
         "emoji": "💢"
       },
       "B2": {
-        "id": "it:sproporzionato:adjective",
-        "word": "sproporzionato",
-        "pos": "adjective",
-        "definition": "Eccessivo o scarso rispetto a un termine di confronto.",
-        "example": "Una reazione del tutto sproporzionata alla gravità dell'offesa.",
-        "antonyms": [
-          "commisurato a",
-          "proporzionato a"
-        ],
-        "synonyms": [
-          "inadeguato a",
-          "eccessivo rispetto a"
-        ],
+        "id": "it:depressione:noun",
+        "word": "depressione",
+        "pos": "noun",
+        "definition": "Uno stato psicologico di profonda tristezza.",
+        "example": "La depressione richiede un trattamento.",
+        "transcription": "/de.presˈsjo.ne/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🌧️",
         "derivatives": [
-          "sproporzione (noun)"
+          "deprimere (verb)",
+          "depresso (adjective)"
         ]
       },
       "C1": {
-        "id": "it:asserzione:noun",
-        "word": "asserzione",
-        "pos": "noun",
-        "definition": "Affermazione presentata come vera.",
-        "example": "Il ministro ha respinto tutte le asserzioni sulla corruzione.",
-        "transcription": "/as.serˈtsjo.ne/",
-        "article": "l'",
-        "gender": "feminine"
+        "id": "it:dannoso:adjective",
+        "word": "dannoso",
+        "pos": "adjective",
+        "definition": "che causa danno o pregiudizio",
+        "example": "Il tempo eccessivo davanti allo schermo è dannoso per il sonno dei bambini.",
+        "transcription": "/danˈnoːzo/",
+        "emoji": "⚠️"
       },
       "C2": {
         "id": "it:insidioso:adjective",
@@ -2098,38 +2091,52 @@
         "emoji": "😊"
       },
       "B1": {
-        "id": "it:regia:noun",
-        "word": "regia",
+        "id": "it:assicurazione:noun",
+        "word": "assicurazione",
         "pos": "noun",
-        "definition": "Il lavoro del regista che dirige un film.",
-        "example": "La regia è elegante e precisa.",
-        "transcription": "/reˈdʒia/",
-        "article": "la",
+        "definition": "Contratto che garantisce un risarcimento in caso di danni.",
+        "example": "Pagamiamo l'assicurazione dell'automobile ogni anno.",
+        "transcription": "/as.si.ku.ratˈtsjoː.ne/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "🎬"
+        "emoji": "🛡️",
+        "synonyms": [
+          "garanzia",
+          "polizza"
+        ],
+        "derivatives": [
+          "assicurare (verb)",
+          "assicuratore (noun)",
+          "assicurativo (adjective)"
+        ]
       },
       "B2": {
-        "id": "it:apprendimento:noun",
-        "word": "apprendimento",
-        "pos": "noun",
-        "definition": "Il processo con cui si acquisiscono nuove conoscenze.",
-        "example": "L'apprendimento delle lingue richiede tempo.",
-        "transcription": "/ap.pren.diˈmen.to/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "📖",
+        "id": "it:animato:adjective",
+        "word": "animato",
+        "pos": "adjective",
+        "definition": "Mossa ed elettrizzato da un sentimento o motivazione.",
+        "example": "Un giovane ricercatore animato da una grande passione per la scienza.",
+        "antonyms": [
+          "apatico verso",
+          "spento da"
+        ],
+        "synonyms": [
+          "spinto da",
+          "mosso da"
+        ],
         "derivatives": [
-          "apprendere (verb)"
+          "animazione (noun)"
         ]
       },
       "C1": {
-        "id": "it:imminente:adjective",
-        "word": "imminente",
-        "pos": "adjective",
-        "definition": "che sta per accadere molto presto",
-        "example": "Gli scienziati avvertono che un’altra eruzione è imminente.",
-        "transcription": "/immiˈnɛnte/",
-        "emoji": "⏰"
+        "id": "it:aggregato:noun",
+        "word": "aggregato",
+        "pos": "noun",
+        "definition": "totale o insieme combinato",
+        "example": "L’aggregato dei punteggi determina la tua posizione finale.",
+        "transcription": "/aɡɡreˈɡato/",
+        "gender": "masculine",
+        "emoji": "➕"
       },
       "C2": {
         "id": "it:paralepsis:noun",
@@ -2145,15 +2152,15 @@
     },
     "2027-11-29": {
       "A1": {
-        "id": "it:ginocchio:noun",
-        "word": "ginocchio",
+        "id": "it:aprile:noun",
+        "word": "aprile",
         "pos": "noun",
-        "definition": "Articolazione centrale della gamba umana.",
-        "example": "Mi sono fatto male al ginocchio cadendo nel parco.",
-        "transcription": "/dʒiˈnok.kjo/",
-        "article": "il",
+        "definition": "il mese dopo marzo e prima di maggio",
+        "example": "Spesso piove ad aprile.",
+        "transcription": "/aˈpri.le/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "🦵"
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "it:raffreddore:noun",
@@ -2186,26 +2193,26 @@
         ]
       },
       "B2": {
-        "id": "it:esitazione:noun",
-        "word": "esitazione",
+        "id": "it:aderenza:noun",
+        "word": "aderenza",
         "pos": "noun",
-        "definition": "Trattenimento dubbioso prima di compiere una scelta.",
-        "example": "Ha mostrato un attimo di esitazione a firmare il contratto.",
-        "transcription": "/ezitaˈtsjone/",
+        "definition": "Il tenersi strettamente fedele e conforme a principi o norme.",
+        "example": "Rispettare la rigorosa aderenza ai fatti storici.",
+        "transcription": "/adeˈrɛnt͡sa/",
         "article": "l'",
         "gender": "feminine",
         "derivatives": [
-          "esitare (verb)"
+          "conformarsi (verb)"
         ]
       },
       "C1": {
-        "id": "it:dannoso:adjective",
-        "word": "dannoso",
+        "id": "it:controverso:adjective",
+        "word": "controverso",
         "pos": "adjective",
-        "definition": "che causa danno o pregiudizio",
-        "example": "Il tempo eccessivo davanti allo schermo è dannoso per il sonno dei bambini.",
-        "transcription": "/danˈnoːzo/",
-        "emoji": "⚠️"
+        "definition": "che causa disaccordo",
+        "example": "La politica sull’immigrazione rimane una questione controversa in molti paesi.",
+        "transcription": "/kontroˈvɛrso/",
+        "emoji": "🔥"
       },
       "C2": {
         "id": "it:binario:adjective",
@@ -2222,15 +2229,15 @@
     },
     "2027-11-30": {
       "A1": {
-        "id": "it:novembre:noun",
-        "word": "novembre",
+        "id": "it:tazzina:noun",
+        "word": "tazzina",
         "pos": "noun",
-        "definition": "il mese dopo ottobre e prima di dicembre",
-        "example": "Fa freddo a novembre.",
-        "transcription": "/noˈvem.bre/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🗓️"
+        "definition": "Piccola tazza in ceramica usata per servire il caffè",
+        "example": "Bevo l'espresso in una tazzina calda.",
+        "transcription": "/tatˈtsi.na/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "☕"
       },
       "A2": {
         "id": "it:fabbrica:noun",
@@ -2262,26 +2269,28 @@
         ]
       },
       "B2": {
-        "id": "it:raggiungibile:adjective",
-        "word": "raggiungibile",
-        "pos": "adjective",
-        "definition": "Che si può ottenere.",
-        "example": "L’obiettivo è raggiungibile.",
-        "transcription": "/raddʒunˈdʒibile/",
-        "emoji": "📌",
+        "id": "it:speculazione:noun",
+        "word": "speculazione",
+        "pos": "noun",
+        "definition": "L'acquisto o la vendita per trarre profitto dalle variazioni di prezzo.",
+        "example": "La speculazione fa salire i prezzi.",
+        "transcription": "/spekulatˈtsjone/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🎲",
         "derivatives": [
-          "raggiungere (verb)"
+          "speculare (verb)",
+          "speculativo (adjective)"
         ]
       },
       "C1": {
-        "id": "it:aggregato:noun",
-        "word": "aggregato",
-        "pos": "noun",
-        "definition": "totale o insieme combinato",
-        "example": "L’aggregato dei punteggi determina la tua posizione finale.",
-        "transcription": "/aɡɡreˈɡato/",
-        "gender": "masculine",
-        "emoji": "➕"
+        "id": "it:scettico:adjective",
+        "word": "scettico",
+        "pos": "adjective",
+        "definition": "che dubita o non è convinto",
+        "example": "Sono scettico riguardo alle promesse del governo.",
+        "transcription": "/ˈʃɛttiko/",
+        "emoji": "🤨"
       },
       "C2": {
         "id": "it:inequivocabile:adjective",

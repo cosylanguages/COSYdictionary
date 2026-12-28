@@ -5,15 +5,15 @@
   "days": {
     "2028-01-01": {
       "A1": {
-        "id": "it:dente:noun",
-        "word": "dente",
+        "id": "it:quaderno:noun",
+        "word": "quaderno",
         "pos": "noun",
-        "definition": "Organo duro della bocca usato per masticare il cibo.",
-        "example": "Lavo i denti subito dopo ogni pasto.",
-        "transcription": "/ˈden.te/",
+        "definition": "Fascicolo di fogli bianchi o a righe per prendere appunti.",
+        "example": "Scrivo gli esercizi d'italiano sul quaderno di scuola.",
+        "transcription": "/kwaˈder.no/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🦷"
+        "emoji": "📓"
       },
       "A2": {
         "id": "it:piazza:noun",
@@ -27,41 +27,47 @@
         "emoji": "🏛️"
       },
       "B1": {
-        "id": "it:cubo:noun",
-        "word": "cubo",
+        "id": "it:conto:noun",
+        "word": "conto",
         "pos": "noun",
-        "definition": "Solido con sei facce quadrate uguali.",
-        "example": "Il dado da gioco è un cubo.",
-        "transcription": "/ˈku.bo/",
+        "definition": "Rapporto bancario su cui si depositano i propri fondi.",
+        "example": "Apro un conto corrente nella banca del mio quartiere.",
+        "transcription": "/ˈkon.to/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🎲"
+        "emoji": "🏦",
+        "synonyms": [
+          "conto corrente"
+        ],
+        "derivatives": [
+          "contare (verb)",
+          "conteggio (noun)"
+        ]
       },
       "B2": {
-        "id": "it:quadro:noun",
-        "word": "quadro",
+        "id": "it:emissione:noun",
+        "word": "emissione",
         "pos": "noun",
-        "definition": "Il contesto in cui si inserisce un fatto.",
-        "example": "Il quadro della situazione è chiaro.",
-        "transcription": "/ˈkwadro/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🖼️",
+        "definition": "Il rilascio di gas o altre sostanze nell'aria.",
+        "example": "L'emissione di gas serra va ridotta.",
+        "transcription": "/e.misˈsjo.ne/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🏭",
         "derivatives": [
-          "quadrare (verb)",
-          "quadrato (adjective)",
-          "inquadrare (verb)"
+          "emettere (verb)",
+          "emittente (noun)"
         ]
       },
       "C1": {
-        "id": "it:revisione:noun",
-        "word": "revisione",
+        "id": "it:paradigma:noun",
+        "word": "paradigma",
         "pos": "noun",
-        "definition": "Ristrutturazione profonda di un sistema.",
-        "example": "Il governo vuole una revisione del sistema fiscale.",
-        "transcription": "/re.viˈzjo.ne/",
-        "article": "la",
-        "gender": "feminine"
+        "definition": "modello o esempio tipico di qualcosa",
+        "example": "La scoperta ha cambiato il paradigma della ricerca medica.",
+        "transcription": "/paraˈdiɡma/",
+        "gender": "masculine",
+        "emoji": "🧩"
       },
       "C2": {
         "id": "it:euristica:noun",
@@ -105,51 +111,45 @@
         "emoji": "🪖"
       },
       "B1": {
-        "id": "it:conoscenza-sapere:noun",
-        "word": "conoscenza",
+        "id": "it:vocabolario:noun",
+        "word": "vocabolario",
         "pos": "noun",
-        "definition": "L'insieme delle nozioni apprese con lo studio e l'esperienza.",
-        "example": "Lo studio approfondito arricchisce la conoscenza della lingua.",
-        "transcription": "/ko.noˈʃen.tsa/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧠",
-        "antonyms": [
-          "ignoranza"
-        ],
+        "definition": "Insieme delle parole di una lingua o libro che le raccoglie.",
+        "example": "Consulto il vocabolario per trovare nuove parole.",
+        "transcription": "/vo.ka.boˈlaː.rjo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "📖",
         "synonyms": [
-          "sapere",
-          "nozione"
+          "dizionario",
+          "lessico"
         ],
         "derivatives": [
-          "conoscere (verb)",
-          "conosciuto (adjective)",
-          "conoscitivo (adjective)"
+          "vocabolo (noun)"
         ]
       },
       "B2": {
-        "id": "it:istruzione:noun",
-        "word": "istruzione",
+        "id": "it:riabilitazione:noun",
+        "word": "riabilitazione",
         "pos": "noun",
-        "definition": "Il processo con cui si acquisiscono conoscenze.",
-        "example": "L'istruzione è un diritto di tutti.",
-        "transcription": "/is.trutˈtsjo.ne/",
-        "article": "l'",
+        "definition": "Il processo per aiutare qualcuno a tornare a una vita normale dopo un crimine o una malattia.",
+        "example": "Il carcere dovrebbe concentrarsi sulla riabilitazione.",
+        "transcription": "/riabilitatˈtsjone/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "🎓",
+        "emoji": "🔄🏢",
         "derivatives": [
-          "istruire (verb)",
-          "istruttivo (adjective)",
-          "istruttore (noun)"
+          "riabilitare (verb)",
+          "riabilitativo (adjective)"
         ]
       },
       "C1": {
-        "id": "it:dilemma:noun",
-        "word": "dilemma",
+        "id": "it:equilibrio:noun",
+        "word": "equilibrio",
         "pos": "noun",
-        "definition": "scelta difficile tra due possibilità",
-        "example": "Deve affrontare un dilemma: accettare il lavoro o restare vicino alla famiglia.",
-        "transcription": "/diˈlɛmma/",
+        "definition": "stato di stabilità tra forze opposte",
+        "example": "L’equilibrio tra lavoro e vita privata è difficile da mantenere.",
+        "transcription": "/ekwiˈlibrjo/",
         "gender": "masculine",
         "emoji": "⚖️"
       },
@@ -170,15 +170,15 @@
     },
     "2028-01-03": {
       "A1": {
-        "id": "it:forma:noun",
-        "word": "forma",
+        "id": "it:gioco:noun",
+        "word": "gioco",
         "pos": "noun",
-        "definition": "Aspetto esteriore e struttura di un oggetto",
-        "example": "Questo tavolo ha una forma rotonda.",
-        "transcription": "/ˈfor.ma/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📐"
+        "definition": "Attività ricreativa svolta per divertimento.",
+        "example": "I bambini fanno un gioco divertente nel parco.",
+        "transcription": "/ˈdʒɔː.ko/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🎲"
       },
       "A2": {
         "id": "it:durata:noun",
@@ -192,42 +192,47 @@
         "emoji": "⏲️"
       },
       "B1": {
-        "id": "it:destino:noun",
-        "word": "destino",
+        "id": "it:marketing:noun",
+        "word": "marketing",
         "pos": "noun",
-        "definition": "forza misteriosa che regola la vita umana.",
-        "example": "Ha deciso di prendere in mano le redini del proprio destino.",
-        "transcription": "/desˈti.no/",
+        "definition": "Insieme di strategie aziendali per promuovere prodotti.",
+        "example": "L'ufficio marketing organizza la campagna pubblicitaria.",
+        "transcription": "/ˈmar.ke.tinɡ/",
         "article": "il",
         "gender": "masculine",
+        "emoji": "📈",
+        "synonyms": [
+          "promozione commerciale"
+        ],
         "derivatives": [
-          "destinare (verb)",
-          "destinazione (noun)"
+          "mercato (noun)",
+          "commercializzare (verb)"
         ]
       },
       "B2": {
-        "id": "it:disagio:noun",
-        "word": "disagio",
+        "id": "it:dimensione:noun",
+        "word": "dimensione",
         "pos": "noun",
-        "definition": "Una condizione di difficoltà e sofferenza.",
-        "example": "Il disagio giovanile preoccupa le famiglie.",
-        "transcription": "/diˈzadʒo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "😔",
+        "definition": "Un aspetto o una misura di un problema.",
+        "example": "La dimensione sociale del problema è importante.",
+        "transcription": "/di.menˈsjo.ne/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📐",
         "derivatives": [
-          "disagiato (adjective)"
+          "dimensionale (adjective)",
+          "dimensionare (verb)"
         ]
       },
       "C1": {
-        "id": "it:catalizzatore:noun",
-        "word": "catalizzatore",
+        "id": "it:leva:noun",
+        "word": "leva",
         "pos": "noun",
-        "definition": "elemento che provoca un cambiamento importante",
-        "example": "La crisi economica è stata un catalizzatore di riforme politiche.",
-        "transcription": "/kataliddzaˈtore/",
-        "gender": "masculine",
-        "emoji": "⚡"
+        "definition": "mezzo di azione o influenza",
+        "example": "I social media possono essere una leva per raggiungere un pubblico globale.",
+        "transcription": "/ˈlɛva/",
+        "gender": "feminine",
+        "emoji": "🪝"
       },
       "C2": {
         "id": "it:noumeno:noun",
@@ -251,18 +256,15 @@
     },
     "2028-01-04": {
       "A1": {
-        "id": "it:cugino:noun",
-        "word": "cugino",
+        "id": "it:sport:noun",
+        "word": "sport",
         "pos": "noun",
-        "definition": "Il figlio dello zio o della zia.",
-        "example": "Mio cugino gioca a calcio nella stessa squadra con me.",
-        "transcription": "/kuˈdʒiː.no/",
-        "article": "il",
+        "definition": "Attività fisica o atletica svolta con regole e impegno.",
+        "example": "Pratico molto sport per mantenermi sempre in salute.",
+        "transcription": "/spɔrt/",
+        "article": "lo",
         "gender": "masculine",
-        "emoji": "👦",
-        "antonyms": [
-          "cugina"
-        ]
+        "emoji": "⚽"
       },
       "A2": {
         "id": "it:anticipo:noun",
@@ -276,39 +278,48 @@
         "emoji": "⏪"
       },
       "B1": {
-        "id": "it:certificazione:noun",
-        "word": "certificazione",
+        "id": "it:nutrizione:noun",
+        "word": "nutrizione",
         "pos": "noun",
-        "definition": "Un documento ufficiale che dimostra una competenza.",
-        "example": "Ho una certificazione di inglese.",
-        "transcription": "/tʃertifikatˈtsjone/",
+        "definition": "L'insieme dei processi di assimilazione del cibo nell'organismo.",
+        "example": "Una corretta nutrizione è la base per la salute.",
+        "transcription": "/nu.triˈtsjoː.ne/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "📜"
+        "emoji": "🥗",
+        "synonyms": [
+          "alimentazione"
+        ],
+        "derivatives": [
+          "nutrire (verb)",
+          "nutrimento (noun)",
+          "nutrizionale (adjective)"
+        ]
       },
       "B2": {
-        "id": "it:austerita:noun",
-        "word": "austerità",
+        "id": "it:riforma:noun",
+        "word": "riforma",
         "pos": "noun",
-        "definition": "Una politica di riduzione della spesa pubblica.",
-        "example": "L'austerità ha ridotto i servizi pubblici.",
-        "transcription": "/austeriˈta/",
-        "article": "l'",
+        "definition": "Un cambiamento di un sistema per migliorarlo.",
+        "example": "La riforma fiscale è stata approvata.",
+        "transcription": "/riˈfor.ma/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "✂️",
+        "emoji": "📜",
         "derivatives": [
-          "austero (adjective)"
+          "riformare (verb)",
+          "riformista (noun)"
         ]
       },
       "C1": {
-        "id": "it:disfatta:noun",
-        "word": "disfatta",
+        "id": "it:dissenso:noun",
+        "word": "dissenso",
         "pos": "noun",
-        "definition": "Fallimento completo o grande disastro.",
-        "example": "L’evento è stato una disfatta.",
-        "transcription": "/diˈsfat.ta/",
-        "article": "la",
-        "gender": "feminine"
+        "definition": "disaccordo con un’opinione o decisione",
+        "example": "La decisione è stata presa nonostante il forte dissenso interno.",
+        "transcription": "/disˈsɛnso/",
+        "gender": "masculine",
+        "emoji": "✋"
       },
       "C2": {
         "id": "it:sublimazione:noun",
@@ -349,42 +360,49 @@
         "emoji": "⛺"
       },
       "B1": {
-        "id": "it:bacio:noun",
-        "word": "bacio",
+        "id": "it:pronuncia:noun",
+        "word": "pronuncia",
         "pos": "noun",
-        "definition": "il toccare con le labbra in segno d'affetto.",
-        "example": "Si sono scambiati un tenero bacio prima di salutarsi.",
-        "transcription": "/ˈba.t͡ʃo/",
-        "article": "il",
-        "gender": "masculine",
+        "definition": "Il modo di articolare i suoni delle parole a voce.",
+        "example": "La tua pronuncia della lingua italiana è fantastica.",
+        "transcription": "/proˈnun.tʃa/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🗣️",
+        "synonyms": [
+          "articolazione",
+          "dizione"
+        ],
         "derivatives": [
-          "baciare (verb)"
+          "pronunciare (verb)",
+          "pronunciato (adjective)"
         ]
       },
       "B2": {
-        "id": "it:pedagogia:noun",
-        "word": "pedagogia",
+        "id": "it:lite:noun",
+        "word": "lite",
         "pos": "noun",
-        "definition": "La scienza dell'educazione.",
-        "example": "La pedagogia studia come si insegna.",
-        "transcription": "/pe.da.ɡoˈdʒi.a/",
+        "definition": "Un conflitto che deve essere risolto dalla giustizia.",
+        "example": "La lite riguarda un contratto.",
+        "transcription": "/ˈlite/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🏫",
+        "emoji": "📑",
         "derivatives": [
-          "pedagogico (adjective)",
-          "pedagogo (noun)"
+          "litigare (verb)",
+          "litigio (noun)",
+          "litigante (adjective)"
         ]
       },
       "C1": {
-        "id": "it:portata:noun",
-        "word": "portata",
+        "id": "it:paradosso:noun",
+        "word": "paradosso",
         "pos": "noun",
-        "definition": "importanza o dimensione di un fenomeno",
-        "example": "La portata della crisi è ancora difficile da valutare.",
-        "transcription": "/porˈtata/",
-        "gender": "feminine",
-        "emoji": "📏"
+        "definition": "affermazione che sembra contraddittoria ma può essere vera",
+        "example": "È un paradosso che chi ha meno tempo riesca a fare di più.",
+        "transcription": "/paraˈdɔsso/",
+        "gender": "masculine",
+        "emoji": "🔄"
       },
       "C2": {
         "id": "it:reificazione:noun",
@@ -425,48 +443,47 @@
         "emoji": "⚖️"
       },
       "B1": {
-        "id": "it:traduzione:noun",
-        "word": "traduzione",
+        "id": "it:investimento:noun",
+        "word": "investimento",
         "pos": "noun",
-        "definition": "Trasposizione di un testo da una lingua ad un'altra.",
-        "example": "Ho completato la traduzione dell'articolo in italiano.",
-        "transcription": "/tra.dutˈtsjoː.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🌐",
+        "definition": "Impiego di denaro in attività per ottenerne un guadagno.",
+        "example": "L'acquisto di una casa è un ottimo investimento per il futuro.",
+        "transcription": "/in.ves.tiˈmen.to/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "📈",
         "synonyms": [
-          "trasposizione",
-          "versione"
+          "impiego di capitale"
         ],
         "derivatives": [
-          "tradurre (verb)",
-          "traduttore (noun)",
-          "tradotto (adjective)"
+          "investire (verb)",
+          "investitore (noun)"
         ]
       },
       "B2": {
-        "id": "it:lacrima:noun",
-        "word": "lacrima",
+        "id": "it:tolleranza:noun",
+        "word": "tolleranza",
         "pos": "noun",
-        "definition": "Goccia di liquido secreto dagli occhi per commozione o dolore.",
-        "example": "Due grosse lacrime bianche scendono sul suo viso nel silenzio.",
-        "transcription": "/ˈla.kri.ma/",
+        "definition": "Il rispetto per le idee e le usanze degli altri.",
+        "example": "La tolleranza rende possibile la convivenza.",
+        "transcription": "/tolleˈrantsa/",
         "article": "la",
         "gender": "feminine",
+        "emoji": "🕊️",
         "derivatives": [
-          "lacrimare (verb)",
-          "lacrimoso (adjective)"
+          "tollerare (verb)",
+          "tollerante (adjective)"
         ]
       },
       "C1": {
-        "id": "it:paradigma:noun",
-        "word": "paradigma",
+        "id": "it:mandato:noun",
+        "word": "mandato",
         "pos": "noun",
-        "definition": "modello o esempio tipico di qualcosa",
-        "example": "La scoperta ha cambiato il paradigma della ricerca medica.",
-        "transcription": "/paraˈdiɡma/",
+        "definition": "autorità o incarico ufficiale",
+        "example": "Il governo ha ricevuto un mandato chiaro dagli elettori.",
+        "transcription": "/manˈdato/",
         "gender": "masculine",
-        "emoji": "🧩"
+        "emoji": "📜"
       },
       "C2": {
         "id": "it:apofenia:noun",
@@ -482,15 +499,15 @@
     },
     "2028-01-07": {
       "A1": {
-        "id": "it:alfabeto:noun",
-        "word": "alfabeto",
+        "id": "it:forchetta:noun",
+        "word": "forchetta",
         "pos": "noun",
-        "definition": "L'insieme delle lettere di una lingua.",
-        "example": "L'alfabeto italiano ha 21 lettere.",
-        "transcription": "/alfaˈbɛto/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🔤"
+        "definition": "Posata a rebbi usata per infilzare il cibo a tavola.",
+        "example": "Uso la forchetta per mangiare la pasta al pomodoro.",
+        "transcription": "/forˈket.ta/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🍴"
       },
       "A2": {
         "id": "it:risotto:noun",
@@ -504,48 +521,47 @@
         "emoji": "🍚"
       },
       "B1": {
-        "id": "it:marca:noun",
-        "word": "marca",
+        "id": "it:ripetizione:noun",
+        "word": "ripetizione",
         "pos": "noun",
-        "definition": "Nome o simbolo commerciale che identifica un prodotto.",
-        "example": "Compro sempre prodotti di questa marca famosa.",
-        "transcription": "/ˈmar.ka/",
+        "definition": "Il fatto di dire la stessa cosa più volte.",
+        "example": "Evita le ripetizioni nel testo.",
+        "transcription": "/ripetitˈtsjone/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🏷️",
-        "synonyms": [
-          "marchio"
-        ],
-        "derivatives": [
-          "marcare (verb)",
-          "marcatura (noun)",
-          "marcato (adjective)"
-        ]
+        "emoji": "🔂"
       },
       "B2": {
-        "id": "it:modellizzazione:noun",
-        "word": "modellizzazione",
+        "id": "it:moralita:noun",
+        "word": "moralità",
         "pos": "noun",
-        "definition": "La rappresentazione di un fenomeno tramite un modello.",
-        "example": "La modellizzazione del clima è complessa.",
-        "transcription": "/modelliddzatˈtsjone/",
+        "definition": "l'insieme dei principi e dei valori che guidano la distinzione tra bene e male",
+        "example": "La moralità collettiva influenza le leggi e le consuetudini di un paese.",
+        "transcription": "/mo.ra.liˈta/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🖥️",
+        "emoji": "⚖️",
+        "antonyms": [
+          "immoralità"
+        ],
+        "synonyms": [
+          "morale",
+          "virtù"
+        ],
         "derivatives": [
-          "modellizzare (verb)",
-          "modello (noun)"
+          "morale (adjective)",
+          "moralmente (adverb)"
         ]
       },
       "C1": {
-        "id": "it:equilibrio:noun",
-        "word": "equilibrio",
+        "id": "it:prossimita:noun",
+        "word": "prossimità",
         "pos": "noun",
-        "definition": "stato di stabilità tra forze opposte",
-        "example": "L’equilibrio tra lavoro e vita privata è difficile da mantenere.",
-        "transcription": "/ekwiˈlibrjo/",
-        "gender": "masculine",
-        "emoji": "⚖️"
+        "definition": "vicinanza nello spazio o nel tempo",
+        "example": "La prossimità della stazione rende l’appartamento molto richiesto.",
+        "transcription": "/prossimiˈta/",
+        "gender": "feminine",
+        "emoji": "📍"
       },
       "C2": {
         "id": "it:paralepsis:noun",
@@ -561,15 +577,15 @@
     },
     "2028-01-08": {
       "A1": {
-        "id": "it:posta:noun",
-        "word": "posta",
+        "id": "it:mare:noun",
+        "word": "mare",
         "pos": "noun",
-        "definition": "Servizio per le lettere.",
-        "example": "La posta arriva al mattino.",
-        "transcription": "/ˈpɔ.sta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🏣"
+        "definition": "Vasta distesa d'acqua salata che ricopre gran parte della Terra.",
+        "example": "Andiamo in vacanza al mare ogni estate.",
+        "transcription": "/ˈmaː.re/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🌊"
       },
       "A2": {
         "id": "it:affari:noun",
@@ -583,38 +599,36 @@
         "emoji": "💼"
       },
       "B1": {
-        "id": "it:rimedio:noun",
-        "word": "rimedio",
+        "id": "it:schema:noun",
+        "word": "schema",
         "pos": "noun",
-        "definition": "Mezzo capace di curare un male o riparare a un errore.",
-        "example": "Non c'è ancora un rimedio efficace a questa malattia.",
-        "transcription": "/riˈmɛdjo/",
-        "article": "il",
-        "gender": "masculine"
+        "definition": "Un disegno semplice che mostra le parti di un testo.",
+        "example": "Prepara uno schema prima di scrivere.",
+        "transcription": "/ˈskɛma/",
+        "article": "lo",
+        "gender": "masculine",
+        "emoji": "🗺️"
       },
       "B2": {
-        "id": "it:solidarieta:noun",
-        "word": "solidarietà",
+        "id": "it:crisi:noun",
+        "word": "crisi",
         "pos": "noun",
-        "definition": "L'aiuto verso chi si trova in difficoltà.",
-        "example": "La solidarietà sostiene le famiglie povere.",
-        "transcription": "/solidarjeˈta/",
+        "definition": "Una fase di difficoltà economica o sociale.",
+        "example": "La crisi ha ridotto i consumi.",
+        "transcription": "/ˈkrizi/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "❤️",
-        "derivatives": [
-          "solidale (adjective)"
-        ]
+        "emoji": "📉"
       },
       "C1": {
-        "id": "it:leva:noun",
-        "word": "leva",
+        "id": "it:ripercussione:noun",
+        "word": "ripercussione",
         "pos": "noun",
-        "definition": "mezzo di azione o influenza",
-        "example": "I social media possono essere una leva per raggiungere un pubblico globale.",
-        "transcription": "/ˈlɛva/",
+        "definition": "conseguenza indiretta di un’azione",
+        "example": "La decisione ha avuto gravi ripercussioni su tutta l’industria.",
+        "transcription": "/riperkusˈsjone/",
         "gender": "feminine",
-        "emoji": "🪝"
+        "emoji": "🌊"
       },
       "C2": {
         "id": "it:teleologia:noun",
@@ -633,15 +647,15 @@
     },
     "2028-01-09": {
       "A1": {
-        "id": "it:matita:noun",
-        "word": "matita",
+        "id": "it:amaretto:noun",
+        "word": "amaretto",
         "pos": "noun",
-        "definition": "Strumento per scrivere o disegnare con mina in grafite.",
-        "example": "Disegno un bel paesaggio con la matita sul quaderno.",
-        "transcription": "/maˈtiː.ta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "✏️"
+        "definition": "Biscotto dolce alle mandorle.",
+        "example": "Mi piace l'amaretto con il caffè.",
+        "transcription": "/a.maˈret.to/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "🍪"
       },
       "A2": {
         "id": "it:cima:noun",
@@ -655,46 +669,49 @@
         "emoji": "⛰️"
       },
       "B1": {
-        "id": "it:folclore:noun",
-        "word": "folclore",
+        "id": "it:grammatica:noun",
+        "word": "grammatica",
         "pos": "noun",
-        "definition": "Insieme di canti, danze e leggende popolari tradizionali.",
-        "example": "I balli della festa rappresentano il folclore locale.",
-        "transcription": "/folˈklɔː.re/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🪕",
+        "definition": "L'insieme delle regole che governano una lingua.",
+        "example": "Studio la grammatica italiana per scrivere senza errori.",
+        "transcription": "/ɡramˈmaː.ti.ka/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📚",
         "synonyms": [
-          "tradizione popolare",
-          "folklore"
+          "sintassi",
+          "regole della lingua"
         ],
         "derivatives": [
-          "folcloristico (adjective)"
+          "grammatico (noun)",
+          "grammaticale (adjective)"
         ]
       },
       "B2": {
-        "id": "it:disoccupazione:noun",
-        "word": "disoccupazione",
+        "id": "it:quadro:noun",
+        "word": "quadro",
         "pos": "noun",
-        "definition": "La condizione di chi non ha un lavoro.",
-        "example": "La disoccupazione è aumentata lo scorso anno.",
-        "transcription": "/di.zok.ku.patˈtsjo.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📉",
+        "definition": "Il contesto in cui si inserisce un fatto.",
+        "example": "Il quadro della situazione è chiaro.",
+        "transcription": "/ˈkwadro/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🖼️",
         "derivatives": [
-          "disoccupato (adjective)"
+          "quadrare (verb)",
+          "quadrato (adjective)",
+          "inquadrare (verb)"
         ]
       },
       "C1": {
-        "id": "it:discrepanza:noun",
-        "word": "discrepanza",
+        "id": "it:disastro:noun",
+        "word": "disastro",
         "pos": "noun",
-        "definition": "differenza o incoerenza tra due cose",
-        "example": "C’è una discrepanza tra i dati del rapporto e le cifre ufficiali.",
-        "transcription": "/diskrepˈpantsa/",
-        "gender": "feminine",
-        "emoji": "📊"
+        "definition": "evento improvviso e grave che causa molti danni",
+        "example": "Il lancio del prodotto è stato un disastro: nulla funzionava come previsto.",
+        "transcription": "/diˈzastro/",
+        "gender": "masculine",
+        "emoji": "💥"
       },
       "C2": {
         "id": "it:fenomenologia:noun",
@@ -716,15 +733,15 @@
     },
     "2028-01-10": {
       "A1": {
-        "id": "it:nazionalita:noun",
-        "word": "nazionalità",
+        "id": "it:pesce-animale:noun",
+        "word": "pesce",
         "pos": "noun",
-        "definition": "Appartenenza di una persona a una nazione.",
-        "example": "Qual è la tua nazionalità?",
-        "transcription": "/natsjonaliˈta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🏳️"
+        "definition": "Animale vertebrato acquatico dotato di pinne e branchie.",
+        "example": "Molti pesci colorati nuotano nel mare trasparente.",
+        "transcription": "/ˈpeʃ.ʃe/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🐠"
       },
       "A2": {
         "id": "it:ghiacciaio:noun",
@@ -738,40 +755,49 @@
         "emoji": "🧊"
       },
       "B1": {
-        "id": "it:sinonimo:noun",
-        "word": "sinonimo",
+        "id": "it:influenza:noun",
+        "word": "influenza",
         "pos": "noun",
-        "definition": "Una parola che ha un significato simile a un’altra.",
-        "example": "«Casa» e «abitazione» sono sinonimi.",
-        "transcription": "/siˈnɔnimo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🟰"
+        "definition": "Azione che un soggetto esercita sullo stato d'altri.",
+        "example": "La musica esercita un'influenza positiva sul nostro umore.",
+        "transcription": "/in.fluˈɛn.tsa/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🌊",
+        "synonyms": [
+          "impatto",
+          "ascendente"
+        ],
+        "derivatives": [
+          "influenzare (verb)",
+          "influente (adjective)",
+          "influire (verb)"
+        ]
       },
       "B2": {
-        "id": "it:migrazione:noun",
-        "word": "migrazione",
+        "id": "it:istruzione:noun",
+        "word": "istruzione",
         "pos": "noun",
-        "definition": "Lo spostamento di persone da un paese all'altro.",
-        "example": "La migrazione cambia la società.",
-        "transcription": "/mi.ɡratˈtsjo.ne/",
-        "article": "la",
+        "definition": "Il processo con cui si acquisiscono conoscenze.",
+        "example": "L'istruzione è un diritto di tutti.",
+        "transcription": "/is.trutˈtsjo.ne/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "🌍",
+        "emoji": "🎓",
         "derivatives": [
-          "migrare (verb)",
-          "migratorio (adjective)",
-          "migrante (noun)"
+          "istruire (verb)",
+          "istruttivo (adjective)",
+          "istruttore (noun)"
         ]
       },
       "C1": {
-        "id": "it:lamentela:noun",
-        "word": "lamentela",
+        "id": "it:avversita:noun",
+        "word": "avversità",
         "pos": "noun",
-        "definition": "Denuncia di un’ingiustizia.",
-        "example": "I dipendenti hanno presentato una lamentela ufficiale.",
-        "transcription": "/la.menˈtɛ.la/",
-        "article": "la",
+        "definition": "Circostanza difficile e sfavorevole.",
+        "example": "Ha sopportato con coraggio ogni avversità.",
+        "transcription": "/av.ver.siˈta/",
+        "article": "l'",
         "gender": "feminine"
       },
       "C2": {
@@ -816,46 +842,48 @@
         "emoji": "🍃"
       },
       "B1": {
-        "id": "it:pubblico:noun",
-        "word": "pubblico",
+        "id": "it:sfida:noun",
+        "word": "sfida",
         "pos": "noun",
-        "definition": "Insieme degli spettatori o lettori d'un mezzo di comunicazione.",
-        "example": "Il pubblico in sala ha applaudito l'attore al teatro.",
-        "transcription": "/ˈpub.bli.ko/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "👥",
+        "definition": "Impresa impegnativa che richiede forte impegno per essere vinta.",
+        "example": "Accetto volentieri questa nuova sfida professionale con grande entusiasmo.",
+        "transcription": "/ˈsfiː.da/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🏆",
         "synonyms": [
-          "spettatori"
+          "prova",
+          "ostacolo"
         ],
         "derivatives": [
-          "pubblicare (verb)",
-          "pubblicità (noun)"
+          "sfidare (verb)",
+          "sfidante (adjective)",
+          "sfidante (noun)"
         ]
       },
       "B2": {
-        "id": "it:resilienza:noun",
-        "word": "resilienza",
+        "id": "it:disagio:noun",
+        "word": "disagio",
         "pos": "noun",
-        "definition": "La capacità di superare le difficoltà.",
-        "example": "La resilienza della comunità è stata messa alla prova.",
-        "transcription": "/re.ziˈljɛn.tsa/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🌱",
+        "definition": "Una condizione di difficoltà e sofferenza.",
+        "example": "Il disagio giovanile preoccupa le famiglie.",
+        "transcription": "/diˈzadʒo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "😔",
         "derivatives": [
-          "resiliente (adjective)"
+          "disagiato (adjective)"
         ]
       },
       "C1": {
-        "id": "it:mandato:noun",
-        "word": "mandato",
+        "id": "it:prerogativa:noun",
+        "word": "prerogativa",
         "pos": "noun",
-        "definition": "autorità o incarico ufficiale",
-        "example": "Il governo ha ricevuto un mandato chiaro dagli elettori.",
-        "transcription": "/manˈdato/",
-        "gender": "masculine",
-        "emoji": "📜"
+        "definition": "diritto o privilegio esclusivo",
+        "example": "È prerogativa del direttore approvare le richieste di congedo.",
+        "transcription": "/prerɔɡaˈtiva/",
+        "gender": "feminine",
+        "emoji": "👑"
       },
       "C2": {
         "id": "it:jouissance:noun",
@@ -871,15 +899,15 @@
     },
     "2028-01-12": {
       "A1": {
-        "id": "it:piantina:noun",
-        "word": "piantina",
+        "id": "it:britannica:noun",
+        "word": "britannica",
         "pos": "noun",
-        "definition": "Mappa di una città.",
-        "example": "La piantina di Roma.",
-        "transcription": "/pjanˈtina/",
+        "definition": "Donna della Gran Bretagna.",
+        "example": "La britannica vive a Londra.",
+        "transcription": "/briˈtannika/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "📍"
+        "emoji": "🇬🇧"
       },
       "A2": {
         "id": "it:edificio:noun",
@@ -893,51 +921,41 @@
         "emoji": "🏢"
       },
       "B1": {
-        "id": "it:matrimonio:noun",
-        "word": "matrimonio",
+        "id": "it:odio:noun",
+        "word": "odio",
         "pos": "noun",
-        "definition": "Unione solenne civile o religiosa tra due coniugi.",
-        "example": "Festeggiano dieci anni di matrimonio felice a Roma.",
-        "transcription": "/ma.triˈmɔː.njo/",
-        "article": "il",
+        "definition": "Sentimento di forte avversione.",
+        "example": "L'odio divide le persone.",
+        "transcription": "/ˈɔ.djo/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "💒",
         "antonyms": [
-          "divorzio"
-        ],
-        "synonyms": [
-          "unione",
-          "nozze"
-        ],
-        "derivatives": [
-          "sposarsi (verb)",
-          "matrimoniale (adjective)"
+          "amore"
         ]
       },
       "B2": {
-        "id": "it:discorso:noun",
-        "word": "discorso",
+        "id": "it:austerita:noun",
+        "word": "austerità",
         "pos": "noun",
-        "definition": "Comunicazione scritta o parlata su un argomento particolare.",
-        "example": "Il discorso pubblico sull'immigrazione è molto acceso.",
-        "transcription": "/diˈskorso/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🗣️",
+        "definition": "Una politica di riduzione della spesa pubblica.",
+        "example": "L'austerità ha ridotto i servizi pubblici.",
+        "transcription": "/austeriˈta/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "✂️",
         "derivatives": [
-          "discorrere (verb)",
-          "discorsivo (adjective)"
+          "austero (adjective)"
         ]
       },
       "C1": {
-        "id": "it:prossimita:noun",
-        "word": "prossimità",
+        "id": "it:connotazione:noun",
+        "word": "connotazione",
         "pos": "noun",
-        "definition": "vicinanza nello spazio o nel tempo",
-        "example": "La prossimità della stazione rende l’appartamento molto richiesto.",
-        "transcription": "/prossimiˈta/",
+        "definition": "significato aggiuntivo o sfumatura di una parola",
+        "example": "La parola “casa” ha una forte connotazione emotiva.",
+        "transcription": "/konnotatˈtsjone/",
         "gender": "feminine",
-        "emoji": "📍"
+        "emoji": "💬"
       },
       "C2": {
         "id": "it:aporia:noun",
@@ -978,40 +996,40 @@
         "emoji": "🏜️"
       },
       "B1": {
-        "id": "it:territorio:noun",
-        "word": "territorio",
+        "id": "it:consumo:noun",
+        "word": "consumo",
         "pos": "noun",
-        "definition": "Una zona di terra con le sue caratteristiche.",
-        "example": "Il territorio è ricco di boschi.",
-        "transcription": "/terriˈtɔrjo/",
+        "definition": "La quantità di energia o di bene che si usa.",
+        "example": "Ridurre il consumo di plastica è urgente.",
+        "transcription": "/konˈsumo/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🌍"
+        "emoji": "🔌"
       },
       "B2": {
-        "id": "it:editoria:noun",
-        "word": "editoria",
+        "id": "it:pedagogia:noun",
+        "word": "pedagogia",
         "pos": "noun",
-        "definition": "Il settore che pubblica libri e giornali.",
-        "example": "L'editoria sta cambiando con il digitale.",
-        "transcription": "/e.di.toˈri.a/",
-        "article": "l'",
+        "definition": "La scienza dell'educazione.",
+        "example": "La pedagogia studia come si insegna.",
+        "transcription": "/pe.da.ɡoˈdʒi.a/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "📚",
+        "emoji": "🏫",
         "derivatives": [
-          "editore (noun)",
-          "editoriale (adjective)"
+          "pedagogico (adjective)",
+          "pedagogo (noun)"
         ]
       },
       "C1": {
-        "id": "it:ripercussione:noun",
-        "word": "ripercussione",
+        "id": "it:imprevisto:noun",
+        "word": "imprevisto",
         "pos": "noun",
-        "definition": "conseguenza indiretta di un’azione",
-        "example": "La decisione ha avuto gravi ripercussioni su tutta l’industria.",
-        "transcription": "/riperkusˈsjone/",
-        "gender": "feminine",
-        "emoji": "🌊"
+        "definition": "Possibile situazione futura.",
+        "example": "Abbiamo un piano per ogni imprevisto.",
+        "transcription": "/im.preˈvi.sto/",
+        "article": "l'",
+        "gender": "masculine"
       },
       "C2": {
         "id": "it:bathos:noun",
@@ -1052,39 +1070,39 @@
         "emoji": "🥣"
       },
       "B1": {
-        "id": "it:scavo:noun",
-        "word": "scavo",
+        "id": "it:filiera:noun",
+        "word": "filiera",
         "pos": "noun",
-        "definition": "Il lavoro per portare alla luce resti antichi.",
-        "example": "Gli scavi hanno trovato un mosaico.",
-        "transcription": "/ˈskavo/",
-        "article": "lo",
-        "gender": "masculine",
-        "emoji": "⛏️"
+        "definition": "La serie di passaggi dalla produzione al negozio.",
+        "example": "La filiera corta riduce i trasporti.",
+        "transcription": "/fiˈljɛra/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🔗"
       },
       "B2": {
-        "id": "it:fallimento:noun",
-        "word": "fallimento",
+        "id": "it:lacrima:noun",
+        "word": "lacrima",
         "pos": "noun",
-        "definition": "La situazione di un'azienda che non può pagare i debiti.",
-        "example": "Il fallimento ha causato la perdita di posti di lavoro.",
-        "transcription": "/falliˈmento/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🏚️",
+        "definition": "Goccia di liquido secreto dagli occhi per commozione o dolore.",
+        "example": "Due grosse lacrime bianche scendono sul suo viso nel silenzio.",
+        "transcription": "/ˈla.kri.ma/",
+        "article": "la",
+        "gender": "feminine",
         "derivatives": [
-          "fallire (verb)"
+          "lacrimare (verb)",
+          "lacrimoso (adjective)"
         ]
       },
       "C1": {
-        "id": "it:anomalia:noun",
-        "word": "anomalia",
+        "id": "it:enigma:noun",
+        "word": "enigma",
         "pos": "noun",
-        "definition": "cosa diversa da ciò che è normale o atteso",
-        "example": "Il picco di temperatura a febbraio è stato un’anomalia statistica.",
-        "transcription": "/anomaˈlia/",
-        "gender": "feminine",
-        "emoji": "📊"
+        "definition": "cosa difficile da capire o spiegare",
+        "example": "La scomparsa del documento resta un enigma.",
+        "transcription": "/eˈniɡma/",
+        "gender": "masculine",
+        "emoji": "❓"
       },
       "C2": {
         "id": "it:thanatos:noun",
@@ -1100,15 +1118,15 @@
     },
     "2028-01-15": {
       "A1": {
-        "id": "it:commesso:noun",
-        "word": "commesso",
+        "id": "it:aperitivo:noun",
+        "word": "aperitivo",
         "pos": "noun",
-        "definition": "Lavoratore che aiuta i clienti nel negozio",
-        "example": "Il commesso gentile mostra la maglietta.",
-        "transcription": "/komˈmes.so/",
-        "article": "il",
+        "definition": "Bevanda prima del pasto.",
+        "example": "Prendiamo un aperitivo al bar.",
+        "transcription": "/a.pe.riˈti.vo/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "🧑‍💼"
+        "emoji": "🍹"
       },
       "A2": {
         "id": "it:epoca:noun",
@@ -1122,46 +1140,48 @@
         "emoji": "🏺"
       },
       "B1": {
-        "id": "it:atomo:noun",
-        "word": "atomo",
+        "id": "it:conversazione:noun",
+        "word": "conversazione",
         "pos": "noun",
-        "definition": "La più piccola particella di un elemento chimico.",
-        "example": "Tutta la materia dell'universo è formata da atomi.",
-        "transcription": "/ˈaː.to.mo/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "⚛️",
+        "definition": "Scambio di idee e parole a voce informale tra amiche.",
+        "example": "Facciamo una piacevole conversazione davanti a un caffè.",
+        "transcription": "/kon.ver.satˈtsjoː.ne/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🗣️",
         "synonyms": [
-          "particella elementare"
+          "dialogo",
+          "chiacchierata"
         ],
         "derivatives": [
-          "atomico (adjective)"
+          "conversare (verb)",
+          "conversatore (noun)"
         ]
       },
       "B2": {
-        "id": "it:integrazione:noun",
-        "word": "integrazione",
+        "id": "it:modellizzazione:noun",
+        "word": "modellizzazione",
         "pos": "noun",
-        "definition": "Il processo con cui una persona diventa parte di una comunità.",
-        "example": "L'integrazione degli immigrati richiede tempo.",
-        "transcription": "/in.te.ɡratˈtsjo.ne/",
-        "article": "l'",
+        "definition": "La rappresentazione di un fenomeno tramite un modello.",
+        "example": "La modellizzazione del clima è complessa.",
+        "transcription": "/modelliddzatˈtsjone/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "🤝",
+        "emoji": "🖥️",
         "derivatives": [
-          "integrare (verb)",
-          "integrato (adjective)"
+          "modellizzare (verb)",
+          "modello (noun)"
         ]
       },
       "C1": {
-        "id": "it:paradosso:noun",
-        "word": "paradosso",
+        "id": "it:retorica:noun",
+        "word": "retorica",
         "pos": "noun",
-        "definition": "affermazione che sembra contraddittoria ma può essere vera",
-        "example": "È un paradosso che chi ha meno tempo riesca a fare di più.",
-        "transcription": "/paraˈdɔsso/",
-        "gender": "masculine",
-        "emoji": "🔄"
+        "definition": "arte di parlare o scrivere in modo persuasivo",
+        "example": "Il discorso era pieno di retorica ma privo di proposte concrete.",
+        "transcription": "/reˈtɔrika/",
+        "gender": "feminine",
+        "emoji": "🎤"
       },
       "C2": {
         "id": "it:apofasi:noun",
@@ -1177,15 +1197,15 @@
     },
     "2028-01-16": {
       "A1": {
-        "id": "it:costo:noun",
-        "word": "costo",
+        "id": "it:gallina:noun",
+        "word": "gallina",
         "pos": "noun",
-        "definition": "Ciò che costa.",
-        "example": "Il costo della vita.",
-        "transcription": "/ˈkɔsto/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "💰"
+        "definition": "Uccello domestico da cortile che depone le uova.",
+        "example": "La gallina depone un uovo fresco ogni mattina.",
+        "transcription": "/galˈliː.na/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🐔"
       },
       "A2": {
         "id": "it:internet:noun",
@@ -1199,52 +1219,39 @@
         "emoji": "🌐"
       },
       "B1": {
-        "id": "it:malattia:noun",
-        "word": "malattia",
+        "id": "it:cubo:noun",
+        "word": "cubo",
         "pos": "noun",
-        "definition": "Alterazione della salute fisica o mentale dell'organismo.",
-        "example": "Il medico cura la malattia con i farmaci adatti.",
-        "transcription": "/ma.latˈtiː.a/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🤒",
-        "antonyms": [
-          "salute"
-        ],
-        "synonyms": [
-          "infezione",
-          "patologia"
-        ],
-        "derivatives": [
-          "malato (adjective)",
-          "male (noun)"
-        ]
+        "definition": "Solido con sei facce quadrate uguali.",
+        "example": "Il dado da gioco è un cubo.",
+        "transcription": "/ˈku.bo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🎲"
       },
       "B2": {
-        "id": "it:analisi:noun",
-        "word": "analisi",
+        "id": "it:solidarieta:noun",
+        "word": "solidarietà",
         "pos": "noun",
-        "definition": "L'esame approfondito di un argomento.",
-        "example": "L'analisi dei dati ha dato risposte.",
-        "transcription": "/aˈna.li.zi/",
-        "article": "l'",
+        "definition": "L'aiuto verso chi si trova in difficoltà.",
+        "example": "La solidarietà sostiene le famiglie povere.",
+        "transcription": "/solidarjeˈta/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "🔍",
+        "emoji": "❤️",
         "derivatives": [
-          "analizzare (verb)",
-          "analitico (adjective)",
-          "analista (noun)"
+          "solidale (adjective)"
         ]
       },
       "C1": {
-        "id": "it:dissenso:noun",
-        "word": "dissenso",
+        "id": "it:acquisizione:noun",
+        "word": "acquisizione",
         "pos": "noun",
-        "definition": "disaccordo con un’opinione o decisione",
-        "example": "La decisione è stata presa nonostante il forte dissenso interno.",
-        "transcription": "/disˈsɛnso/",
-        "gender": "masculine",
-        "emoji": "✋"
+        "definition": "processo di ottenere qualcosa; acquisto di un’azienda",
+        "example": "L’acquisizione della start-up è costata 4,2 miliardi di dollari.",
+        "transcription": "/akkwizitˈtsjone/",
+        "gender": "feminine",
+        "emoji": "🏷️"
       },
       "C2": {
         "id": "it:quiasmo:noun",
@@ -1260,15 +1267,15 @@
     },
     "2028-01-17": {
       "A1": {
-        "id": "it:futuro:noun",
-        "word": "futuro",
+        "id": "it:foto:noun",
+        "word": "foto",
         "pos": "noun",
-        "definition": "tempo che deve ancora venire.",
-        "example": "Nessuno può prevedere con certezza cosa riserverà il futuro.",
-        "transcription": "/fuˈtu.ro/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🔮"
+        "definition": "Immagine impressa mediante fotografia.",
+        "example": "Mostro le foto delle vacanze al mare ai miei amici.",
+        "transcription": "/ˈfɔː.to/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📷"
       },
       "A2": {
         "id": "it:richiesta:noun",
@@ -1282,45 +1289,51 @@
         "emoji": "🙋"
       },
       "B1": {
-        "id": "it:pizza:noun",
-        "word": "pizza",
+        "id": "it:conoscenza-sapere:noun",
+        "word": "conoscenza",
         "pos": "noun",
-        "definition": "Un pane piatto condito con pomodoro e mozzarella.",
-        "example": "Mi piace la pizza margherita.",
-        "transcription": "/ˈpitt͡sa/",
+        "definition": "L'insieme delle nozioni apprese con lo studio e l'esperienza.",
+        "example": "Lo studio approfondito arricchisce la conoscenza della lingua.",
+        "transcription": "/ko.noˈʃen.tsa/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🍕",
+        "emoji": "🧠",
+        "antonyms": [
+          "ignoranza"
+        ],
+        "synonyms": [
+          "sapere",
+          "nozione"
+        ],
         "derivatives": [
-          "pizzeria (noun)",
-          "pizzaiolo (noun)"
+          "conoscere (verb)",
+          "conosciuto (adjective)",
+          "conoscitivo (adjective)"
         ]
       },
       "B2": {
-        "id": "it:iniziativa:noun",
-        "word": "iniziativa",
+        "id": "it:disoccupazione:noun",
+        "word": "disoccupazione",
         "pos": "noun",
-        "definition": "Azione o progetto organizzato per raggiungere uno scopo.",
-        "example": "L'iniziativa culturale ha attirato molti visitatori.",
-        "transcription": "/i.ni.tsjaˈti.va/",
-        "article": "l'",
+        "definition": "La condizione di chi non ha un lavoro.",
+        "example": "La disoccupazione è aumentata lo scorso anno.",
+        "transcription": "/di.zok.ku.patˈtsjo.ne/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "💡",
+        "emoji": "📉",
         "derivatives": [
-          "iniziare (verb)",
-          "iniziale (adjective)",
-          "iniziatore (noun)"
+          "disoccupato (adjective)"
         ]
       },
       "C1": {
-        "id": "it:disastro:noun",
-        "word": "disastro",
+        "id": "it:lamentela:noun",
+        "word": "lamentela",
         "pos": "noun",
-        "definition": "evento improvviso e grave che causa molti danni",
-        "example": "Il lancio del prodotto è stato un disastro: nulla funzionava come previsto.",
-        "transcription": "/diˈzastro/",
-        "gender": "masculine",
-        "emoji": "💥"
+        "definition": "Denuncia di un’ingiustizia.",
+        "example": "I dipendenti hanno presentato una lamentela ufficiale.",
+        "transcription": "/la.menˈtɛ.la/",
+        "article": "la",
+        "gender": "feminine"
       },
       "C2": {
         "id": "it:shibboleth:noun",
@@ -1336,15 +1349,15 @@
     },
     "2028-01-18": {
       "A1": {
-        "id": "it:sale:noun",
-        "word": "sale",
+        "id": "it:calzini:noun",
+        "word": "calzini",
         "pos": "noun",
-        "definition": "Sostanza minerale usata per insaporire i cibi.",
-        "example": "Metto un pizzico di sale nell'acqua della pasta.",
-        "transcription": "/ˈsaː.le/",
-        "article": "il",
+        "definition": "Indumento di maglia indossato sui piedi dentro le scarpe.",
+        "example": "In inverno indosso calzini di lana ben caldi.",
+        "transcription": "/kalˈtsiː.ni/",
+        "article": "i",
         "gender": "masculine",
-        "emoji": "🧂"
+        "emoji": "🧦"
       },
       "A2": {
         "id": "it:stipendio:noun",
@@ -1358,48 +1371,44 @@
         "emoji": "💵"
       },
       "B1": {
-        "id": "it:tono:noun",
-        "word": "tono",
+        "id": "it:destino:noun",
+        "word": "destino",
         "pos": "noun",
-        "definition": "Inclinazione ed altezza della voce nell'esprimersi.",
-        "example": "Risponde con un tono di voce calmo e gentile.",
-        "transcription": "/ˈtoː.no/",
+        "definition": "forza misteriosa che regola la vita umana.",
+        "example": "Ha deciso di prendere in mano le redini del proprio destino.",
+        "transcription": "/desˈti.no/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🎙️",
-        "synonyms": [
-          "timbro",
-          "inflessione"
-        ],
         "derivatives": [
-          "tonale (adjective)",
-          "tonalità (noun)"
+          "destinare (verb)",
+          "destinazione (noun)"
         ]
       },
       "B2": {
-        "id": "it:tassazione:noun",
-        "word": "tassazione",
+        "id": "it:migrazione:noun",
+        "word": "migrazione",
         "pos": "noun",
-        "definition": "Il sistema di raccolta delle imposte.",
-        "example": "La tassazione colpisce i redditi.",
-        "transcription": "/tassatˈtsjone/",
+        "definition": "Lo spostamento di persone da un paese all'altro.",
+        "example": "La migrazione cambia la società.",
+        "transcription": "/mi.ɡratˈtsjo.ne/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🧾",
+        "emoji": "🌍",
         "derivatives": [
-          "tassare (verb)",
-          "tassa (noun)"
+          "migrare (verb)",
+          "migratorio (adjective)",
+          "migrante (noun)"
         ]
       },
       "C1": {
-        "id": "it:avversita:noun",
-        "word": "avversità",
+        "id": "it:estratto:noun",
+        "word": "estratto",
         "pos": "noun",
-        "definition": "Circostanza difficile e sfavorevole.",
-        "example": "Ha sopportato con coraggio ogni avversità.",
-        "transcription": "/av.ver.siˈta/",
-        "article": "l'",
-        "gender": "feminine"
+        "definition": "breve parte di un testo, film o musica",
+        "example": "L’articolo include un estratto del discorso del primo ministro.",
+        "transcription": "/esˈtratto/",
+        "gender": "masculine",
+        "emoji": "📑"
       },
       "C2": {
         "id": "it:ermeneutica:noun",
@@ -1421,18 +1430,15 @@
     },
     "2028-01-19": {
       "A1": {
-        "id": "it:marito:noun",
-        "word": "marito",
+        "id": "it:scimmia:noun",
+        "word": "scimmia",
         "pos": "noun",
-        "definition": "Uomo unito in matrimonio a una donna.",
-        "example": "Mio marito ed io facciamo spesso passeggiate nel fine settimana.",
-        "transcription": "/maˈriː.to/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "👨",
-        "antonyms": [
-          "moglie"
-        ]
+        "definition": "Primate agile che si arrampica facilmente sugli alberi.",
+        "example": "La scimmia salta veloce tra i rami degli alberi.",
+        "transcription": "/ˈʃim.mja/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🐒"
       },
       "A2": {
         "id": "it:sconfitta:noun",
@@ -1446,48 +1452,39 @@
         "emoji": "😞"
       },
       "B1": {
-        "id": "it:trasmissione:noun",
-        "word": "trasmissione",
+        "id": "it:certificazione:noun",
+        "word": "certificazione",
         "pos": "noun",
-        "definition": "Programma diffuso in tv o radio per il pubblico.",
-        "example": "Guardiamo una trasmissione culturale molto interessante stasera.",
-        "transcription": "/tras.misˈsjoː.ne/",
+        "definition": "Un documento ufficiale che dimostra una competenza.",
+        "example": "Ho una certificazione di inglese.",
+        "transcription": "/tʃertifikatˈtsjone/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "📡",
-        "synonyms": [
-          "programma",
-          "emissione"
-        ],
-        "derivatives": [
-          "trasmettere (verb)",
-          "trasmettitore (noun)"
-        ]
+        "emoji": "📜"
       },
       "B2": {
-        "id": "it:propaganda:noun",
-        "word": "propaganda",
+        "id": "it:resilienza:noun",
+        "word": "resilienza",
         "pos": "noun",
-        "definition": "La diffusione di idee per influenzare l'opinione pubblica.",
-        "example": "La propaganda distorce la verità.",
-        "transcription": "/pro.paˈɡan.da/",
+        "definition": "La capacità di superare le difficoltà.",
+        "example": "La resilienza della comunità è stata messa alla prova.",
+        "transcription": "/re.ziˈljɛn.tsa/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "📢",
+        "emoji": "🌱",
         "derivatives": [
-          "propagandare (verb)",
-          "propagandistico (adjective)"
+          "resiliente (adjective)"
         ]
       },
       "C1": {
-        "id": "it:imprevisto:noun",
-        "word": "imprevisto",
+        "id": "it:catalizzatore:noun",
+        "word": "catalizzatore",
         "pos": "noun",
-        "definition": "Possibile situazione futura.",
-        "example": "Abbiamo un piano per ogni imprevisto.",
-        "transcription": "/im.preˈvi.sto/",
-        "article": "l'",
-        "gender": "masculine"
+        "definition": "elemento che provoca un cambiamento importante",
+        "example": "La crisi economica è stata un catalizzatore di riforme politiche.",
+        "transcription": "/kataliddzaˈtore/",
+        "gender": "masculine",
+        "emoji": "⚡"
       },
       "C2": {
         "id": "it:euristica:noun",
@@ -1506,15 +1503,15 @@
     },
     "2028-01-20": {
       "A1": {
-        "id": "it:sostantivo:noun",
-        "word": "sostantivo",
+        "id": "it:giacca:noun",
+        "word": "giacca",
         "pos": "noun",
-        "definition": "Parola che indica una persona, una cosa o un luogo.",
-        "example": "Il sostantivo ha un genere.",
-        "transcription": "/sos.tanˈti.vo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🔤"
+        "definition": "Indumento con maniche che si indossa sopra la camicia.",
+        "example": "Metto una giacca elegante per andare al matrimonio.",
+        "transcription": "/ˈdʒak.ka/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🧥"
       },
       "A2": {
         "id": "it:attaccante:noun",
@@ -1528,43 +1525,42 @@
         "emoji": "⚽"
       },
       "B1": {
-        "id": "it:ambizione:noun",
-        "word": "ambizione",
+        "id": "it:bacio:noun",
+        "word": "bacio",
         "pos": "noun",
-        "definition": "Un forte desiderio di ottenere qualcosa.",
-        "example": "La sua ambizione è diventare manager.",
-        "transcription": "/ambiˈtsjone/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🚀",
+        "definition": "il toccare con le labbra in segno d'affetto.",
+        "example": "Si sono scambiati un tenero bacio prima di salutarsi.",
+        "transcription": "/ˈba.t͡ʃo/",
+        "article": "il",
+        "gender": "masculine",
         "derivatives": [
-          "ambizioso (adjective)",
-          "ambiziosamente (adverb)"
+          "baciare (verb)"
         ]
       },
       "B2": {
-        "id": "it:premessa:noun",
-        "word": "premessa",
+        "id": "it:discorso:noun",
+        "word": "discorso",
         "pos": "noun",
-        "definition": "L'affermazione da cui parte un ragionamento.",
-        "example": "La premessa del ragionamento è solida.",
-        "transcription": "/preˈmessa/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📌",
+        "definition": "Comunicazione scritta o parlata su un argomento particolare.",
+        "example": "Il discorso pubblico sull'immigrazione è molto acceso.",
+        "transcription": "/diˈskorso/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🗣️",
         "derivatives": [
-          "premettere (verb)"
+          "discorrere (verb)",
+          "discorsivo (adjective)"
         ]
       },
       "C1": {
-        "id": "it:asserzione:noun",
-        "word": "asserzione",
+        "id": "it:sforzo:noun",
+        "word": "sforzo",
         "pos": "noun",
-        "definition": "Affermazione presentata come vera.",
-        "example": "Il ministro ha respinto tutte le asserzioni sulla corruzione.",
-        "transcription": "/as.serˈtsjo.ne/",
-        "article": "l'",
-        "gender": "feminine"
+        "definition": "energia o impegno impiegato per fare qualcosa",
+        "example": "Il progetto ha richiesto uno sforzo enorme da parte di tutto il team.",
+        "transcription": "/ˈsfɔrtso/",
+        "gender": "masculine",
+        "emoji": "💪"
       },
       "C2": {
         "id": "it:pronatalismo:noun",
@@ -1583,15 +1579,15 @@
     },
     "2028-01-21": {
       "A1": {
-        "id": "it:mestiere:noun",
-        "word": "mestiere",
+        "id": "it:nipote:noun",
+        "word": "nipote",
         "pos": "noun",
-        "definition": "Professione.",
-        "example": "Qual è il tuo mestiere?",
-        "transcription": "/mesˈtjɛre/",
+        "definition": "Figlio di un figlio o di un fratello/sorella.",
+        "example": "Mio nipote gioca a calcio.",
+        "transcription": "/niˈpote/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "👔"
+        "emoji": "🧒"
       },
       "A2": {
         "id": "it:jeans:noun",
@@ -1605,50 +1601,58 @@
         "emoji": "👖"
       },
       "B1": {
-        "id": "it:produzione:noun",
-        "word": "produzione",
+        "id": "it:traduzione:noun",
+        "word": "traduzione",
         "pos": "noun",
-        "definition": "Il processo industriale di fabbricazione dei beni.",
-        "example": "La produzione della fabbrica lavora su tre turni.",
-        "transcription": "/pro.dutˈtsjoː.ne/",
+        "definition": "Trasposizione di un testo da una lingua ad un'altra.",
+        "example": "Ho completato la traduzione dell'articolo in italiano.",
+        "transcription": "/tra.dutˈtsjoː.ne/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🏭",
+        "emoji": "🌐",
         "synonyms": [
-          "fabbricazione",
-          "lavorazione"
+          "trasposizione",
+          "versione"
         ],
         "derivatives": [
-          "produrre (verb)",
-          "produttore (noun)",
-          "produttivo (adjective)",
-          "prodotto (noun)"
+          "tradurre (verb)",
+          "traduttore (noun)",
+          "tradotto (adjective)"
         ]
       },
       "B2": {
-        "id": "it:imprenditorialita:noun",
-        "word": "imprenditorialità",
+        "id": "it:editoria:noun",
+        "word": "editoria",
         "pos": "noun",
-        "definition": "L'attività di avviare e gestire un'azienda.",
-        "example": "L'imprenditorialità richiede assunzione di rischi e creatività.",
-        "transcription": "/im.pren.di.to.rja.liˈta/",
+        "definition": "Il settore che pubblica libri e giornali.",
+        "example": "L'editoria sta cambiando con il digitale.",
+        "transcription": "/e.di.toˈri.a/",
         "article": "l'",
         "gender": "feminine",
-        "emoji": "💡",
+        "emoji": "📚",
         "derivatives": [
-          "imprenditore (noun)",
-          "imprenditoriale (adjective)"
+          "editore (noun)",
+          "editoriale (adjective)"
         ]
       },
       "C1": {
-        "id": "it:sforzo:noun",
-        "word": "sforzo",
+        "id": "it:ontologia:noun",
+        "word": "ontologia",
         "pos": "noun",
-        "definition": "energia o impegno impiegato per fare qualcosa",
-        "example": "Il progetto ha richiesto uno sforzo enorme da parte di tutto il team.",
-        "transcription": "/ˈsfɔrtso/",
-        "gender": "masculine",
-        "emoji": "💪"
+        "definition": "la parte della metafisica che studia l'essere in quanto tale e la struttura della realtà",
+        "example": "L'ontologia indaga le categorie fondamentali dell'esistenza e dell'essere.",
+        "transcription": "/on.to.loˈdʒi.a/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🌌",
+        "synonyms": [
+          "metafisica dell'essere",
+          "teoria dell'essere"
+        ],
+        "derivatives": [
+          "ontologico (adjective)",
+          "ontologo (noun)"
+        ]
       },
       "C2": {
         "id": "it:noumeno:noun",
@@ -1672,15 +1676,15 @@
     },
     "2028-01-22": {
       "A1": {
-        "id": "it:maglietta:noun",
-        "word": "maglietta",
+        "id": "it:mela:noun",
+        "word": "mela",
         "pos": "noun",
-        "definition": "Maglia leggera a maniche corte in cotone.",
-        "example": "D'estate indosso una maglietta bianca di cotone.",
-        "transcription": "/maʎˈʎet.ta/",
+        "definition": "Frutto sferico del melo di colore rosso, verde o giallo.",
+        "example": "Mangio una mela rossa per merenda ogni pomeriggio.",
+        "transcription": "/ˈmeː.la/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "👕"
+        "emoji": "🍎"
       },
       "A2": {
         "id": "it:ferie:noun",
@@ -1694,494 +1698,36 @@
         "emoji": "🏖️"
       },
       "B1": {
-        "id": "it:autorita:noun",
-        "word": "autorità",
+        "id": "it:marca:noun",
+        "word": "marca",
         "pos": "noun",
-        "definition": "Potere pubblico riconosciuto e le sue istituzioni.",
-        "example": "Le autorità competenti controllano il rispetto delle leggi.",
-        "transcription": "/au.to.riˈta/",
-        "article": "l'",
+        "definition": "Nome o simbolo commerciale che identifica un prodotto.",
+        "example": "Compro sempre prodotti di questa marca famosa.",
+        "transcription": "/ˈmar.ka/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "🏛️",
+        "emoji": "🏷️",
         "synonyms": [
-          "istituzione",
-          "potere statale"
+          "marchio"
         ],
         "derivatives": [
-          "autorevole (adjective)",
-          "autorizzare (verb)"
+          "marcare (verb)",
+          "marcatura (noun)",
+          "marcato (adjective)"
         ]
       },
       "B2": {
-        "id": "it:alimentazione:noun",
-        "word": "alimentazione",
+        "id": "it:fallimento:noun",
+        "word": "fallimento",
         "pos": "noun",
-        "definition": "Insieme delle abitudini e dei cibi di una persona.",
-        "example": "Una buona alimentazione aiuta la salute.",
-        "transcription": "/a.li.men.tatˈtsjo.ne/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🍎",
-        "derivatives": [
-          "alimentare (verb)",
-          "alimentato (adjective)"
-        ]
-      },
-      "C1": {
-        "id": "it:prerogativa:noun",
-        "word": "prerogativa",
-        "pos": "noun",
-        "definition": "diritto o privilegio esclusivo",
-        "example": "È prerogativa del direttore approvare le richieste di congedo.",
-        "transcription": "/prerɔɡaˈtiva/",
-        "gender": "feminine",
-        "emoji": "👑"
-      },
-      "C2": {
-        "id": "it:sublimazione:noun",
-        "word": "sublimazione",
-        "pos": "noun",
-        "definition": "Il reindirizzamento di un impulso primitivo verso un'attività socialmente accettabile.",
-        "example": "L'arte è stata a lungo intesa come una forma di sublimazione.",
-        "transcription": "/sublimaˈtsjone/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🎨",
-        "derivatives": [
-          "sublimare (verb)"
-        ]
-      }
-    },
-    "2028-01-23": {
-      "A1": {
-        "id": "it:tazzina:noun",
-        "word": "tazzina",
-        "pos": "noun",
-        "definition": "Piccola tazza in ceramica usata per servire il caffè",
-        "example": "Bevo l'espresso in una tazzina calda.",
-        "transcription": "/tatˈtsi.na/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "☕"
-      },
-      "A2": {
-        "id": "it:tazza:noun",
-        "word": "tazza",
-        "pos": "noun",
-        "definition": "Il recipiente con il manico per bere tè o caffè.",
-        "example": "Bevo una tazza di tè.",
-        "transcription": "/ˈtat.tsa/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "☕"
-      },
-      "B1": {
-        "id": "it:antefatto:noun",
-        "word": "antefatto",
-        "pos": "noun",
-        "definition": "Ciò che è successo prima dell’inizio della storia principale.",
-        "example": "Nel primo capitolo l’autore racconta l’antefatto.",
-        "transcription": "/anteˈfatto/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "⏪"
-      },
-      "B2": {
-        "id": "it:incostanza:noun",
-        "word": "incostanza",
-        "pos": "noun",
-        "definition": "Mancanza di stabilità nei sentimenti e nei legami.",
-        "example": "La sua incostanza gli impedisce di costruire un futuro di coppia.",
-        "transcription": "/in.kosˈtan.t͡sa/",
-        "article": "l'",
-        "gender": "feminine",
-        "derivatives": [
-          "incostante (adjective)"
-        ]
-      },
-      "C1": {
-        "id": "it:enigma:noun",
-        "word": "enigma",
-        "pos": "noun",
-        "definition": "cosa difficile da capire o spiegare",
-        "example": "La scomparsa del documento resta un enigma.",
-        "transcription": "/eˈniɡma/",
-        "gender": "masculine",
-        "emoji": "❓"
-      },
-      "C2": {
-        "id": "it:reificazione:noun",
-        "word": "reificazione",
-        "pos": "noun",
-        "definition": "Il processo di trattare qualcosa di astratto come se fosse una cosa concreta e reale.",
-        "example": "La reificazione delle forze di mercato maschera le decisioni umane dietro di esse.",
-        "transcription": "/re.i.fi.katˈtsjo.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧱",
-        "derivatives": [
-          "reificare (verb)"
-        ]
-      }
-    },
-    "2028-01-24": {
-      "A1": {
-        "id": "it:albero:noun",
-        "word": "albero",
-        "pos": "noun",
-        "definition": "Pianta legnosa perenne dotata di tronco e chioma con foglie.",
-        "example": "Gli uccelli costruiscono i nidi sui rami dell'albero.",
-        "transcription": "/ˈal.be.ro/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🌳"
-      },
-      "A2": {
-        "id": "it:direzione:noun",
-        "word": "direzione",
-        "pos": "noun",
-        "definition": "La linea o il verso verso cui si muove una persona o veicolo.",
-        "example": "Chiedo informazioni per essere sicuro della direzione giusta.",
-        "transcription": "/di.retˈtsjoː.ne/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧭"
-      },
-      "B1": {
-        "id": "it:bugia:noun",
-        "word": "bugia",
-        "pos": "noun",
-        "definition": "Affermazione contraria alla verità detta consapevolmente.",
-        "example": "Dire bugie ai propri amici rovina i rapporti di fiducia.",
-        "transcription": "/buˈdʒiː.a/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🤥",
-        "antonyms": [
-          "verità"
-        ],
-        "synonyms": [
-          "falsità",
-          "menzogna"
-        ],
-        "derivatives": [
-          "bugiardo (noun)",
-          "bugiardo (adjective)"
-        ]
-      },
-      "B2": {
-        "id": "it:autonomia:noun",
-        "word": "autonomia",
-        "pos": "noun",
-        "definition": "Il diritto o la capacità di agire in modo indipendente.",
-        "example": "I dipendenti lavorano meglio quando hanno autonomia.",
-        "transcription": "/autonoˈmia/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🔓",
-        "derivatives": [
-          "autonomo (adjective)",
-          "autonomamente (adverb)"
-        ]
-      },
-      "C1": {
-        "id": "it:connotazione:noun",
-        "word": "connotazione",
-        "pos": "noun",
-        "definition": "significato aggiuntivo o sfumatura di una parola",
-        "example": "La parola “casa” ha una forte connotazione emotiva.",
-        "transcription": "/konnotatˈtsjone/",
-        "gender": "feminine",
-        "emoji": "💬"
-      },
-      "C2": {
-        "id": "it:apofenia:noun",
-        "word": "apofenia",
-        "pos": "noun",
-        "definition": "La tendenza a percepire connessioni significative tra cose non correlate.",
-        "example": "Il pensiero cospiratorio è alimentato dall'apofenia.",
-        "transcription": "/a.po.feˈni.a/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🕸️"
-      }
-    },
-    "2028-01-25": {
-      "A1": {
-        "id": "it:chilometro:noun",
-        "word": "chilometro",
-        "pos": "noun",
-        "definition": "Unità di misura pari a mille metri.",
-        "example": "Mancano cinque chilometri alla città.",
-        "transcription": "/kiˈlɔ.me.tro/",
+        "definition": "La situazione di un'azienda che non può pagare i debiti.",
+        "example": "Il fallimento ha causato la perdita di posti di lavoro.",
+        "transcription": "/falliˈmento/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🛣️"
-      },
-      "A2": {
-        "id": "it:gemello:noun",
-        "word": "gemello",
-        "pos": "noun",
-        "definition": "Uno dei due fratelli nati nello stesso parto.",
-        "example": "I gemelli vanno a scuola insieme.",
-        "transcription": "/dʒe.ˈmɛl.lo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "👬"
-      },
-      "B1": {
-        "id": "it:ritmo:noun",
-        "word": "ritmo",
-        "pos": "noun",
-        "definition": "La velocità con cui si svolge una storia.",
-        "example": "Il ritmo del racconto è lento.",
-        "transcription": "/ˈritmo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🥁"
-      },
-      "B2": {
-        "id": "it:piattaforma:noun",
-        "word": "piattaforma",
-        "pos": "noun",
-        "definition": "Servizio online che offre contenuti e strumenti agli utenti.",
-        "example": "La piattaforma permette di pubblicare video.",
-        "transcription": "/pjat.taˈfor.ma/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🌐"
-      },
-      "C1": {
-        "id": "it:retorica:noun",
-        "word": "retorica",
-        "pos": "noun",
-        "definition": "arte di parlare o scrivere in modo persuasivo",
-        "example": "Il discorso era pieno di retorica ma privo di proposte concrete.",
-        "transcription": "/reˈtɔrika/",
-        "gender": "feminine",
-        "emoji": "🎤"
-      },
-      "C2": {
-        "id": "it:paralepsis:noun",
-        "word": "paralepsis",
-        "pos": "noun",
-        "definition": "Un altro termine per apofasi.",
-        "example": "La retorica politica si affida spesso alla paralepsis.",
-        "transcription": "/pa.raˈlɛp.sis/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🙊"
-      }
-    },
-    "2028-01-26": {
-      "A1": {
-        "id": "it:olandese:noun",
-        "word": "olandese",
-        "pos": "noun",
-        "definition": "Persona dei Paesi Bassi.",
-        "example": "L'olandese va in bicicletta.",
-        "transcription": "/olanˈdeze/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🇳🇱"
-      },
-      "A2": {
-        "id": "it:straordinario:noun",
-        "word": "straordinario",
-        "pos": "noun",
-        "definition": "Lavoro svolto oltre l'orario normale di contratto.",
-        "example": "Questo mese ho fatto molte ore di straordinario in ufficio.",
-        "transcription": "/stra.or.diˈnaː.rjo/",
-        "article": "lo",
-        "gender": "masculine",
-        "emoji": "⏰"
-      },
-      "B1": {
-        "id": "it:effetto:noun",
-        "word": "effetto",
-        "pos": "noun",
-        "definition": "Conseguenza o fenomeno prodotto dall'azione di una causa.",
-        "example": "Questo farmaco ha un ottimo effetto sul dolore.",
-        "transcription": "/efˈfɛtto/",
-        "article": "l'",
-        "gender": "masculine"
-      },
-      "B2": {
-        "id": "it:brama:noun",
-        "word": "brama",
-        "pos": "noun",
-        "definition": "Desiderio ardente e insaziabile di qualcosa.",
-        "example": "La sua insaziabile brama di potere lo ha rovinato.",
-        "transcription": "/ˈbrama/",
-        "article": "la",
-        "gender": "feminine",
+        "emoji": "🏚️",
         "derivatives": [
-          "bramare (verb)"
-        ]
-      },
-      "C1": {
-        "id": "it:acquisizione:noun",
-        "word": "acquisizione",
-        "pos": "noun",
-        "definition": "processo di ottenere qualcosa; acquisto di un’azienda",
-        "example": "L’acquisizione della start-up è costata 4,2 miliardi di dollari.",
-        "transcription": "/akkwizitˈtsjone/",
-        "gender": "feminine",
-        "emoji": "🏷️"
-      },
-      "C2": {
-        "id": "it:teleologia:noun",
-        "word": "teleologia",
-        "pos": "noun",
-        "definition": "Lo studio filosofico della finalità o dell'orientamento a uno scopo nella natura o nella storia.",
-        "example": "Il suo argomento poggia su una visione teleologica del progresso umano.",
-        "transcription": "/teleoloˈd͡ʒia/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🎯",
-        "derivatives": [
-          "teleologico (adjective)"
-        ]
-      }
-    },
-    "2028-01-27": {
-      "A1": {
-        "id": "it:giacca:noun",
-        "word": "giacca",
-        "pos": "noun",
-        "definition": "Indumento con maniche che si indossa sopra la camicia.",
-        "example": "Metto una giacca elegante per andare al matrimonio.",
-        "transcription": "/ˈdʒak.ka/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧥"
-      },
-      "A2": {
-        "id": "it:pianeta:noun",
-        "word": "pianeta",
-        "pos": "noun",
-        "definition": "Corpo celeste che ruota attorno a una stella come la Terra.",
-        "example": "La Terra è il pianeta su cui viviamo tutti noi.",
-        "transcription": "/pjaˈneː.ta/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🪐"
-      },
-      "B1": {
-        "id": "it:biodiversita:noun",
-        "word": "biodiversità",
-        "pos": "noun",
-        "definition": "La varietà delle specie viventi in un ambiente.",
-        "example": "La foresta protegge la biodiversità.",
-        "transcription": "/biodiversiˈta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🦋"
-      },
-      "B2": {
-        "id": "it:notiziario:noun",
-        "word": "notiziario",
-        "pos": "noun",
-        "definition": "Il programma che presenta le notizie.",
-        "example": "Il notiziario è andato in onda alle otto.",
-        "transcription": "/notitˈtsjarjo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "📺",
-        "derivatives": [
-          "notizia (noun)"
-        ]
-      },
-      "C1": {
-        "id": "it:ontologia:noun",
-        "word": "ontologia",
-        "pos": "noun",
-        "definition": "la parte della metafisica che studia l'essere in quanto tale e la struttura della realtà",
-        "example": "L'ontologia indaga le categorie fondamentali dell'esistenza e dell'essere.",
-        "transcription": "/on.to.loˈdʒi.a/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🌌",
-        "synonyms": [
-          "metafisica dell'essere",
-          "teoria dell'essere"
-        ],
-        "derivatives": [
-          "ontologico (adjective)",
-          "ontologo (noun)"
-        ]
-      },
-      "C2": {
-        "id": "it:fenomenologia:noun",
-        "word": "fenomenologia",
-        "pos": "noun",
-        "definition": "lo studio filosofico delle strutture della coscienza e dei fenomeni dell'esperienza vissuta",
-        "example": "La fenomenologia descrive i vissuti di coscienza senza presupposti teorici dogmatici.",
-        "transcription": "/fe.no.me.no.loˈdʒi.a/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "👁️",
-        "synonyms": [
-          "analisi dell'esperienza vissuta"
-        ],
-        "derivatives": [
-          "fenomenologico (adjective)"
-        ]
-      }
-    },
-    "2028-01-28": {
-      "A1": {
-        "id": "it:pranzo:noun",
-        "word": "pranzo",
-        "pos": "noun",
-        "definition": "Il pasto principale del giorno consumato a metà giornata.",
-        "example": "Il pranzo della domenica in famiglia dura a lungo.",
-        "transcription": "/ˈpran.dzo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🍽️"
-      },
-      "A2": {
-        "id": "it:vitamina:noun",
-        "word": "vitamina",
-        "pos": "noun",
-        "definition": "Una sostanza naturale negli alimenti di cui il tuo corpo ha bisogno per stare in salute.",
-        "example": "Le arance contengono vitamina C.",
-        "transcription": "/vitaˈmina/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "💊"
-      },
-      "B1": {
-        "id": "it:rivista:noun",
-        "word": "rivista",
-        "pos": "noun",
-        "definition": "Pubblicazione periodica illustrata specializzata in un tema.",
-        "example": "Compro una rivista scientifica ogni mese in edicola.",
-        "transcription": "/riˈvis.ta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📰",
-        "synonyms": [
-          "periodico",
-          "magazine"
-        ],
-        "derivatives": [
-          "rivedere (verb)",
-          "revisione (noun)"
-        ]
-      },
-      "B2": {
-        "id": "it:dedizione:noun",
-        "word": "dedizione",
-        "pos": "noun",
-        "definition": "Costante e disinteressata consacrazione di sé a un dovere.",
-        "example": "Ha svolto l'incarico con totale dedizione al dovere.",
-        "transcription": "/deditˈtsjone/",
-        "article": "la",
-        "gender": "feminine",
-        "derivatives": [
-          "dedicarsi (verb)"
+          "fallire (verb)"
         ]
       },
       "C1": {
@@ -2207,67 +1753,66 @@
         ]
       },
       "C2": {
-        "id": "it:solipsismo:noun",
-        "word": "solipsismo",
+        "id": "it:sublimazione:noun",
+        "word": "sublimazione",
         "pos": "noun",
-        "definition": "la tesi filosofica secondo cui esiste unicamente la mente del soggetto e i suoi stati",
-        "example": "Il solipsismo rappresenta il limite estremo del soggettivismo epistemologico.",
-        "transcription": "/so.lipˈsi.smo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "👤",
-        "synonyms": [
-          "soggettivismo radicale"
-        ],
+        "definition": "Il reindirizzamento di un impulso primitivo verso un'attività socialmente accettabile.",
+        "example": "L'arte è stata a lungo intesa come una forma di sublimazione.",
+        "transcription": "/sublimaˈtsjone/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🎨",
         "derivatives": [
-          "solipsistico (adjective)"
+          "sublimare (verb)"
         ]
       }
     },
-    "2028-01-29": {
+    "2028-01-23": {
       "A1": {
-        "id": "it:borsa:noun",
-        "word": "borsa",
+        "id": "it:ciliegia:noun",
+        "word": "ciliegia",
         "pos": "noun",
-        "definition": "Accessorio in pelle o stoffa usato per contenere oggetti.",
-        "example": "Metti i libri dentro la borsa prima di uscire.",
-        "transcription": "/ˈbor.sa/",
+        "definition": "Un piccolo frutto rosso e tondo.",
+        "example": "Mangio una ciliegia.",
+        "transcription": "/tʃiˈljɛdʒa/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "👜"
+        "emoji": "🍒"
       },
       "A2": {
-        "id": "it:file:noun",
-        "word": "file",
+        "id": "it:tazza:noun",
+        "word": "tazza",
         "pos": "noun",
-        "definition": "Insieme di informazioni digitali salvato su un computer.",
-        "example": "Apro il file di lavoro per modificare il documento.",
-        "transcription": "/ˈfail/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "📁"
+        "definition": "Il recipiente con il manico per bere tè o caffè.",
+        "example": "Bevo una tazza di tè.",
+        "transcription": "/ˈtat.tsa/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "☕"
       },
       "B1": {
-        "id": "it:ostacolo:noun",
-        "word": "ostacolo",
+        "id": "it:rimedio:noun",
+        "word": "rimedio",
         "pos": "noun",
-        "definition": "Qualsiasi elemento che impedisce il libero svolgimento di un'azione.",
-        "example": "La burocrazia è un grave ostacolo allo sviluppo economico.",
-        "transcription": "/oˈstakolo/",
-        "article": "l'",
+        "definition": "Mezzo capace di curare un male o riparare a un errore.",
+        "example": "Non c'è ancora un rimedio efficace a questa malattia.",
+        "transcription": "/riˈmɛdjo/",
+        "article": "il",
         "gender": "masculine"
       },
       "B2": {
-        "id": "it:provvedimento:noun",
-        "word": "provvedimento",
+        "id": "it:integrazione:noun",
+        "word": "integrazione",
         "pos": "noun",
-        "definition": "Atto normativo o misura pratica disposta per risolvere un bisogno.",
-        "example": "Urgenti provvedimenti a tutela dei lavoratori esposti.",
-        "transcription": "/provvediˈmento/",
-        "article": "il",
-        "gender": "masculine",
+        "definition": "Il processo con cui una persona diventa parte di una comunità.",
+        "example": "L'integrazione degli immigrati richiede tempo.",
+        "transcription": "/in.te.ɡratˈtsjo.ne/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🤝",
         "derivatives": [
-          "provvedere (verb)"
+          "integrare (verb)",
+          "integrato (adjective)"
         ]
       },
       "C1": {
@@ -2295,6 +1840,509 @@
         ]
       },
       "C2": {
+        "id": "it:reificazione:noun",
+        "word": "reificazione",
+        "pos": "noun",
+        "definition": "Il processo di trattare qualcosa di astratto come se fosse una cosa concreta e reale.",
+        "example": "La reificazione delle forze di mercato maschera le decisioni umane dietro di esse.",
+        "transcription": "/re.i.fi.katˈtsjo.ne/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🧱",
+        "derivatives": [
+          "reificare (verb)"
+        ]
+      }
+    },
+    "2028-01-24": {
+      "A1": {
+        "id": "it:anno:noun",
+        "word": "anno",
+        "pos": "noun",
+        "definition": "Periodo di dodici mesi o trecentosessantacinque giorni.",
+        "example": "Un anno passa molto velocemente.",
+        "transcription": "/ˈan.no/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "🎆"
+      },
+      "A2": {
+        "id": "it:direzione:noun",
+        "word": "direzione",
+        "pos": "noun",
+        "definition": "La linea o il verso verso cui si muove una persona o veicolo.",
+        "example": "Chiedo informazioni per essere sicuro della direzione giusta.",
+        "transcription": "/di.retˈtsjoː.ne/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🧭"
+      },
+      "B1": {
+        "id": "it:folclore:noun",
+        "word": "folclore",
+        "pos": "noun",
+        "definition": "Insieme di canti, danze e leggende popolari tradizionali.",
+        "example": "I balli della festa rappresentano il folclore locale.",
+        "transcription": "/folˈklɔː.re/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🪕",
+        "synonyms": [
+          "tradizione popolare",
+          "folklore"
+        ],
+        "derivatives": [
+          "folcloristico (adjective)"
+        ]
+      },
+      "B2": {
+        "id": "it:analisi:noun",
+        "word": "analisi",
+        "pos": "noun",
+        "definition": "L'esame approfondito di un argomento.",
+        "example": "L'analisi dei dati ha dato risposte.",
+        "transcription": "/aˈna.li.zi/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🔍",
+        "derivatives": [
+          "analizzare (verb)",
+          "analitico (adjective)",
+          "analista (noun)"
+        ]
+      },
+      "C1": {
+        "id": "it:asserzione:noun",
+        "word": "asserzione",
+        "pos": "noun",
+        "definition": "Affermazione presentata come vera.",
+        "example": "Il ministro ha respinto tutte le asserzioni sulla corruzione.",
+        "transcription": "/as.serˈtsjo.ne/",
+        "article": "l'",
+        "gender": "feminine"
+      },
+      "C2": {
+        "id": "it:apofenia:noun",
+        "word": "apofenia",
+        "pos": "noun",
+        "definition": "La tendenza a percepire connessioni significative tra cose non correlate.",
+        "example": "Il pensiero cospiratorio è alimentato dall'apofenia.",
+        "transcription": "/a.po.feˈni.a/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🕸️"
+      }
+    },
+    "2028-01-25": {
+      "A1": {
+        "id": "it:carta:noun",
+        "word": "carta",
+        "pos": "noun",
+        "definition": "Materiale sottile ricavato da fibre vegetali per scrivere.",
+        "example": "Prendo un foglio di carta bianca per scrivere una nota.",
+        "transcription": "/ˈkar.ta/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📄"
+      },
+      "A2": {
+        "id": "it:gemello:noun",
+        "word": "gemello",
+        "pos": "noun",
+        "definition": "Uno dei due fratelli nati nello stesso parto.",
+        "example": "I gemelli vanno a scuola insieme.",
+        "transcription": "/dʒe.ˈmɛl.lo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "👬"
+      },
+      "B1": {
+        "id": "it:attico:noun",
+        "word": "attico",
+        "pos": "noun",
+        "definition": "Appartamento all'ultimo piano di un edificio.",
+        "example": "L'attico ha una grande terrazza.",
+        "transcription": "/ˈattiko/",
+        "article": "l'",
+        "gender": "masculine"
+      },
+      "B2": {
+        "id": "it:iniziativa:noun",
+        "word": "iniziativa",
+        "pos": "noun",
+        "definition": "Azione o progetto organizzato per raggiungere uno scopo.",
+        "example": "L'iniziativa culturale ha attirato molti visitatori.",
+        "transcription": "/i.ni.tsjaˈti.va/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "💡",
+        "derivatives": [
+          "iniziare (verb)",
+          "iniziale (adjective)",
+          "iniziatore (noun)"
+        ]
+      },
+      "C1": {
+        "id": "it:epistemologia:noun",
+        "word": "epistemologia",
+        "pos": "noun",
+        "definition": "la branca della filosofia che studia la natura, i metodi e i limiti della conoscenza",
+        "example": "L'epistemologia moderna analizza le condizioni di validità della conoscenza scientifica.",
+        "transcription": "/e.pi.ste.mo.loˈdʒi.a/",
+        "article": "l'",
+        "gender": "feminine",
+        "synonyms": [
+          "teoria della conoscenza",
+          "gnoseologia"
+        ],
+        "derivatives": [
+          "epistemologico (adjective)",
+          "epistemologo (noun)"
+        ]
+      },
+      "C2": {
+        "id": "it:paralepsis:noun",
+        "word": "paralepsis",
+        "pos": "noun",
+        "definition": "Un altro termine per apofasi.",
+        "example": "La retorica politica si affida spesso alla paralepsis.",
+        "transcription": "/pa.raˈlɛp.sis/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🙊"
+      }
+    },
+    "2028-01-26": {
+      "A1": {
+        "id": "it:ricevuta:noun",
+        "word": "ricevuta",
+        "pos": "noun",
+        "definition": "Foglio che prova il pagamento.",
+        "example": "La ricevuta prova che hai pagato.",
+        "transcription": "/ri.tʃeˈvu.ta/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📄"
+      },
+      "A2": {
+        "id": "it:straordinario:noun",
+        "word": "straordinario",
+        "pos": "noun",
+        "definition": "Lavoro svolto oltre l'orario normale di contratto.",
+        "example": "Questo mese ho fatto molte ore di straordinario in ufficio.",
+        "transcription": "/stra.or.diˈnaː.rjo/",
+        "article": "lo",
+        "gender": "masculine",
+        "emoji": "⏰"
+      },
+      "B1": {
+        "id": "it:pubblico:noun",
+        "word": "pubblico",
+        "pos": "noun",
+        "definition": "Insieme degli spettatori o lettori d'un mezzo di comunicazione.",
+        "example": "Il pubblico in sala ha applaudito l'attore al teatro.",
+        "transcription": "/ˈpub.bli.ko/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "👥",
+        "synonyms": [
+          "spettatori"
+        ],
+        "derivatives": [
+          "pubblicare (verb)",
+          "pubblicità (noun)"
+        ]
+      },
+      "B2": {
+        "id": "it:tassazione:noun",
+        "word": "tassazione",
+        "pos": "noun",
+        "definition": "Il sistema di raccolta delle imposte.",
+        "example": "La tassazione colpisce i redditi.",
+        "transcription": "/tassatˈtsjone/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🧾",
+        "derivatives": [
+          "tassare (verb)",
+          "tassa (noun)"
+        ]
+      },
+      "C1": {
+        "id": "it:firewall:noun",
+        "word": "firewall",
+        "pos": "noun",
+        "definition": "un sistema di sicurezza di rete che controlla il traffico in entrata e in uscita",
+        "example": "Il firewall aziendale impedisce gli accessi esterni non autorizzati.",
+        "transcription": "/ˈfajr.wɔl/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🛡️",
+        "synonyms": [
+          "parete divisoria di sicurezza"
+        ]
+      },
+      "C2": {
+        "id": "it:teleologia:noun",
+        "word": "teleologia",
+        "pos": "noun",
+        "definition": "Lo studio filosofico della finalità o dell'orientamento a uno scopo nella natura o nella storia.",
+        "example": "Il suo argomento poggia su una visione teleologica del progresso umano.",
+        "transcription": "/teleoloˈd͡ʒia/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🎯",
+        "derivatives": [
+          "teleologico (adjective)"
+        ]
+      }
+    },
+    "2028-01-27": {
+      "A1": {
+        "id": "it:cugino:noun",
+        "word": "cugino",
+        "pos": "noun",
+        "definition": "Il figlio dello zio o della zia.",
+        "example": "Mio cugino gioca a calcio nella stessa squadra con me.",
+        "transcription": "/kuˈdʒiː.no/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "👦",
+        "antonyms": [
+          "cugina"
+        ]
+      },
+      "A2": {
+        "id": "it:pianeta:noun",
+        "word": "pianeta",
+        "pos": "noun",
+        "definition": "Corpo celeste che ruota attorno a una stella come la Terra.",
+        "example": "La Terra è il pianeta su cui viviamo tutti noi.",
+        "transcription": "/pjaˈneː.ta/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🪐"
+      },
+      "B1": {
+        "id": "it:matrimonio:noun",
+        "word": "matrimonio",
+        "pos": "noun",
+        "definition": "Unione solenne civile o religiosa tra due coniugi.",
+        "example": "Festeggiano dieci anni di matrimonio felice a Roma.",
+        "transcription": "/ma.triˈmɔː.njo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "💒",
+        "antonyms": [
+          "divorzio"
+        ],
+        "synonyms": [
+          "unione",
+          "nozze"
+        ],
+        "derivatives": [
+          "sposarsi (verb)",
+          "matrimoniale (adjective)"
+        ]
+      },
+      "B2": {
+        "id": "it:propaganda:noun",
+        "word": "propaganda",
+        "pos": "noun",
+        "definition": "La diffusione di idee per influenzare l'opinione pubblica.",
+        "example": "La propaganda distorce la verità.",
+        "transcription": "/pro.paˈɡan.da/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📢",
+        "derivatives": [
+          "propagandare (verb)",
+          "propagandistico (adjective)"
+        ]
+      },
+      "C1": {
+        "id": "it:gastronomia:noun",
+        "word": "gastronomia",
+        "pos": "noun",
+        "definition": "L'arte della buona cucina.",
+        "example": "La gastronomia italiana è eccellente.",
+        "transcription": "/ɡastronoˈmia/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🍽️",
+        "derivatives": [
+          "gastronomico (adjective)",
+          "gastronomo (noun)"
+        ]
+      },
+      "C2": {
+        "id": "it:fenomenologia:noun",
+        "word": "fenomenologia",
+        "pos": "noun",
+        "definition": "lo studio filosofico delle strutture della coscienza e dei fenomeni dell'esperienza vissuta",
+        "example": "La fenomenologia descrive i vissuti di coscienza senza presupposti teorici dogmatici.",
+        "transcription": "/fe.no.me.no.loˈdʒi.a/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "👁️",
+        "synonyms": [
+          "analisi dell'esperienza vissuta"
+        ],
+        "derivatives": [
+          "fenomenologico (adjective)"
+        ]
+      }
+    },
+    "2028-01-28": {
+      "A1": {
+        "id": "it:sonno:noun",
+        "word": "sonno",
+        "pos": "noun",
+        "definition": "Bisogno naturale di riposo che il corpo avverte ogni notte.",
+        "example": "Dopo una lunga giornata ho molto sonno.",
+        "transcription": "/ˈsɔnno/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "😴"
+      },
+      "A2": {
+        "id": "it:vitamina:noun",
+        "word": "vitamina",
+        "pos": "noun",
+        "definition": "Una sostanza naturale negli alimenti di cui il tuo corpo ha bisogno per stare in salute.",
+        "example": "Le arance contengono vitamina C.",
+        "transcription": "/vitaˈmina/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "💊"
+      },
+      "B1": {
+        "id": "it:territorio:noun",
+        "word": "territorio",
+        "pos": "noun",
+        "definition": "Una zona di terra con le sue caratteristiche.",
+        "example": "Il territorio è ricco di boschi.",
+        "transcription": "/terriˈtɔrjo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🌍"
+      },
+      "B2": {
+        "id": "it:premessa:noun",
+        "word": "premessa",
+        "pos": "noun",
+        "definition": "L'affermazione da cui parte un ragionamento.",
+        "example": "La premessa del ragionamento è solida.",
+        "transcription": "/preˈmessa/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📌",
+        "derivatives": [
+          "premettere (verb)"
+        ]
+      },
+      "C1": {
+        "id": "it:telelavoro:noun",
+        "word": "telelavoro",
+        "pos": "noun",
+        "definition": "Lavoro svolto a distanza, solitamente da casa.",
+        "example": "Il telelavoro è aumentato molto.",
+        "transcription": "/telelaˈvoro/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🏠",
+        "derivatives": [
+          "telelavorare (verb)",
+          "telelavoratore (noun)"
+        ]
+      },
+      "C2": {
+        "id": "it:solipsismo:noun",
+        "word": "solipsismo",
+        "pos": "noun",
+        "definition": "la tesi filosofica secondo cui esiste unicamente la mente del soggetto e i suoi stati",
+        "example": "Il solipsismo rappresenta il limite estremo del soggettivismo epistemologico.",
+        "transcription": "/so.lipˈsi.smo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "👤",
+        "synonyms": [
+          "soggettivismo radicale"
+        ],
+        "derivatives": [
+          "solipsistico (adjective)"
+        ]
+      }
+    },
+    "2028-01-29": {
+      "A1": {
+        "id": "it:maglione:noun",
+        "word": "maglione",
+        "pos": "noun",
+        "definition": "Indumento di lana caldo a maniche lunghe.",
+        "example": "Mamma mi ha regalato un maglione di lana molto caldo.",
+        "transcription": "/maʎˈʎo.ne/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🧶"
+      },
+      "A2": {
+        "id": "it:file:noun",
+        "word": "file",
+        "pos": "noun",
+        "definition": "Insieme di informazioni digitali salvato su un computer.",
+        "example": "Apro il file di lavoro per modificare il documento.",
+        "transcription": "/ˈfail/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "📁"
+      },
+      "B1": {
+        "id": "it:scavo:noun",
+        "word": "scavo",
+        "pos": "noun",
+        "definition": "Il lavoro per portare alla luce resti antichi.",
+        "example": "Gli scavi hanno trovato un mosaico.",
+        "transcription": "/ˈskavo/",
+        "article": "lo",
+        "gender": "masculine",
+        "emoji": "⛏️"
+      },
+      "B2": {
+        "id": "it:imprenditorialita:noun",
+        "word": "imprenditorialità",
+        "pos": "noun",
+        "definition": "L'attività di avviare e gestire un'azienda.",
+        "example": "L'imprenditorialità richiede assunzione di rischi e creatività.",
+        "transcription": "/im.pren.di.to.rja.liˈta/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "💡",
+        "derivatives": [
+          "imprenditore (noun)",
+          "imprenditoriale (adjective)"
+        ]
+      },
+      "C1": {
+        "id": "it:algoritmo:noun",
+        "word": "algoritmo",
+        "pos": "noun",
+        "definition": "Una sequenza finita di istruzioni per risolvere un problema o eseguire un calcolo.",
+        "example": "L'algoritmo di ricerca seleziona i contenuti in base alla rilevanza.",
+        "transcription": "/al.ɡoˈrit.mo/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "💻",
+        "synonyms": [
+          "procedura",
+          "routine"
+        ],
+        "derivatives": [
+          "algoritmico (adjective)",
+          "algoritmicamente (adverb)"
+        ]
+      },
+      "C2": {
         "id": "it:jouissance:noun",
         "word": "jouissance",
         "pos": "noun",
@@ -2308,18 +2356,15 @@
     },
     "2028-01-30": {
       "A1": {
-        "id": "it:ovest:noun",
-        "word": "ovest",
+        "id": "it:tedesca:noun",
+        "word": "tedesca",
         "pos": "noun",
-        "definition": "Punto cardinale in cui tramonta il sole la sera.",
-        "example": "Guardo il tramonto verso ovest sul mare.",
-        "transcription": "/ˈɔ.vest/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🧭",
-        "antonyms": [
-          "est"
-        ]
+        "definition": "Donna della Germania.",
+        "example": "La tedesca parla italiano.",
+        "transcription": "/teˈdeska/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🇩🇪"
       },
       "A2": {
         "id": "it:anello:noun",
@@ -2333,51 +2378,58 @@
         "emoji": "💍"
       },
       "B1": {
-        "id": "it:evoluzione:noun",
-        "word": "evoluzione",
+        "id": "it:atomo:noun",
+        "word": "atomo",
         "pos": "noun",
-        "definition": "Cambiamento graduale delle specie viventi nel tempo.",
-        "example": "La teoria dell'evoluzione spiega la diversità delle specie.",
-        "transcription": "/e.vo.lutˈtsjoː.ne/",
+        "definition": "La più piccola particella di un elemento chimico.",
+        "example": "Tutta la materia dell'universo è formata da atomi.",
+        "transcription": "/ˈaː.to.mo/",
         "article": "l'",
-        "gender": "feminine",
-        "emoji": "🧬",
+        "gender": "masculine",
+        "emoji": "⚛️",
         "synonyms": [
-          "trasformazione",
-          "sviluppo biologico"
+          "particella elementare"
         ],
         "derivatives": [
-          "evolvere (verb)",
-          "evolutivo (adjective)"
+          "atomico (adjective)"
         ]
       },
       "B2": {
-        "id": "it:esitazione:noun",
-        "word": "esitazione",
+        "id": "it:alimentazione:noun",
+        "word": "alimentazione",
         "pos": "noun",
-        "definition": "Trattenimento dubbioso prima di compiere una scelta.",
-        "example": "Ha mostrato un attimo di esitazione a firmare il contratto.",
-        "transcription": "/ezitaˈtsjone/",
+        "definition": "Insieme delle abitudini e dei cibi di una persona.",
+        "example": "Una buona alimentazione aiuta la salute.",
+        "transcription": "/a.li.men.tatˈtsjo.ne/",
         "article": "l'",
         "gender": "feminine",
+        "emoji": "🍎",
         "derivatives": [
-          "esitare (verb)"
+          "alimentare (verb)",
+          "alimentato (adjective)"
         ]
       },
       "C1": {
-        "id": "it:climatizzazione:noun",
-        "word": "climatizzazione",
+        "id": "it:automazione:noun",
+        "word": "automazione",
         "pos": "noun",
-        "definition": "Regolazione della temperatura in un ambiente.",
-        "example": "La climatizzazione è accesa.",
-        "transcription": "/klimatiddzatˈtsjone/",
-        "article": "la",
+        "definition": "l'applicazione di sistemi informatici o meccanici per svolgere compiti in modo automatico",
+        "example": "L'automazione industriale ha ottimizzato i tempi di produzione.",
+        "transcription": "/au.to.mat.tsiˈo.ne/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "❄️",
+        "emoji": "⚙️",
+        "antonyms": [
+          "lavoro manuale"
+        ],
+        "synonyms": [
+          "robotizzazione",
+          "informatizzazione"
+        ],
         "derivatives": [
-          "climatizzare (verb)",
-          "climatizzato (adjective)",
-          "climatizzatore (noun)"
+          "automatizzare (verb)",
+          "automatico (adjective)",
+          "automaticamente (adverb)"
         ]
       },
       "C2": {
@@ -2397,15 +2449,15 @@
     },
     "2028-01-31": {
       "A1": {
-        "id": "it:quaderno:noun",
-        "word": "quaderno",
+        "id": "it:frutta:noun",
+        "word": "frutta",
         "pos": "noun",
-        "definition": "Fascicolo di fogli bianchi o a righe per prendere appunti.",
-        "example": "Scrivo gli esercizi d'italiano sul quaderno di scuola.",
-        "transcription": "/kwaˈder.no/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "📓"
+        "definition": "Insieme dei frutti commestibili delle piante.",
+        "example": "La frutta di stagione è ricca di vitamine e acqua.",
+        "transcription": "/ˈfrut.ta/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🍎"
       },
       "A2": {
         "id": "it:governo:noun",
@@ -2419,58 +2471,53 @@
         "emoji": "🏛️"
       },
       "B1": {
-        "id": "it:teoria:noun",
-        "word": "teoria",
+        "id": "it:malattia:noun",
+        "word": "malattia",
         "pos": "noun",
-        "definition": "Insieme di principi sistematici che spiegano la realtà.",
-        "example": "La teoria della relatività ha rivoluzionato la fisica moderna.",
-        "transcription": "/te.oˈriː.a/",
+        "definition": "Alterazione della salute fisica o mentale dell'organismo.",
+        "example": "Il medico cura la malattia con i farmaci adatti.",
+        "transcription": "/ma.latˈtiː.a/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "📚",
+        "emoji": "🤒",
         "antonyms": [
-          "pratica"
+          "salute"
         ],
         "synonyms": [
-          "ipotesi",
-          "modello"
+          "infezione",
+          "patologia"
         ],
         "derivatives": [
-          "teorico (adjective)",
-          "teoricamente (adverb)",
-          "teorizzare (verb)"
+          "malato (adjective)",
+          "male (noun)"
         ]
       },
       "B2": {
-        "id": "it:aviazione:noun",
-        "word": "aviazione",
+        "id": "it:incostanza:noun",
+        "word": "incostanza",
         "pos": "noun",
-        "definition": "Insieme delle attività legate al volo degli aerei.",
-        "example": "L'aviazione civile collega le grandi città.",
-        "transcription": "/a.vjaˈtsjo.ne/",
+        "definition": "Mancanza di stabilità nei sentimenti e nei legami.",
+        "example": "La sua incostanza gli impedisce di costruire un futuro di coppia.",
+        "transcription": "/in.kosˈtan.t͡sa/",
         "article": "l'",
         "gender": "feminine",
-        "emoji": "✈️",
         "derivatives": [
-          "aviatore (noun)"
+          "incostante (adjective)"
         ]
       },
       "C1": {
-        "id": "it:epistemologia:noun",
-        "word": "epistemologia",
+        "id": "it:malware:noun",
+        "word": "malware",
         "pos": "noun",
-        "definition": "la branca della filosofia che studia la natura, i metodi e i limiti della conoscenza",
-        "example": "L'epistemologia moderna analizza le condizioni di validità della conoscenza scientifica.",
-        "transcription": "/e.pi.ste.mo.loˈdʒi.a/",
-        "article": "l'",
-        "gender": "feminine",
+        "definition": "un software dannoso creato per danneggiare un dispositivo o rubare informazioni",
+        "example": "L'antivirus ha bloccato il malware prima che infettasse il sistema.",
+        "transcription": "/ˈmal.vɛr/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🦠",
         "synonyms": [
-          "teoria della conoscenza",
-          "gnoseologia"
-        ],
-        "derivatives": [
-          "epistemologico (adjective)",
-          "epistemologo (noun)"
+          "virus informatico",
+          "programma malevolo"
         ]
       },
       "C2": {

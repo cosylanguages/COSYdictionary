@@ -95,13 +95,15 @@
     },
     "2026-11-02": {
       "A1": {
-        "id": "it:attivo:adjective",
-        "word": "attivo",
-        "pos": "adjective",
-        "definition": "Operoso; che agisce.",
-        "example": "Mio nonno è ancora molto attivo.",
-        "transcription": "/atˈtivo/",
-        "emoji": "🏃"
+        "id": "it:vacanza:noun",
+        "word": "vacanza",
+        "pos": "noun",
+        "definition": "Periodo di riposo dal lavoro o dagli studi.",
+        "example": "Andiamo in vacanza al mare per due settimane in luglio.",
+        "transcription": "/vaˈkan.tsa/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🏖️"
       },
       "A2": {
         "id": "it:contratto:noun",
@@ -188,15 +190,15 @@
     },
     "2026-11-03": {
       "A1": {
-        "id": "it:infermiere:noun",
-        "word": "infermiere",
+        "id": "it:legno:noun",
+        "word": "legno",
         "pos": "noun",
-        "definition": "Operatore sanitario che assiste i malati in ospedale.",
-        "example": "L'infermiere aiuta i pazienti con tanta cura e pazienza.",
-        "transcription": "/in.ferˈmjɛː.re/",
-        "article": "l'",
+        "definition": "Materiale naturale resistente ricavato dagli alberi",
+        "example": "La sedia della cucina e di legno.",
+        "transcription": "/ˈleɲ.ɲo/",
+        "article": "il",
         "gender": "masculine",
-        "emoji": "🧑‍⚕️"
+        "emoji": "🪵"
       },
       "A2": {
         "id": "it:fulmine:noun",
@@ -379,13 +381,16 @@
     },
     "2026-11-05": {
       "A1": {
-        "id": "it:preferito:adjective",
-        "word": "preferito",
-        "pos": "adjective",
-        "definition": "Scelto tra gli altri per predilezione.",
-        "example": "Il mio colore preferito è il blu.",
-        "transcription": "/prefeˈrito/",
-        "emoji": "⭐"
+        "id": "it:mai:adverb",
+        "word": "mai",
+        "pos": "adverb",
+        "definition": "In nessun momento o occasione.",
+        "example": "Non arrivo mai in ritardo agli appuntamenti.",
+        "transcription": "/ˈma.i/",
+        "emoji": "🚫",
+        "antonyms": [
+          "sempre"
+        ]
       },
       "A2": {
         "id": "it:saldi:noun",
@@ -474,15 +479,15 @@
     },
     "2026-11-06": {
       "A1": {
-        "id": "it:altezza:noun",
-        "word": "altezza",
+        "id": "it:persona:noun",
+        "word": "persona",
         "pos": "noun",
-        "definition": "Misura verticale dalla base alla cima.",
-        "example": "L'altezza della stanza è tre metri.",
-        "transcription": "/alˈtet.tsa/",
-        "article": "l'",
+        "definition": "Essere umano.",
+        "example": "Questa persona è gentile.",
+        "transcription": "/perˈso.na/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "📐"
+        "emoji": "👤"
       },
       "A2": {
         "id": "it:architetto:noun",
@@ -556,15 +561,15 @@
     },
     "2026-11-07": {
       "A1": {
-        "id": "it:strada-modo:noun",
-        "word": "strada",
+        "id": "it:spalla:noun",
+        "word": "spalla",
         "pos": "noun",
-        "definition": "Percorso da seguire per giungere a destinazione.",
-        "example": "Chiedo indicazioni per trovare la strada giusta.",
-        "transcription": "/ˈstraː.da/",
+        "definition": "Parte del corpo tra il collo e l'inizio del braccio.",
+        "example": "Porto lo zaino di scuola su una spalla.",
+        "transcription": "/ˈspal.la/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🛣️"
+        "emoji": "🤷"
       },
       "A2": {
         "id": "it:quindi:adverb",
@@ -694,20 +699,14 @@
         ]
       },
       "C1": {
-        "id": "it:climatizzazione:noun",
-        "word": "climatizzazione",
+        "id": "it:anomalia:noun",
+        "word": "anomalia",
         "pos": "noun",
-        "definition": "Regolazione della temperatura in un ambiente.",
-        "example": "La climatizzazione è accesa.",
-        "transcription": "/klimatiddzatˈtsjone/",
-        "article": "la",
+        "definition": "cosa diversa da ciò che è normale o atteso",
+        "example": "Il picco di temperatura a febbraio è stato un’anomalia statistica.",
+        "transcription": "/anomaˈlia/",
         "gender": "feminine",
-        "emoji": "❄️",
-        "derivatives": [
-          "climatizzare (verb)",
-          "climatizzato (adjective)",
-          "climatizzatore (noun)"
-        ]
+        "emoji": "📊"
       },
       "C2": {
         "id": "it:elusivo:adjective",
@@ -814,15 +813,15 @@
     },
     "2026-11-10": {
       "A1": {
-        "id": "it:bocca:noun",
-        "word": "bocca",
+        "id": "it:festa:noun",
+        "word": "festa",
         "pos": "noun",
-        "definition": "Apertura del viso usata per mangiare e parlare.",
-        "example": "Apro la bocca per mangiare un pezzo di torta.",
-        "transcription": "/ˈbok.ka/",
+        "definition": "Ricorrenza o ritrovo lieto per celebrare un evento.",
+        "example": "Ci divertiamo molto alla festa di laurea del nostro amico.",
+        "transcription": "/ˈfɛs.ta/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "👄"
+        "emoji": "🎉"
       },
       "A2": {
         "id": "it:certo:adjective",
@@ -902,15 +901,18 @@
     },
     "2026-11-11": {
       "A1": {
-        "id": "it:scrittore:noun",
-        "word": "scrittore",
+        "id": "it:ragazzo:noun",
+        "word": "ragazzo",
         "pos": "noun",
-        "definition": "Una persona che scrive libri o articoli.",
-        "example": "Il mio scrittore preferito è Dante.",
-        "transcription": "/skritˈtore/",
-        "article": "lo",
+        "definition": "Giovane uomo.",
+        "example": "Il ragazzo gioca a calcio.",
+        "transcription": "/raˈgat.tso/",
+        "article": "il",
         "gender": "masculine",
-        "emoji": "✍️"
+        "emoji": "👦",
+        "antonyms": [
+          "ragazza"
+        ]
       },
       "A2": {
         "id": "it:libero:adjective",
@@ -1086,16 +1088,15 @@
     },
     "2026-11-13": {
       "A1": {
-        "id": "it:ricco:adjective",
-        "word": "ricco",
-        "pos": "adjective",
-        "definition": "Che possiede molti beni o denaro.",
-        "example": "Quel signore ricco possiede molte case.",
-        "transcription": "/ˈrik.ko/",
-        "emoji": "💰",
-        "antonyms": [
-          "povero"
-        ]
+        "id": "it:cerchio:noun",
+        "word": "cerchio",
+        "pos": "noun",
+        "definition": "Una forma perfettamente rotonda.",
+        "example": "Disegna un cerchio sul foglio.",
+        "transcription": "/ˈtʃerkjo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "⭕"
       },
       "A2": {
         "id": "it:serio:adjective",
@@ -1174,15 +1175,16 @@
     },
     "2026-11-14": {
       "A1": {
-        "id": "it:sacchetto:noun",
-        "word": "sacchetto",
-        "pos": "noun",
-        "definition": "Busta di carta o plastica per la spesa",
-        "example": "Metto il pane nel sacchetto spesa.",
-        "transcription": "/sakˈket.to/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🛍️"
+        "id": "it:piu:adverb",
+        "word": "più",
+        "pos": "adverb",
+        "definition": "In quantità o misura maggiore rispetto a prima.",
+        "example": "Desidero imparare più parole d'italiano ogni giorno.",
+        "transcription": "/pju/",
+        "emoji": "➕",
+        "antonyms": [
+          "meno"
+        ]
       },
       "A2": {
         "id": "it:foglia:noun",
@@ -1268,15 +1270,15 @@
     },
     "2026-11-15": {
       "A1": {
-        "id": "it:menu:noun",
-        "word": "menù",
+        "id": "it:signorina:noun",
+        "word": "signorina",
         "pos": "noun",
-        "definition": "Elenco dei cibi e bevande serviti in un ristorante.",
-        "example": "Chiedo il menù al cameriere per scegliere il primo.",
-        "transcription": "/meˈnu/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "📜"
+        "definition": "Donna giovane non sposata.",
+        "example": "La signorina lavora qui.",
+        "transcription": "/si.ɲoˈri.na/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "👧"
       },
       "A2": {
         "id": "it:precedente:adjective",
@@ -1359,14 +1361,14 @@
     },
     "2026-11-16": {
       "A1": {
-        "id": "it:pittura:noun",
-        "word": "pittura",
+        "id": "it:colore:noun",
+        "word": "colore",
         "pos": "noun",
-        "definition": "Arte di dipingere quadri con colori.",
-        "example": "La pittura è il mio hobby preferito.",
-        "transcription": "/pitˈtu.ra/",
-        "article": "la",
-        "gender": "feminine",
+        "definition": "Il rosso, il blu e il verde sono esempi.",
+        "example": "Di che colore è la sua macchina?",
+        "transcription": "/koˈloː.re/",
+        "article": "il",
+        "gender": "masculine",
         "emoji": "🎨"
       },
       "A2": {
@@ -1447,13 +1449,13 @@
     },
     "2026-11-17": {
       "A1": {
-        "id": "it:rotondo:adjective",
-        "word": "rotondo",
+        "id": "it:dorato:adjective",
+        "word": "dorato",
         "pos": "adjective",
-        "definition": "Che ha forma circolare o sferica.",
-        "example": "Il tavolo è rotondo.",
-        "transcription": "/roˈtondo/",
-        "emoji": "⭕"
+        "definition": "Come un metallo giallo e caro.",
+        "example": "Il bordo è dorato.",
+        "transcription": "/doˈraː.to/",
+        "emoji": "🥇"
       },
       "A2": {
         "id": "it:temperatura:noun",
@@ -1530,16 +1532,13 @@
     },
     "2026-11-18": {
       "A1": {
-        "id": "it:sbagliato:adjective",
-        "word": "sbagliato",
+        "id": "it:rosso:adjective",
+        "word": "rosso",
         "pos": "adjective",
-        "definition": "Errato, che presenta errori rispetto alla norma.",
-        "example": "Hai dato una risposta sbagliata all'esercizio.",
-        "transcription": "/zbaˈʎaː.to/",
-        "emoji": "❌",
-        "antonyms": [
-          "corretto"
-        ]
+        "definition": "Come il sangue o il pomodoro.",
+        "example": "Il mio zaino è rosso.",
+        "transcription": "/ˈros.so/",
+        "emoji": "🔴"
       },
       "A2": {
         "id": "it:piovoso:adjective",
@@ -1624,15 +1623,16 @@
     },
     "2026-11-19": {
       "A1": {
-        "id": "it:carta:noun",
-        "word": "carta",
-        "pos": "noun",
-        "definition": "Materiale sottile ricavato da fibre vegetali per scrivere.",
-        "example": "Prendo un foglio di carta bianca per scrivere una nota.",
-        "transcription": "/ˈkar.ta/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📄"
+        "id": "it:spesso:adverb",
+        "word": "spesso",
+        "pos": "adverb",
+        "definition": "Molte volte, con grande frequenza temporale.",
+        "example": "Vado spesso al parco per fare una passeggiata.",
+        "transcription": "/ˈspes.so/",
+        "emoji": "🔄",
+        "antonyms": [
+          "raramente"
+        ]
       },
       "A2": {
         "id": "it:fotocamera:noun",
@@ -1723,16 +1723,13 @@
     },
     "2026-11-20": {
       "A1": {
-        "id": "it:possibile:adjective",
-        "word": "possibile",
+        "id": "it:giallo:adjective",
+        "word": "giallo",
         "pos": "adjective",
-        "definition": "Che può accadere o essere realizzato.",
-        "example": "È possibile arrivare in orario con il treno.",
-        "transcription": "/posˈsiː.bi.le/",
-        "emoji": "👌",
-        "antonyms": [
-          "impossibile"
-        ]
+        "definition": "Come una banana o il sole.",
+        "example": "Il taxi è giallo.",
+        "transcription": "/ˈdʒal.lo/",
+        "emoji": "🟡"
       },
       "A2": {
         "id": "it:incinta:adjective",
@@ -1809,13 +1806,15 @@
     },
     "2026-11-21": {
       "A1": {
-        "id": "it:codardo:adjective",
-        "word": "codardo",
-        "pos": "adjective",
-        "definition": "Privo di coraggio; vile.",
-        "example": "Non essere codardo!",
-        "transcription": "/koˈdardo/",
-        "emoji": "🐭"
+        "id": "it:regalo:noun",
+        "word": "regalo",
+        "pos": "noun",
+        "definition": "Donativo offerto a qualcuno per affetto o festa.",
+        "example": "Porto un bellissimo regalo alla festa di compleanno.",
+        "transcription": "/reˈɡaː.lo/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🎁"
       },
       "A2": {
         "id": "it:peggiore:adjective",
@@ -1888,15 +1887,15 @@
     },
     "2026-11-22": {
       "A1": {
-        "id": "it:calcio:noun",
-        "word": "calcio",
+        "id": "it:naso:noun",
+        "word": "naso",
         "pos": "noun",
-        "definition": "Sport di squadra in cui si gioca con una palla.",
-        "example": "Giochiamo a calcio.",
-        "transcription": "/ˈkal.tʃo/",
+        "definition": "Organo dell'olfatto al centro del viso.",
+        "example": "Sento un profumo delizioso con il naso.",
+        "transcription": "/ˈnaː.zo/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "⚽"
+        "emoji": "👃"
       },
       "A2": {
         "id": "it:utile:adjective",
@@ -1992,15 +1991,15 @@
     },
     "2026-11-23": {
       "A1": {
-        "id": "it:maiale:noun",
-        "word": "maiale",
+        "id": "it:mondo:noun",
+        "word": "mondo",
         "pos": "noun",
-        "definition": "Animale domestico allevato in fattoria per la sua carne.",
-        "example": "I maiali vivono nella stalla della fattoria.",
-        "transcription": "/maˈjaː.le/",
+        "definition": "Pianeta Terra e l'insieme di tutti i suoi abitanti.",
+        "example": "Ci sono molte culture affascinanti nel mondo.",
+        "transcription": "/ˈmon.do/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🐷"
+        "emoji": "🌍"
       },
       "A2": {
         "id": "it:capo:noun",
@@ -2175,13 +2174,13 @@
     },
     "2026-11-25": {
       "A1": {
-        "id": "it:infelice:adjective",
-        "word": "infelice",
+        "id": "it:marrone:adjective",
+        "word": "marrone",
         "pos": "adjective",
-        "definition": "Non felice; addolorato.",
-        "example": "È infelice con il suo attuale stipendio.",
-        "transcription": "/infeˈlitʃe/",
-        "emoji": "✨"
+        "definition": "Come il caffè o il cioccolato.",
+        "example": "Il mio cappotto è marrone.",
+        "transcription": "/marˈroː.ne/",
+        "emoji": "🟤"
       },
       "A2": {
         "id": "it:popolare:adjective",
@@ -2262,15 +2261,13 @@
     },
     "2026-11-26": {
       "A1": {
-        "id": "it:manzo:noun",
-        "word": "manzo",
-        "pos": "noun",
-        "definition": "Carne di mucca.",
-        "example": "Mangio del manzo.",
-        "transcription": "/ˈmandzo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🥩"
+        "id": "it:blu:adjective",
+        "word": "blu",
+        "pos": "adjective",
+        "definition": "Come il cielo di sera o il mare.",
+        "example": "Il suo maglione è blu.",
+        "transcription": "/ˈblu/",
+        "emoji": "🔵"
       },
       "A2": {
         "id": "it:crimine:noun",
@@ -2359,15 +2356,15 @@
     },
     "2026-11-27": {
       "A1": {
-        "id": "it:basso:adjective",
-        "word": "basso",
+        "id": "it:nero:adjective",
+        "word": "nero",
         "pos": "adjective",
-        "definition": "Di statura o altezza inferiore alla norma.",
-        "example": "Questo tavolo è troppo basso per me.",
-        "transcription": "/ˈbas.so/",
-        "emoji": "📐",
+        "definition": "La tinta più scura, come la notte.",
+        "example": "Ho un ombrello nero.",
+        "transcription": "/ˈneː.ro/",
+        "emoji": "⚫",
         "antonyms": [
-          "alto"
+          "bianco"
         ]
       },
       "A2": {
@@ -2406,20 +2403,14 @@
         "emoji": "🏃‍♂️"
       },
       "C1": {
-        "id": "it:climatizzazione:noun",
-        "word": "climatizzazione",
+        "id": "it:sfumatura:noun",
+        "word": "sfumatura",
         "pos": "noun",
-        "definition": "Regolazione della temperatura in un ambiente.",
-        "example": "La climatizzazione è accesa.",
-        "transcription": "/klimatiddzatˈtsjone/",
-        "article": "la",
+        "definition": "piccola differenza di significato o colore",
+        "example": "La traduzione ha perso alcune sfumature del testo originale.",
+        "transcription": "/sfumaˈtura/",
         "gender": "feminine",
-        "emoji": "❄️",
-        "derivatives": [
-          "climatizzare (verb)",
-          "climatizzato (adjective)",
-          "climatizzatore (noun)"
-        ]
+        "emoji": "🎨"
       },
       "C2": {
         "id": "it:inimitabile:adjective",
@@ -2437,15 +2428,13 @@
     },
     "2026-11-28": {
       "A1": {
-        "id": "it:medico:noun",
-        "word": "medico",
-        "pos": "noun",
-        "definition": "Una persona che aiuta le persone malate.",
-        "example": "Il medico è all'ospedale.",
-        "transcription": "/ˈmɛdiko/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🧑‍⚕️"
+        "id": "it:non:adverb",
+        "word": "non",
+        "pos": "adverb",
+        "definition": "Parola per negare.",
+        "example": "Non voglio andare.",
+        "transcription": "/ˈnon/",
+        "emoji": "🚫"
       },
       "A2": {
         "id": "it:sovrappeso:adjective",
@@ -2517,15 +2506,15 @@
     },
     "2026-11-29": {
       "A1": {
-        "id": "it:astuccio:noun",
-        "word": "astuccio",
+        "id": "it:idea:noun",
+        "word": "idea",
         "pos": "noun",
-        "definition": "Contenitore per penne e matite.",
-        "example": "Metto le penne nell'astuccio.",
-        "transcription": "/asˈtuttʃo/",
+        "definition": "Pensiero o intuizione della mente umana.",
+        "example": "Ho avuto un'ottima idea per il viaggio del fine settimana.",
+        "transcription": "/iˈdɛː.a/",
         "article": "l'",
-        "gender": "masculine",
-        "emoji": "✏️"
+        "gender": "feminine",
+        "emoji": "💡"
       },
       "A2": {
         "id": "it:promozione:noun",
@@ -2603,15 +2592,18 @@
     },
     "2026-11-30": {
       "A1": {
-        "id": "it:fiore:noun",
-        "word": "fiore",
+        "id": "it:pace:noun",
+        "word": "pace",
         "pos": "noun",
-        "definition": "Parte colorata e profumata della pianta che produce i semi.",
-        "example": "Compro un mazzo di fiori profumati per la mamma.",
-        "transcription": "/ˈfjoː.re/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🌻"
+        "definition": "Assenza di guerre, conflitti e tranquillità.",
+        "example": "Auguro serenità e pace a tutti i popoli del mondo.",
+        "transcription": "/ˈpaː.tʃe/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🕊️",
+        "antonyms": [
+          "guerra"
+        ]
       },
       "A2": {
         "id": "it:inquinamento:noun",

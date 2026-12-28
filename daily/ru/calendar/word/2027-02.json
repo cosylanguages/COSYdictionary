@@ -124,13 +124,13 @@
     },
     "2027-02-03": {
       "A1": {
-        "id": "ru:kassa:noun",
-        "word": "касса",
+        "id": "ru:kamera:noun",
+        "word": "камера",
         "pos": "noun",
-        "definition": "Место, где платят за товар.",
-        "example": "Платите в кассе у выхода.",
+        "definition": "Устройство для фото и видео.",
+        "example": "Камера телефона делает хорошие фото.",
         "gender": "feminine",
-        "emoji": "💳"
+        "emoji": "📷"
       },
       "A2": {
         "id": "ru:svetofor:noun",
@@ -182,13 +182,13 @@
     },
     "2027-02-04": {
       "A1": {
-        "id": "ru:nos:noun",
-        "word": "нос",
+        "id": "ru:zdanie:noun",
+        "word": "здание",
         "pos": "noun",
-        "definition": "Орган обоняния в центре лица.",
-        "example": "У собаки очень чуткий чёрный нос.",
-        "gender": "masculine",
-        "emoji": "👃"
+        "definition": "Постройка с помещениями, предназначенная для жилья, работы или других целей.",
+        "example": "В центре города построили высокое современное здание.",
+        "gender": "neuter",
+        "emoji": "🏢"
       },
       "A2": {
         "id": "ru:plan:noun",
@@ -246,13 +246,13 @@
     },
     "2027-02-05": {
       "A1": {
-        "id": "ru:zdorovye:noun",
-        "word": "здоровье",
+        "id": "ru:dyadya:noun",
+        "word": "дядя",
         "pos": "noun",
-        "definition": "Состояние физического благополучия организма.",
-        "example": "Крепкое здоровье очень важно для каждого.",
-        "gender": "neuter",
-        "emoji": "🩺"
+        "definition": "Брат отца или брат матери.",
+        "example": "Мой дядя приехал к нам вчера.",
+        "gender": "masculine",
+        "emoji": "👨"
       },
       "A2": {
         "id": "ru:seryoznyi:adjective",
@@ -521,16 +521,12 @@
         "emoji": "⛽"
       },
       "B1": {
-        "id": "ru:dykhanie:noun",
-        "word": "дыхание",
+        "id": "ru:shale:noun",
+        "word": "шале",
         "pos": "noun",
-        "definition": "Процесс вдоха и выдоха, знак жизни и энергии.",
-        "example": "Затаить дыхание от красоты ночного пейзажа.",
-        "gender": "neuter",
-        "derivatives": [
-          "дышать (verb)",
-          "дыхательный (adjective)"
-        ]
+        "definition": "Деревянный дом в горах.",
+        "example": "Шале стоит у подножия горы.",
+        "gender": "neuter"
       },
       "B2": {
         "id": "ru:shedevr:noun",
@@ -846,17 +842,12 @@
         ]
       },
       "B1": {
-        "id": "ru:bunt:noun",
-        "word": "бунт",
+        "id": "ru:perenaselyonnost:noun",
+        "word": "перенаселённость",
         "pos": "noun",
-        "definition": "Протест против скучных правил и банальности.",
-        "example": "В её песнях всегда чувствуется дух юношеского бунта.",
-        "gender": "masculine",
-        "derivatives": [
-          "бунтовать (verb)",
-          "бунтарь (noun)",
-          "бунтарский (adjective)"
-        ]
+        "definition": "Слишком много людей в одном месте.",
+        "example": "Перенаселённость квартиры создаёт проблемы.",
+        "gender": "feminine"
       },
       "B2": {
         "id": "ru:sledstviye:noun",
@@ -985,13 +976,12 @@
         "emoji": "📜"
       },
       "B1": {
-        "id": "ru:bolezn:noun",
-        "word": "болезнь",
+        "id": "ru:dupleks:noun",
+        "word": "дуплекс",
         "pos": "noun",
-        "definition": "Состояние, когда тело не здорово.",
-        "example": "Болезнь длилась две недели.",
-        "gender": "feminine",
-        "emoji": "🤒"
+        "definition": "Жильё на двух уровнях.",
+        "example": "Дуплекс имеет внутреннюю лестницу.",
+        "gender": "masculine"
       },
       "B2": {
         "id": "ru:preodolenie:noun",
@@ -1055,14 +1045,16 @@
         "emoji": "😟"
       },
       "B2": {
-        "id": "ru:adaptiruemyy:adjective",
-        "word": "адаптируемый",
-        "pos": "adjective",
-        "definition": "Который можно адаптировать.",
-        "example": "План адаптируем.",
-        "emoji": "📌",
+        "id": "ru:diagnostika:noun",
+        "word": "диагностика",
+        "pos": "noun",
+        "definition": "Определение болезни.",
+        "example": "Диагностика подтвердила заболевание.",
+        "gender": "feminine",
+        "emoji": "🩺",
         "derivatives": [
-          "адаптировать (verb)"
+          "диагностировать (verb)",
+          "диагностический (adjective)"
         ]
       },
       "C1": {
@@ -1085,14 +1077,15 @@
     },
     "2027-02-18": {
       "A1": {
-        "id": "ru:chornyi:adjective",
-        "word": "чёрный",
-        "pos": "adjective",
-        "definition": "Самый тёмный, как ночь.",
-        "example": "Я пью чёрный кофе.",
-        "emoji": "⚫",
+        "id": "ru:den:noun",
+        "word": "день",
+        "pos": "noun",
+        "definition": "Светлое время суток от утра до вечера.",
+        "example": "Сегодня был очень тёплый солнечный день.",
+        "gender": "masculine",
+        "emoji": "☀️",
         "antonyms": [
-          "белый"
+          "ночь"
         ]
       },
       "A2": {
@@ -1148,12 +1141,13 @@
     },
     "2027-02-19": {
       "A1": {
-        "id": "ru:pozdno:adverb",
-        "word": "поздно",
-        "pos": "adverb",
-        "definition": "В конце дня или после нужного времени.",
-        "example": "Уже поздно, пора спать.",
-        "emoji": "🌙"
+        "id": "ru:desert:noun",
+        "word": "десерт",
+        "pos": "noun",
+        "definition": "Сладкое блюдо в конце обеда.",
+        "example": "На десерт мы взяли мороженое.",
+        "gender": "masculine",
+        "emoji": "🍰"
       },
       "A2": {
         "id": "ru:naseleniye:noun",
@@ -1165,13 +1159,12 @@
         "emoji": "👥"
       },
       "B1": {
-        "id": "ru:pribyl:noun",
-        "word": "прибыль",
+        "id": "ru:transport:noun",
+        "word": "транспорт",
         "pos": "noun",
-        "definition": "Деньги, которые остаются после всех расходов.",
-        "example": "Компания получила большую прибыль.",
-        "gender": "feminine",
-        "emoji": "📈"
+        "definition": "Средства для перевозки.",
+        "example": "Городской транспорт работает до полуночи.",
+        "gender": "masculine"
       },
       "B2": {
         "id": "ru:alpinist:noun",
@@ -1205,12 +1198,13 @@
     },
     "2027-02-20": {
       "A1": {
-        "id": "ru:fioletovyi:adjective",
-        "word": "фиолетовый",
-        "pos": "adjective",
-        "definition": "Между красным и синим.",
-        "example": "У меня фиолетовый зонт.",
-        "emoji": "🟣"
+        "id": "ru:avtobus:noun",
+        "word": "автобус",
+        "pos": "noun",
+        "definition": "Большой автомобиль для перевозки пассажиров.",
+        "example": "Красный автобус приедет через пять минут.",
+        "gender": "masculine",
+        "emoji": "🚌"
       },
       "A2": {
         "id": "ru:skuchnyi:adjective",
@@ -1327,15 +1321,13 @@
     },
     "2027-02-22": {
       "A1": {
-        "id": "ru:zavtra:adverb",
-        "word": "завтра",
-        "pos": "adverb",
-        "definition": "В день, который будет после сегодняшнего дня.",
-        "example": "Завтра мой брат пойдёт в школу.",
-        "emoji": "⏩",
-        "antonyms": [
-          "вчера"
-        ]
+        "id": "ru:ogon:noun",
+        "word": "огонь",
+        "pos": "noun",
+        "definition": "Горячий пламя, дающее свет и тепло.",
+        "example": "В печи горит яркий горячий огонь.",
+        "gender": "masculine",
+        "emoji": "🔥"
       },
       "A2": {
         "id": "ru:terpelivyi:adjective",
@@ -1473,13 +1465,12 @@
         "emoji": "🧑‍🏫"
       },
       "B1": {
-        "id": "ru:smysl:noun",
-        "word": "смысл",
+        "id": "ru:vyselenie:noun",
+        "word": "выселение",
         "pos": "noun",
-        "definition": "Значение чего-либо.",
-        "example": "Смысл текста был ясен.",
-        "gender": "masculine",
-        "emoji": "💡"
+        "definition": "Требование покинуть жильё.",
+        "example": "Выселение назначено на конец месяца.",
+        "gender": "neuter"
       },
       "B2": {
         "id": "ru:tolerantnost:noun",
@@ -1516,16 +1507,13 @@
     },
     "2027-02-25": {
       "A1": {
-        "id": "ru:vostok:noun",
-        "word": "восток",
+        "id": "ru:predmet:noun",
+        "word": "предмет",
         "pos": "noun",
-        "definition": "Сторона света, где каждое утро восходит солнце.",
-        "example": "Солнце медленно встаёт на востоке ранним летним утром.",
+        "definition": "Учебная дисциплина в школе.",
+        "example": "Мой любимый предмет — история.",
         "gender": "masculine",
-        "emoji": "🌅",
-        "antonyms": [
-          "запад"
-        ]
+        "emoji": "📚"
       },
       "A2": {
         "id": "ru:obsuzhdeniye:noun",
@@ -1537,17 +1525,13 @@
         "emoji": "💬"
       },
       "B1": {
-        "id": "ru:osvobozhdenie:noun",
-        "word": "освобождение",
+        "id": "ru:validnost:noun",
+        "word": "валидность",
         "pos": "noun",
-        "definition": "Избавление от ограничений, зависимости или обязанностей.",
-        "example": "Отъезд из города принес долгожданное душевное освобождение.",
-        "gender": "neuter",
-        "derivatives": [
-          "освобождать (verb)",
-          "освобождённый (adjective)",
-          "свобода (noun)"
-        ]
+        "definition": "Качество того, что правильно и приемлемо.",
+        "example": "Валидность вывода подтверждена.",
+        "gender": "feminine",
+        "emoji": "📐"
       },
       "B2": {
         "id": "ru:konkurentosposobnost:noun",
@@ -1727,14 +1711,16 @@
         "emoji": "🪖"
       },
       "B1": {
-        "id": "ru:sudba:noun",
-        "word": "судьба",
+        "id": "ru:osvobozhdenie:noun",
+        "word": "освобождение",
         "pos": "noun",
-        "definition": "Стечение обстоятельств и жизненный путь.",
-        "example": "Случайная встреча навсегда изменила их судьбу.",
-        "gender": "feminine",
+        "definition": "Избавление от ограничений, зависимости или обязанностей.",
+        "example": "Отъезд из города принес долгожданное душевное освобождение.",
+        "gender": "neuter",
         "derivatives": [
-          "судьбоносный (adjective)"
+          "освобождать (verb)",
+          "освобождённый (adjective)",
+          "свобода (noun)"
         ]
       },
       "B2": {

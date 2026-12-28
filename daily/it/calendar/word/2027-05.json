@@ -5,15 +5,15 @@
   "days": {
     "2027-05-01": {
       "A1": {
-        "id": "it:piu:adverb",
-        "word": "più",
+        "id": "it:oggi:adverb",
+        "word": "oggi",
         "pos": "adverb",
-        "definition": "In quantità o misura maggiore rispetto a prima.",
-        "example": "Desidero imparare più parole d'italiano ogni giorno.",
-        "transcription": "/pju/",
-        "emoji": "➕",
+        "definition": "Nel giorno corrente.",
+        "example": "Oggi il tempo è molto bello e soleggiato.",
+        "transcription": "/ˈod.dʒi/",
+        "emoji": "📅",
         "antonyms": [
-          "meno"
+          "ieri"
         ]
       },
       "A2": {
@@ -56,82 +56,6 @@
         ]
       },
       "C1": {
-        "id": "it:gastronomia:noun",
-        "word": "gastronomia",
-        "pos": "noun",
-        "definition": "L'arte della buona cucina.",
-        "example": "La gastronomia italiana è eccellente.",
-        "transcription": "/ɡastronoˈmia/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🍽️",
-        "derivatives": [
-          "gastronomico (adjective)",
-          "gastronomo (noun)"
-        ]
-      },
-      "C2": {
-        "id": "it:insidioso:adjective",
-        "word": "insidioso",
-        "pos": "adjective",
-        "definition": "Che progredisce gradualmente in modo dannoso.",
-        "example": "Gli effetti dello stress a lungo termine possono essere insidiosi.",
-        "transcription": "/insiˈdjoso/",
-        "emoji": "🐍",
-        "derivatives": [
-          "insidiosità (noun)",
-          "insidiosamente (adverb)"
-        ]
-      }
-    },
-    "2027-05-02": {
-      "A1": {
-        "id": "it:rettangolo:noun",
-        "word": "rettangolo",
-        "pos": "noun",
-        "definition": "Figura geometrica con quattro angoli retti.",
-        "example": "Lo schermo della tv è un rettangolo.",
-        "transcription": "/retˈtaŋ.ɡo.lo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "▭"
-      },
-      "A2": {
-        "id": "it:sangue:noun",
-        "word": "sangue",
-        "pos": "noun",
-        "definition": "Liquido rosso che circola nelle vene dell'organismo.",
-        "example": "Faccio le analisi del sangue una volta all'anno.",
-        "transcription": "/ˈsan.ɡwe/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🩸"
-      },
-      "B1": {
-        "id": "it:ostile:adjective",
-        "word": "ostile",
-        "pos": "adjective",
-        "definition": "Che mostra opposizione.",
-        "example": "L'ambiente di lavoro era ostile.",
-        "transcription": "/oˈsti.le/",
-        "antonyms": [
-          "amichevole"
-        ]
-      },
-      "B2": {
-        "id": "it:spinta:noun",
-        "word": "spinta",
-        "pos": "noun",
-        "definition": "Impulso o incentivo vigoroso verso un comportamento.",
-        "example": "L'innovazione offre una formidabile spinta al mercato.",
-        "transcription": "/ˈspinta/",
-        "article": "la",
-        "gender": "feminine",
-        "derivatives": [
-          "spingere (verb)"
-        ]
-      },
-      "C1": {
         "id": "it:fallacia:noun",
         "word": "fallacia",
         "pos": "noun",
@@ -151,6 +75,80 @@
         ],
         "derivatives": [
           "fallace (adjective)"
+        ]
+      },
+      "C2": {
+        "id": "it:insidioso:adjective",
+        "word": "insidioso",
+        "pos": "adjective",
+        "definition": "Che progredisce gradualmente in modo dannoso.",
+        "example": "Gli effetti dello stress a lungo termine possono essere insidiosi.",
+        "transcription": "/insiˈdjoso/",
+        "emoji": "🐍",
+        "derivatives": [
+          "insidiosità (noun)",
+          "insidiosamente (adverb)"
+        ]
+      }
+    },
+    "2027-05-02": {
+      "A1": {
+        "id": "it:mestiere:noun",
+        "word": "mestiere",
+        "pos": "noun",
+        "definition": "Professione.",
+        "example": "Qual è il tuo mestiere?",
+        "transcription": "/mesˈtjɛre/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "👔"
+      },
+      "A2": {
+        "id": "it:sangue:noun",
+        "word": "sangue",
+        "pos": "noun",
+        "definition": "Liquido rosso che circola nelle vene dell'organismo.",
+        "example": "Faccio le analisi del sangue una volta all'anno.",
+        "transcription": "/ˈsan.ɡwe/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🩸"
+      },
+      "B1": {
+        "id": "it:sovraffollamento:noun",
+        "word": "sovraffollamento",
+        "pos": "noun",
+        "definition": "Presenza di troppe persone in uno spazio.",
+        "example": "Il sovraffollamento dell'appartamento è un problema.",
+        "transcription": "/so.vraf.fol.la.ˈmen.to/",
+        "article": "il",
+        "gender": "masculine"
+      },
+      "B2": {
+        "id": "it:spinta:noun",
+        "word": "spinta",
+        "pos": "noun",
+        "definition": "Impulso o incentivo vigoroso verso un comportamento.",
+        "example": "L'innovazione offre una formidabile spinta al mercato.",
+        "transcription": "/ˈspinta/",
+        "article": "la",
+        "gender": "feminine",
+        "derivatives": [
+          "spingere (verb)"
+        ]
+      },
+      "C1": {
+        "id": "it:prompt-ia:noun",
+        "word": "prompt",
+        "pos": "noun",
+        "definition": "un'istruzione o richiesta in linguaggio naturale fornita a un modello generativo",
+        "example": "Inserire un prompt chiaro aiuta il modello a generare risposte accurate.",
+        "transcription": "/prɔmpt/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "⌨️",
+        "synonyms": [
+          "comando di input"
         ]
       },
       "C2": {
@@ -225,17 +223,17 @@
         ]
       },
       "C1": {
-        "id": "it:prompt-ia:noun",
-        "word": "prompt",
+        "id": "it:phishing:noun",
+        "word": "phishing",
         "pos": "noun",
-        "definition": "un'istruzione o richiesta in linguaggio naturale fornita a un modello generativo",
-        "example": "Inserire un prompt chiaro aiuta il modello a generare risposte accurate.",
-        "transcription": "/prɔmpt/",
+        "definition": "una truffa online volta a ingannare le persone per sottrarre dati personali o bancari",
+        "example": "I dipendenti hanno seguito un corso per riconoscere le e-mail di phishing.",
+        "transcription": "/ˈfi.ʃiŋ/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "⌨️",
+        "emoji": "🎣",
         "synonyms": [
-          "comando di input"
+          "truffa digitale"
         ]
       },
       "C2": {
@@ -305,17 +303,22 @@
         ]
       },
       "C1": {
-        "id": "it:phishing:noun",
-        "word": "phishing",
+        "id": "it:ontologia:noun",
+        "word": "ontologia",
         "pos": "noun",
-        "definition": "una truffa online volta a ingannare le persone per sottrarre dati personali o bancari",
-        "example": "I dipendenti hanno seguito un corso per riconoscere le e-mail di phishing.",
-        "transcription": "/ˈfi.ʃiŋ/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🎣",
+        "definition": "la parte della metafisica che studia l'essere in quanto tale e la struttura della realtà",
+        "example": "L'ontologia indaga le categorie fondamentali dell'esistenza e dell'essere.",
+        "transcription": "/on.to.loˈdʒi.a/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🌌",
         "synonyms": [
-          "truffa digitale"
+          "metafisica dell'essere",
+          "teoria dell'essere"
+        ],
+        "derivatives": [
+          "ontologico (adjective)",
+          "ontologo (noun)"
         ]
       },
       "C2": {
@@ -334,15 +337,15 @@
     },
     "2027-05-05": {
       "A1": {
-        "id": "it:stomaco:noun",
-        "word": "stomaco",
+        "id": "it:britannica:noun",
+        "word": "britannica",
         "pos": "noun",
-        "definition": "Parte del corpo per digerire.",
-        "example": "Ho male allo stomaco.",
-        "transcription": "/ˈstɔmako/",
-        "article": "lo",
-        "gender": "masculine",
-        "emoji": "🤰"
+        "definition": "Donna della Gran Bretagna.",
+        "example": "La britannica vive a Londra.",
+        "transcription": "/briˈtannika/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🇬🇧"
       },
       "A2": {
         "id": "it:binario:noun",
@@ -387,22 +390,27 @@
         ]
       },
       "C1": {
-        "id": "it:ontologia:noun",
-        "word": "ontologia",
+        "id": "it:empirismo:noun",
+        "word": "empirismo",
         "pos": "noun",
-        "definition": "la parte della metafisica che studia l'essere in quanto tale e la struttura della realtà",
-        "example": "L'ontologia indaga le categorie fondamentali dell'esistenza e dell'essere.",
-        "transcription": "/on.to.loˈdʒi.a/",
+        "definition": "l'indirizzo filosofico che considera l'esperienza sensibile come unica fonte del sapere",
+        "example": "L'empirismo di Locke sostiene che la mente umana sia originariamente una lavagna pulita.",
+        "transcription": "/em.piˈri.smo/",
         "article": "l'",
-        "gender": "feminine",
-        "emoji": "🌌",
+        "gender": "masculine",
+        "emoji": "👁️",
+        "antonyms": [
+          "razionalismo",
+          "dogmatismo"
+        ],
         "synonyms": [
-          "metafisica dell'essere",
-          "teoria dell'essere"
+          "sperimentalismo",
+          "sensismo"
         ],
         "derivatives": [
-          "ontologico (adjective)",
-          "ontologo (noun)"
+          "empirico (adjective)",
+          "empirista (noun)",
+          "empiricamente (adverb)"
         ]
       },
       "C2": {
@@ -421,15 +429,13 @@
     },
     "2027-05-06": {
       "A1": {
-        "id": "it:brioche:noun",
-        "word": "brioche",
-        "pos": "noun",
-        "definition": "Un dolce di pasta morbida e lievitata.",
-        "example": "La brioche è calda.",
-        "transcription": "/briˈɔʃ/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🥐"
+        "id": "it:rotondo:adjective",
+        "word": "rotondo",
+        "pos": "adjective",
+        "definition": "Che ha forma circolare o sferica.",
+        "example": "Il tavolo è rotondo.",
+        "transcription": "/roˈtondo/",
+        "emoji": "⭕"
       },
       "A2": {
         "id": "it:dieta:noun",
@@ -466,27 +472,19 @@
         ]
       },
       "C1": {
-        "id": "it:empirismo:noun",
-        "word": "empirismo",
+        "id": "it:arredamento:noun",
+        "word": "arredamento",
         "pos": "noun",
-        "definition": "l'indirizzo filosofico che considera l'esperienza sensibile come unica fonte del sapere",
-        "example": "L'empirismo di Locke sostiene che la mente umana sia originariamente una lavagna pulita.",
-        "transcription": "/em.piˈri.smo/",
+        "definition": "Insieme di mobili di una casa.",
+        "example": "L'arredamento è moderno.",
+        "transcription": "/arredaˈmento/",
         "article": "l'",
         "gender": "masculine",
-        "emoji": "👁️",
-        "antonyms": [
-          "razionalismo",
-          "dogmatismo"
-        ],
-        "synonyms": [
-          "sperimentalismo",
-          "sensismo"
-        ],
+        "emoji": "🛋️",
         "derivatives": [
-          "empirico (adjective)",
-          "empirista (noun)",
-          "empiricamente (adverb)"
+          "arredare (verb)",
+          "arredato (adjective)",
+          "arredatore (noun)"
         ]
       },
       "C2": {
@@ -504,15 +502,16 @@
     },
     "2027-05-07": {
       "A1": {
-        "id": "it:caldo:adjective",
-        "word": "caldo",
-        "pos": "adjective",
-        "definition": "Che ha una temperatura elevata.",
-        "example": "Bevo un tè ben caldo in inverno.",
-        "transcription": "/ˈkal.do/",
-        "emoji": "🔥",
+        "id": "it:ieri:adverb",
+        "word": "ieri",
+        "pos": "adverb",
+        "definition": "Nel giorno precedente a oggi.",
+        "example": "Ieri ho visto un bel film al cinema.",
+        "transcription": "/ˈjɛː.ri/",
+        "emoji": "⏪",
         "antonyms": [
-          "freddo"
+          "oggi",
+          "domani"
         ]
       },
       "A2": {
@@ -556,19 +555,17 @@
         ]
       },
       "C1": {
-        "id": "it:arredamento:noun",
-        "word": "arredamento",
+        "id": "it:chatbot:noun",
+        "word": "chatbot",
         "pos": "noun",
-        "definition": "Insieme di mobili di una casa.",
-        "example": "L'arredamento è moderno.",
-        "transcription": "/arredaˈmento/",
-        "article": "l'",
+        "definition": "un software progettato per simulare una conversazione con utenti umani",
+        "example": "L'assistenza clienti risponde alle domande frequenti tramite un chatbot.",
+        "transcription": "/ˈtʃɛt.bɔt/",
+        "article": "il",
         "gender": "masculine",
-        "emoji": "🛋️",
-        "derivatives": [
-          "arredare (verb)",
-          "arredato (adjective)",
-          "arredatore (noun)"
+        "emoji": "💬",
+        "synonyms": [
+          "assistente virtuale"
         ]
       },
       "C2": {
@@ -635,17 +632,18 @@
         ]
       },
       "C1": {
-        "id": "it:chatbot:noun",
-        "word": "chatbot",
+        "id": "it:malware:noun",
+        "word": "malware",
         "pos": "noun",
-        "definition": "un software progettato per simulare una conversazione con utenti umani",
-        "example": "L'assistenza clienti risponde alle domande frequenti tramite un chatbot.",
-        "transcription": "/ˈtʃɛt.bɔt/",
+        "definition": "un software dannoso creato per danneggiare un dispositivo o rubare informazioni",
+        "example": "L'antivirus ha bloccato il malware prima che infettasse il sistema.",
+        "transcription": "/ˈmal.vɛr/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "💬",
+        "emoji": "🦠",
         "synonyms": [
-          "assistente virtuale"
+          "virus informatico",
+          "programma malevolo"
         ]
       },
       "C2": {
@@ -664,15 +662,13 @@
     },
     "2027-05-09": {
       "A1": {
-        "id": "it:giugno:noun",
-        "word": "giugno",
-        "pos": "noun",
-        "definition": "il mese dopo maggio e prima di luglio",
-        "example": "L'estate comincia a giugno.",
-        "transcription": "/ˈdʒuɲ.ɲo/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🗓️"
+        "id": "it:emozionato:adjective",
+        "word": "emozionato",
+        "pos": "adjective",
+        "definition": "Sentire entusiasmo e impazienza.",
+        "example": "È emozionata per il suo nuovo lavoro.",
+        "transcription": "/emotsjoˈnato/",
+        "emoji": "🤩"
       },
       "A2": {
         "id": "it:sasso:noun",
@@ -715,18 +711,21 @@
         ]
       },
       "C1": {
-        "id": "it:malware:noun",
-        "word": "malware",
+        "id": "it:esistenzialismo:noun",
+        "word": "esistenzialismo",
         "pos": "noun",
-        "definition": "un software dannoso creato per danneggiare un dispositivo o rubare informazioni",
-        "example": "L'antivirus ha bloccato il malware prima che infettasse il sistema.",
-        "transcription": "/ˈmal.vɛr/",
-        "article": "il",
+        "definition": "la corrente filosofica che pone al centro la libertà, la scelta e la responsabilità dell'individuo",
+        "example": "L'esistenzialismo sottolinea la libertà e l'angoscia della decisione umana.",
+        "transcription": "/e.si.sten.tsjaˈli.smo/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "🦠",
+        "emoji": "🤔",
         "synonyms": [
-          "virus informatico",
-          "programma malevolo"
+          "filosofia dell'esistenza"
+        ],
+        "derivatives": [
+          "esistenzialista (noun)",
+          "esistenziale (adjective)"
         ]
       },
       "C2": {
@@ -743,15 +742,15 @@
     },
     "2027-05-10": {
       "A1": {
-        "id": "it:burro:noun",
-        "word": "burro",
+        "id": "it:maiale:noun",
+        "word": "maiale",
         "pos": "noun",
-        "definition": "Grasso di origine animale ricavato dalla panna del latte.",
-        "example": "Spalmo un velo di burro e marmellata sul pane.",
-        "transcription": "/ˈbur.ro/",
+        "definition": "Animale domestico allevato in fattoria per la sua carne.",
+        "example": "I maiali vivono nella stalla della fattoria.",
+        "transcription": "/maˈjaː.le/",
         "article": "il",
         "gender": "masculine",
-        "emoji": "🧈"
+        "emoji": "🐷"
       },
       "A2": {
         "id": "it:febbre:noun",
@@ -802,21 +801,21 @@
         ]
       },
       "C1": {
-        "id": "it:esistenzialismo:noun",
-        "word": "esistenzialismo",
+        "id": "it:epistemologia:noun",
+        "word": "epistemologia",
         "pos": "noun",
-        "definition": "la corrente filosofica che pone al centro la libertà, la scelta e la responsabilità dell'individuo",
-        "example": "L'esistenzialismo sottolinea la libertà e l'angoscia della decisione umana.",
-        "transcription": "/e.si.sten.tsjaˈli.smo/",
+        "definition": "la branca della filosofia che studia la natura, i metodi e i limiti della conoscenza",
+        "example": "L'epistemologia moderna analizza le condizioni di validità della conoscenza scientifica.",
+        "transcription": "/e.pi.ste.mo.loˈdʒi.a/",
         "article": "l'",
-        "gender": "masculine",
-        "emoji": "🤔",
+        "gender": "feminine",
         "synonyms": [
-          "filosofia dell'esistenza"
+          "teoria della conoscenza",
+          "gnoseologia"
         ],
         "derivatives": [
-          "esistenzialista (noun)",
-          "esistenziale (adjective)"
+          "epistemologico (adjective)",
+          "epistemologo (noun)"
         ]
       },
       "C2": {
@@ -884,21 +883,22 @@
         ]
       },
       "C1": {
-        "id": "it:epistemologia:noun",
-        "word": "epistemologia",
+        "id": "it:dialettica:noun",
+        "word": "dialettica",
         "pos": "noun",
-        "definition": "la branca della filosofia che studia la natura, i metodi e i limiti della conoscenza",
-        "example": "L'epistemologia moderna analizza le condizioni di validità della conoscenza scientifica.",
-        "transcription": "/e.pi.ste.mo.loˈdʒi.a/",
-        "article": "l'",
+        "definition": "l'arte del confronto razionale e della risoluzione delle contraddizioni concettuali",
+        "example": "La dialettica socratica conduce alla verità attraverso il dialogo sistematico.",
+        "transcription": "/djaˈlɛt.ti.ka/",
+        "article": "la",
         "gender": "feminine",
+        "emoji": "🗣️",
         "synonyms": [
-          "teoria della conoscenza",
-          "gnoseologia"
+          "dialogo",
+          "argomentazione"
         ],
         "derivatives": [
-          "epistemologico (adjective)",
-          "epistemologo (noun)"
+          "dialettico (adjective)",
+          "dialetticamente (adverb)"
         ]
       },
       "C2": {
@@ -916,15 +916,15 @@
     },
     "2027-05-12": {
       "A1": {
-        "id": "it:aeroporto:noun",
-        "word": "aeroporto",
+        "id": "it:burro:noun",
+        "word": "burro",
         "pos": "noun",
-        "definition": "Struttura attrezzata per il decollo e l'atterraggio degli aerei.",
-        "example": "Arriviamo all'aeroporto due ore prima del volo.",
-        "transcription": "/a.e.roˈpor.to/",
-        "article": "l'",
+        "definition": "Grasso di origine animale ricavato dalla panna del latte.",
+        "example": "Spalmo un velo di burro e marmellata sul pane.",
+        "transcription": "/ˈbur.ro/",
+        "article": "il",
         "gender": "masculine",
-        "emoji": "🛫"
+        "emoji": "🧈"
       },
       "A2": {
         "id": "it:assenza:noun",
@@ -960,23 +960,14 @@
         ]
       },
       "C1": {
-        "id": "it:dialettica:noun",
-        "word": "dialettica",
+        "id": "it:paradosso:noun",
+        "word": "paradosso",
         "pos": "noun",
-        "definition": "l'arte del confronto razionale e della risoluzione delle contraddizioni concettuali",
-        "example": "La dialettica socratica conduce alla verità attraverso il dialogo sistematico.",
-        "transcription": "/djaˈlɛt.ti.ka/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🗣️",
-        "synonyms": [
-          "dialogo",
-          "argomentazione"
-        ],
-        "derivatives": [
-          "dialettico (adjective)",
-          "dialetticamente (adverb)"
-        ]
+        "definition": "affermazione che sembra contraddittoria ma può essere vera",
+        "example": "È un paradosso che chi ha meno tempo riesca a fare di più.",
+        "transcription": "/paraˈdɔsso/",
+        "gender": "masculine",
+        "emoji": "🔄"
       },
       "C2": {
         "id": "it:apofasi:noun",
@@ -992,15 +983,15 @@
     },
     "2027-05-13": {
       "A1": {
-        "id": "it:prezzo:noun",
-        "word": "prezzo",
+        "id": "it:brioche:noun",
+        "word": "brioche",
         "pos": "noun",
-        "definition": "Somma di denaro richiesta per acquistare una merce.",
-        "example": "Il prezzo di questo libro in libreria è di quindici euro.",
-        "transcription": "/ˈprɛt.tso/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🏷️"
+        "definition": "Un dolce di pasta morbida e lievitata.",
+        "example": "La brioche è calda.",
+        "transcription": "/briˈɔʃ/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🥐"
       },
       "A2": {
         "id": "it:normale:adjective",
@@ -1025,27 +1016,27 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "it:provvedimento:noun",
-        "word": "provvedimento",
+        "id": "it:seduttore:noun",
+        "word": "seduttore",
         "pos": "noun",
-        "definition": "Atto normativo o misura pratica disposta per risolvere un bisogno.",
-        "example": "Urgenti provvedimenti a tutela dei lavoratori esposti.",
-        "transcription": "/provvediˈmento/",
+        "definition": "Uomo affascinante che conquista facilmente il cuore altrui.",
+        "example": "L'uomo che amava le donne è un classico seduttore d'altri tempi.",
+        "transcription": "/se.dutˈto.re/",
         "article": "il",
         "gender": "masculine",
         "derivatives": [
-          "provvedere (verb)"
+          "sedurre (verb)",
+          "seduzione (noun)",
+          "seduttivo (adjective)"
         ]
       },
       "C1": {
-        "id": "it:paradosso:noun",
-        "word": "paradosso",
-        "pos": "noun",
-        "definition": "affermazione che sembra contraddittoria ma può essere vera",
-        "example": "È un paradosso che chi ha meno tempo riesca a fare di più.",
-        "transcription": "/paraˈdɔsso/",
-        "gender": "masculine",
-        "emoji": "🔄"
+        "id": "it:imprevedibile:adjective",
+        "word": "imprevedibile",
+        "pos": "adjective",
+        "definition": "Che cambia o si comporta senza logica.",
+        "example": "Il tempo in montagna è imprevedibile.",
+        "transcription": "/im.pre.veˈdi.bi.le/"
       },
       "C2": {
         "id": "it:ermeneutico:adjective",
@@ -1063,15 +1054,15 @@
     },
     "2027-05-14": {
       "A1": {
-        "id": "it:berretto:noun",
-        "word": "berretto",
+        "id": "it:pecora:noun",
+        "word": "pecora",
         "pos": "noun",
-        "definition": "Cappello sportivo.",
-        "example": "Mettere un berretto.",
-        "transcription": "/berˈretto/",
-        "article": "il",
-        "gender": "masculine",
-        "emoji": "🧢"
+        "definition": "Animale da fattoria ricoperto di folta lana bianca.",
+        "example": "Il pastore guida il gregge di pecore sui colli.",
+        "transcription": "/ˈpɛː.ko.ra/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🐑"
       },
       "A2": {
         "id": "it:sicuramente:adverb",
@@ -1119,12 +1110,17 @@
         ]
       },
       "C1": {
-        "id": "it:imprevedibile:adjective",
-        "word": "imprevedibile",
+        "id": "it:precario:adjective",
+        "word": "precario",
         "pos": "adjective",
-        "definition": "Che cambia o si comporta senza logica.",
-        "example": "Il tempo in montagna è imprevedibile.",
-        "transcription": "/im.pre.veˈdi.bi.le/"
+        "definition": "Non sicuro o certo; dipendente dal caso.",
+        "example": "Ha lasciato una vita da freelance precario per un posto stabile.",
+        "transcription": "/preˈkarjo/",
+        "emoji": "🧗",
+        "derivatives": [
+          "precarietà (noun)",
+          "precariamente (adverb)"
+        ]
       },
       "C2": {
         "id": "it:apofenia:noun",
@@ -1192,16 +1188,17 @@
         ]
       },
       "C1": {
-        "id": "it:precario:adjective",
-        "word": "precario",
+        "id": "it:pervasivo:adjective",
+        "word": "pervasivo",
         "pos": "adjective",
-        "definition": "Non sicuro o certo; dipendente dal caso.",
-        "example": "Ha lasciato una vita da freelance precario per un posto stabile.",
-        "transcription": "/preˈkarjo/",
-        "emoji": "🧗",
+        "definition": "Presente ovunque; che si diffonde ampiamente.",
+        "example": "Una cultura del sovraccarico di lavoro è pervasiva in questo settore.",
+        "transcription": "/pervaˈzivo/",
+        "emoji": "🌊",
         "derivatives": [
-          "precarietà (noun)",
-          "precariamente (adverb)"
+          "pervasività (noun)",
+          "pervasivamente (adverb)",
+          "pervadere (verb)"
         ]
       },
       "C2": {
@@ -1268,18 +1265,14 @@
         ]
       },
       "C1": {
-        "id": "it:pervasivo:adjective",
-        "word": "pervasivo",
-        "pos": "adjective",
-        "definition": "Presente ovunque; che si diffonde ampiamente.",
-        "example": "Una cultura del sovraccarico di lavoro è pervasiva in questo settore.",
-        "transcription": "/pervaˈzivo/",
-        "emoji": "🌊",
-        "derivatives": [
-          "pervasività (noun)",
-          "pervasivamente (adverb)",
-          "pervadere (verb)"
-        ]
+        "id": "it:sfumatura:noun",
+        "word": "sfumatura",
+        "pos": "noun",
+        "definition": "piccola differenza di significato o colore",
+        "example": "La traduzione ha perso alcune sfumature del testo originale.",
+        "transcription": "/sfumaˈtura/",
+        "gender": "feminine",
+        "emoji": "🎨"
       },
       "C2": {
         "id": "it:apodittico:adjective",
@@ -1304,13 +1297,15 @@
     },
     "2027-05-17": {
       "A1": {
-        "id": "it:dorato:adjective",
-        "word": "dorato",
-        "pos": "adjective",
-        "definition": "Come un metallo giallo e caro.",
-        "example": "Il bordo è dorato.",
-        "transcription": "/doˈraː.to/",
-        "emoji": "🥇"
+        "id": "it:sole:noun",
+        "word": "sole",
+        "pos": "noun",
+        "definition": "Stella centrale del nostro sistema che illumina la Terra.",
+        "example": "Oggi il sole splende caldo in un cielo azzurro.",
+        "transcription": "/ˈsoː.le/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "☀️"
       },
       "A2": {
         "id": "it:poco:adverb",
@@ -1362,14 +1357,13 @@
         ]
       },
       "C1": {
-        "id": "it:sfumatura:noun",
-        "word": "sfumatura",
-        "pos": "noun",
-        "definition": "piccola differenza di significato o colore",
-        "example": "La traduzione ha perso alcune sfumature del testo originale.",
-        "transcription": "/sfumaˈtura/",
-        "gender": "feminine",
-        "emoji": "🎨"
+        "id": "it:acuto:adjective",
+        "word": "acuto",
+        "pos": "adjective",
+        "definition": "grave; intenso; molto sviluppato",
+        "example": "Nella regione c’è una carenza acuta di infermieri formati.",
+        "transcription": "/aˈkuːto/",
+        "emoji": "🚨"
       },
       "C2": {
         "id": "it:reificazione:noun",
@@ -1417,6 +1411,9 @@
         "article": "il",
         "gender": "masculine",
         "emoji": "🗣️",
+        "antonyms": [
+          "accordo"
+        ],
         "synonyms": [
           "disputa",
           "discussione"
@@ -1441,13 +1438,13 @@
         ]
       },
       "C1": {
-        "id": "it:acuto:adjective",
-        "word": "acuto",
+        "id": "it:apatico:adjective",
+        "word": "apatico",
         "pos": "adjective",
-        "definition": "grave; intenso; molto sviluppato",
-        "example": "Nella regione c’è una carenza acuta di infermieri formati.",
-        "transcription": "/aˈkuːto/",
-        "emoji": "🚨"
+        "definition": "che non mostra interesse né preoccupazione",
+        "example": "Gli elettori sono diventati sempre più apatici verso le elezioni locali.",
+        "transcription": "/aˈpatiko/",
+        "emoji": "😐"
       },
       "C2": {
         "id": "it:sublimazione:noun",
@@ -1466,15 +1463,15 @@
     },
     "2027-05-19": {
       "A1": {
-        "id": "it:francese:adjective",
-        "word": "francese",
+        "id": "it:basso:adjective",
+        "word": "basso",
         "pos": "adjective",
-        "definition": "Della Francia o relativo alla Francia.",
-        "example": "Lei è francese.",
-        "transcription": "/franˈtʃeze/",
-        "emoji": "🇫🇷",
+        "definition": "Di statura o altezza inferiore alla norma.",
+        "example": "Questo tavolo è troppo basso per me.",
+        "transcription": "/ˈbas.so/",
+        "emoji": "📐",
         "antonyms": [
-          "straniero"
+          "alto"
         ]
       },
       "A2": {
@@ -1489,36 +1486,43 @@
         "emoji": "🪙"
       },
       "B1": {
-        "id": "it:sportello:noun",
-        "word": "sportello",
+        "id": "it:volontario:noun",
+        "word": "volontario",
         "pos": "noun",
-        "definition": "Il banco di un ufficio dove si chiede assistenza.",
-        "example": "Chiedi informazioni allo sportello.",
-        "transcription": "/sporˈtɛllo/",
-        "article": "lo",
+        "definition": "Persona che offre il proprio tempo e le proprie capacità senza ricevere un compenso.",
+        "example": "Fa il volontario alla banca alimentare locale.",
+        "transcription": "/volonˈtarjo/",
+        "article": "il",
         "gender": "masculine",
-        "emoji": "🏢"
+        "emoji": "🙋",
+        "derivatives": [
+          "volontariato (noun)",
+          "volontariamente (adverb)"
+        ]
       },
       "B2": {
-        "id": "it:trasformabile:adjective",
-        "word": "trasformabile",
-        "pos": "adjective",
-        "definition": "Che si può trasformare.",
-        "example": "Il dato è trasformabile.",
-        "transcription": "/trasforˈmabile/",
-        "emoji": "📌",
+        "id": "it:contributo:noun",
+        "word": "contributo",
+        "pos": "noun",
+        "definition": "Aiuto a un risultato.",
+        "example": "Il suo contributo è stato importante.",
+        "transcription": "/kontriˈbuto/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🤝",
         "derivatives": [
-          "trasformare (verb)"
+          "contribuire (verb)"
         ]
       },
       "C1": {
-        "id": "it:apatico:adjective",
-        "word": "apatico",
-        "pos": "adjective",
-        "definition": "che non mostra interesse né preoccupazione",
-        "example": "Gli elettori sono diventati sempre più apatici verso le elezioni locali.",
-        "transcription": "/aˈpatiko/",
-        "emoji": "😐"
+        "id": "it:catalizzatore:noun",
+        "word": "catalizzatore",
+        "pos": "noun",
+        "definition": "elemento che provoca un cambiamento importante",
+        "example": "La crisi economica è stata un catalizzatore di riforme politiche.",
+        "transcription": "/kataliddzaˈtore/",
+        "gender": "masculine",
+        "emoji": "⚡"
       },
       "C2": {
         "id": "it:opaco:adjective",
@@ -1592,14 +1596,14 @@
         ]
       },
       "C1": {
-        "id": "it:catalizzatore:noun",
-        "word": "catalizzatore",
+        "id": "it:carenza:noun",
+        "word": "carenza",
         "pos": "noun",
-        "definition": "elemento che provoca un cambiamento importante",
-        "example": "La crisi economica è stata un catalizzatore di riforme politiche.",
-        "transcription": "/kataliddzaˈtore/",
-        "gender": "masculine",
-        "emoji": "⚡"
+        "definition": "mancanza o insufficienza di qualcosa",
+        "example": "La carenza di infermieri formati preoccupa la regione.",
+        "transcription": "/kaˈrɛntsa/",
+        "gender": "feminine",
+        "emoji": "📉"
       },
       "C2": {
         "id": "it:noumeno:noun",
@@ -1669,14 +1673,13 @@
         ]
       },
       "C1": {
-        "id": "it:carenza:noun",
-        "word": "carenza",
-        "pos": "noun",
-        "definition": "mancanza o insufficienza di qualcosa",
-        "example": "La carenza di infermieri formati preoccupa la regione.",
-        "transcription": "/kaˈrɛntsa/",
-        "gender": "feminine",
-        "emoji": "📉"
+        "id": "it:longitudinale:adjective",
+        "word": "longitudinale",
+        "pos": "adjective",
+        "definition": "che implica osservazioni ripetute per un lungo periodo",
+        "example": "Lo studio longitudinale ha seguito i partecipanti per 30 anni.",
+        "transcription": "/londʒitudiˈnale/",
+        "emoji": "📏"
       },
       "C2": {
         "id": "it:bathos:noun",
@@ -1692,15 +1695,15 @@
     },
     "2027-05-22": {
       "A1": {
-        "id": "it:salute:noun",
-        "word": "salute",
+        "id": "it:tragitto:noun",
+        "word": "tragitto",
         "pos": "noun",
-        "definition": "Stato di benessere fisico e mentale del corpo.",
-        "example": "Mangiare bene e fare sport è fondamentale per la salute.",
-        "transcription": "/saˈluː.te/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🩺"
+        "definition": "Il viaggio per andare e tornare dal lavoro ogni giorno.",
+        "example": "Il mio tragitto dura un'ora.",
+        "transcription": "/traˈdʒitto/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "🚆"
       },
       "A2": {
         "id": "it:regola:noun",
@@ -1725,26 +1728,25 @@
         "emoji": "🦋"
       },
       "B2": {
-        "id": "it:esenzione:noun",
-        "word": "esenzione",
-        "pos": "noun",
-        "definition": "Il beneficio che libera dal compimento di un dovere o tassa.",
-        "example": "Richiedere l'esenzione dal pagamento del ticket sanitario.",
-        "transcription": "/ezenˈtsjone/",
-        "article": "l'",
-        "gender": "feminine",
+        "id": "it:trasformabile:adjective",
+        "word": "trasformabile",
+        "pos": "adjective",
+        "definition": "Che si può trasformare.",
+        "example": "Il dato è trasformabile.",
+        "transcription": "/trasforˈmabile/",
+        "emoji": "📌",
         "derivatives": [
-          "dispensare (verb)"
+          "trasformare (verb)"
         ]
       },
       "C1": {
-        "id": "it:longitudinale:adjective",
-        "word": "longitudinale",
+        "id": "it:inconfutabile:adjective",
+        "word": "inconfutabile",
         "pos": "adjective",
-        "definition": "che implica osservazioni ripetute per un lungo periodo",
-        "example": "Lo studio longitudinale ha seguito i partecipanti per 30 anni.",
-        "transcription": "/londʒitudiˈnale/",
-        "emoji": "📏"
+        "definition": "impossibile da negare o confutare",
+        "example": "La prova era inconfutabile e l’imputato ha confessato.",
+        "transcription": "/inkonfuˈtabile/",
+        "emoji": "✅"
       },
       "C2": {
         "id": "it:imparziale:adjective",
@@ -1785,21 +1787,20 @@
         "emoji": "🏁"
       },
       "B1": {
-        "id": "it:coinvolto:adjective",
-        "word": "coinvolto",
-        "pos": "adjective",
-        "definition": "Che prende parte attivamente o è implicato in un evento.",
-        "example": "Molti giovani sono stati coinvolti nel progetto di volontariato.",
-        "antonyms": [
-          "estraneo a",
-          "escluso da"
-        ],
+        "id": "it:semestre:noun",
+        "word": "semestre",
+        "pos": "noun",
+        "definition": "Periodo di sei mesi in cui si divide l'anno accademico.",
+        "example": "Il secondo semestre universitario inizia a marzo.",
+        "transcription": "/seˈmes.tre/",
+        "article": "il",
+        "gender": "masculine",
+        "emoji": "📅",
         "synonyms": [
-          "implicato in",
-          "partecipe di"
+          "periodo accademico"
         ],
         "derivatives": [
-          "coinvolgimento (noun)"
+          "semestrale (adjective)"
         ]
       },
       "B2": {
@@ -1817,13 +1818,13 @@
         ]
       },
       "C1": {
-        "id": "it:inconfutabile:adjective",
-        "word": "inconfutabile",
+        "id": "it:plausibile:adjective",
+        "word": "plausibile",
         "pos": "adjective",
-        "definition": "impossibile da negare o confutare",
-        "example": "La prova era inconfutabile e l’imputato ha confessato.",
-        "transcription": "/inkonfuˈtabile/",
-        "emoji": "✅"
+        "definition": "che sembra ragionevole o probabile",
+        "example": "La sua spiegazione era plausibile, ma la polizia rimase scettica.",
+        "transcription": "/plawˈziːbile/",
+        "emoji": "💡"
       },
       "C2": {
         "id": "it:narcisistico:adjective",
@@ -1895,13 +1896,14 @@
         ]
       },
       "C1": {
-        "id": "it:plausibile:adjective",
-        "word": "plausibile",
-        "pos": "adjective",
-        "definition": "che sembra ragionevole o probabile",
-        "example": "La sua spiegazione era plausibile, ma la polizia rimase scettica.",
-        "transcription": "/plawˈziːbile/",
-        "emoji": "💡"
+        "id": "it:aneddoto:noun",
+        "word": "aneddoto",
+        "pos": "noun",
+        "definition": "breve storia personale interessante",
+        "example": "Ha iniziato la presentazione con un aneddoto sul suo primo giorno di lavoro.",
+        "transcription": "/aˈnɛddoto/",
+        "gender": "masculine",
+        "emoji": "💬"
       },
       "C2": {
         "id": "it:immutabile:adjective",
@@ -1960,26 +1962,36 @@
         ]
       },
       "B2": {
-        "id": "it:adattabile:adjective",
-        "word": "adattabile",
-        "pos": "adjective",
-        "definition": "Che si può adattare.",
-        "example": "Il piano è adattabile.",
-        "transcription": "/adatˈtabile/",
-        "emoji": "📌",
+        "id": "it:logica:noun",
+        "word": "logica",
+        "pos": "noun",
+        "definition": "lo studio dei principi del ragionamento corretto e della dimostrazione valida",
+        "example": "La logica filosofica aiuta a strutturare argomentazioni coerenti e rigorose.",
+        "transcription": "/ˈlɔ.dʒi.ka/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🧠",
+        "antonyms": [
+          "illogicità"
+        ],
+        "synonyms": [
+          "ragionamento",
+          "razionalità"
+        ],
         "derivatives": [
-          "adattare (verb)"
+          "logico (adjective)",
+          "logicamente (adverb)"
         ]
       },
       "C1": {
-        "id": "it:aneddoto:noun",
-        "word": "aneddoto",
+        "id": "it:variabile:noun",
+        "word": "variabile",
         "pos": "noun",
-        "definition": "breve storia personale interessante",
-        "example": "Ha iniziato la presentazione con un aneddoto sul suo primo giorno di lavoro.",
-        "transcription": "/aˈnɛddoto/",
-        "gender": "masculine",
-        "emoji": "💬"
+        "definition": "fattore che può cambiare o essere misurato",
+        "example": "Il tempo è una variabile importante nell’esperimento.",
+        "transcription": "/vaˈrjabile/",
+        "gender": "feminine",
+        "emoji": "📈"
       },
       "C2": {
         "id": "it:dialettico:adjective",
@@ -2000,15 +2012,15 @@
     },
     "2027-05-26": {
       "A1": {
-        "id": "it:palla:noun",
-        "word": "palla",
+        "id": "it:matematica:noun",
+        "word": "matematica",
         "pos": "noun",
-        "definition": "Oggetto tondo per lo sport.",
-        "example": "Giochiamo con la palla.",
-        "transcription": "/ˈpalla/",
+        "definition": "Lo studio dei numeri, delle quantità e delle forme.",
+        "example": "La matematica è la mia materia preferita.",
+        "transcription": "/mateˈmatika/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "⚽"
+        "emoji": "🔢"
       },
       "A2": {
         "id": "it:anello:noun",
@@ -2059,14 +2071,14 @@
         ]
       },
       "C1": {
-        "id": "it:variabile:noun",
-        "word": "variabile",
+        "id": "it:imprevisto:noun",
+        "word": "imprevisto",
         "pos": "noun",
-        "definition": "fattore che può cambiare o essere misurato",
-        "example": "Il tempo è una variabile importante nell’esperimento.",
-        "transcription": "/vaˈrjabile/",
-        "gender": "feminine",
-        "emoji": "📈"
+        "definition": "Possibile situazione futura.",
+        "example": "Abbiamo un piano per ogni imprevisto.",
+        "transcription": "/im.preˈvi.sto/",
+        "article": "l'",
+        "gender": "masculine"
       },
       "C2": {
         "id": "it:diffuso:adjective",
@@ -2126,29 +2138,26 @@
         ]
       },
       "B2": {
-        "id": "it:guerra:noun",
-        "word": "guerra",
-        "pos": "noun",
-        "definition": "Un conflitto armato tra stati o gruppi.",
-        "example": "La guerra ha causato molte vittime.",
-        "transcription": "/ˈɡwɛr.ra/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "⚔️",
+        "id": "it:adattabile:adjective",
+        "word": "adattabile",
+        "pos": "adjective",
+        "definition": "Che si può adattare.",
+        "example": "Il piano è adattabile.",
+        "transcription": "/adatˈtabile/",
+        "emoji": "📌",
         "derivatives": [
-          "guerriglia (noun)",
-          "guerresco (adjective)"
+          "adattare (verb)"
         ]
       },
       "C1": {
-        "id": "it:imprevisto:noun",
-        "word": "imprevisto",
+        "id": "it:avversita:noun",
+        "word": "avversità",
         "pos": "noun",
-        "definition": "Possibile situazione futura.",
-        "example": "Abbiamo un piano per ogni imprevisto.",
-        "transcription": "/im.preˈvi.sto/",
+        "definition": "Circostanza difficile e sfavorevole.",
+        "example": "Ha sopportato con coraggio ogni avversità.",
+        "transcription": "/av.ver.siˈta/",
         "article": "l'",
-        "gender": "masculine"
+        "gender": "feminine"
       },
       "C2": {
         "id": "it:astruso:adjective",
@@ -2204,30 +2213,27 @@
         ]
       },
       "B2": {
-        "id": "it:lite:noun",
-        "word": "lite",
+        "id": "it:provvedimento:noun",
+        "word": "provvedimento",
         "pos": "noun",
-        "definition": "Un conflitto che deve essere risolto dalla giustizia.",
-        "example": "La lite riguarda un contratto.",
-        "transcription": "/ˈlite/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📑",
+        "definition": "Atto normativo o misura pratica disposta per risolvere un bisogno.",
+        "example": "Urgenti provvedimenti a tutela dei lavoratori esposti.",
+        "transcription": "/provvediˈmento/",
+        "article": "il",
+        "gender": "masculine",
         "derivatives": [
-          "litigare (verb)",
-          "litigio (noun)",
-          "litigante (adjective)"
+          "provvedere (verb)"
         ]
       },
       "C1": {
-        "id": "it:sforzo:noun",
-        "word": "sforzo",
+        "id": "it:impresa:noun",
+        "word": "impresa",
         "pos": "noun",
-        "definition": "energia o impegno impiegato per fare qualcosa",
-        "example": "Il progetto ha richiesto uno sforzo enorme da parte di tutto il team.",
-        "transcription": "/ˈsfɔrtso/",
-        "gender": "masculine",
-        "emoji": "💪"
+        "definition": "Tentativo di fare qualcosa di difficile.",
+        "example": "La conquista dello spazio è l’impresa più audace dell’umanità.",
+        "transcription": "/imˈpre.za/",
+        "article": "l'",
+        "gender": "feminine"
       },
       "C2": {
         "id": "it:riduttivo:adjective",
@@ -2278,29 +2284,27 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "it:vaccinazione:noun",
-        "word": "vaccinazione",
+        "id": "it:esenzione:noun",
+        "word": "esenzione",
         "pos": "noun",
-        "definition": "La somministrazione di un vaccino per proteggere dalla malattia.",
-        "example": "La vaccinazione riduce il rischio di epidemia.",
-        "transcription": "/vattʃinatˈtsjone/",
-        "article": "la",
+        "definition": "Il beneficio che libera dal compimento di un dovere o tassa.",
+        "example": "Richiedere l'esenzione dal pagamento del ticket sanitario.",
+        "transcription": "/ezenˈtsjone/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "💉",
         "derivatives": [
-          "vaccinare (verb)",
-          "vaccino (noun)"
+          "dispensare (verb)"
         ]
       },
       "C1": {
-        "id": "it:impresa:noun",
-        "word": "impresa",
+        "id": "it:leva:noun",
+        "word": "leva",
         "pos": "noun",
-        "definition": "Tentativo di fare qualcosa di difficile.",
-        "example": "La conquista dello spazio è l’impresa più audace dell’umanità.",
-        "transcription": "/imˈpre.za/",
-        "article": "l'",
-        "gender": "feminine"
+        "definition": "mezzo di azione o influenza",
+        "example": "I social media possono essere una leva per raggiungere un pubblico globale.",
+        "transcription": "/ˈlɛva/",
+        "gender": "feminine",
+        "emoji": "🪝"
       },
       "C2": {
         "id": "it:teleologia:noun",
@@ -2319,16 +2323,15 @@
     },
     "2027-05-30": {
       "A1": {
-        "id": "it:facile:adjective",
-        "word": "facile",
-        "pos": "adjective",
-        "definition": "Che si impara o si fa senza sforzo.",
-        "example": "Questa lezione d'italiano è molto facile.",
-        "transcription": "/ˈfaː.tʃi.le/",
-        "emoji": "✅",
-        "antonyms": [
-          "difficile"
-        ]
+        "id": "it:olio:noun",
+        "word": "olio",
+        "pos": "noun",
+        "definition": "Grasso liquido ricavato dalla spremitura delle olive.",
+        "example": "Condisco l'insalata fresca con un filo d'olio d'oliva.",
+        "transcription": "/ˈɔː.ljo/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "🫒"
       },
       "A2": {
         "id": "it:mouse:noun",
@@ -2357,30 +2360,26 @@
         ]
       },
       "B2": {
-        "id": "it:analisi:noun",
-        "word": "analisi",
+        "id": "it:asservimento:noun",
+        "word": "asservimento",
         "pos": "noun",
-        "definition": "L'esame approfondito di un argomento.",
-        "example": "L'analisi dei dati ha dato risposte.",
-        "transcription": "/aˈna.li.zi/",
+        "definition": "Condizione di totale sottomissione o dipendenza da un potere.",
+        "example": "Denunciare l'asservimento della Stampa al potere politico.",
+        "transcription": "/asserviˈmento/",
         "article": "l'",
-        "gender": "feminine",
-        "emoji": "🔍",
+        "gender": "masculine",
         "derivatives": [
-          "analizzare (verb)",
-          "analitico (adjective)",
-          "analista (noun)"
+          "sottomettersi (verb)"
         ]
       },
       "C1": {
-        "id": "it:leva:noun",
-        "word": "leva",
-        "pos": "noun",
-        "definition": "mezzo di azione o influenza",
-        "example": "I social media possono essere una leva per raggiungere un pubblico globale.",
-        "transcription": "/ˈlɛva/",
-        "gender": "feminine",
-        "emoji": "🪝"
+        "id": "it:cruciale:adjective",
+        "word": "cruciale",
+        "pos": "adjective",
+        "definition": "di importanza decisiva",
+        "example": "La prossima riunione sarà cruciale per il futuro del progetto.",
+        "transcription": "/kruˈtʃale/",
+        "emoji": "🔑"
       },
       "C2": {
         "id": "it:tautologico:adjective",
@@ -2428,28 +2427,28 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "it:tolleranza:noun",
-        "word": "tolleranza",
+        "id": "it:guerra:noun",
+        "word": "guerra",
         "pos": "noun",
-        "definition": "Il rispetto per le idee e le usanze degli altri.",
-        "example": "La tolleranza rende possibile la convivenza.",
-        "transcription": "/tolleˈrantsa/",
+        "definition": "Un conflitto armato tra stati o gruppi.",
+        "example": "La guerra ha causato molte vittime.",
+        "transcription": "/ˈɡwɛr.ra/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🕊️",
+        "emoji": "⚔️",
         "derivatives": [
-          "tollerare (verb)",
-          "tollerante (adjective)"
+          "guerriglia (noun)",
+          "guerresco (adjective)"
         ]
       },
       "C1": {
-        "id": "it:cruciale:adjective",
-        "word": "cruciale",
+        "id": "it:fiscale:adjective",
+        "word": "fiscale",
         "pos": "adjective",
-        "definition": "di importanza decisiva",
-        "example": "La prossima riunione sarà cruciale per il futuro del progetto.",
-        "transcription": "/kruˈtʃale/",
-        "emoji": "🔑"
+        "definition": "relativo alle entrate e alle spese pubbliche",
+        "example": "Il governo ha annunciato nuove misure fiscali per ridurre il debito.",
+        "transcription": "/fiˈskale/",
+        "emoji": "💰"
       },
       "C2": {
         "id": "it:coperto:adjective",

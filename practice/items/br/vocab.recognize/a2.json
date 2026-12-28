@@ -4,7 +4,7 @@
   "lang": "br",
   "facet": "word.vocab.recognize",
   "level": "A2",
-  "count": 35,
+  "count": 25,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -68,12 +68,12 @@
           "label": "Aozañ ur pred evit ar serr-noz."
         },
         {
-          "value": "Hollad an dud a vev en ur vro.",
-          "label": "Hollad an dud a vev en ur vro."
+          "value": "Ober un dra fall.",
+          "label": "Ober un dra fall."
         },
         {
-          "value": "Bro e biz Afrika gant Kaero da bennkêr.",
-          "label": "Bro e biz Afrika gant Kaero da bennkêr."
+          "value": "Bro e Kreiz Europa gant Berlin da bennkêr.",
+          "label": "Bro e Kreiz Europa gant Berlin da bennkêr."
         }
       ],
       "answer": "Aozañ ur pred evit ar serr-noz.",
@@ -110,12 +110,12 @@
           "label": "a c’hoarvez bep bloaz"
         },
         {
-          "value": "Bro e Kreiz Europa gant Berlin da bennkêr.",
-          "label": "Bro e Kreiz Europa gant Berlin da bennkêr."
+          "value": "e-kerzh ar mare teñval",
+          "label": "e-kerzh ar mare teñval"
         },
         {
-          "value": "Glav a gouezh gant nerzh.",
-          "label": "Glav a gouezh gant nerzh."
+          "value": "Beajiñ gant ar bus.",
+          "label": "Beajiñ gant ar bus."
         }
       ],
       "answer": "a c’hoarvez bep bloaz",
@@ -135,90 +135,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "br:chwechvet:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "c'hwec'hvet",
-        "transcription": "/ˈxweɣvet/"
-      },
-      "options": [
-        {
-          "value": "An niver petvediñ a verk al lec'h 6.",
-          "label": "An niver petvediñ a verk al lec'h 6."
-        },
-        {
-          "value": "a c’hoarvez bep bloaz",
-          "label": "a c’hoarvez bep bloaz"
-        },
-        {
-          "value": "Obererezh a vez graet evit gounit e vuhez.",
-          "label": "Obererezh a vez graet evit gounit e vuhez."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 6.",
-      "explain": "« c'hwec'hvet » means: An niver petvediñ a verk al lec'h 6. Example: C'hwec'hvet eo er roll.",
-      "source": {
-        "entry": "br:chwechvet:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=c'hwec'hvet"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "br:dekvet:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "dekvet",
-        "transcription": "/ˈdeɡ.vet/"
-      },
-      "options": [
-        {
-          "value": "An niver petvediñ a verk al lec'h 10.",
-          "label": "An niver petvediñ a verk al lec'h 10."
-        },
-        {
-          "value": "Goulenn ur pezh titour.",
-          "label": "Goulenn ur pezh titour."
-        },
-        {
-          "value": "Bro e Kreiz Europa gant Berlin da bennkêr.",
-          "label": "Bro e Kreiz Europa gant Berlin da bennkêr."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 10.",
-      "explain": "« dekvet » means: An niver petvediñ a verk al lec'h 10. Example: Dekvet eo er roll.",
-      "source": {
-        "entry": "br:dekvet:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=dekvet"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "br:den-an-noz:noun#vocab:recognize",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -232,12 +148,12 @@
       },
       "options": [
         {
-          "value": "An niver petvediñ a verk al lec'h 3.",
-          "label": "An niver petvediñ a verk al lec'h 3."
+          "value": "Implijout hep ezhomm arc'hant pe amzer.",
+          "label": "Implijout hep ezhomm arc'hant pe amzer."
         },
         {
-          "value": "An niver petvediñ a verk al lec'h 7.",
-          "label": "An niver petvediñ a verk al lec'h 7."
+          "value": "Hollad an dud a vev en ur vro.",
+          "label": "Hollad an dud a vev en ur vro."
         },
         {
           "value": "unan a chom dihun betek diwezhat",
@@ -278,12 +194,12 @@
           "label": "Ger a ra kinnig mont pe ober un dra bennak asambles."
         },
         {
-          "value": "Bro vras e Norzhamerika gant Ottawa da bennkêr.",
-          "label": "Bro vras e Norzhamerika gant Ottawa da bennkêr."
+          "value": "Implijout hep ezhomm arc'hant pe amzer.",
+          "label": "Implijout hep ezhomm arc'hant pe amzer."
         },
         {
-          "value": "An niver petvediñ a verk al lec'h 4.",
-          "label": "An niver petvediñ a verk al lec'h 4."
+          "value": "Debriñ kentañ pred an deiz.",
+          "label": "Debriñ kentañ pred an deiz."
         }
       ],
       "answer": "Ger a ra kinnig mont pe ober un dra bennak asambles.",
@@ -321,12 +237,12 @@
           "label": "Debriñ kentañ pred an deiz."
         },
         {
-          "value": "a c’hoarvez bep miz",
-          "label": "a c’hoarvez bep miz"
+          "value": "Bro etre Europa hag Azia gant Ankara da bennkêr.",
+          "label": "Bro etre Europa hag Azia gant Ankara da bennkêr."
         },
         {
-          "value": "Obererezh a vez graet evit gounit e vuhez.",
-          "label": "Obererezh a vez graet evit gounit e vuhez."
+          "value": "e-kerzh ar mare teñval",
+          "label": "e-kerzh ar mare teñval"
         }
       ],
       "answer": "Debriñ kentañ pred an deiz.",
@@ -359,16 +275,16 @@
       },
       "options": [
         {
-          "value": "Hollad an dud a vev en ur vro.",
-          "label": "Hollad an dud a vev en ur vro."
+          "value": "Aozañ ur pred evit ar serr-noz.",
+          "label": "Aozañ ur pred evit ar serr-noz."
         },
         {
           "value": "e-kerzh ar mare sklaer",
           "label": "e-kerzh ar mare sklaer"
         },
         {
-          "value": "An niver petvediñ a verk al lec'h 6.",
-          "label": "An niver petvediñ a verk al lec'h 6."
+          "value": "Ober un dra fall.",
+          "label": "Ober un dra fall."
         }
       ],
       "answer": "e-kerzh ar mare sklaer",
@@ -405,12 +321,12 @@
           "label": "e-kerzh ar mare teñval"
         },
         {
-          "value": "Bro e Kreiz Europa gant Berlin da bennkêr.",
-          "label": "Bro e Kreiz Europa gant Berlin da bennkêr."
+          "value": "Ober un dra fall.",
+          "label": "Ober un dra fall."
         },
         {
-          "value": "An niver petvediñ a verk al lec'h 10.",
-          "label": "An niver petvediñ a verk al lec'h 10."
+          "value": "a c’hoarvez bep miz",
+          "label": "a c’hoarvez bep miz"
         }
       ],
       "answer": "e-kerzh ar mare teñval",
@@ -430,90 +346,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "br:eil:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "eil",
-        "transcription": "/ˈɛjl/"
-      },
-      "options": [
-        {
-          "value": "Bro e Kreiz Europa gant Berlin da bennkêr.",
-          "label": "Bro e Kreiz Europa gant Berlin da bennkêr."
-        },
-        {
-          "value": "Bro e rannvro ar C'haokaz gant Yerevan da bennkêr.",
-          "label": "Bro e rannvro ar C'haokaz gant Yerevan da bennkêr."
-        },
-        {
-          "value": "An niver petvediñ a verk al lec'h 2.",
-          "label": "An niver petvediñ a verk al lec'h 2."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 2.",
-      "explain": "« eil » means: An niver petvediñ a verk al lec'h 2. Example: Eil eo er roll.",
-      "source": {
-        "entry": "br:eil:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=eil"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "br:eizhvet:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "eizhvet",
-        "transcription": "/ˈɛjz.vet/"
-      },
-      "options": [
-        {
-          "value": "An niver petvediñ a verk al lec'h 8.",
-          "label": "An niver petvediñ a verk al lec'h 8."
-        },
-        {
-          "value": "An niver petvediñ a verk al lec'h 1.",
-          "label": "An niver petvediñ a verk al lec'h 1."
-        },
-        {
-          "value": "Aozañ ur pred evit ar serr-noz.",
-          "label": "Aozañ ur pred evit ar serr-noz."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 8.",
-      "explain": "« eizhvet » means: An niver petvediñ a verk al lec'h 8. Example: Eizhvet eo er roll.",
-      "source": {
-        "entry": "br:eizhvet:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=eizhvet"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "br:gastan-1:verb#vocab:recognize",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -528,16 +360,16 @@
       },
       "options": [
         {
-          "value": "a c’hoarvez bep sizhun",
-          "label": "a c’hoarvez bep sizhun"
+          "value": "e-kerzh ar mare teñval",
+          "label": "e-kerzh ar mare teñval"
         },
         {
           "value": "Implijout hep ezhomm arc'hant pe amzer.",
           "label": "Implijout hep ezhomm arc'hant pe amzer."
         },
         {
-          "value": "Obererezh a vez graet evit gounit e vuhez.",
-          "label": "Obererezh a vez graet evit gounit e vuhez."
+          "value": "Goulenn ur pezh titour.",
+          "label": "Goulenn ur pezh titour."
         }
       ],
       "answer": "Implijout hep ezhomm arc'hant pe amzer.",
@@ -571,12 +403,12 @@
       },
       "options": [
         {
-          "value": "An niver petvediñ a verk al lec'h 5.",
-          "label": "An niver petvediñ a verk al lec'h 5."
+          "value": "An niver 1 000 000 000.",
+          "label": "An niver 1 000 000 000."
         },
         {
-          "value": "An niver petvediñ a verk al lec'h 4.",
-          "label": "An niver petvediñ a verk al lec'h 4."
+          "value": "Goulenn ur pezh titour.",
+          "label": "Goulenn ur pezh titour."
         },
         {
           "value": "Glav a gouezh gant nerzh.",
@@ -613,12 +445,12 @@
       },
       "options": [
         {
-          "value": "a c’hoarvez bep sizhun",
-          "label": "a c’hoarvez bep sizhun"
+          "value": "a c’hoarvez bep bloaz",
+          "label": "a c’hoarvez bep bloaz"
         },
         {
-          "value": "Hollad ar perzhioù zo heverk eus an amzer a ra en un tolead eus ar bed.",
-          "label": "Hollad ar perzhioù zo heverk eus an amzer a ra en un tolead eus ar bed."
+          "value": "Bro e rannvro ar C'haokaz gant Yerevan da bennkêr.",
+          "label": "Bro e rannvro ar C'haokaz gant Yerevan da bennkêr."
         },
         {
           "value": "sklêrijenn naturel e-kerzh ar mare sklaer",
@@ -656,16 +488,16 @@
       },
       "options": [
         {
-          "value": "An niver petvediñ a verk al lec'h 4.",
-          "label": "An niver petvediñ a verk al lec'h 4."
+          "value": "Pignat war un tren a-raok ma loc’ho.",
+          "label": "Pignat war un tren a-raok ma loc’ho."
         },
         {
           "value": "Hollad ar perzhioù zo heverk eus an amzer a ra en un tolead eus ar bed.",
           "label": "Hollad ar perzhioù zo heverk eus an amzer a ra en un tolead eus ar bed."
         },
         {
-          "value": "An niver petvediñ a verk al lec'h 9.",
-          "label": "An niver petvediñ a verk al lec'h 9."
+          "value": "sklêrijenn naturel e-kerzh ar mare sklaer",
+          "label": "sklêrijenn naturel e-kerzh ar mare sklaer"
         }
       ],
       "answer": "Hollad ar perzhioù zo heverk eus an amzer a ra en un tolead eus ar bed.",
@@ -699,12 +531,12 @@
       },
       "options": [
         {
-          "value": "An niver petvediñ a verk al lec'h 10.",
-          "label": "An niver petvediñ a verk al lec'h 10."
+          "value": "Debriñ kentañ pred an deiz.",
+          "label": "Debriñ kentañ pred an deiz."
         },
         {
-          "value": "An niver 1 000 000 000.",
-          "label": "An niver 1 000 000 000."
+          "value": "a c’hoarvez bep bloaz",
+          "label": "a c’hoarvez bep bloaz"
         },
         {
           "value": "Beajiñ gant ar bus.",
@@ -728,48 +560,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "br:kentan:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "kentañ",
-        "transcription": "/ˈkẽn.tã/"
-      },
-      "options": [
-        {
-          "value": "a c’hoarvez bep miz",
-          "label": "a c’hoarvez bep miz"
-        },
-        {
-          "value": "An niver 1 000 000.",
-          "label": "An niver 1 000 000."
-        },
-        {
-          "value": "An niver petvediñ a verk al lec'h 1.",
-          "label": "An niver petvediñ a verk al lec'h 1."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 1.",
-      "explain": "« kentañ » means: An niver petvediñ a verk al lec'h 1. Example: Kentañ eo er roll.",
-      "source": {
-        "entry": "br:kentan:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=kenta%C3%B1"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "br:koulz-amzerel:adjective#vocab:recognize",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -783,16 +573,16 @@
       },
       "options": [
         {
-          "value": "a c’hoarvez bep bloaz",
-          "label": "a c’hoarvez bep bloaz"
+          "value": "Bro e Kreiz Europa gant Berlin da bennkêr.",
+          "label": "Bro e Kreiz Europa gant Berlin da bennkêr."
         },
         {
           "value": "a denn d'ar mare-bloaz",
           "label": "a denn d'ar mare-bloaz"
         },
         {
-          "value": "Glav a gouezh gant nerzh.",
-          "label": "Glav a gouezh gant nerzh."
+          "value": "a c’hoarvez bep sizhun",
+          "label": "a c’hoarvez bep sizhun"
         }
       ],
       "answer": "a denn d'ar mare-bloaz",
@@ -830,12 +620,12 @@
           "label": "Obererezh a vez graet evit gounit e vuhez."
         },
         {
-          "value": "An niver petvediñ a verk al lec'h 3.",
-          "label": "An niver petvediñ a verk al lec'h 3."
+          "value": "Pignat war un tren a-raok ma loc’ho.",
+          "label": "Pignat war un tren a-raok ma loc’ho."
         },
         {
-          "value": "a c’hoarvez bep bloaz",
-          "label": "a c’hoarvez bep bloaz"
+          "value": "Ger a ra kinnig mont pe ober un dra bennak asambles.",
+          "label": "Ger a ra kinnig mont pe ober un dra bennak asambles."
         }
       ],
       "answer": "Obererezh a vez graet evit gounit e vuhez.",
@@ -868,16 +658,16 @@
       },
       "options": [
         {
-          "value": "An niver petvediñ a verk al lec'h 5.",
-          "label": "An niver petvediñ a verk al lec'h 5."
+          "value": "Beajiñ gant ar bus.",
+          "label": "Beajiñ gant ar bus."
         },
         {
           "value": "An niver 1 000 000 000.",
           "label": "An niver 1 000 000 000."
         },
         {
-          "value": "Glav a gouezh gant nerzh.",
-          "label": "Glav a gouezh gant nerzh."
+          "value": "Obererezh a vez graet evit gounit e vuhez.",
+          "label": "Obererezh a vez graet evit gounit e vuhez."
         }
       ],
       "answer": "An niver 1 000 000 000.",
@@ -910,16 +700,16 @@
       },
       "options": [
         {
-          "value": "An niver petvediñ a verk al lec'h 3.",
-          "label": "An niver petvediñ a verk al lec'h 3."
+          "value": "unan a chom dihun betek diwezhat",
+          "label": "unan a chom dihun betek diwezhat"
         },
         {
           "value": "An niver 1 000 000.",
           "label": "An niver 1 000 000."
         },
         {
-          "value": "An niver petvediñ a verk al lec'h 9.",
-          "label": "An niver petvediñ a verk al lec'h 9."
+          "value": "a denn d'ar mare-bloaz",
+          "label": "a denn d'ar mare-bloaz"
         }
       ],
       "answer": "An niver 1 000 000.",
@@ -952,12 +742,12 @@
       },
       "options": [
         {
-          "value": "Seveniñ al labour-skol.",
-          "label": "Seveniñ al labour-skol."
+          "value": "a c'hoarvez bemdez",
+          "label": "a c'hoarvez bemdez"
         },
         {
-          "value": "a denn d'ar mare-bloaz",
-          "label": "a denn d'ar mare-bloaz"
+          "value": "Goulenn ur pezh titour.",
+          "label": "Goulenn ur pezh titour."
         },
         {
           "value": "a c’hoarvez bep miz",
@@ -981,48 +771,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "br:navvet:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "navvet",
-        "transcription": "/ˈnawvet/"
-      },
-      "options": [
-        {
-          "value": "An niver petvediñ a verk al lec'h 2.",
-          "label": "An niver petvediñ a verk al lec'h 2."
-        },
-        {
-          "value": "An niver petvediñ a verk al lec'h 9.",
-          "label": "An niver petvediñ a verk al lec'h 9."
-        },
-        {
-          "value": "Seveniñ al labour-skol.",
-          "label": "Seveniñ al labour-skol."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 9.",
-      "explain": "« navvet » means: An niver petvediñ a verk al lec'h 9. Example: Navvet eo er roll.",
-      "source": {
-        "entry": "br:navvet:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=navvet"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "br:ober-e-devou:phrase#vocab:recognize",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -1037,16 +785,16 @@
       },
       "options": [
         {
-          "value": "Bro e biz Afrika gant Kaero da bennkêr.",
-          "label": "Bro e biz Afrika gant Kaero da bennkêr."
+          "value": "An niver 1 000 000.",
+          "label": "An niver 1 000 000."
         },
         {
           "value": "Seveniñ al labour-skol.",
           "label": "Seveniñ al labour-skol."
         },
         {
-          "value": "Debriñ kentañ pred an deiz.",
-          "label": "Debriñ kentañ pred an deiz."
+          "value": "Aozañ ur pred evit ar serr-noz.",
+          "label": "Aozañ ur pred evit ar serr-noz."
         }
       ],
       "answer": "Seveniñ al labour-skol.",
@@ -1122,12 +870,12 @@
       },
       "options": [
         {
-          "value": "den a sav abred",
-          "label": "den a sav abred"
+          "value": "Goulenn ur pezh titour.",
+          "label": "Goulenn ur pezh titour."
         },
         {
-          "value": "a c’hoarvez bep bloaz",
-          "label": "a c’hoarvez bep bloaz"
+          "value": "a denn d'ar mare-bloaz",
+          "label": "a denn d'ar mare-bloaz"
         },
         {
           "value": "a c'hoarvez bemdez",
@@ -1151,90 +899,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "br:pempvet:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "pempvet",
-        "transcription": "/ˈpɛm.vet/"
-      },
-      "options": [
-        {
-          "value": "Bro e Kreiz Europa gant Berlin da bennkêr.",
-          "label": "Bro e Kreiz Europa gant Berlin da bennkêr."
-        },
-        {
-          "value": "a denn d'ar mare-bloaz",
-          "label": "a denn d'ar mare-bloaz"
-        },
-        {
-          "value": "An niver petvediñ a verk al lec'h 5.",
-          "label": "An niver petvediñ a verk al lec'h 5."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 5.",
-      "explain": "« pempvet » means: An niver petvediñ a verk al lec'h 5. Example: Pempvet eo er roll.",
-      "source": {
-        "entry": "br:pempvet:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=pempvet"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "br:pevare:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "pevare",
-        "transcription": "/pe.ˈvɑː.re/"
-      },
-      "options": [
-        {
-          "value": "Bro vras e Norzhamerika gant Ottawa da bennkêr.",
-          "label": "Bro vras e Norzhamerika gant Ottawa da bennkêr."
-        },
-        {
-          "value": "Aozañ ur pred evit ar serr-noz.",
-          "label": "Aozañ ur pred evit ar serr-noz."
-        },
-        {
-          "value": "An niver petvediñ a verk al lec'h 4.",
-          "label": "An niver petvediñ a verk al lec'h 4."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 4.",
-      "explain": "« pevare » means: An niver petvediñ a verk al lec'h 4. Example: Pevare eo er roll.",
-      "source": {
-        "entry": "br:pevare:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=pevare"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "br:pobl:noun#vocab:recognize",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -1249,16 +913,16 @@
       },
       "options": [
         {
-          "value": "a c’hoarvez bep bloaz",
-          "label": "a c’hoarvez bep bloaz"
+          "value": "Glav a gouezh gant nerzh.",
+          "label": "Glav a gouezh gant nerzh."
         },
         {
           "value": "Hollad an dud a vev en ur vro.",
           "label": "Hollad an dud a vev en ur vro."
         },
         {
-          "value": "Aozañ ur pred evit ar serr-noz.",
-          "label": "Aozañ ur pred evit ar serr-noz."
+          "value": "e-kerzh ar mare teñval",
+          "label": "e-kerzh ar mare teñval"
         }
       ],
       "answer": "Hollad an dud a vev en ur vro.",
@@ -1278,48 +942,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "br:seizhvet:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "seizhvet",
-        "transcription": "/ˈsɛjz.vet/"
-      },
-      "options": [
-        {
-          "value": "Bro e Kreiz Europa gant Berlin da bennkêr.",
-          "label": "Bro e Kreiz Europa gant Berlin da bennkêr."
-        },
-        {
-          "value": "unan a chom dihun betek diwezhat",
-          "label": "unan a chom dihun betek diwezhat"
-        },
-        {
-          "value": "An niver petvediñ a verk al lec'h 7.",
-          "label": "An niver petvediñ a verk al lec'h 7."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 7.",
-      "explain": "« seizhvet » means: An niver petvediñ a verk al lec'h 7. Example: Seizhvet eo er roll.",
-      "source": {
-        "entry": "br:seizhvet:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=seizhvet"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "br:sevel-ur-goulenn:phrase#vocab:recognize",
       "owner": "COSYdictionary",
       "lang": "br",
@@ -1334,12 +956,12 @@
       },
       "options": [
         {
-          "value": "a c’hoarvez bep miz",
-          "label": "a c’hoarvez bep miz"
+          "value": "unan a chom dihun betek diwezhat",
+          "label": "unan a chom dihun betek diwezhat"
         },
         {
-          "value": "Hollad an dud a vev en ur vro.",
-          "label": "Hollad an dud a vev en ur vro."
+          "value": "Bro e biz Afrika gant Kaero da bennkêr.",
+          "label": "Bro e biz Afrika gant Kaero da bennkêr."
         },
         {
           "value": "Goulenn ur pezh titour.",
@@ -1376,16 +998,16 @@
       },
       "options": [
         {
-          "value": "a denn d'ar mare-bloaz",
-          "label": "a denn d'ar mare-bloaz"
+          "value": "Glav a gouezh gant nerzh.",
+          "label": "Glav a gouezh gant nerzh."
         },
         {
           "value": "a c’hoarvez bep sizhun",
           "label": "a c’hoarvez bep sizhun"
         },
         {
-          "value": "An niver 1 000 000 000.",
-          "label": "An niver 1 000 000 000."
+          "value": "Obererezh a vez graet evit gounit e vuhez.",
+          "label": "Obererezh a vez graet evit gounit e vuhez."
         }
       ],
       "answer": "a c’hoarvez bep sizhun",
@@ -1423,12 +1045,12 @@
           "label": "Pignat war un tren a-raok ma loc’ho."
         },
         {
-          "value": "An niver petvediñ a verk al lec'h 9.",
-          "label": "An niver petvediñ a verk al lec'h 9."
+          "value": "Aozañ ur pred evit ar serr-noz.",
+          "label": "Aozañ ur pred evit ar serr-noz."
         },
         {
-          "value": "a c’hoarvez bep bloaz",
-          "label": "a c’hoarvez bep bloaz"
+          "value": "Bro e biz Afrika gant Kaero da bennkêr.",
+          "label": "Bro e biz Afrika gant Kaero da bennkêr."
         }
       ],
       "answer": "Pignat war un tren a-raok ma loc’ho.",
@@ -1444,48 +1066,6 @@
       "tags": [
         "general",
         "miscellaneous"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "br:trede:number#vocab:recognize",
-      "owner": "COSYdictionary",
-      "lang": "br",
-      "level": "A2",
-      "facet": "word.vocab.recognize",
-      "format": "choice",
-      "prompt": "What does this mean?",
-      "stimulus": {
-        "text": "trede",
-        "transcription": "/ˈtreː.de/"
-      },
-      "options": [
-        {
-          "value": "Bro e Kreiz Europa gant Berlin da bennkêr.",
-          "label": "Bro e Kreiz Europa gant Berlin da bennkêr."
-        },
-        {
-          "value": "a c’hoarvez bep bloaz",
-          "label": "a c’hoarvez bep bloaz"
-        },
-        {
-          "value": "An niver petvediñ a verk al lec'h 3.",
-          "label": "An niver petvediñ a verk al lec'h 3."
-        }
-      ],
-      "answer": "An niver petvediñ a verk al lec'h 3.",
-      "explain": "« trede » means: An niver petvediñ a verk al lec'h 3. Example: Trede eo er roll.",
-      "source": {
-        "entry": "br:trede:number",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/br/a2/numbers.json"
-      },
-      "links": {
-        "entry": "vocabulary/br/index.html?word=trede"
-      },
-      "tags": [
-        "numbers",
-        "ordinal_numbers"
       ]
     }
   ]

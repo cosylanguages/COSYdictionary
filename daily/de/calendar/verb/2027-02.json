@@ -29,13 +29,13 @@
     },
     "2027-02-02": {
       "A1": {
-        "id": "de:schauen:verb",
-        "word": "schauen",
+        "id": "de:erzaehlen:verb",
+        "word": "erzählen",
         "level": "A1",
-        "definition": "Etwas eine Zeit lang ansehen.",
-        "example": "Schau bitte aus dem Fenster.",
-        "transcription": "/ˈʃaʊ̯ən/",
-        "emoji": "📺",
+        "definition": "Jemandem Informationen oder Anweisungen geben.",
+        "example": "Oma erzählt uns eine Geschichte.",
+        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
+        "emoji": "🗣️",
         "slot_level": "A1",
         "review": false
       },
@@ -350,13 +350,16 @@
     },
     "2027-02-15": {
       "A1": {
-        "id": "de:finden:verb",
-        "word": "finden",
+        "id": "de:lesen:verb",
+        "word": "lesen",
         "level": "A1",
-        "definition": "Etwas entdecken oder ausfindig machen.",
-        "example": "Ich finde meinen Schlüssel nicht.",
-        "transcription": "/ˈfɪndn̩/",
-        "emoji": "🔍",
+        "definition": "Geschriebene Worte ansehen und verstehen.",
+        "example": "Ich lese abends ein Buch.",
+        "transcription": "/ˈleːzn̩/",
+        "emoji": "📖",
+        "antonyms": [
+          "schreiben"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -374,16 +377,13 @@
     },
     "2027-02-16": {
       "A1": {
-        "id": "de:sitzen:verb",
-        "word": "sitzen",
+        "id": "de:malen:verb",
+        "word": "malen",
         "level": "A1",
-        "definition": "Auf einem Stuhl sein.",
-        "example": "Wir sitzen im Café und trinken Kaffee.",
-        "transcription": "/ˈzɪt͡sn̩/",
-        "emoji": "🪑",
-        "antonyms": [
-          "stehen"
-        ],
+        "definition": "Mit Farben Bilder zu machen.",
+        "example": "Die Kinder malen ein Bild.",
+        "transcription": "/ˈmaːlən/",
+        "emoji": "🎨",
         "slot_level": "A1",
         "review": false
       },
@@ -476,15 +476,15 @@
     },
     "2027-02-20": {
       "A1": {
-        "id": "de:lesen:verb",
-        "word": "lesen",
+        "id": "de:sitzen:verb",
+        "word": "sitzen",
         "level": "A1",
-        "definition": "Geschriebene Worte ansehen und verstehen.",
-        "example": "Ich lese abends ein Buch.",
-        "transcription": "/ˈleːzn̩/",
-        "emoji": "📖",
+        "definition": "Auf einem Stuhl sein.",
+        "example": "Wir sitzen im Café und trinken Kaffee.",
+        "transcription": "/ˈzɪt͡sn̩/",
+        "emoji": "🪑",
         "antonyms": [
-          "schreiben"
+          "stehen"
         ],
         "slot_level": "A1",
         "review": false
@@ -503,13 +503,13 @@
     },
     "2027-02-21": {
       "A1": {
-        "id": "de:warten:verb",
-        "word": "warten",
+        "id": "de:lernen:verb",
+        "word": "lernen",
         "level": "A1",
-        "definition": "An einem Ort bleiben, bis etwas passiert.",
-        "example": "Ich warte auf den Bus.",
-        "transcription": "/ˈvaʁtn̩/",
-        "emoji": "⏳",
+        "definition": "Wissen oder Fähigkeiten erwerben.",
+        "example": "Ich lerne jeden Tag neue Wörter.",
+        "transcription": "/ˈlɛʁnən/",
+        "emoji": "📚",
         "slot_level": "A1",
         "review": false
       },
@@ -551,13 +551,13 @@
     },
     "2027-02-23": {
       "A1": {
-        "id": "de:hoeren:verb",
-        "word": "hören",
+        "id": "de:kosten:verb",
+        "word": "kosten",
         "level": "A1",
-        "definition": "Auf Geräusche oder Sprache achten.",
-        "example": "Ich höre gerne Musik.",
-        "transcription": "/ˈhøːʁən/",
-        "emoji": "🎧",
+        "definition": "Einen Preis haben von.",
+        "example": "Das Brot kostet zwei Euro.",
+        "transcription": "/ˈkɔstn̩/",
+        "emoji": "💰",
         "slot_level": "A1",
         "review": false
       },
@@ -575,13 +575,13 @@
     },
     "2027-02-24": {
       "A1": {
-        "id": "de:kosten:verb",
-        "word": "kosten",
+        "id": "de:wandern:verb",
+        "word": "wandern",
         "level": "A1",
-        "definition": "Einen Preis haben von.",
-        "example": "Das Brot kostet zwei Euro.",
-        "transcription": "/ˈkɔstn̩/",
-        "emoji": "💰",
+        "definition": "Lange in der Natur zu gehen.",
+        "example": "Im Sommer wandern wir in den Bergen.",
+        "transcription": "/ˈvandɐn/",
+        "emoji": "🥾",
         "slot_level": "A1",
         "review": false
       },

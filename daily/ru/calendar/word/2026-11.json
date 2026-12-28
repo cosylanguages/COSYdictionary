@@ -74,13 +74,13 @@
     },
     "2026-11-02": {
       "A1": {
-        "id": "ru:obezayana:noun",
-        "word": "обезьяна",
+        "id": "ru:zhivot:noun",
+        "word": "живот",
         "pos": "noun",
-        "definition": "Ловкое млекопитающее с развитыми лапами.",
-        "example": "Весёлая обезьяна ест жёлтый спелый банан.",
-        "gender": "feminine",
-        "emoji": "🐒"
+        "definition": "Передняя часть туловища, где расположен желудок.",
+        "example": "У голодного котёнка урчит маленький живот.",
+        "gender": "masculine",
+        "emoji": "🫄"
       },
       "A2": {
         "id": "ru:solnechnyi:adjective",
@@ -153,13 +153,13 @@
     },
     "2026-11-03": {
       "A1": {
-        "id": "ru:universitet:noun",
-        "word": "университет",
+        "id": "ru:litso:noun",
+        "word": "лицо",
         "pos": "noun",
-        "definition": "Высшее учебное заведение для студентов.",
-        "example": "Брат учится в центральном университете города.",
-        "gender": "masculine",
-        "emoji": "🎓"
+        "definition": "Передняя часть головы с глазами и носом.",
+        "example": "Мальчик умывает своё лицо холодной водою.",
+        "gender": "neuter",
+        "emoji": "😊"
       },
       "A2": {
         "id": "ru:yurist:noun",
@@ -232,13 +232,15 @@
     },
     "2026-11-04": {
       "A1": {
-        "id": "ru:trava:noun",
-        "word": "трава",
-        "pos": "noun",
-        "definition": "Зелёный покров земли из стеблей.",
-        "example": "Котёнок весело бегает по зелёной траве.",
-        "gender": "feminine",
-        "emoji": "🌿"
+        "id": "ru:menshe:adverb",
+        "word": "меньше",
+        "pos": "adverb",
+        "definition": "В меньшей степени, в меньшем количестве.",
+        "example": "Зимой день становится намного меньше ночи.",
+        "emoji": "📉",
+        "antonyms": [
+          "больше"
+        ]
       },
       "A2": {
         "id": "ru:parkovka:noun",
@@ -306,13 +308,16 @@
     },
     "2026-11-05": {
       "A1": {
-        "id": "ru:dyadya:noun",
-        "word": "дядя",
+        "id": "ru:mir-peace:noun",
+        "word": "мир",
         "pos": "noun",
-        "definition": "Брат отца или брат матери.",
-        "example": "Мой дядя приехал к нам вчера.",
+        "definition": "Спокойствие и отсутствие любой войны.",
+        "example": "Все люди на планете хотят мира.",
         "gender": "masculine",
-        "emoji": "👨"
+        "emoji": "🕊️",
+        "antonyms": [
+          "война"
+        ]
       },
       "A2": {
         "id": "ru:prostoi:adjective",
@@ -376,13 +381,13 @@
     },
     "2026-11-06": {
       "A1": {
-        "id": "ru:tsvetok:noun",
-        "word": "цветок",
+        "id": "ru:zdorovye:noun",
+        "word": "здоровье",
         "pos": "noun",
-        "definition": "Красивая часть растения с лепестками.",
-        "example": "В нашем саду растёт красный цветок.",
-        "gender": "masculine",
-        "emoji": "🌸"
+        "definition": "Состояние физического благополучия организма.",
+        "example": "Крепкое здоровье очень важно для каждого.",
+        "gender": "neuter",
+        "emoji": "🩺"
       },
       "A2": {
         "id": "ru:tuman:noun",
@@ -455,13 +460,13 @@
     },
     "2026-11-07": {
       "A1": {
-        "id": "ru:voleibol-sport:noun",
-        "word": "волейбол",
+        "id": "ru:prazdnik:noun",
+        "word": "праздник",
         "pos": "noun",
-        "definition": "Игра с сеткой и легким мячом.",
-        "example": "Команда играет в волейбол сегодня.",
+        "definition": "День торжества в честь радостного события.",
+        "example": "Новый год — это весёлый зимний праздник.",
         "gender": "masculine",
-        "emoji": "🏐"
+        "emoji": "🎉"
       },
       "A2": {
         "id": "ru:skuchayushchyi:adjective",
@@ -526,16 +531,12 @@
     },
     "2026-11-08": {
       "A1": {
-        "id": "ru:prodavets:noun",
-        "word": "продавец",
-        "pos": "noun",
-        "definition": "Работник магазина, продающий товары покупателям.",
-        "example": "Опытный продавец помог мне выбрать хорошую зимнюю куртку.",
-        "gender": "masculine",
-        "emoji": "🧑‍💼",
-        "antonyms": [
-          "покупатель"
-        ]
+        "id": "ru:zolotoi:adjective",
+        "word": "золотой",
+        "pos": "adjective",
+        "definition": "Как дорогой жёлтый металл.",
+        "example": "У неё золотой браслет.",
+        "emoji": "🟡"
       },
       "A2": {
         "id": "ru:shans:noun",
@@ -608,13 +609,13 @@
     },
     "2026-11-09": {
       "A1": {
-        "id": "ru:lev:noun",
-        "word": "лев",
+        "id": "ru:schet:noun",
+        "word": "счёт",
         "pos": "noun",
-        "definition": "Крупный хищный зверь, царь зверей.",
-        "example": "Большой лев громко рычит в зоопарке.",
+        "definition": "Документ, в котором указано, сколько денег вы должны заплатить.",
+        "example": "Официант принёс счёт.",
         "gender": "masculine",
-        "emoji": "🦁"
+        "emoji": "🧾"
       },
       "A2": {
         "id": "ru:koren:noun",
@@ -675,13 +676,12 @@
     },
     "2026-11-10": {
       "A1": {
-        "id": "ru:student:noun",
-        "word": "студент",
-        "pos": "noun",
-        "definition": "Учащийся высшего учебного заведения университета.",
-        "example": "Студент усердно учится в университете сегодня.",
-        "gender": "masculine",
-        "emoji": "👨‍🎓"
+        "id": "ru:oranzhevyi:adjective",
+        "word": "оранжевый",
+        "pos": "adjective",
+        "definition": "Между красным и жёлтым, как морковь.",
+        "example": "У неё оранжевый шарф.",
+        "emoji": "🟠"
       },
       "A2": {
         "id": "ru:milyi:adjective",
@@ -814,13 +814,13 @@
     },
     "2026-11-12": {
       "A1": {
-        "id": "ru:limon:noun",
-        "word": "лимон",
+        "id": "ru:informatsiya:noun",
+        "word": "информация",
         "pos": "noun",
-        "definition": "Кислый цитрусовый плод жёлтого цвета.",
-        "example": "Я кладу ломтик лимона в чай.",
-        "gender": "masculine",
-        "emoji": "🍋"
+        "definition": "Сведения о чём-либо.",
+        "example": "Это полезная информация для студентов.",
+        "gender": "feminine",
+        "emoji": "ℹ️"
       },
       "A2": {
         "id": "ru:byudzhet:noun",
@@ -890,13 +890,15 @@
     },
     "2026-11-13": {
       "A1": {
-        "id": "ru:maslo:noun",
-        "word": "масло",
-        "pos": "noun",
-        "definition": "Жировой продукт из молока или растений.",
-        "example": "Мы кладём сливочное масло на хлеб.",
-        "gender": "neuter",
-        "emoji": "🧈"
+        "id": "ru:vsegda:adverb",
+        "word": "всегда",
+        "pos": "adverb",
+        "definition": "Во всё время, во всех случаях.",
+        "example": "Она всегда читает книги перед сном.",
+        "emoji": "♾️",
+        "antonyms": [
+          "никогда"
+        ]
       },
       "A2": {
         "id": "ru:koshelyok:noun",
@@ -968,13 +970,15 @@
     },
     "2026-11-14": {
       "A1": {
-        "id": "ru:obed:noun",
-        "word": "обед",
-        "pos": "noun",
-        "definition": "Основной дневной приём пищи в середине дня.",
-        "example": "Семья собирается на горячий обед в час.",
-        "gender": "masculine",
-        "emoji": "🍲"
+        "id": "ru:uzhe:adverb",
+        "word": "уже",
+        "pos": "adverb",
+        "definition": "К наступившему моменту времени, ранее.",
+        "example": "Урок уже начался в нашей школе.",
+        "emoji": "⏰",
+        "antonyms": [
+          "ещё не"
+        ]
       },
       "A2": {
         "id": "ru:prjamougolnik:noun",
@@ -1115,13 +1119,13 @@
     },
     "2026-11-16": {
       "A1": {
-        "id": "ru:slon:noun",
-        "word": "слон",
+        "id": "ru:poliklinika:noun",
+        "word": "поликлиника",
         "pos": "noun",
-        "definition": "Самое крупное сухопутное животное с хоботом.",
-        "example": "Огромный серый слон пьёт воду хоботом.",
-        "gender": "masculine",
-        "emoji": "🐘"
+        "definition": "Место, где принимают врачи.",
+        "example": "Поликлиника работает до восьми.",
+        "gender": "feminine",
+        "emoji": "🏥"
       },
       "A2": {
         "id": "ru:video:noun",
@@ -1267,13 +1271,15 @@
     },
     "2026-11-18": {
       "A1": {
-        "id": "ru:sentyabr:noun",
-        "word": "сентябрь",
-        "pos": "noun",
-        "definition": "месяц после августа и перед октябрём",
-        "example": "Сентябрь — первый осенний месяц.",
-        "gender": "masculine",
-        "emoji": "🗓️"
+        "id": "ru:tam:adverb",
+        "word": "там",
+        "pos": "adverb",
+        "definition": "В том месте, в отдалении.",
+        "example": "Там стоит наш новый красивый дом.",
+        "emoji": "👉",
+        "antonyms": [
+          "здесь"
+        ]
       },
       "A2": {
         "id": "ru:zaderzhka:noun",
@@ -1421,13 +1427,12 @@
     },
     "2026-11-20": {
       "A1": {
-        "id": "ru:veter:noun",
-        "word": "ветер",
-        "pos": "noun",
-        "definition": "Движение потока воздуха в атмосфере.",
-        "example": "Сегодня дует сильный холодный осенний ветер.",
-        "gender": "masculine",
-        "emoji": "💨"
+        "id": "ru:pozdno:adverb",
+        "word": "поздно",
+        "pos": "adverb",
+        "definition": "В конце дня или после нужного времени.",
+        "example": "Уже поздно, пора спать.",
+        "emoji": "🌙"
       },
       "A2": {
         "id": "ru:podderzhka:noun",
@@ -1495,13 +1500,13 @@
     },
     "2026-11-21": {
       "A1": {
-        "id": "ru:pismo:noun",
-        "word": "письмо",
+        "id": "ru:kist-ruki:noun",
+        "word": "кисть",
         "pos": "noun",
-        "definition": "Написанный текст для отправки другу.",
-        "example": "Я получил интересное письмо от друга.",
-        "gender": "neuter",
-        "emoji": "✉️"
+        "definition": "Нижняя часть руки с ладонью и пальцами.",
+        "example": "У мальчика широкая сильная кисть руки.",
+        "gender": "feminine",
+        "emoji": "🖐️"
       },
       "A2": {
         "id": "ru:prodavets-konsultant:noun",
@@ -1569,13 +1574,12 @@
     },
     "2026-11-22": {
       "A1": {
-        "id": "ru:yaitso:noun",
-        "word": "яйцо",
-        "pos": "noun",
-        "definition": "Пищевой продукт птиц овальной формы.",
-        "example": "Мама варит куриное яйцо на завтрак.",
-        "gender": "neuter",
-        "emoji": "🥚"
+        "id": "ru:seryi:adjective",
+        "word": "серый",
+        "pos": "adjective",
+        "definition": "Между чёрным и белым.",
+        "example": "Сегодня день серый.",
+        "emoji": "🩶"
       },
       "A2": {
         "id": "ru:kinoteatr:noun",
@@ -1652,15 +1656,13 @@
     },
     "2026-11-23": {
       "A1": {
-        "id": "ru:dalyokyi:adjective",
-        "word": "далёкий",
-        "pos": "adjective",
-        "definition": "Находящийся на большом расстоянии от нас.",
-        "example": "Далёкий город расположен у самого моря.",
-        "emoji": "🗺️",
-        "antonyms": [
-          "близкий"
-        ]
+        "id": "ru:novosti:noun",
+        "word": "новости",
+        "pos": "noun",
+        "definition": "Свежие сообщения о событиях в мире.",
+        "example": "Дедушка смотрит вечерние новости по телевизору.",
+        "gender": "plural",
+        "emoji": "📰"
       },
       "A2": {
         "id": "ru:ves:noun",
@@ -1718,13 +1720,13 @@
     },
     "2026-11-24": {
       "A1": {
-        "id": "ru:yogurt:noun",
-        "word": "йогурт",
+        "id": "ru:nasmork:noun",
+        "word": "насморк",
         "pos": "noun",
-        "definition": "Густой вкусный кисломолочный продукт.",
-        "example": "На завтрак я ем свежий клубничный йогурт.",
+        "definition": "Болезнь носа, когда трудно дышать.",
+        "example": "У меня насморк и кашель.",
         "gender": "masculine",
-        "emoji": "🥛"
+        "emoji": "🤧"
       },
       "A2": {
         "id": "ru:tselyi:adjective",
@@ -1787,15 +1789,12 @@
     },
     "2026-11-25": {
       "A1": {
-        "id": "ru:tyazholyi:adjective",
-        "word": "тяжёлый",
-        "pos": "adjective",
-        "definition": "Имеющий большой вес, весомый.",
-        "example": "Отец несёт тяжёлый портфель в руках.",
-        "emoji": "🏋️",
-        "antonyms": [
-          "лёгкий"
-        ]
+        "id": "ru:obychno:adverb",
+        "word": "обычно",
+        "pos": "adverb",
+        "definition": "В большинстве случаев, как правило.",
+        "example": "Обычно я завтракаю дома.",
+        "emoji": "🔁"
       },
       "A2": {
         "id": "ru:pereryv:noun",
@@ -1876,15 +1875,13 @@
     },
     "2026-11-26": {
       "A1": {
-        "id": "ru:zakrytyi:adjective",
-        "word": "закрытый",
-        "pos": "adjective",
-        "definition": "Затворенный, недоступный для свободного входа.",
-        "example": "Наш любимый магазин сегодня закрытый вечером.",
-        "emoji": "🔒",
-        "antonyms": [
-          "открытый"
-        ]
+        "id": "ru:rot:noun",
+        "word": "рот",
+        "pos": "noun",
+        "definition": "Отверстие на лице для принятия пищи.",
+        "example": "Ребёнок открывает рот для приёма еды.",
+        "gender": "masculine",
+        "emoji": "👄"
       },
       "A2": {
         "id": "ru:moneta:noun",
@@ -1944,14 +1941,15 @@
     },
     "2026-11-27": {
       "A1": {
-        "id": "ru:gorkyi:adjective",
-        "word": "горький",
-        "pos": "adjective",
-        "definition": "Имеющий резкий и острый неприятный вкус.",
-        "example": "Черный кофе имеет неприятный горький вкус.",
-        "emoji": "☕",
+        "id": "ru:zhizn:noun",
+        "word": "жизнь",
+        "pos": "noun",
+        "definition": "Состояние существования живого организма.",
+        "example": "Наша жизнь полна интересных хороших событий.",
+        "gender": "feminine",
+        "emoji": "🌱",
         "antonyms": [
-          "сладкий"
+          "смерть"
         ]
       },
       "A2": {
@@ -2020,13 +2018,13 @@
     },
     "2026-11-28": {
       "A1": {
-        "id": "ru:zemlya:noun",
-        "word": "земля",
+        "id": "ru:golova:noun",
+        "word": "голова",
         "pos": "noun",
-        "definition": "Наша планета или почва под ногами.",
-        "example": "Цветы растут в мягкой чёрной земле.",
+        "definition": "Верхняя часть тела человека с мозгом и лицом.",
+        "example": "На его голове сидит красивая тёплая шапка.",
         "gender": "feminine",
-        "emoji": "🌍"
+        "emoji": "🗣️"
       },
       "A2": {
         "id": "ru:dozhdlivyi:adjective",
@@ -2096,13 +2094,16 @@
     },
     "2026-11-29": {
       "A1": {
-        "id": "ru:ptitsa:noun",
-        "word": "птица",
+        "id": "ru:brat:noun",
+        "word": "брат",
         "pos": "noun",
-        "definition": "Пернатое животное с крыльями для полёта.",
-        "example": "Красивая птица поёт песню на дереве.",
-        "gender": "feminine",
-        "emoji": "🐦"
+        "definition": "Сын тех же родителей по отношению к детям.",
+        "example": "Мой старший брат отлично играет в футбол.",
+        "gender": "masculine",
+        "emoji": "👦",
+        "antonyms": [
+          "сестра"
+        ]
       },
       "A2": {
         "id": "ru:vybory:noun",
@@ -2175,13 +2176,12 @@
     },
     "2026-11-30": {
       "A1": {
-        "id": "ru:mysh:noun",
-        "word": "мышь",
-        "pos": "noun",
-        "definition": "Маленький серый грызун с длинным хвостом.",
-        "example": "Маленькая серая мышь убегает от кошки.",
-        "gender": "feminine",
-        "emoji": "🐭"
+        "id": "ru:prav:adjective",
+        "word": "прав",
+        "pos": "adjective",
+        "definition": "Который говорит верно.",
+        "example": "Ты прав, это хорошая идея.",
+        "emoji": "✅"
       },
       "A2": {
         "id": "ru:opasnyi:adjective",

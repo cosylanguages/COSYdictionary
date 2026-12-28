@@ -1049,19 +1049,23 @@
     },
     "2026-12-15": {
       "A1": {
-        "id": "fr:vouloir-dire:verb",
-        "word": "vouloir dire",
+        "id": "fr:naitre:verb",
+        "word": "naître",
         "level": "A1",
-        "definition": "Avoir un sens.",
-        "example": "Que veut dire ce mot ?",
-        "transcription": "/vu.lwaʁ diʁ/",
-        "emoji": "❔",
-        "preposition": "none",
+        "definition": "Venir au monde.",
+        "example": "Elle est née à Paris en 1990.",
+        "transcription": "/nɛtʁ/",
+        "emoji": "👶",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à",
+          "en"
         ],
-        "pattern": "vouloir dire [quelque chose]",
-        "common_mistake": "❌ Que veut dire de ce mot ? ➜ ✅ Que veut dire ce mot ?",
+        "pattern": "naître à [ville] / naître en [année, pays féminin]",
+        "common_mistake": "❌ Elle est née en Paris. ➜ ✅ Elle est née à Paris.",
+        "antonyms": [
+          "mourir"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1200,19 +1204,24 @@
     },
     "2026-12-17": {
       "A1": {
-        "id": "fr:mettre:verb",
-        "word": "mettre",
+        "id": "fr:arriver:verb",
+        "word": "arriver",
         "level": "A1",
-        "definition": "Placer quelque chose dans une position.",
-        "example": "Je mets mon manteau.",
-        "transcription": "/mɛtʁ/",
-        "emoji": "📥",
-        "preposition": "none",
+        "definition": "Venir à un endroit après un voyage.",
+        "example": "J’arrive à la gare dans dix minutes.",
+        "transcription": "/a.ʁi.ve/",
+        "emoji": "🛬",
+        "preposition": "à",
         "prepositions": [
-          "none"
+          "à",
+          "en",
+          "de"
         ],
-        "pattern": "mettre [un vêtement]",
-        "common_mistake": "❌ Je mets à mon manteau. ➜ ✅ Je mets mon manteau.",
+        "pattern": "arriver à / en [lieu] / arriver de [origine]",
+        "common_mistake": "❌ J’arrive en Paris. ➜ ✅ J’arrive à Paris.",
+        "antonyms": [
+          "partir"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1572,19 +1581,23 @@
     },
     "2026-12-22": {
       "A1": {
-        "id": "fr:visiter:verb",
-        "word": "visiter",
+        "id": "fr:partir:verb",
+        "word": "partir",
         "level": "A1",
-        "definition": "Aller voir un endroit nouveau.",
-        "example": "Nous visitons le musée du Louvre ce matin.",
-        "transcription": "/vi.zi.te/",
-        "emoji": "🏛️",
-        "preposition": "none",
+        "definition": "Quitter un endroit pour aller ailleurs.",
+        "example": "Nous partons de Paris demain matin.",
+        "transcription": "/paʁ.tiʁ/",
+        "emoji": "🛫",
+        "preposition": "de",
         "prepositions": [
-          "none"
+          "de",
+          "pour"
         ],
-        "pattern": "visiter [un lieu]",
-        "common_mistake": "❌ Je vais visiter à mes grands-parents. ➜ ✅ Je vais rendre visite à mes grands-parents. (OU : Je vais visiter mes grands-parents - incorrect en français châtié)",
+        "pattern": "partir de [lieu] / partir pour [destination]",
+        "common_mistake": "❌ Le train part de Paris à Lyon. ➜ ✅ Le train part de Paris pour Lyon.",
+        "antonyms": [
+          "arriver"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -2019,23 +2032,20 @@
     },
     "2026-12-28": {
       "A1": {
-        "id": "fr:naitre:verb",
-        "word": "naître",
+        "id": "fr:manquer:verb",
+        "word": "manquer",
         "level": "A1",
-        "definition": "Venir au monde.",
-        "example": "Elle est née à Paris en 1990.",
-        "transcription": "/nɛtʁ/",
-        "emoji": "👶",
-        "preposition": "à",
+        "definition": "Ne pas avoir quelque chose.",
+        "example": "Cette ville manque de transports en commun modernes.",
+        "transcription": "/mɑ̃.ke/",
+        "emoji": "🏃‍♂️",
+        "preposition": "de",
         "prepositions": [
-          "à",
-          "en"
+          "de",
+          "à"
         ],
-        "pattern": "naître à [ville] / naître en [année, pays féminin]",
-        "common_mistake": "❌ Elle est née en Paris. ➜ ✅ Elle est née à Paris.",
-        "antonyms": [
-          "mourir"
-        ],
+        "pattern": "manquer de [quelque chose] / manquer à [quelqu’un]",
+        "common_mistake": "❌ Il manque à courage pour réussir. ➜ ✅ Il manque de courage pour réussir.",
         "slot_level": "A1",
         "review": false
       },
@@ -2095,20 +2105,19 @@
     },
     "2026-12-29": {
       "A1": {
-        "id": "fr:parler:verb",
-        "word": "parler",
+        "id": "fr:vouloir-dire:verb",
+        "word": "vouloir dire",
         "level": "A1",
-        "definition": "Exprimer sa pensée par la parole.",
-        "example": "Elle parle de ses vacances à ses collègues.",
-        "transcription": "/paʁ.le/",
-        "emoji": "🗣️",
-        "preposition": "à",
+        "definition": "Avoir un sens.",
+        "example": "Que veut dire ce mot ?",
+        "transcription": "/vu.lwaʁ diʁ/",
+        "emoji": "❔",
+        "preposition": "none",
         "prepositions": [
-          "à",
-          "de"
+          "none"
         ],
-        "pattern": "parler à [quelqu'un] / parler de [sujet]",
-        "common_mistake": "❌ Je parle mon ami. ➜ ✅ Je parle à mon ami.",
+        "pattern": "vouloir dire [quelque chose]",
+        "common_mistake": "❌ Que veut dire de ce mot ? ➜ ✅ Que veut dire ce mot ?",
         "slot_level": "A1",
         "review": false
       },
@@ -2171,19 +2180,19 @@
     },
     "2026-12-30": {
       "A1": {
-        "id": "fr:se-sentir:verb",
-        "word": "se sentir",
+        "id": "fr:compter:verb",
+        "word": "compter",
         "level": "A1",
-        "definition": "Avoir une sensation.",
-        "example": "Je me sens bien.",
-        "transcription": "/sə sɑ̃.tiʁ/",
-        "emoji": "🌡️",
-        "preposition": "none",
+        "definition": "Dire les nombres dans l'ordre.",
+        "example": "Je compte sur toi pour m'aider à déménager.",
+        "transcription": "/kɔ̃.te/",
+        "emoji": "🔢",
+        "preposition": "sur",
         "prepositions": [
-          "none"
+          "sur"
         ],
-        "pattern": "se sentir [adjectif]",
-        "common_mistake": "❌ Je me sens de bien. ➜ ✅ Je me sens bien.",
+        "pattern": "compter sur [quelqu'un / quelque chose]",
+        "common_mistake": "❌ Je compte à toi pour ce travail. ➜ ✅ Je compte sur toi pour ce travail.",
         "slot_level": "A1",
         "review": false
       },
@@ -2243,23 +2252,19 @@
     },
     "2026-12-31": {
       "A1": {
-        "id": "fr:descendre:verb",
-        "word": "descendre",
+        "id": "fr:visiter:verb",
+        "word": "visiter",
         "level": "A1",
-        "definition": "Aller de haut en bas.",
-        "example": "Il descend du train à Lyon.",
-        "transcription": "/de.sɑ̃dʁ/",
-        "emoji": "⬇️",
-        "preposition": "de",
+        "definition": "Aller voir un endroit nouveau.",
+        "example": "Nous visitons le musée du Louvre ce matin.",
+        "transcription": "/vi.zi.te/",
+        "emoji": "🏛️",
+        "preposition": "none",
         "prepositions": [
-          "de",
-          "à"
+          "none"
         ],
-        "pattern": "descendre de [véhicule] / descendre à [étage]",
-        "common_mistake": "❌ Il descend le train. ➜ ✅ Il descend du train.",
-        "antonyms": [
-          "monter"
-        ],
+        "pattern": "visiter [un lieu]",
+        "common_mistake": "❌ Je vais visiter à mes grands-parents. ➜ ✅ Je vais rendre visite à mes grands-parents. (OU : Je vais visiter mes grands-parents - incorrect en français châtié)",
         "slot_level": "A1",
         "review": false
       },

@@ -1,35 +1,31 @@
 [
   {
-    "id": "tt:nafratlanu:verb",
-    "word": "нәфрәтләнү",
+    "id": "tt:telar-idem:phrase",
+    "word": "теләр идем",
     "language": "tt",
-    "form": "verb",
+    "form": "phrase",
     "level": "A1",
     "introduced_at": "A1",
-    "emoji": "😠",
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Берәр нәрсәне яратмау."
+          "Әдәпле теләк әйтү."
         ],
         "examples": [
-          "Ул ялганга нәфрәтләнә."
+          "Мин чәй алырга теләр идем."
         ]
       }
     },
-    "theme": "emotions",
-    "sub_theme": "negative_feelings",
-    "updated": "2026-12-17",
+    "theme": "actions",
+    "sub_theme": "daily_routines",
+    "concept": "actions.daily_life.would_like",
+    "updated": "2026-12-28",
     "no_antonym": true,
-    "pos": "verb",
-    "unit_type": "word",
-    "transitivity": "transitive",
-    "valency": [
-      "sb/sth"
-    ],
-    "governs_case": "dative",
-    "transliteration": "nafratlanu",
-    "sense_group": "tt:нәфрәтләнү:verb"
+    "no_emoji": true,
+    "pos": "sentence",
+    "unit_type": "sentence",
+    "transliteration": "telar idem",
+    "sense_group": "tt:теләр-идем:sentence"
   },
   {
     "id": "tt:tulau:verb",
@@ -51,7 +47,7 @@
     },
     "theme": "shopping",
     "sub_theme": "transactions_pricing",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -83,7 +79,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -115,7 +111,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "copular",
     "valency": [
@@ -147,7 +143,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "eshlau",
@@ -182,7 +178,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -215,7 +211,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "baru",
@@ -242,7 +238,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "transliteration": "kilu",
     "pos": "verb",
@@ -271,7 +267,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -302,7 +298,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -335,7 +331,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -345,70 +341,6 @@
     "transliteration": "yaratu",
     "pos": "verb",
     "sense_group": "tt:ярату:verb"
-  },
-  {
-    "id": "tt:tabynu:verb",
-    "word": "табыну",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Берәр кешене яки нәрсәне нык ярату."
-        ],
-        "examples": [
-          "Ул музыкага табына."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "concept": "feelings.emotions.adore",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "no_emoji": true,
-    "transitivity": "prepositional",
-    "valency": [
-      "to sth"
-    ],
-    "governs_case": "dative",
-    "transliteration": "tabynu",
-    "pos": "verb",
-    "sense_group": "tt:табыну:verb"
-  },
-  {
-    "id": "tt:yaratmau:verb",
-    "word": "яратмау",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Берәр нәрсәне ошатмау."
-        ],
-        "examples": [
-          "Ул салкынны яратмый."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "concept": "feelings.emotions.dislike",
-    "updated": "2026-12-13",
-    "no_antonym": true,
-    "no_emoji": true,
-    "transitivity": "transitive",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "transliteration": "yaratmau",
-    "pos": "verb",
-    "sense_group": "tt:яратмау:verb"
   },
   {
     "id": "tt:zhek-kuru:verb",
@@ -430,7 +362,7 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:hate:verb",
     "harmony": "front",
     "pos": "verb",
@@ -445,96 +377,6 @@
     "antonym_ids": [
       "tt:yaratu:verb"
     ]
-  },
-  {
-    "id": "tt:xis-itu:verb",
-    "word": "хис итү",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "emoji": "😌",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Тән яки күңел халәтен тою."
-        ],
-        "examples": [
-          "Мин үземне яхшы хис итәм."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
-    "concept": "en:feel:verb",
-    "harmony": "front",
-    "pos": "verb",
-    "transitivity": "ambitransitive",
-    "unit_type": "collocation",
-    "valency": [
-      "sb",
-      "adj"
-    ],
-    "no_antonym": true,
-    "transliteration": "khis itu",
-    "sense_group": "tt:хис-итү:verb"
-  },
-  {
-    "id": "tt:kurku:verb",
-    "word": "курку",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "emoji": "😨",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Куркыныч хисен тою."
-        ],
-        "examples": [
-          "Бала караңгыдан курка."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "negative_feelings",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "pos": "verb",
-    "unit_type": "word",
-    "transitivity": "intransitive",
-    "transliteration": "kurku",
-    "sense_group": "tt:курку:verb"
-  },
-  {
-    "id": "tt:kelu:verb",
-    "word": "көлү",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "emoji": "😄",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Шатлыктан көлеп җибәрү."
-        ],
-        "examples": [
-          "Балалар көлә."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "pos": "verb",
-    "unit_type": "word",
-    "transitivity": "intransitive",
-    "transliteration": "kelu",
-    "sense_group": "tt:көлү:verb"
   },
   {
     "id": "tt:soylashu:verb",
@@ -556,7 +398,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:talk:verb",
     "harmony": "front",
     "transitivity": "intransitive",
@@ -585,7 +427,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:write:verb",
     "harmony": "back",
     "transitivity": "ditransitive",
@@ -621,7 +463,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:agree:verb",
     "harmony": "front",
     "transitivity": "intransitive",
@@ -652,7 +494,7 @@
     },
     "theme": "communication",
     "sub_theme": "social_expressions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:disagree:verb",
     "harmony": "front",
     "transitivity": "intransitive",
@@ -662,68 +504,6 @@
     "antonym_ids": [
       "tt:kileshu:verb"
     ]
-  },
-  {
-    "id": "tt:uinau:verb",
-    "word": "уйнау",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "emoji": "🎮",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Уенда катнашу, күңел ачу."
-        ],
-        "examples": [
-          "Балалар уйный."
-        ]
-      }
-    },
-    "theme": "leisure",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "no_antonym": true,
-    "transitivity": "ambitransitive",
-    "concept": "en:play:verb",
-    "transliteration": "uynau",
-    "pos": "verb",
-    "sense_group": "tt:уйнау:verb"
-  },
-  {
-    "id": "tt:karap-toru:verb",
-    "word": "карап тору",
-    "language": "tt",
-    "form": "verb",
-    "level": "A1",
-    "introduced_at": "A1",
-    "emoji": "📺",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Күзәтү, дикъкать белән карау."
-        ],
-        "examples": [
-          "Без телевизор карап торабыз."
-        ]
-      }
-    },
-    "theme": "media",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "concept": "en:watch:verb",
-    "harmony": "back",
-    "pos": "verb",
-    "transitivity": "transitive",
-    "unit_type": "collocation",
-    "valency": [
-      "sth"
-    ],
-    "governs_case": "accusative",
-    "no_antonym": true,
-    "transliteration": "karap toru",
-    "sense_group": "tt:карап-тору:verb"
   },
   {
     "id": "tt:iya-bulu:verb",
@@ -745,7 +525,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -777,7 +557,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "valency": [
@@ -808,7 +588,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "ditransitive",
     "valency": [
       "sth to sb"
@@ -844,7 +624,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -877,7 +657,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -908,7 +688,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -939,7 +719,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -972,7 +752,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "ambitransitive",
     "transliteration": "bashlau",
     "pos": "verb",
@@ -1009,7 +789,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1042,7 +822,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -1074,7 +854,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "tyryshu",
@@ -1101,7 +881,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "ditransitive",
     "valency": [
@@ -1135,7 +915,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -1174,7 +954,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -1205,7 +985,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1238,7 +1018,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -1269,7 +1049,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "transliteration": "boru",
@@ -1296,7 +1076,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -1327,7 +1107,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -1358,7 +1138,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
@@ -1388,7 +1168,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -1420,7 +1200,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
@@ -1451,7 +1231,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1484,7 +1264,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1517,7 +1297,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -1548,7 +1328,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -1580,7 +1360,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "kabatlau",
@@ -1607,7 +1387,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -1635,7 +1415,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -1667,7 +1447,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "ochu",
@@ -1694,7 +1474,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -1722,7 +1502,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "kitu",
@@ -1749,7 +1529,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "kuchu",
@@ -1776,7 +1556,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "kaytu",
@@ -1803,7 +1583,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -1831,7 +1611,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1864,7 +1644,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -1897,7 +1677,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "transliteration": "yoklau",
     "pos": "verb",
@@ -1926,7 +1706,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -1958,7 +1738,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -1989,7 +1769,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2020,7 +1800,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2051,7 +1831,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2082,7 +1862,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "transliteration": "yashau",
     "pos": "verb",
@@ -2111,7 +1891,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "uylau",
@@ -2138,7 +1918,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2169,7 +1949,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
@@ -2200,7 +1980,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -2232,7 +2012,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -2260,7 +2040,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2291,7 +2071,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2322,7 +2102,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2353,7 +2133,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -2381,7 +2161,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -2413,7 +2193,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2444,7 +2224,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2475,7 +2255,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "transliteration": "uyanu",
     "pos": "verb",
@@ -2504,7 +2284,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2535,7 +2315,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "yogeru",
@@ -2562,7 +2342,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "transliteration": "utyru",
     "pos": "verb",
@@ -2591,7 +2371,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "sense": "stand",
     "sense_group": "tt:тору:verb",
@@ -2623,7 +2403,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "ochrashu",
@@ -2650,7 +2430,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2689,7 +2469,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2720,7 +2500,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "transliteration": "tuktau",
@@ -2747,7 +2527,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2786,7 +2566,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "transliteration": "zhingu",
     "pos": "verb",
@@ -2815,7 +2595,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2846,7 +2626,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "transliteration": "ulu",
     "pos": "verb",
@@ -2875,7 +2655,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -2906,7 +2686,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "kalu",
@@ -2933,7 +2713,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "egylu",
@@ -2960,7 +2740,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "transliteration": "utu",
@@ -2987,7 +2767,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -3020,7 +2800,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -3053,7 +2833,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "transitive",
     "valency": [
       "sth"
@@ -3086,7 +2866,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -3117,7 +2897,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "transliteration": "synu",
@@ -3144,7 +2924,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -3172,7 +2952,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3204,7 +2984,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -3239,7 +3019,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "transliteration": "elmayu",
     "pos": "verb",
@@ -3268,7 +3048,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "transitivity": "intransitive",
     "transliteration": "elau",
     "pos": "verb",
@@ -3297,7 +3077,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "biyu",
@@ -3324,7 +3104,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "ambitransitive",
     "transliteration": "zhyrlau",
@@ -3351,7 +3131,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "sikeru",
@@ -3386,7 +3166,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "yozu",
@@ -3413,7 +3193,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -3444,7 +3224,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -3472,7 +3252,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
@@ -3503,7 +3283,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3535,7 +3315,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "sense": "cost",
@@ -3565,7 +3345,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -3596,7 +3376,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3628,7 +3408,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -3664,7 +3444,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -3703,7 +3483,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3743,7 +3523,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "katnashu",
@@ -3770,7 +3550,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -3802,7 +3582,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3834,7 +3614,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3866,7 +3646,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "prepositional",
@@ -3898,7 +3678,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3930,7 +3710,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -3962,7 +3742,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "avyrtu",
@@ -3989,7 +3769,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -4017,7 +3797,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "savygu",
@@ -4044,7 +3824,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -4076,7 +3856,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -4107,7 +3887,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -4138,7 +3918,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -4177,7 +3957,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -4211,7 +3991,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "intransitive",
@@ -4239,7 +4019,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "complex_transitive",
     "valency": [
@@ -4281,7 +4061,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -4312,7 +4092,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "toelu",
@@ -4339,7 +4119,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "sense": "mean",
@@ -4369,7 +4149,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "prepositional",
     "valency": [
@@ -4400,7 +4180,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -4440,7 +4220,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "intransitive",
     "transliteration": "usu",
@@ -4467,7 +4247,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "transitivity": "transitive",
@@ -4507,7 +4287,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -4546,7 +4326,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "transitivity": "transitive",
     "valency": [
@@ -4577,7 +4357,7 @@
     "theme": "actions",
     "sub_theme": "daily_routines",
     "concept": "actions.daily_life.make",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "transitive",
@@ -4609,7 +4389,7 @@
     "theme": "actions",
     "sub_theme": "daily_routines",
     "concept": "actions.daily_life.must",
-    "updated": "2026-12-13",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "no_emoji": true,
     "pos": "verb",
@@ -4641,7 +4421,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:can:verb",
     "harmony": "back",
     "transitivity": "complex_transitive",
@@ -4673,7 +4453,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:spend:verb",
     "harmony": "front",
     "transitivity": "transitive",
@@ -4706,7 +4486,7 @@
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4737,7 +4517,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4765,7 +4545,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4796,7 +4576,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4824,7 +4604,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4852,7 +4632,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4883,7 +4663,7 @@
     },
     "theme": "actions",
     "sub_theme": "social_interaction",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4911,7 +4691,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_actions",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4939,7 +4719,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4967,7 +4747,7 @@
     },
     "theme": "actions",
     "sub_theme": "physical_movement",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -4995,7 +4775,7 @@
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "no_antonym": true,
     "pos": "verb",
     "unit_type": "word",
@@ -5026,7 +4806,7 @@
     },
     "theme": "work",
     "sub_theme": "office_business",
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "concept": "en:type:verb",
     "harmony": "back",
     "transitivity": "intransitive",

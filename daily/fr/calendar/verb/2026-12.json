@@ -1165,13 +1165,16 @@
     },
     "2026-12-16": {
       "A1": {
-        "id": "fr:chuchoter:verb",
-        "word": "chuchoter",
+        "id": "fr:oublier:verb",
+        "word": "oublier",
         "level": "A1",
-        "definition": "Parler très bas pour que les autres ne puissent pas entendre.",
-        "example": "Elle m'a chuchoté la réponse.",
-        "transcription": "/ʃy.ʃɔ.te/",
-        "emoji": "🤫",
+        "definition": "Ne plus avoir en mémoire quelque chose.",
+        "example": "N'oubliez pas vos clés sur la table !",
+        "transcription": "/u.bli.je/",
+        "emoji": "🤷",
+        "antonyms": [
+          "se souvenir"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1946,13 +1949,13 @@
     },
     "2026-12-26": {
       "A1": {
-        "id": "fr:passer:verb",
-        "word": "passer",
+        "id": "fr:colorier:verb",
+        "word": "colorier",
         "level": "A1",
-        "definition": "Aller devant quelque chose ou se présenter à un examen.",
-        "example": "Je passe devant le parc en rentrant chez moi.",
-        "transcription": "/pa.se/",
-        "emoji": "🏔️",
+        "definition": "Mettre du rouge, du bleu ou du vert sur un dessin.",
+        "example": "Je vais colorier le plan avec un crayon.",
+        "transcription": "/kɔ.lɔ.ʁje/",
+        "emoji": "🖍️",
         "slot_level": "A1",
         "review": false
       },
@@ -2102,16 +2105,13 @@
     },
     "2026-12-28": {
       "A1": {
-        "id": "fr:entrer:verb",
-        "word": "entrer",
+        "id": "fr:dejeuner:verb",
+        "word": "déjeuner",
         "level": "A1",
-        "definition": "Aller dans un endroit fermé.",
-        "example": "Entrez s'il vous plaît, la porte est ouverte.",
-        "transcription": "/ɑ̃.tʁe/",
-        "emoji": "🚪",
-        "antonyms": [
-          "sortir"
-        ],
+        "definition": "Prendre le repas de midi.",
+        "example": "Nous déjeunons ensemble à midi.",
+        "transcription": "/de.ʒœ.ne/",
+        "emoji": "🍽️",
         "slot_level": "A1",
         "review": false
       },
@@ -2137,14 +2137,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:cherir:verb",
-        "word": "chérir",
+        "id": "fr:sous-louer:verb",
+        "word": "sous-louer",
         "level": "B2",
-        "definition": "Aimer d'une affection tendre et constante.",
-        "example": "Chérir ses souvenirs ne nous empêche pas d'aimer au présent.",
-        "transcription": "/ʃeʀiʀ/",
+        "definition": "Louer à un tiers un logement dont on est locataire.",
+        "example": "Il est interdit de sous-louer sans accord.",
+        "transcription": "/su.lwe/",
         "derivatives": [
-          "chéri (adjective)"
+          "sous-location (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -2211,14 +2211,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:revetir:verb",
-        "word": "revêtir",
+        "id": "fr:cherir:verb",
+        "word": "chérir",
         "level": "B2",
-        "definition": "Mettre un vêtement ou une surface.",
-        "example": "Il revêt un manteau.",
-        "transcription": "/ʁə.vɛ.tiʁ/",
+        "definition": "Aimer d'une affection tendre et constante.",
+        "example": "Chérir ses souvenirs ne nous empêche pas d'aimer au présent.",
+        "transcription": "/ʃeʀiʀ/",
         "derivatives": [
-          "revêtement (noun)"
+          "chéri (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -2287,16 +2287,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:s-attirer:verb",
-        "word": "s'attirer",
+        "id": "fr:revetir:verb",
+        "word": "revêtir",
         "level": "B2",
-        "definition": "Provoquer quelque chose envers soi.",
-        "example": "Il s'attire des critiques par ses propos.",
-        "transcription": "/sa.ti.ʁe/",
+        "definition": "Mettre un vêtement ou une surface.",
+        "example": "Il revêt un manteau.",
+        "transcription": "/ʁə.vɛ.tiʁ/",
         "derivatives": [
-          "attirer (verb)",
-          "attirance (noun)",
-          "attirant (adjective)"
+          "revêtement (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -2365,14 +2363,16 @@
         "review": false
       },
       "B2": {
-        "id": "fr:prescrire:verb",
-        "word": "prescrire",
+        "id": "fr:s-attirer:verb",
+        "word": "s'attirer",
         "level": "B2",
-        "definition": "Demander un médicament ou une règle.",
-        "example": "Le médecin prescrit un sirop.",
-        "transcription": "/pʁɛs.kʁiʁ/",
+        "definition": "Provoquer quelque chose envers soi.",
+        "example": "Il s'attire des critiques par ses propos.",
+        "transcription": "/sa.ti.ʁe/",
         "derivatives": [
-          "prescription (noun)"
+          "attirer (verb)",
+          "attirance (noun)",
+          "attirant (adjective)"
         ],
         "slot_level": "B2",
         "review": false

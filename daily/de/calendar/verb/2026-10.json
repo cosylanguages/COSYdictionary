@@ -5,13 +5,13 @@
   "days": {
     "2026-10-01": {
       "A1": {
-        "id": "de:wandern:verb",
-        "word": "wandern",
+        "id": "de:zeichnen:verb",
+        "word": "zeichnen",
         "level": "A1",
-        "definition": "Lange in der Natur zu gehen.",
-        "example": "Im Sommer wandern wir in den Bergen.",
-        "transcription": "/ˈvandɐn/",
-        "emoji": "🥾",
+        "definition": "Ein Bild mit einem Stift oder Bleistift machen.",
+        "example": "Ich zeichne gerne Tiere.",
+        "transcription": "/ˈt͡saɪ̯çnən/",
+        "emoji": "🎨",
         "slot_level": "A1",
         "review": false
       },
@@ -254,13 +254,13 @@
     },
     "2026-10-11": {
       "A1": {
-        "id": "de:malen:verb",
-        "word": "malen",
+        "id": "de:kochen:verb",
+        "word": "kochen",
         "level": "A1",
-        "definition": "Mit Farben Bilder zu machen.",
-        "example": "Die Kinder malen ein Bild.",
-        "transcription": "/ˈmaːlən/",
-        "emoji": "🎨",
+        "definition": "Essen durch Erhitzen zubereiten.",
+        "example": "Meine Mutter kocht heute Suppe.",
+        "transcription": "/ˈkɔxn̩/",
+        "emoji": "🍳",
         "slot_level": "A1",
         "review": false
       },
@@ -452,13 +452,16 @@
     },
     "2026-10-19": {
       "A1": {
-        "id": "de:wandern:verb",
-        "word": "wandern",
+        "id": "de:geben:verb",
+        "word": "geben",
         "level": "A1",
-        "definition": "Lange in der Natur zu gehen.",
-        "example": "Im Sommer wandern wir in den Bergen.",
-        "transcription": "/ˈvandɐn/",
-        "emoji": "🥾",
+        "definition": "Jemandem etwas überreichen oder übertragen.",
+        "example": "Kannst du mir bitte das Buch geben?",
+        "transcription": "/ˈɡeːbn̩/",
+        "emoji": "🎁",
+        "antonyms": [
+          "nehmen"
+        ],
         "slot_level": "A1",
         "review": false
       },

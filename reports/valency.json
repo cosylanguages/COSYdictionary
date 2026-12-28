@@ -36,11 +36,11 @@
   },
   "values": {
     "sth": 3810,
+    "to-infinitive": 164,
     "sb": 650,
+    "adj": 72,
     "to sb": 57,
     "sb/sth": 512,
-    "to-infinitive": 164,
-    "adj": 72,
     "to sth": 86,
     "sth to sb": 160,
     "about sb/sth": 26,
@@ -51,9 +51,9 @@
     "with sth": 47,
     "to sb/sth": 31,
     "in sth": 71,
-    "in a place": 26,
     "at sb/sth": 14,
     "of sb/sth": 13,
+    "in a place": 26,
     "that-clause": 151,
     "sb sth": 91,
     "sb about sth": 5,
@@ -137,14 +137,14 @@
   "problemDetails": [],
   "missingDetails": [
     {
-      "id": "ba:heperteu:verb",
+      "id": "ba:hoyou:verb",
       "language": "ba",
       "level": "A1",
       "form": "verb",
       "transitivity": "transitive"
     },
     {
-      "id": "ba:hoyou:verb",
+      "id": "ba:heperteu:verb",
       "language": "ba",
       "level": "A1",
       "form": "verb",
@@ -221,28 +221,7 @@
       "transitivity": "transitive"
     },
     {
-      "id": "de:addieren:verb",
-      "language": "de",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "de:subtrahieren:verb",
-      "language": "de",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
       "id": "de:entschuldigen:verb",
-      "language": "de",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "de:kennen:verb",
       "language": "de",
       "level": "A1",
       "form": "verb",
@@ -261,13 +240,6 @@
       "level": "A1",
       "form": "verb",
       "transitivity": "prepositional"
-    },
-    {
-      "id": "de:einverstanden-sein:verb",
-      "language": "de",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "copular"
     },
     {
       "id": "de:freuen:verb",
@@ -331,6 +303,34 @@
       "level": "A1",
       "form": "verb",
       "transitivity": "prepositional"
+    },
+    {
+      "id": "de:addieren:verb",
+      "language": "de",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "de:subtrahieren:verb",
+      "language": "de",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "de:kennen:verb",
+      "language": "de",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "de:einverstanden-sein:verb",
+      "language": "de",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "copular"
     },
     {
       "id": "de:ablehnen:verb",
@@ -2699,14 +2699,14 @@
       "transitivity": "transitive"
     },
     {
-      "id": "es:comprender:verb",
+      "id": "es:detestar:verb",
       "language": "es",
       "level": "A1",
       "form": "verb",
       "transitivity": "transitive"
     },
     {
-      "id": "es:detestar:verb",
+      "id": "es:comprender:verb",
       "language": "es",
       "level": "A1",
       "form": "verb",
@@ -4120,6 +4120,20 @@
       "transitivity": "transitive"
     },
     {
+      "id": "it:tentare:verb",
+      "language": "it",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "prepositional"
+    },
+    {
+      "id": "it:terminare:verb",
+      "language": "it",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "prepositional"
+    },
+    {
       "id": "it:sommare:verb",
       "language": "it",
       "level": "A1",
@@ -4139,20 +4153,6 @@
       "level": "A1",
       "form": "verb",
       "transitivity": "transitive"
-    },
-    {
-      "id": "it:tentare:verb",
-      "language": "it",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "prepositional"
-    },
-    {
-      "id": "it:terminare:verb",
-      "language": "it",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "prepositional"
     },
     {
       "id": "it:diffidare:verb",
@@ -4820,14 +4820,14 @@
       "transitivity": "transitive"
     },
     {
-      "id": "pt:compreender:verb",
+      "id": "pt:detestar:verb",
       "language": "pt",
       "level": "A1",
       "form": "verb",
       "transitivity": "transitive"
     },
     {
-      "id": "pt:detestar:verb",
+      "id": "pt:compreender:verb",
       "language": "pt",
       "level": "A1",
       "form": "verb",
@@ -4872,34 +4872,6 @@
       "id": "pt:difundir:verb",
       "language": "pt",
       "level": "B2",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "ru:schitat:verb",
-      "language": "ru",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "ru:umnozhat:verb",
-      "language": "ru",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "ru:skladyvat:verb",
-      "language": "ru",
-      "level": "A1",
-      "form": "verb",
-      "transitivity": "transitive"
-    },
-    {
-      "id": "ru:vychitat:verb",
-      "language": "ru",
-      "level": "A1",
       "form": "verb",
       "transitivity": "transitive"
     },
@@ -5248,6 +5220,34 @@
     },
     {
       "id": "ru:zakhotet:verb",
+      "language": "ru",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "ru:schitat:verb",
+      "language": "ru",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "ru:umnozhat:verb",
+      "language": "ru",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "ru:skladyvat:verb",
+      "language": "ru",
+      "level": "A1",
+      "form": "verb",
+      "transitivity": "transitive"
+    },
+    {
+      "id": "ru:vychitat:verb",
       "language": "ru",
       "level": "A1",
       "form": "verb",

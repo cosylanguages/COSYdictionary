@@ -5,13 +5,16 @@
   "days": {
     "2026-09-01": {
       "A1": {
-        "id": "fr:choisir:verb",
-        "word": "choisir",
+        "id": "fr:arriver:verb",
+        "word": "arriver",
         "level": "A1",
-        "definition": "Prendre une possibilité parmi d'autres.",
-        "example": "Elle choisit une jolie robe rouge pour la soirée.",
-        "transcription": "/ʃwa.ziʁ/",
-        "emoji": "👉",
+        "definition": "Venir à un endroit après un voyage.",
+        "example": "Le train arrive à la gare à neuf heures.",
+        "transcription": "/a.ʁi.ve/",
+        "emoji": "🛬",
+        "antonyms": [
+          "partir"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -243,15 +246,15 @@
     },
     "2026-09-04": {
       "A1": {
-        "id": "fr:depenser:verb",
-        "word": "dépenser",
+        "id": "fr:entrer:verb",
+        "word": "entrer",
         "level": "A1",
-        "definition": "Employer de l'argent pour acheter des choses.",
-        "example": "Il a dépensé vingt euros pour son repas.",
-        "transcription": "/de.pɑ̃.se/",
-        "emoji": "💸",
+        "definition": "Aller dans un endroit fermé.",
+        "example": "Entrez s'il vous plaît, la porte est ouverte.",
+        "transcription": "/ɑ̃.tʁe/",
+        "emoji": "🚪",
         "antonyms": [
-          "économiser"
+          "sortir"
         ],
         "slot_level": "A1",
         "review": false
@@ -481,13 +484,16 @@
     },
     "2026-09-07": {
       "A1": {
-        "id": "fr:diner:verb",
-        "word": "dîner",
+        "id": "fr:pleurer:verb",
+        "word": "pleurer",
         "level": "A1",
-        "definition": "Prendre le repas du soir.",
-        "example": "Nous dînons à huit heures ce soir.",
-        "transcription": "/di.ne/",
-        "emoji": "🍽️",
+        "definition": "Avoir de l'eau aux yeux.",
+        "example": "Le bébé pleure quand il a faim.",
+        "transcription": "/plœ.ʁe/",
+        "emoji": "😭",
+        "antonyms": [
+          "rire"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -708,13 +714,13 @@
     },
     "2026-09-10": {
       "A1": {
-        "id": "fr:dejeuner:verb",
-        "word": "déjeuner",
+        "id": "fr:tousser:verb",
+        "word": "tousser",
         "level": "A1",
-        "definition": "Prendre le repas de midi.",
-        "example": "Nous déjeunons ensemble à midi.",
-        "transcription": "/de.ʒœ.ne/",
-        "emoji": "🍽️",
+        "definition": "Faire sortir de l'air de la bouche avec un bruit.",
+        "example": "Il tousse parce qu'il a un rhume.",
+        "transcription": "/tu.se/",
+        "emoji": "😷",
         "slot_level": "A1",
         "review": false
       },
@@ -790,13 +796,13 @@
     },
     "2026-09-11": {
       "A1": {
-        "id": "fr:choisir:verb",
-        "word": "choisir",
+        "id": "fr:avoir:verb",
+        "word": "avoir",
         "level": "A1",
-        "definition": "Prendre une possibilité parmi d'autres.",
-        "example": "Elle choisit une jolie robe rouge pour la soirée.",
-        "transcription": "/ʃwa.ziʁ/",
-        "emoji": "👉",
+        "definition": "Tenir quelque chose ou sentir une chose.",
+        "example": "J'ai deux frères et une sœur.",
+        "transcription": "/a.vwaʁ/",
+        "emoji": "🤲",
         "slot_level": "A1",
         "review": false
       },
@@ -1013,16 +1019,13 @@
     },
     "2026-09-14": {
       "A1": {
-        "id": "fr:depenser:verb",
-        "word": "dépenser",
+        "id": "fr:pouvoir:verb",
+        "word": "pouvoir",
         "level": "A1",
-        "definition": "Employer de l'argent pour acheter des choses.",
-        "example": "Il a dépensé vingt euros pour son repas.",
-        "transcription": "/de.pɑ̃.se/",
-        "emoji": "💸",
-        "antonyms": [
-          "économiser"
-        ],
+        "definition": "Être capable de faire quelque chose.",
+        "example": "Pouvez-vous m'aider s'il vous plaît ?",
+        "transcription": "/pu.vwaʁ/",
+        "emoji": "💪",
         "slot_level": "A1",
         "review": false
       },
@@ -1465,13 +1468,13 @@
     },
     "2026-09-20": {
       "A1": {
-        "id": "fr:diner:verb",
-        "word": "dîner",
+        "id": "fr:penser:verb",
+        "word": "penser",
         "level": "A1",
-        "definition": "Prendre le repas du soir.",
-        "example": "Nous dînons à huit heures ce soir.",
-        "transcription": "/di.ne/",
-        "emoji": "🍽️",
+        "definition": "Avoir des idées dans la tête.",
+        "example": "Je pense que c'est une excellente idée.",
+        "transcription": "/pɑ̃.se/",
+        "emoji": "🤔",
         "slot_level": "A1",
         "review": false
       },
@@ -1619,16 +1622,13 @@
     },
     "2026-09-22": {
       "A1": {
-        "id": "fr:depenser:verb",
-        "word": "dépenser",
+        "id": "fr:attendre:verb",
+        "word": "attendre",
         "level": "A1",
-        "definition": "Employer de l'argent pour acheter des choses.",
-        "example": "Il a dépensé vingt euros pour son repas.",
-        "transcription": "/de.pɑ̃.se/",
-        "emoji": "💸",
-        "antonyms": [
-          "économiser"
-        ],
+        "definition": "Rester à un endroit sans partir.",
+        "example": "J'attends le bus depuis dix minutes.",
+        "transcription": "/a.tɑ̃dʁ/",
+        "emoji": "⏳",
         "slot_level": "A1",
         "review": false
       },
@@ -1773,13 +1773,13 @@
     },
     "2026-09-24": {
       "A1": {
-        "id": "fr:choisir:verb",
-        "word": "choisir",
+        "id": "fr:enregistrer:verb",
+        "word": "enregistrer",
         "level": "A1",
-        "definition": "Prendre une possibilité parmi d'autres.",
-        "example": "Elle choisit une jolie robe rouge pour la soirée.",
-        "transcription": "/ʃwa.ziʁ/",
-        "emoji": "👉",
+        "definition": "Mémoriser un travail sur un disque.",
+        "example": "N'oubliez pas d'enregistrer le fichier.",
+        "transcription": "/ɑ̃.ʁə.ʒis.tʁe/",
+        "emoji": "💾",
         "slot_level": "A1",
         "review": false
       },
@@ -1850,13 +1850,16 @@
     },
     "2026-09-25": {
       "A1": {
-        "id": "fr:dejeuner:verb",
-        "word": "déjeuner",
+        "id": "fr:vivre:verb",
+        "word": "vivre",
         "level": "A1",
-        "definition": "Prendre le repas de midi.",
-        "example": "Nous déjeunons ensemble à midi.",
-        "transcription": "/de.ʒœ.ne/",
-        "emoji": "🍽️",
+        "definition": "Être en vie ou habiter quelque part.",
+        "example": "Nous vivons dans une belle grande ville.",
+        "transcription": "/vivʁ/",
+        "emoji": "🌱",
+        "antonyms": [
+          "mourir"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -2256,16 +2259,13 @@
     },
     "2026-09-30": {
       "A1": {
-        "id": "fr:depenser:verb",
-        "word": "dépenser",
+        "id": "fr:ecouter:verb",
+        "word": "écouter",
         "level": "A1",
-        "definition": "Employer de l'argent pour acheter des choses.",
-        "example": "Il a dépensé vingt euros pour son repas.",
-        "transcription": "/de.pɑ̃.se/",
-        "emoji": "💸",
-        "antonyms": [
-          "économiser"
-        ],
+        "definition": "Prêter l'oreille pour entendre un son.",
+        "example": "J'écoute de la musique douce le soir.",
+        "transcription": "/e.ku.te/",
+        "emoji": "🎧",
         "slot_level": "A1",
         "review": false
       },

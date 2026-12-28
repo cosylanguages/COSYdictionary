@@ -5,15 +5,15 @@
   "days": {
     "2028-03-01": {
       "A1": {
-        "id": "fr:automne:noun",
-        "word": "automne",
+        "id": "fr:appartement:noun",
+        "word": "appartement",
         "pos": "noun",
-        "definition": "la saison après l'été et avant l'hiver",
-        "example": "Les feuilles tombent en automne.",
-        "transcription": "/o.tɔn/",
+        "definition": "Ensemble de pièces formant un logement dans un immeuble.",
+        "example": "Ils louent un bel appartement au centre-ville.",
+        "transcription": "/a.paʁ.tə.mɑ̃/",
         "article": "l'",
         "gender": "masculine",
-        "emoji": "🍂"
+        "emoji": "🏢"
       },
       "A2": {
         "id": "fr:festival:noun",
@@ -37,18 +37,16 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:speculation:noun",
-        "word": "spéculation",
+        "id": "fr:deuil:noun",
+        "word": "deuil",
         "pos": "noun",
-        "definition": "L'achat ou la vente pour profiter d'une variation de prix.",
-        "example": "La spéculation fait monter les prix.",
-        "transcription": "/spe.ky.la.sjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🎲",
+        "definition": "La tristesse après la mort d’une personne.",
+        "example": "La famille est en deuil.",
+        "transcription": "/dœj/",
+        "article": "un",
+        "gender": "masculine",
         "derivatives": [
-          "spéculer (verb)",
-          "spéculatif (adjective)"
+          "endeuillé (adjective)"
         ]
       },
       "C1": {
@@ -78,15 +76,18 @@
     },
     "2028-03-02": {
       "A1": {
-        "id": "fr:ticket:noun",
-        "word": "ticket",
+        "id": "fr:epouse:noun",
+        "word": "épouse",
         "pos": "noun",
-        "definition": "Billet pour le bus ou cinéma.",
-        "example": "Un ticket de métro.",
-        "transcription": "/ti.kɛ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🎟️"
+        "definition": "La femme avec laquelle un homme est marié.",
+        "example": "Son épouse est une grande professeure.",
+        "transcription": "/e.puz/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "👰",
+        "antonyms": [
+          "mari"
+        ]
       },
       "A2": {
         "id": "fr:bol:noun",
@@ -100,27 +101,27 @@
         "emoji": "🥣"
       },
       "B1": {
-        "id": "fr:recit:noun",
-        "word": "récit",
+        "id": "fr:fusil:noun",
+        "word": "fusil",
         "pos": "noun",
-        "definition": "Un texte qui raconte une histoire.",
-        "example": "Son récit est passionnant.",
-        "transcription": "/ʁe.si/",
-        "article": "un",
+        "definition": "Une arme longue qui tire des balles.",
+        "example": "Le chasseur a posé son fusil contre l'arbre.",
+        "transcription": "/fy.zi/",
+        "article": "le",
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:presse:noun",
-        "word": "presse",
+        "id": "fr:fiscalite:noun",
+        "word": "fiscalité",
         "pos": "noun",
-        "definition": "L'ensemble des journaux et des médias d'information.",
-        "example": "La presse a relayé la nouvelle.",
-        "transcription": "/pʁɛs/",
+        "definition": "L'ensemble des impôts d'un pays.",
+        "example": "La fiscalité pèse sur les ménages.",
+        "transcription": "/fis.ka.li.te/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🗞️",
+        "emoji": "🧾",
         "derivatives": [
-          "pressé (adjective)"
+          "fiscal (adjective)"
         ]
       },
       "C1": {
@@ -148,15 +149,15 @@
     },
     "2028-03-03": {
       "A1": {
-        "id": "fr:crayon:noun",
-        "word": "crayon",
+        "id": "fr:mesure:noun",
+        "word": "mesure",
         "pos": "noun",
-        "definition": "Objet pour écrire ou dessiner.",
-        "example": "L'enfant dessine avec un crayon de couleur.",
-        "transcription": "/kʁɛ.jɔ̃/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "✏️"
+        "definition": "Grandeur d'une chose.",
+        "example": "Quelle est la mesure de la table ?",
+        "transcription": "/mə.zyʁ/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📏"
       },
       "A2": {
         "id": "fr:chou:noun",
@@ -185,16 +186,17 @@
         ]
       },
       "B2": {
-        "id": "fr:accroissement:noun",
-        "word": "accroissement",
+        "id": "fr:resolution:noun",
+        "word": "résolution",
         "pos": "noun",
-        "definition": "Augmentation progressive d'une quantité.",
-        "example": "L'accroissement de la population a changé le quartier.",
-        "transcription": "/akʁwasmɑ̃/",
-        "article": "l'",
-        "gender": "masculine",
+        "definition": "Décision ferme ou solution apportée à un problème.",
+        "example": "Le conseil a adopté une résolution à l'unanimité.",
+        "transcription": "/ʁezɔlysjɔ̃/",
+        "article": "la",
+        "gender": "feminine",
         "derivatives": [
-          "accroître (verb)"
+          "résoudre (verb)",
+          "résolu (adjective)"
         ]
       },
       "C1": {
@@ -224,15 +226,15 @@
     },
     "2028-03-04": {
       "A1": {
-        "id": "fr:photo:noun",
-        "word": "photo",
+        "id": "fr:sol:noun",
+        "word": "sol",
         "pos": "noun",
-        "definition": "Image faite avec une machine.",
-        "example": "J'ai pris une belle photo de la montagne.",
-        "transcription": "/fɔ.to/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📷"
+        "definition": "Surface sur laquelle on marche.",
+        "example": "Le sol de la cuisine est propre.",
+        "transcription": "/sɔl/",
+        "article": "un",
+        "gender": "masculine",
+        "emoji": "🟫"
       },
       "A2": {
         "id": "fr:promotion:noun",
@@ -246,29 +248,28 @@
         "emoji": "📈"
       },
       "B1": {
-        "id": "fr:symptome:noun",
-        "word": "symptôme",
+        "id": "fr:contraste:noun",
+        "word": "contraste",
         "pos": "noun",
-        "definition": "Signes qui suggèrent qu'une personne a une maladie particulière.",
-        "example": "Les symptômes ont commencé la semaine dernière.",
-        "transcription": "/sɛ̃p.tom/",
+        "definition": "Différence nette entre deux choses opposées.",
+        "example": "Le contraste entre le bleu du ciel et le sable est saisissant.",
+        "transcription": "/kɔ̃.tʁast/",
         "article": "le",
-        "gender": "masculine",
-        "emoji": "🤒",
-        "derivatives": [
-          "symptomatique (adjective)",
-          "symptomatiquement (adverb)"
-        ]
+        "gender": "masculine"
       },
       "B2": {
-        "id": "fr:diaspora:noun",
-        "word": "diaspora",
+        "id": "fr:emerveillement:noun",
+        "word": "émerveillement",
         "pos": "noun",
-        "definition": "Ensemble des personnes d'un peuple dispersées hors de leur pays.",
-        "example": "La diaspora conserve des liens avec sa culture d'origine.",
-        "transcription": "/djaspoʁa/",
-        "article": "la",
-        "gender": "feminine"
+        "definition": "Sentiment de surprise admirative et joyeuse.",
+        "example": "L'émerveillement des débuts illumine leur quotidien.",
+        "transcription": "/e.mɛʁ.vɛj.mɑ̃/",
+        "article": "l'",
+        "gender": "masculine",
+        "derivatives": [
+          "émerveiller (verb)",
+          "émerveillé (adjective)"
+        ]
       },
       "C1": {
         "id": "fr:disposition:noun",
@@ -295,15 +296,15 @@
     },
     "2028-03-05": {
       "A1": {
-        "id": "fr:pomme:noun",
-        "word": "pomme",
+        "id": "fr:chaise:noun",
+        "word": "chaise",
         "pos": "noun",
-        "definition": "Fruit rond à peau rouge, verte ou jaune.",
-        "example": "Elle croque dans une belle pomme rouge.",
-        "transcription": "/pɔm/",
+        "definition": "Un siège avec des pieds et un dossier.",
+        "example": "Asseyez-vous sur cette chaise en bois.",
+        "transcription": "/ʃɛz/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🍎"
+        "emoji": "🪑"
       },
       "A2": {
         "id": "fr:humidite:noun",
@@ -327,17 +328,18 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:adepte:noun",
-        "word": "adepte",
+        "id": "fr:speculation:noun",
+        "word": "spéculation",
         "pos": "noun",
-        "definition": "Une personne qui suit une idée ou un groupe.",
-        "example": "Elle est une adepte de yoga.",
-        "transcription": "/a.dɛpt/",
-        "article": "un",
-        "gender": "common",
+        "definition": "L'achat ou la vente pour profiter d'une variation de prix.",
+        "example": "La spéculation fait monter les prix.",
+        "transcription": "/spe.ky.la.sjɔ̃/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🎲",
         "derivatives": [
-          "adhésion (noun)",
-          "adhérer (verb)"
+          "spéculer (verb)",
+          "spéculatif (adjective)"
         ]
       },
       "C1": {
@@ -368,15 +370,15 @@
     },
     "2028-03-06": {
       "A1": {
-        "id": "fr:viande:noun",
-        "word": "viande",
+        "id": "fr:radio:noun",
+        "word": "radio",
         "pos": "noun",
-        "definition": "Une partie d'un animal que l'on mange.",
-        "example": "Il préfère manger de la viande cuite.",
-        "transcription": "/vjɑ̃d/",
+        "definition": "Appareil audio.",
+        "example": "Écouter la radio.",
+        "transcription": "/ʁa.djo/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🥩"
+        "emoji": "📻"
       },
       "A2": {
         "id": "fr:armee:noun",
@@ -400,15 +402,18 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:premisse:noun",
-        "word": "prémisse",
+        "id": "fr:presse:noun",
+        "word": "presse",
         "pos": "noun",
-        "definition": "Une proposition de départ d'un raisonnement.",
-        "example": "La prémisse du raisonnement est solide.",
-        "transcription": "/pʁe.mis/",
+        "definition": "L'ensemble des journaux et des médias d'information.",
+        "example": "La presse a relayé la nouvelle.",
+        "transcription": "/pʁɛs/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🧩"
+        "emoji": "🗞️",
+        "derivatives": [
+          "pressé (adjective)"
+        ]
       },
       "C1": {
         "id": "fr:incidence:noun",
@@ -434,15 +439,15 @@
     },
     "2028-03-07": {
       "A1": {
-        "id": "fr:sac:noun",
-        "word": "sac",
+        "id": "fr:banane:noun",
+        "word": "banane",
         "pos": "noun",
-        "definition": "Un objet pour porter des choses.",
-        "example": "Elle met ses livres dans son sac d'école.",
-        "transcription": "/sak/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🎒"
+        "definition": "Fruit allongé à peau jaune sucré.",
+        "example": "Le singe mange une banane jaune.",
+        "transcription": "/ba.nan/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🍌"
       },
       "A2": {
         "id": "fr:bouteille:noun",
@@ -467,16 +472,16 @@
         "emoji": "📚"
       },
       "B2": {
-        "id": "fr:detriment:noun",
-        "word": "détriment",
+        "id": "fr:accroissement:noun",
+        "word": "accroissement",
         "pos": "noun",
-        "definition": "Un dommage causé à quelqu’un.",
-        "example": "Il agit au détriment des autres.",
-        "transcription": "/de.tʁi.mɑ̃/",
-        "article": "un",
+        "definition": "Augmentation progressive d'une quantité.",
+        "example": "L'accroissement de la population a changé le quartier.",
+        "transcription": "/akʁwasmɑ̃/",
+        "article": "l'",
         "gender": "masculine",
         "derivatives": [
-          "nuire (verb)"
+          "accroître (verb)"
         ]
       },
       "C1": {
@@ -504,15 +509,15 @@
     },
     "2028-03-08": {
       "A1": {
-        "id": "fr:pays:noun",
-        "word": "pays",
+        "id": "fr:depart:noun",
+        "word": "départ",
         "pos": "noun",
-        "definition": "Territoire habité par une nation.",
-        "example": "La France est un magnifique pays européen.",
-        "transcription": "/pe.i/",
+        "definition": "Action de partir.",
+        "example": "L'heure du départ.",
+        "transcription": "/de.paʁ/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🌐"
+        "emoji": "🛫"
       },
       "A2": {
         "id": "fr:collier:noun",
@@ -526,28 +531,24 @@
         "emoji": "📿"
       },
       "B1": {
-        "id": "fr:galaxie:noun",
-        "word": "galaxie",
+        "id": "fr:coureur:noun",
+        "word": "coureur",
         "pos": "noun",
-        "definition": "Vaste ensemble d'étoiles, de gaz et de poussières liés par la gravité.",
-        "example": "Notre galaxie contient des milliards d'étoiles.",
-        "transcription": "/ɡa.lak.si/",
-        "article": "la",
-        "gender": "feminine"
+        "definition": "Une personne qui court dans une course.",
+        "example": "Le coureur arrive premier.",
+        "transcription": "/ku.ʁœʁ/",
+        "article": "un",
+        "gender": "masculine"
       },
       "B2": {
-        "id": "fr:canicule:noun",
-        "word": "canicule",
+        "id": "fr:diaspora:noun",
+        "word": "diaspora",
         "pos": "noun",
-        "definition": "Période de chaleur intense et prolongée.",
-        "example": "La canicule a duré plusieurs semaines.",
-        "transcription": "/ka.ni.kyl/",
+        "definition": "Ensemble des personnes d'un peuple dispersées hors de leur pays.",
+        "example": "La diaspora conserve des liens avec sa culture d'origine.",
+        "transcription": "/djaspoʁa/",
         "article": "la",
-        "gender": "feminine",
-        "emoji": "🌡️",
-        "derivatives": [
-          "caniculaire (adjective)"
-        ]
+        "gender": "feminine"
       },
       "C1": {
         "id": "fr:defenseur:noun",
@@ -574,15 +575,15 @@
     },
     "2028-03-09": {
       "A1": {
-        "id": "fr:reussite:noun",
-        "word": "réussite",
+        "id": "fr:vendeuse:noun",
+        "word": "vendeuse",
         "pos": "noun",
-        "definition": "Le fait de gagner ou d'être content.",
-        "example": "C'est une réussite.",
-        "transcription": "/ʁe.y.sit/",
+        "definition": "Une femme qui vend des choses dans un magasin.",
+        "example": "La vendeuse plie les chemises.",
+        "transcription": "/vɑ̃.døz/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🏆"
+        "emoji": "🏬"
       },
       "A2": {
         "id": "fr:fichier:noun",
@@ -610,18 +611,16 @@
         ]
       },
       "B2": {
-        "id": "fr:redistribution:noun",
-        "word": "redistribution",
+        "id": "fr:chateau:noun",
+        "word": "château",
         "pos": "noun",
-        "definition": "Le transfert de richesses d'un groupe à un autre.",
-        "example": "La redistribution des revenus est un débat politique.",
-        "transcription": "/ʁə.dis.tʁi.by.sjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "⚖️",
+        "definition": "Grande demeure ancienne.",
+        "example": "Le château domine la vallée.",
+        "transcription": "/ʃɑ.to/",
+        "article": "un",
+        "gender": "masculine",
         "derivatives": [
-          "redistribuer (verb)",
-          "redistributif (adjective)"
+          "châtelain (noun)"
         ]
       },
       "C1": {
@@ -648,15 +647,15 @@
     },
     "2028-03-10": {
       "A1": {
-        "id": "fr:ouvrier:noun",
-        "word": "ouvrier",
+        "id": "fr:navire:noun",
+        "word": "navire",
         "pos": "noun",
-        "definition": "Personne qui exécute un travail manuel pour un salaire.",
-        "example": "L'ouvrier travaille dur dans la grande usine.",
-        "transcription": "/u.vʁi.je/",
-        "article": "l'",
+        "definition": "Grand bateau de transport maritime.",
+        "example": "Un grand navire entre dans le port.",
+        "transcription": "/na.viʁ/",
+        "article": "le",
         "gender": "masculine",
-        "emoji": "👷"
+        "emoji": "🚢"
       },
       "A2": {
         "id": "fr:loi:noun",
@@ -681,18 +680,15 @@
         "emoji": "📝"
       },
       "B2": {
-        "id": "fr:enchainement:noun",
-        "word": "enchaînement",
+        "id": "fr:premisse:noun",
+        "word": "prémisse",
         "pos": "noun",
-        "definition": "Une suite d’actions liées.",
-        "example": "L’enchaînement des faits est clair.",
-        "transcription": "/ɑ̃.ʃɛn.mɑ̃/",
-        "article": "un",
-        "gender": "masculine",
-        "derivatives": [
-          "enchaîner (verb)",
-          "enchaîné (adjective)"
-        ]
+        "definition": "Une proposition de départ d'un raisonnement.",
+        "example": "La prémisse du raisonnement est solide.",
+        "transcription": "/pʁe.mis/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🧩"
       },
       "C1": {
         "id": "fr:decence:noun",
@@ -723,15 +719,15 @@
     },
     "2028-03-11": {
       "A1": {
-        "id": "fr:clientele:noun",
-        "word": "clientèle",
+        "id": "fr:gare:noun",
+        "word": "gare",
         "pos": "noun",
-        "definition": "Ensemble des clients.",
-        "example": "Une clientèle fidèle.",
-        "transcription": "/kli.jɑ̃.tɛl/",
+        "definition": "Bâtiment où s'arrêtent les trains.",
+        "example": "Le train s'finit à la gare centrale.",
+        "transcription": "/ɡaʁ/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "👥"
+        "emoji": "🚉"
       },
       "A2": {
         "id": "fr:regime:noun",
@@ -755,16 +751,16 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:investigation:noun",
-        "word": "investigation",
+        "id": "fr:detriment:noun",
+        "word": "détriment",
         "pos": "noun",
-        "definition": "Recherche approfondie pour établir les faits.",
-        "example": "L'investigation a révélé plusieurs irrégularités.",
-        "transcription": "/ɛ̃vɛstiɡasjɔ̃/",
-        "article": "l'",
-        "gender": "feminine",
+        "definition": "Un dommage causé à quelqu’un.",
+        "example": "Il agit au détriment des autres.",
+        "transcription": "/de.tʁi.mɑ̃/",
+        "article": "un",
+        "gender": "masculine",
         "derivatives": [
-          "investiguer (verb)"
+          "nuire (verb)"
         ]
       },
       "C1": {
@@ -790,15 +786,15 @@
     },
     "2028-03-12": {
       "A1": {
-        "id": "fr:cahier:noun",
-        "word": "cahier",
+        "id": "fr:patron:noun",
+        "word": "patron",
         "pos": "noun",
-        "definition": "Assemblage de feuilles de papier reliées.",
-        "example": "L'élève note la leçon dans son cahier.",
-        "transcription": "/ka.je/",
+        "definition": "Dirigeant ou responsable d'une entreprise.",
+        "example": "Le patron dirige la réunion de dix heures.",
+        "transcription": "/pa.tʁɔ̃/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "📓"
+        "emoji": "👨‍💼"
       },
       "A2": {
         "id": "fr:pause:noun",
@@ -828,16 +824,17 @@
         ]
       },
       "B2": {
-        "id": "fr:consensus:noun",
-        "word": "consensus",
+        "id": "fr:canicule:noun",
+        "word": "canicule",
         "pos": "noun",
-        "definition": "Accord général d'un groupe sur une question.",
-        "example": "Le conseil a trouvé un consensus sur le budget.",
-        "transcription": "/kɔ̃sɛ̃sys/",
-        "article": "le",
-        "gender": "masculine",
+        "definition": "Période de chaleur intense et prolongée.",
+        "example": "La canicule a duré plusieurs semaines.",
+        "transcription": "/ka.ni.kyl/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🌡️",
         "derivatives": [
-          "consensuel (adjective)"
+          "caniculaire (adjective)"
         ]
       },
       "C1": {
@@ -865,15 +862,15 @@
     },
     "2028-03-13": {
       "A1": {
-        "id": "fr:minute:noun",
-        "word": "minute",
+        "id": "fr:poulet:noun",
+        "word": "poulet",
         "pos": "noun",
-        "definition": "Une unité de temps de soixante secondes.",
-        "example": "Attendez une minute.",
-        "transcription": "/mi.nyt/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "⏱️"
+        "definition": "Viande de jeune volaille servie au repas.",
+        "example": "Nous mangeons du poulet rôti le dimanche.",
+        "transcription": "/pu.lɛ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🍗"
       },
       "A2": {
         "id": "fr:carrefour:noun",
@@ -897,17 +894,18 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:desillusion:noun",
-        "word": "désillusion",
+        "id": "fr:redistribution:noun",
+        "word": "redistribution",
         "pos": "noun",
-        "definition": "Perte d'une illusion amère face à la réalité.",
-        "example": "Cette chanson exprime la désillusion face aux attentes superficielles.",
-        "transcription": "/de.zi.ly.zjɔ̃/",
+        "definition": "Le transfert de richesses d'un groupe à un autre.",
+        "example": "La redistribution des revenus est un débat politique.",
+        "transcription": "/ʁə.dis.tʁi.by.sjɔ̃/",
         "article": "la",
         "gender": "feminine",
+        "emoji": "⚖️",
         "derivatives": [
-          "désillusionner (verb)",
-          "désillusionné (adjective)"
+          "redistribuer (verb)",
+          "redistributif (adjective)"
         ]
       },
       "C1": {
@@ -937,15 +935,15 @@
     },
     "2028-03-14": {
       "A1": {
-        "id": "fr:e-mail:noun",
-        "word": "e-mail",
+        "id": "fr:mois:noun",
+        "word": "mois",
         "pos": "noun",
-        "definition": "Un message envoyé avec un ordinateur ou un téléphone.",
-        "example": "J’ai envoyé un e-mail.",
-        "transcription": "/i.mɛl/",
-        "article": "l'",
+        "definition": "Une des douze divisions de l'année.",
+        "example": "Ce mois-ci, nous apprenons le français.",
+        "transcription": "/mwa/",
+        "article": "le",
         "gender": "masculine",
-        "emoji": "📧"
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "fr:myrtille:noun",
@@ -969,16 +967,17 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:biais:noun",
-        "word": "biais",
+        "id": "fr:enchainement:noun",
+        "word": "enchaînement",
         "pos": "noun",
-        "definition": "Inclination ou erreur qui déforme un jugement.",
-        "example": "Ce test doit éviter tout biais dans l'évaluation.",
-        "transcription": "/bjɛ/",
-        "article": "le",
+        "definition": "Une suite d’actions liées.",
+        "example": "L’enchaînement des faits est clair.",
+        "transcription": "/ɑ̃.ʃɛn.mɑ̃/",
+        "article": "un",
         "gender": "masculine",
         "derivatives": [
-          "biaisé (adjective)"
+          "enchaîner (verb)",
+          "enchaîné (adjective)"
         ]
       },
       "C1": {
@@ -1005,15 +1004,15 @@
     },
     "2028-03-15": {
       "A1": {
-        "id": "fr:temps:noun",
-        "word": "temps",
+        "id": "fr:longueur:noun",
+        "word": "longueur",
         "pos": "noun",
-        "definition": "Heure ou durée.",
-        "example": "Je n'ai pas le temps.",
-        "transcription": "/tɑ̃/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "⏱️"
+        "definition": "La corps d'une chose d'un bout à l'autre.",
+        "example": "La longueur de la table est de deux mètres.",
+        "transcription": "/lɔ̃.ɡœʁ/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📏"
       },
       "A2": {
         "id": "fr:tribunal:noun",
@@ -1037,17 +1036,16 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:nostalgie:noun",
-        "word": "nostalgie",
+        "id": "fr:investigation:noun",
+        "word": "investigation",
         "pos": "noun",
-        "definition": "Regret mélancolique d'un bonheur passé.",
-        "example": "La nostalgie des premiers jours ravive la douleur du présent.",
-        "transcription": "/nɔs.tal.ʒi/",
-        "article": "la",
+        "definition": "Recherche approfondie pour établir les faits.",
+        "example": "L'investigation a révélé plusieurs irrégularités.",
+        "transcription": "/ɛ̃vɛstiɡasjɔ̃/",
+        "article": "l'",
         "gender": "feminine",
         "derivatives": [
-          "nostalgique (adjective)",
-          "nostalgiquement (adverb)"
+          "investiguer (verb)"
         ]
       },
       "C1": {
@@ -1077,15 +1075,15 @@
     },
     "2028-03-16": {
       "A1": {
-        "id": "fr:cercle:noun",
-        "word": "cercle",
+        "id": "fr:porc:noun",
+        "word": "porc",
         "pos": "noun",
-        "definition": "Une forme parfaitement ronde.",
-        "example": "Le cercle est rond.",
-        "transcription": "/sɛʁkl/",
+        "definition": "Viande de cochon.",
+        "example": "Elle ne mange pas de porc.",
+        "transcription": "/pɔʁ/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "⭕"
+        "emoji": "🥩"
       },
       "A2": {
         "id": "fr:comprime:noun",
@@ -1119,17 +1117,17 @@
         ]
       },
       "B2": {
-        "id": "fr:strategie:noun",
-        "word": "stratégie",
+        "id": "fr:avertissement:noun",
+        "word": "avertissement",
         "pos": "noun",
-        "definition": "Le plan d'ensemble qu'on suit pour atteindre un but à long terme.",
-        "example": "Sans stratégie, l'entreprise perd des parts de marché.",
-        "transcription": "/stʁa.te.ʒi/",
-        "article": "la",
-        "gender": "feminine",
+        "definition": "Un message pour prévenir d’un danger.",
+        "example": "La météo donne un avertissement.",
+        "transcription": "/a.vɛʁ.tis.mɑ̃/",
+        "article": "un",
+        "gender": "masculine",
         "derivatives": [
-          "stratégique (adjective)",
-          "stratège (noun)"
+          "avertir (verb)",
+          "averti (adjective)"
         ]
       },
       "C1": {
@@ -1157,15 +1155,15 @@
     },
     "2028-03-17": {
       "A1": {
-        "id": "fr:banque:noun",
-        "word": "banque",
+        "id": "fr:soleil:noun",
+        "word": "soleil",
         "pos": "noun",
-        "definition": "Établissement qui gère l'argent.",
-        "example": "Je vais à la banque pour retirer de l'argent.",
-        "transcription": "/bɑ̃k/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🏦"
+        "definition": "La chose jaune dans le ciel.",
+        "example": "Le soleil brille fort aujourd'hui.",
+        "transcription": "/sɔ.lɛj/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "☀️"
       },
       "A2": {
         "id": "fr:soutien:noun",
@@ -1195,18 +1193,17 @@
         ]
       },
       "B2": {
-        "id": "fr:usure:noun",
-        "word": "usure",
+        "id": "fr:desillusion:noun",
+        "word": "désillusion",
         "pos": "noun",
-        "definition": "La détérioration lente d'un objet par son usage.",
-        "example": "Le tapis montre des signes d'usure.",
-        "transcription": "/y.zyʁ/",
-        "article": "l'",
+        "definition": "Perte d'une illusion amère face à la réalité.",
+        "example": "Cette chanson exprime la désillusion face aux attentes superficielles.",
+        "transcription": "/de.zi.ly.zjɔ̃/",
+        "article": "la",
         "gender": "feminine",
         "derivatives": [
-          "user (verb)",
-          "usé (adjective)",
-          "usager (noun)"
+          "désillusionner (verb)",
+          "désillusionné (adjective)"
         ]
       },
       "C1": {
@@ -1234,15 +1231,15 @@
     },
     "2028-03-18": {
       "A1": {
-        "id": "fr:eau:noun",
-        "word": "eau",
+        "id": "fr:couloir:noun",
+        "word": "couloir",
         "pos": "noun",
-        "definition": "Une chose que l'on boit.",
-        "example": "Je bois un grand verre d'eau fraîche.",
-        "transcription": "/o/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "💧"
+        "definition": "passage qui relie les pièces",
+        "example": "Le couloir mène à la chambre.",
+        "transcription": "/ku.lwaʁ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🚪"
       },
       "A2": {
         "id": "fr:fondue:noun",
@@ -1256,26 +1253,26 @@
         "emoji": "🫕"
       },
       "B1": {
-        "id": "fr:essence:noun",
-        "word": "essence",
+        "id": "fr:equipements:noun",
+        "word": "équipements",
         "pos": "noun",
-        "definition": "Un liquide pour faire marcher une voiture.",
-        "example": "Il met de l’essence dans la voiture.",
-        "transcription": "/e.sɑ̃s/",
-        "article": "la",
-        "gender": "feminine"
+        "definition": "Ensemble des installations disponibles.",
+        "example": "Les équipements de la salle de bain sont neufs.",
+        "transcription": "/e.kip.mɑ̃/",
+        "article": "les",
+        "gender": "masculine"
       },
       "B2": {
-        "id": "fr:mecenat:noun",
-        "word": "mécénat",
+        "id": "fr:biais:noun",
+        "word": "biais",
         "pos": "noun",
-        "definition": "Soutien financier apporté aux arts ou à la culture.",
-        "example": "Le musée vit grâce au mécénat de plusieurs entreprises.",
-        "transcription": "/mesena/",
+        "definition": "Inclination ou erreur qui déforme un jugement.",
+        "example": "Ce test doit éviter tout biais dans l'évaluation.",
+        "transcription": "/bjɛ/",
         "article": "le",
         "gender": "masculine",
         "derivatives": [
-          "mécène (noun)"
+          "biaisé (adjective)"
         ]
       },
       "C1": {
@@ -1307,15 +1304,15 @@
     },
     "2028-03-19": {
       "A1": {
-        "id": "fr:diner:noun",
-        "word": "dîner",
+        "id": "fr:vetement:noun",
+        "word": "vêtement",
         "pos": "noun",
-        "definition": "Le repas principal pris le soir.",
-        "example": "Toute la famille se retrouve pour le dîner.",
-        "transcription": "/di.ne/",
+        "definition": "Ce que l'on porte.",
+        "example": "Un nouveau vêtement.",
+        "transcription": "/vɛt.mɑ̃/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🍽️"
+        "emoji": "👕"
       },
       "A2": {
         "id": "fr:societe:noun",
@@ -1340,17 +1337,17 @@
         "emoji": "🤝"
       },
       "B2": {
-        "id": "fr:recession:noun",
-        "word": "récession",
+        "id": "fr:nostalgie:noun",
+        "word": "nostalgie",
         "pos": "noun",
-        "definition": "Une baisse temporaire de l'activité économique.",
-        "example": "La récession a fait augmenter le chômage.",
-        "transcription": "/ʁe.sɛ.sjɔ̃/",
+        "definition": "Regret mélancolique d'un bonheur passé.",
+        "example": "La nostalgie des premiers jours ravive la douleur du présent.",
+        "transcription": "/nɔs.tal.ʒi/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "📉",
         "derivatives": [
-          "récessif (adjective)"
+          "nostalgique (adjective)",
+          "nostalgiquement (adverb)"
         ]
       },
       "C1": {
@@ -1378,15 +1375,15 @@
     },
     "2028-03-20": {
       "A1": {
-        "id": "fr:hopital:noun",
-        "word": "hôpital",
+        "id": "fr:fourchette:noun",
+        "word": "fourchette",
         "pos": "noun",
-        "definition": "Un endroit pour les personnes malades.",
-        "example": "Le médecin travaille à l'hôpital central.",
-        "transcription": "/o.pi.tal/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🏥"
+        "definition": "Objet avec des dents pour manger.",
+        "example": "J'utilise une fourchette pour manger mes pâtes.",
+        "transcription": "/fuʁ.ʃɛt/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🍴"
       },
       "A2": {
         "id": "fr:fil:noun",
@@ -1409,18 +1406,17 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:juge:noun",
-        "word": "juge",
+        "id": "fr:strategie:noun",
+        "word": "stratégie",
         "pos": "noun",
-        "definition": "Magistrat indépendant chargé de trancher les litiges et d'appliquer la loi au tribunal.",
-        "example": "Le juge a rendu une décision motivée après avoir entendu les plaidoiries des avocats.",
-        "transcription": "/ʒyʒ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🧑‍⚖️",
+        "definition": "Le plan d'ensemble qu'on suit pour atteindre un but à long terme.",
+        "example": "Sans stratégie, l'entreprise perd des parts de marché.",
+        "transcription": "/stʁa.te.ʒi/",
+        "article": "la",
+        "gender": "feminine",
         "derivatives": [
-          "juger (verb)",
-          "jugement (noun)"
+          "stratégique (adjective)",
+          "stratège (noun)"
         ]
       },
       "C1": {
@@ -1448,15 +1444,15 @@
     },
     "2028-03-21": {
       "A1": {
-        "id": "fr:voie:noun",
-        "word": "voie",
+        "id": "fr:routine:noun",
+        "word": "routine",
         "pos": "noun",
-        "definition": "Espace réservé à la circulation des trains.",
-        "example": "La voie est libre.",
-        "transcription": "/vwa/",
+        "definition": "Des choses que l'on fait chaque jour.",
+        "example": "Ma routine du matin commence par un bon café.",
+        "transcription": "/ʁu.tin/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🛤️"
+        "emoji": "🔄"
       },
       "A2": {
         "id": "fr:planete:noun",
@@ -1470,36 +1466,29 @@
         "emoji": "🌍"
       },
       "B1": {
-        "id": "fr:revendication:noun",
-        "word": "revendication",
+        "id": "fr:sondage:noun",
+        "word": "sondage",
         "pos": "noun",
-        "definition": "Demande forte d'un groupe de personnes.",
-        "example": "Les salariés ont présenté leurs revendications.",
-        "transcription": "/ʁə.vɑ̃.di.ka.sjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📢"
+        "definition": "Une enquête sur les opinions des gens.",
+        "example": "Le sondage montre un faible écart.",
+        "transcription": "/sɔ̃.daʒ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "📊"
       },
       "B2": {
-        "id": "fr:conscience:noun",
-        "word": "conscience",
+        "id": "fr:usure:noun",
+        "word": "usure",
         "pos": "noun",
-        "definition": "La capacité de se représenter ses propres états mentaux et son environnement.",
-        "example": "La conscience humaine reste l'un des plus grands mystères de la philosophie de l'esprit.",
-        "transcription": "/kɔ̃.sjɑ̃s/",
-        "article": "la",
+        "definition": "La détérioration lente d'un objet par son usage.",
+        "example": "Le tapis montre des signes d'usure.",
+        "transcription": "/y.zyʁ/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "💡",
-        "antonyms": [
-          "inconscience"
-        ],
-        "synonyms": [
-          "perception",
-          "lucidité"
-        ],
         "derivatives": [
-          "conscient (adjective)",
-          "consciemment (adverb)"
+          "user (verb)",
+          "usé (adjective)",
+          "usager (noun)"
         ]
       },
       "C1": {
@@ -1529,18 +1518,15 @@
     },
     "2028-03-22": {
       "A1": {
-        "id": "fr:fils:noun",
-        "word": "fils",
+        "id": "fr:erreur:noun",
+        "word": "erreur",
         "pos": "noun",
-        "definition": "Un garçon de la famille.",
-        "example": "Leur fils va à l'école primaire.",
-        "transcription": "/fis/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "👦",
-        "antonyms": [
-          "fille"
-        ]
+        "definition": "Une chose fausse qu'une personne fait ou dit.",
+        "example": "Faire une erreur.",
+        "transcription": "/e.ʁœʁ/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "❌"
       },
       "A2": {
         "id": "fr:douleur:noun",
@@ -1564,16 +1550,16 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:paradoxe:noun",
-        "word": "paradoxe",
+        "id": "fr:mecenat:noun",
+        "word": "mécénat",
         "pos": "noun",
-        "definition": "Une idée qui semble contredire la logique.",
-        "example": "Le paradoxe du texte surprend le lecteur.",
-        "transcription": "/pa.ʁa.dɔks/",
+        "definition": "Soutien financier apporté aux arts ou à la culture.",
+        "example": "Le musée vit grâce au mécénat de plusieurs entreprises.",
+        "transcription": "/mesena/",
         "article": "le",
         "gender": "masculine",
         "derivatives": [
-          "paradoxal (adjective)"
+          "mécène (noun)"
         ]
       },
       "C1": {
@@ -1605,15 +1591,15 @@
     },
     "2028-03-23": {
       "A1": {
-        "id": "fr:soldat:noun",
-        "word": "soldat",
+        "id": "fr:tomate:noun",
+        "word": "tomate",
         "pos": "noun",
-        "definition": "Une personne qui travaille dans l'armée.",
-        "example": "Le soldat porte un uniforme.",
-        "transcription": "/sɔlda/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🪖"
+        "definition": "Fruit rouge et rond préparé en salade.",
+        "example": "J'ajoute une tomate bien rouge dans la salade.",
+        "transcription": "/tɔ.mat/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🍅"
       },
       "A2": {
         "id": "fr:batiment:noun",
@@ -1627,26 +1613,27 @@
         "emoji": "🏢"
       },
       "B1": {
-        "id": "fr:specialiste:noun",
-        "word": "spécialiste",
+        "id": "fr:constat:noun",
+        "word": "constat",
         "pos": "noun",
-        "definition": "Une personne qui connaît bien un sujet.",
-        "example": "C’est un spécialiste de la question.",
-        "transcription": "/spe.sja.list/",
-        "article": "un",
-        "gender": "common"
+        "definition": "Constatation officielle d'un fait.",
+        "example": "Le constat d'accident est signé.",
+        "transcription": "/kɔ̃.sta/",
+        "article": "le",
+        "gender": "masculine"
       },
       "B2": {
-        "id": "fr:prejudice:noun",
-        "word": "préjudice",
+        "id": "fr:recession:noun",
+        "word": "récession",
         "pos": "noun",
-        "definition": "Un dommage causé à quelqu’un.",
-        "example": "Il demande réparation du préjudice.",
-        "transcription": "/pʁe.ʒy.dis/",
-        "article": "un",
-        "gender": "masculine",
+        "definition": "Une baisse temporaire de l'activité économique.",
+        "example": "La récession a fait augmenter le chômage.",
+        "transcription": "/ʁe.sɛ.sjɔ̃/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📉",
         "derivatives": [
-          "préjudiciable (adjective)"
+          "récessif (adjective)"
         ]
       },
       "C1": {
@@ -1674,15 +1661,15 @@
     },
     "2028-03-24": {
       "A1": {
-        "id": "fr:hotel:noun",
-        "word": "hôtel",
+        "id": "fr:semaine:noun",
+        "word": "semaine",
         "pos": "noun",
-        "definition": "Un endroit pour dormir.",
-        "example": "Nous avons réservé une chambre d'hôtel.",
-        "transcription": "/o.tɛl/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🏨"
+        "definition": "Un temps de sept jours.",
+        "example": "Je travaille cinq jours par semaine.",
+        "transcription": "/sə.mɛn/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "fr:noix:noun",
@@ -1706,17 +1693,18 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:prediction:noun",
-        "word": "prédiction",
+        "id": "fr:juge:noun",
+        "word": "juge",
         "pos": "noun",
-        "definition": "Ce que l’on pense qui va arriver.",
-        "example": "Sa prédiction s’est réalisée.",
-        "transcription": "/pʁe.dik.sjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
+        "definition": "Magistrat indépendant chargé de trancher les litiges et d'appliquer la loi au tribunal.",
+        "example": "Le juge a rendu une décision motivée après avoir entendu les plaidoiries des avocats.",
+        "transcription": "/ʒyʒ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🧑‍⚖️",
         "derivatives": [
-          "prédire (verb)",
-          "prédictif (adjective)"
+          "juger (verb)",
+          "jugement (noun)"
         ]
       },
       "C1": {
@@ -1744,15 +1732,15 @@
     },
     "2028-03-25": {
       "A1": {
-        "id": "fr:famille:noun",
-        "word": "famille",
+        "id": "fr:robinet:noun",
+        "word": "robinet",
         "pos": "noun",
-        "definition": "Ensemble des personnes unies par des liens de parenté.",
-        "example": "J'aime passer du temps en famille.",
-        "transcription": "/fa.mij/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "👨‍👩‍👧‍👦"
+        "definition": "Objet pour l'eau.",
+        "example": "Ferme le robinet.",
+        "transcription": "/ʁɔ.bi.nɛ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🚰"
       },
       "A2": {
         "id": "fr:message:noun",
@@ -1776,16 +1764,25 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:engrenage:noun",
-        "word": "engrenage",
+        "id": "fr:conscience:noun",
+        "word": "conscience",
         "pos": "noun",
-        "definition": "Enchaînement inéluctable d'actions menant à une crise écologique.",
-        "example": "Stopper cet engrenage destructeur demande un changement de modèle.",
-        "transcription": "/ɑ̃.ɡʁə.naʒ/",
-        "article": "l'",
-        "gender": "masculine",
+        "definition": "La capacité de se représenter ses propres états mentaux et son environnement.",
+        "example": "La conscience humaine reste l'un des plus grands mystères de la philosophie de l'esprit.",
+        "transcription": "/kɔ̃.sjɑ̃s/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "💡",
+        "antonyms": [
+          "inconscience"
+        ],
+        "synonyms": [
+          "perception",
+          "lucidité"
+        ],
         "derivatives": [
-          "engrener (verb)"
+          "conscient (adjective)",
+          "consciemment (adverb)"
         ]
       },
       "C1": {
@@ -1813,15 +1810,15 @@
     },
     "2028-03-26": {
       "A1": {
-        "id": "fr:tennis:noun",
-        "word": "tennis",
+        "id": "fr:direction:noun",
+        "word": "direction",
         "pos": "noun",
-        "definition": "Sport avec une raquette.",
-        "example": "Il joue au tennis.",
-        "transcription": "/te.nis/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🎾"
+        "definition": "Le côté où l'on va.",
+        "example": "Suivez la direction du centre-ville pour arriver à la gare.",
+        "transcription": "/di.ʁɛk.sjɔ̃/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🧭"
       },
       "A2": {
         "id": "fr:electricien:noun",
@@ -1835,27 +1832,26 @@
         "emoji": "⚡"
       },
       "B1": {
-        "id": "fr:minimum:noun",
-        "word": "minimum",
+        "id": "fr:importance:noun",
+        "word": "importance",
         "pos": "noun",
-        "definition": "La plus petite quantité possible.",
-        "example": "Il faut un minimum de deux heures pour finir.",
-        "transcription": "/mi.ni.mɔm/",
-        "article": "le",
-        "gender": "masculine"
+        "definition": "Le fait d’être important.",
+        "example": "Cette question a de l’importance.",
+        "transcription": "/ɛ̃.pɔʁ.tɑ̃s/",
+        "article": "la",
+        "gender": "feminine"
       },
       "B2": {
-        "id": "fr:traduction:noun",
-        "word": "traduction",
+        "id": "fr:paradoxe:noun",
+        "word": "paradoxe",
         "pos": "noun",
-        "definition": "Le passage d'un texte d'une langue à une autre.",
-        "example": "Cette traduction respecte le ton de l'original.",
-        "transcription": "/tʁa.dyk.sjɔ̃/",
-        "article": "la",
-        "gender": "feminine",
+        "definition": "Une idée qui semble contredire la logique.",
+        "example": "Le paradoxe du texte surprend le lecteur.",
+        "transcription": "/pa.ʁa.dɔks/",
+        "article": "le",
+        "gender": "masculine",
         "derivatives": [
-          "traduire (verb)",
-          "traducteur (noun)"
+          "paradoxal (adjective)"
         ]
       },
       "C1": {
@@ -1883,15 +1879,15 @@
     },
     "2028-03-27": {
       "A1": {
-        "id": "fr:hauteur:noun",
-        "word": "hauteur",
+        "id": "fr:glace:noun",
+        "word": "glace",
         "pos": "noun",
-        "definition": "La distance du bas au haut.",
-        "example": "La hauteur de la pièce est de trois mètres.",
-        "transcription": "/o.tœʁ/",
+        "definition": "Dessert sucré et froid, parfumé au chocolat ou aux fruits.",
+        "example": "En été, les enfants adorent manger une glace.",
+        "transcription": "/ɡlas/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "📐"
+        "emoji": "🍨"
       },
       "A2": {
         "id": "fr:infirmier:noun",
@@ -1915,16 +1911,16 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:insomnie:noun",
-        "word": "insomnie",
+        "id": "fr:prejudice:noun",
+        "word": "préjudice",
         "pos": "noun",
-        "definition": "Incapacité chronique ou passagère de trouver le sommeil.",
-        "example": "L'insomnie transforme le silence de la chambre en un espace de réflexion.",
-        "transcription": "/ɛ̃.sɔm.ni/",
-        "article": "l'",
-        "gender": "feminine",
+        "definition": "Un dommage causé à quelqu’un.",
+        "example": "Il demande réparation du préjudice.",
+        "transcription": "/pʁe.ʒy.dis/",
+        "article": "un",
+        "gender": "masculine",
         "derivatives": [
-          "insomniaque (adjective)"
+          "préjudiciable (adjective)"
         ]
       },
       "C1": {
@@ -1954,18 +1950,15 @@
     },
     "2028-03-28": {
       "A1": {
-        "id": "fr:mari:noun",
-        "word": "mari",
+        "id": "fr:automne:noun",
+        "word": "automne",
         "pos": "noun",
-        "definition": "L'homme avec lequel une personne est mariée.",
-        "example": "Son mari travaille dans un bureau.",
-        "transcription": "/ma.ʁi/",
-        "article": "le",
+        "definition": "la saison après l'été et avant l'hiver",
+        "example": "Les feuilles tombent en automne.",
+        "transcription": "/o.tɔn/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "🤵",
-        "antonyms": [
-          "épouse"
-        ]
+        "emoji": "🍂"
       },
       "A2": {
         "id": "fr:tigre:noun",
@@ -1990,16 +1983,17 @@
         "emoji": "📨"
       },
       "B2": {
-        "id": "fr:froideur:noun",
-        "word": "froideur",
+        "id": "fr:prediction:noun",
+        "word": "prédiction",
         "pos": "noun",
-        "definition": "Un manque de chaleur ou d’émotion.",
-        "example": "Sa froideur surprend.",
-        "transcription": "/fʁwa.dœʁ/",
+        "definition": "Ce que l’on pense qui va arriver.",
+        "example": "Sa prédiction s’est réalisée.",
+        "transcription": "/pʁe.dik.sjɔ̃/",
         "article": "la",
         "gender": "feminine",
         "derivatives": [
-          "froid (adjective)"
+          "prédire (verb)",
+          "prédictif (adjective)"
         ]
       },
       "C1": {
@@ -2027,15 +2021,15 @@
     },
     "2028-03-29": {
       "A1": {
-        "id": "fr:feu:noun",
-        "word": "feu",
+        "id": "fr:bain:noun",
+        "word": "bain",
         "pos": "noun",
-        "definition": "Ce qui brûle.",
-        "example": "Un bon feu brûle.",
-        "transcription": "/fø/",
+        "definition": "Action de se laver dans l'eau.",
+        "example": "Prendre un bain chaud.",
+        "transcription": "/bɛ̃/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🔥"
+        "emoji": "🛁"
       },
       "A2": {
         "id": "fr:liberte:noun",
@@ -2052,32 +2046,28 @@
         ]
       },
       "B1": {
-        "id": "fr:celebrite:noun",
-        "word": "célébrité",
+        "id": "fr:technologie:noun",
+        "word": "technologie",
         "pos": "noun",
-        "definition": "Statut d'une personne universellement connue.",
-        "example": "Elle aspire à la célébrité pour prouver sa propre valeur.",
-        "transcription": "/se.le.bʁi.te/",
+        "definition": "L'ensemble des outils et des méthodes créés par l'homme.",
+        "example": "La technologie change rapidement.",
+        "transcription": "/tɛk.nɔ.lɔ.ʒi/",
         "article": "la",
         "gender": "feminine",
-        "derivatives": [
-          "célèbre (adjective)",
-          "célébrer (verb)",
-          "célébration (noun)"
-        ]
+        "emoji": "💻"
       },
       "B2": {
-        "id": "fr:metamorphose:noun",
-        "word": "métamorphose",
+        "id": "fr:adepte:noun",
+        "word": "adepte",
         "pos": "noun",
-        "definition": "Changement radical de vie ou de personnalité.",
-        "example": "Elle espère une métamorphose spectaculaire sous les projecteurs.",
-        "transcription": "/me.ta.mɔʁ.foz/",
-        "article": "la",
-        "gender": "feminine",
+        "definition": "Une personne qui suit une idée ou un groupe.",
+        "example": "Elle est une adepte de yoga.",
+        "transcription": "/a.dɛpt/",
+        "article": "un",
+        "gender": "common",
         "derivatives": [
-          "métamorphoser (verb)",
-          "métamorphosé (adjective)"
+          "adhésion (noun)",
+          "adhérer (verb)"
         ]
       },
       "C1": {
@@ -2102,15 +2092,15 @@
     },
     "2028-03-30": {
       "A1": {
-        "id": "fr:repas:noun",
-        "word": "repas",
+        "id": "fr:crayon:noun",
+        "word": "crayon",
         "pos": "noun",
-        "definition": "Ce que l'on mange à midi ou le soir.",
-        "example": "Le repas du soir est servi à dix-neuf heures.",
-        "transcription": "/ʁə.pa/",
+        "definition": "Objet pour écrire ou dessiner.",
+        "example": "L'enfant dessine avec un crayon de couleur.",
+        "transcription": "/kʁɛ.jɔ̃/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🍽️"
+        "emoji": "✏️"
       },
       "A2": {
         "id": "fr:pollution:noun",
@@ -2139,17 +2129,17 @@
         ]
       },
       "B2": {
-        "id": "fr:surmenage:noun",
-        "word": "surmenage",
+        "id": "fr:traduction:noun",
+        "word": "traduction",
         "pos": "noun",
-        "definition": "Un état de fatigue dû à trop de travail.",
-        "example": "Le surmenage rend malade.",
-        "transcription": "/syʁ.mə.naʒ/",
-        "article": "le",
-        "gender": "masculine",
+        "definition": "Le passage d'un texte d'une langue à une autre.",
+        "example": "Cette traduction respecte le ton de l'original.",
+        "transcription": "/tʁa.dyk.sjɔ̃/",
+        "article": "la",
+        "gender": "feminine",
         "derivatives": [
-          "surmener (verb)",
-          "surmené (adjective)"
+          "traduire (verb)",
+          "traducteur (noun)"
         ]
       },
       "C1": {
@@ -2174,15 +2164,15 @@
     },
     "2028-03-31": {
       "A1": {
-        "id": "fr:achat:noun",
-        "word": "achat",
+        "id": "fr:faute:noun",
+        "word": "faute",
         "pos": "noun",
-        "definition": "Action d'acheter.",
-        "example": "Un achat utile.",
-        "transcription": "/a.ʃa/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🛒"
+        "definition": "Manquement à une règle.",
+        "example": "Une faute de français.",
+        "transcription": "/fot/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "⚠️"
       },
       "A2": {
         "id": "fr:chanson:noun",
@@ -2206,17 +2196,16 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:problematique:noun",
-        "word": "problématique",
+        "id": "fr:engrenage:noun",
+        "word": "engrenage",
         "pos": "noun",
-        "definition": "La question centrale qu'un travail cherche à résoudre.",
-        "example": "La problématique doit tenir en une phrase.",
-        "transcription": "/pʁɔ.ble.ma.tik/",
-        "article": "la",
-        "gender": "feminine",
+        "definition": "Enchaînement inéluctable d'actions menant à une crise écologique.",
+        "example": "Stopper cet engrenage destructeur demande un changement de modèle.",
+        "transcription": "/ɑ̃.ɡʁə.naʒ/",
+        "article": "l'",
+        "gender": "masculine",
         "derivatives": [
-          "problématiser (verb)",
-          "problème (noun)"
+          "engrener (verb)"
         ]
       },
       "C1": {

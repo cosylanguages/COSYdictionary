@@ -5,15 +5,15 @@
   "days": {
     "2027-09-01": {
       "A1": {
-        "id": "fr:mercredi:noun",
-        "word": "mercredi",
+        "id": "fr:ete:noun",
+        "word": "été",
         "pos": "noun",
-        "definition": "le jour après le mardi et avant le jeudi",
-        "example": "Le mercredi, elle travaille à la maison.",
-        "transcription": "/mɛʁ.kʁə.di/",
-        "article": "le",
+        "definition": "la saison après le printemps et avant l'automne",
+        "example": "Il fait chaud en été.",
+        "transcription": "/e.te/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "🗓️"
+        "emoji": "☀️"
       },
       "A2": {
         "id": "fr:bouteille:noun",
@@ -37,17 +37,17 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:delit:noun",
-        "word": "délit",
+        "id": "fr:reglementation:noun",
+        "word": "réglementation",
         "pos": "noun",
-        "definition": "Une infraction punie par la loi.",
-        "example": "Le délit a été jugé au tribunal.",
-        "transcription": "/de.li/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🚫",
+        "definition": "L'ensemble des règles qui encadrent une activité.",
+        "example": "La réglementation européenne encadre les échanges commerciaux.",
+        "transcription": "/ʁe.ɡlə.mɑ̃.ta.sjɔ̃/",
+        "article": "la",
+        "gender": "feminine",
         "derivatives": [
-          "délictueux (adjective)"
+          "réglementer (verb)",
+          "règlement (noun)"
         ]
       },
       "C1": {
@@ -110,16 +110,22 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:flanc:noun",
-        "word": "flanc",
+        "id": "fr:investissement:noun",
+        "word": "investissement",
         "pos": "noun",
-        "definition": "La partie du corps entre les côtes et la hanche.",
-        "example": "Il dormait sur le flanc.",
-        "transcription": "/flɑ̃/",
-        "article": "le",
+        "definition": "L'affectation de capitaux à une opération économique pour en tirer un profit futur.",
+        "example": "Cet investissement stratégique permettra d'améliorer la productivité de l'usine.",
+        "transcription": "/ɛ̃.vɛs.tis.mɑ̃/",
+        "article": "l'",
         "gender": "masculine",
+        "emoji": "💰",
+        "synonyms": [
+          "placement",
+          "financement"
+        ],
         "derivatives": [
-          "flancher (verb)"
+          "investir (verb)",
+          "investisseur (noun)"
         ]
       },
       "C1": {
@@ -161,15 +167,15 @@
     },
     "2027-09-03": {
       "A1": {
-        "id": "fr:botte:noun",
-        "word": "botte",
+        "id": "fr:quantite:noun",
+        "word": "quantité",
         "pos": "noun",
-        "definition": "Une chaussure qui monte sur la jambe.",
-        "example": "Je mets des bottes quand il pleut.",
-        "transcription": "/bɔt/",
+        "definition": "Nombre ou montant d'objets.",
+        "example": "Il y a une grande quantité de fruits.",
+        "transcription": "/kɑ̃.ti.te/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🥾"
+        "emoji": "📊"
       },
       "A2": {
         "id": "fr:fichier:noun",
@@ -194,18 +200,17 @@
         "emoji": "🎞️"
       },
       "B2": {
-        "id": "fr:stress:noun",
-        "word": "stress",
+        "id": "fr:traite:noun",
+        "word": "traité",
         "pos": "noun",
-        "definition": "Une réaction de tension face à une difficulté.",
-        "example": "Le stress avant un examen est fréquent.",
-        "transcription": "/stʁɛs/",
+        "definition": "Un accord écrit et obligatoire entre États.",
+        "example": "Le traité fixe les règles communes de la coopération.",
+        "transcription": "/tʁe.te/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "😰",
         "derivatives": [
-          "stresser (verb)",
-          "stressant (adjective)"
+          "traiter (verb)",
+          "traitement (noun)"
         ]
       },
       "C1": {
@@ -233,15 +238,15 @@
     },
     "2027-09-04": {
       "A1": {
-        "id": "fr:cout:noun",
-        "word": "coût",
+        "id": "fr:nom:noun",
+        "word": "nom",
         "pos": "noun",
-        "definition": "Ce que ça coûte.",
-        "example": "Le coût de la vie.",
-        "transcription": "/ku/",
+        "definition": "Mot désignant une personne ou un objet.",
+        "example": "Quel est votre nom de famille ?",
+        "transcription": "/nɔ̃/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "💰"
+        "emoji": "🏷️"
       },
       "A2": {
         "id": "fr:loi:noun",
@@ -265,18 +270,25 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:prosperite:noun",
-        "word": "prospérité",
+        "id": "fr:determinisme:noun",
+        "word": "déterminisme",
         "pos": "noun",
-        "definition": "Une situation de réussite économique et de bien-être.",
-        "example": "La prospérité du pays repose sur l'industrie.",
-        "transcription": "/pʁɔs.pe.ʁi.te/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🌅",
+        "definition": "La doctrine selon laquelle tout événement est déterminé par des causes antérieures.",
+        "example": "Le déterminisme scientifique affirme que chaque effet découle nécessairement d'une cause.",
+        "transcription": "/de.tɛʁ.mi.nism/",
+        "article": "le",
+        "gender": "masculine",
+        "antonyms": [
+          "libre arbitre",
+          "indéterminisme"
+        ],
+        "synonyms": [
+          "causalité",
+          "fatalisme"
+        ],
         "derivatives": [
-          "prospérer (verb)",
-          "prospère (adjective)"
+          "déterministe (adjective)",
+          "déterminer (verb)"
         ]
       },
       "C1": {
@@ -313,15 +325,15 @@
     },
     "2027-09-05": {
       "A1": {
-        "id": "fr:ecole:noun",
-        "word": "école",
+        "id": "fr:date:noun",
+        "word": "date",
         "pos": "noun",
-        "definition": "Un endroit où l'on apprend.",
-        "example": "Les enfants vont à l'école le matin.",
-        "transcription": "/e.kɔl/",
-        "article": "l'",
+        "definition": "Jour précis où se produit un événement.",
+        "example": "Quelle est la date de ton anniversaire ?",
+        "transcription": "/dat/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "🏫"
+        "emoji": "📅"
       },
       "A2": {
         "id": "fr:regime:noun",
@@ -345,17 +357,17 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:competitivite:noun",
-        "word": "compétitivité",
+        "id": "fr:delit:noun",
+        "word": "délit",
         "pos": "noun",
-        "definition": "La capacité d'une entreprise ou d'un pays à affronter la concurrence.",
-        "example": "La compétitivité de l'économie s'améliore.",
-        "transcription": "/kɔ̃.pe.ti.ti.vi.te/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "📈",
+        "definition": "Une infraction punie par la loi.",
+        "example": "Le délit a été jugé au tribunal.",
+        "transcription": "/de.li/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🚫",
         "derivatives": [
-          "compétitif (adjective)"
+          "délictueux (adjective)"
         ]
       },
       "C1": {
@@ -383,15 +395,15 @@
     },
     "2027-09-06": {
       "A1": {
-        "id": "fr:moto:noun",
-        "word": "moto",
+        "id": "fr:avril:noun",
+        "word": "avril",
         "pos": "noun",
-        "definition": "Un engin à deux roues.",
-        "example": "Il conduit sa moto prudemment sur la route.",
-        "transcription": "/mɔ.to/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🏍️"
+        "definition": "le mois après mars et avant mai",
+        "example": "Il pleut souvent en avril.",
+        "transcription": "/a.vʁil/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "fr:pause:noun",
@@ -416,18 +428,16 @@
         "emoji": "🎤"
       },
       "B2": {
-        "id": "fr:tutorat:noun",
-        "word": "tutorat",
+        "id": "fr:flanc:noun",
+        "word": "flanc",
         "pos": "noun",
-        "definition": "L'accompagnement d'un élève par un tuteur.",
-        "example": "Le tutorat aide les nouveaux étudiants.",
-        "transcription": "/ty.tɔ.ʁa/",
+        "definition": "La partie du corps entre les côtes et la hanche.",
+        "example": "Il dormait sur le flanc.",
+        "transcription": "/flɑ̃/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "👩‍🏫",
         "derivatives": [
-          "tuteur (noun)",
-          "tutorer (verb)"
+          "flancher (verb)"
         ]
       },
       "C1": {
@@ -455,18 +465,15 @@
     },
     "2027-09-07": {
       "A1": {
-        "id": "fr:sante:noun",
-        "word": "santé",
+        "id": "fr:apres-midi:noun",
+        "word": "après-midi",
         "pos": "noun",
-        "definition": "Le fait que le corps va bien.",
-        "example": "Manger des légumes est bon pour la santé.",
-        "transcription": "/sɑ̃.te/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🏥",
-        "antonyms": [
-          "maladie"
-        ]
+        "definition": "Le moment de la journée entre midi et le soir.",
+        "example": "Cet après-midi, je lis un bon livre.",
+        "transcription": "/a.pʁɛ.mi.di/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "🏙️"
       },
       "A2": {
         "id": "fr:carrefour:noun",
@@ -491,27 +498,18 @@
         "emoji": "📆"
       },
       "B2": {
-        "id": "fr:moralite:noun",
-        "word": "moralité",
+        "id": "fr:stress:noun",
+        "word": "stress",
         "pos": "noun",
-        "definition": "L'ensemble des règles et principes concernant le bien et le mal dans une société.",
-        "example": "La moralité varie souvent selon les époques et les cultures.",
-        "transcription": "/mɔ.ʁa.li.te/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "⚖️",
-        "antonyms": [
-          "immoralité"
-        ],
-        "synonyms": [
-          "morale",
-          "vertu"
-        ],
+        "definition": "Une réaction de tension face à une difficulté.",
+        "example": "Le stress avant un examen est fréquent.",
+        "transcription": "/stʁɛs/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "😰",
         "derivatives": [
-          "moral (adjective)",
-          "immoralité (noun)",
-          "moralement (adverb)",
-          "morale (noun)"
+          "stresser (verb)",
+          "stressant (adjective)"
         ]
       },
       "C1": {
@@ -541,15 +539,15 @@
     },
     "2027-09-08": {
       "A1": {
-        "id": "fr:beurre:noun",
-        "word": "beurre",
+        "id": "fr:manteau:noun",
+        "word": "manteau",
         "pos": "noun",
-        "definition": "Matière grasse obtenue à partir du lait.",
-        "example": "J'étale du beurre sur ma tartine de pain.",
-        "transcription": "/bœʁ/",
+        "definition": "Vêtement chaud porté par-dessus les autres en hiver.",
+        "example": "Son grand manteau le protège du vent.",
+        "transcription": "/mɑ̃.to/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🧈"
+        "emoji": "🧥"
       },
       "A2": {
         "id": "fr:myrtille:noun",
@@ -573,17 +571,18 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:citoyennete:noun",
-        "word": "citoyenneté",
+        "id": "fr:prosperite:noun",
+        "word": "prospérité",
         "pos": "noun",
-        "definition": "Le statut de celui qui appartient à un État et en a les droits.",
-        "example": "La citoyenneté donne le droit de vote.",
-        "transcription": "/si.twa.jɛn.te/",
+        "definition": "Une situation de réussite économique et de bien-être.",
+        "example": "La prospérité du pays repose sur l'industrie.",
+        "transcription": "/pʁɔs.pe.ʁi.te/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🪪",
+        "emoji": "🌅",
         "derivatives": [
-          "citoyen (noun)"
+          "prospérer (verb)",
+          "prospère (adjective)"
         ]
       },
       "C1": {
@@ -608,15 +607,15 @@
     },
     "2027-09-09": {
       "A1": {
-        "id": "fr:juillet:noun",
-        "word": "juillet",
+        "id": "fr:huile:noun",
+        "word": "huile",
         "pos": "noun",
-        "definition": "le mois après juin et avant août",
-        "example": "Juillet est généralement très chaud.",
-        "transcription": "/ʒɥi.jɛ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🗓️"
+        "definition": "Produit gras pour cuisiner.",
+        "example": "J'utilise de l'huile d'olive pour la cuisson.",
+        "transcription": "/ɥil/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🫒"
       },
       "A2": {
         "id": "fr:tribunal:noun",
@@ -640,17 +639,17 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:domination:noun",
-        "word": "domination",
+        "id": "fr:competitivite:noun",
+        "word": "compétitivité",
         "pos": "noun",
-        "definition": "Volonté de contrôler la planète et les ressources naturelles par la force.",
-        "example": "La volonté de domination de l'humain menace les écosystèmes.",
-        "transcription": "/dɔ.mi.na.sjɔ̃/",
+        "definition": "La capacité d'une entreprise ou d'un pays à affronter la concurrence.",
+        "example": "La compétitivité de l'économie s'améliore.",
+        "transcription": "/kɔ̃.pe.ti.ti.vi.te/",
         "article": "la",
         "gender": "feminine",
+        "emoji": "📈",
         "derivatives": [
-          "dominer (verb)",
-          "dominateur (adjective)"
+          "compétitif (adjective)"
         ]
       },
       "C1": {
@@ -680,15 +679,15 @@
     },
     "2027-09-10": {
       "A1": {
-        "id": "fr:mer:noun",
-        "word": "mer",
+        "id": "fr:magasin:noun",
+        "word": "magasin",
         "pos": "noun",
-        "definition": "Grande étendue d'eau salée.",
-        "example": "En été, nous nous baignons dans la mer.",
-        "transcription": "/mɛʁ/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🌊"
+        "definition": "Un endroit où l'on vend des choses.",
+        "example": "Ce magasin de vêtements est ouvert.",
+        "transcription": "/ma.ɡa.zɛ̃/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🏪"
       },
       "A2": {
         "id": "fr:comprime:noun",
@@ -712,24 +711,18 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:inclusion:noun",
-        "word": "inclusion",
+        "id": "fr:tutorat:noun",
+        "word": "tutorat",
         "pos": "noun",
-        "definition": "La démarche visant à intégrer chaque individu pleinement dans la société.",
-        "example": "La politique d'inclusion garantit l'accès égal de tous aux opportunités professionnelles.",
-        "transcription": "/ɛ̃.kly.zjɔ̃/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🤝",
-        "antonyms": [
-          "exclusion"
-        ],
-        "synonyms": [
-          "intégration"
-        ],
+        "definition": "L'accompagnement d'un élève par un tuteur.",
+        "example": "Le tutorat aide les nouveaux étudiants.",
+        "transcription": "/ty.tɔ.ʁa/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "👩‍🏫",
         "derivatives": [
-          "inclure (verb)",
-          "inclusif (adjective)"
+          "tuteur (noun)",
+          "tutorer (verb)"
         ]
       },
       "C1": {
@@ -792,17 +785,27 @@
         "emoji": "🌧️"
       },
       "B2": {
-        "id": "fr:litige:noun",
-        "word": "litige",
+        "id": "fr:moralite:noun",
+        "word": "moralité",
         "pos": "noun",
-        "definition": "Un désaccord qui doit être réglé par la justice.",
-        "example": "Le litige porte sur un contrat.",
-        "transcription": "/li.tiʒ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "📑",
+        "definition": "L'ensemble des règles et principes concernant le bien et le mal dans une société.",
+        "example": "La moralité varie souvent selon les époques et les cultures.",
+        "transcription": "/mɔ.ʁa.li.te/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "⚖️",
+        "antonyms": [
+          "immoralité"
+        ],
+        "synonyms": [
+          "morale",
+          "vertu"
+        ],
         "derivatives": [
-          "litigieux (adjective)"
+          "moral (adjective)",
+          "immoralité (noun)",
+          "moralement (adverb)",
+          "morale (noun)"
         ]
       },
       "C1": {
@@ -832,15 +835,15 @@
     },
     "2027-09-12": {
       "A1": {
-        "id": "fr:etoile:noun",
-        "word": "étoile",
+        "id": "fr:saison:noun",
+        "word": "saison",
         "pos": "noun",
-        "definition": "Point brillant visible la nuit dans le ciel.",
-        "example": "Des milliers d'étoiles brillent dans la nuit.",
-        "transcription": "/e.twal/",
-        "article": "l'",
+        "definition": "Une partie de l’année.",
+        "example": "L’été est une saison.",
+        "transcription": "/sɛ.zɔ̃/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "⭐"
+        "emoji": "🌦️"
       },
       "A2": {
         "id": "fr:fondue:noun",
@@ -864,25 +867,17 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:persuasion:noun",
-        "word": "persuasion",
+        "id": "fr:citoyennete:noun",
+        "word": "citoyenneté",
         "pos": "noun",
-        "definition": "L'action d'amener quelqu'un à croire ou à faire quelque chose par des arguments.",
-        "example": "Elle a fait preuve d'une grande force de persuasion lors des négociations internationales.",
-        "transcription": "/pɛʁ.sɥa.zjɔ̃/",
+        "definition": "Le statut de celui qui appartient à un État et en a les droits.",
+        "example": "La citoyenneté donne le droit de vote.",
+        "transcription": "/si.twa.jɛn.te/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🗣️",
-        "antonyms": [
-          "dissuasion"
-        ],
-        "synonyms": [
-          "conviction",
-          "influence"
-        ],
+        "emoji": "🪪",
         "derivatives": [
-          "persuader (verb)",
-          "persuasif (adjective)"
+          "citoyen (noun)"
         ]
       },
       "C1": {
@@ -912,15 +907,18 @@
     },
     "2027-09-13": {
       "A1": {
-        "id": "fr:livre:noun",
-        "word": "livre",
+        "id": "fr:tante:noun",
+        "word": "tante",
         "pos": "noun",
-        "definition": "Un ensemble de pages avec du texte.",
-        "example": "Je lis un livre passionnant le soir.",
-        "transcription": "/livʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "📖"
+        "definition": "La sœur du père ou de la mère.",
+        "example": "Ma tante habite ici.",
+        "transcription": "/tɑ̃t/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "👩",
+        "antonyms": [
+          "oncle"
+        ]
       },
       "A2": {
         "id": "fr:societe:noun",
@@ -944,17 +942,17 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:tendresse:noun",
-        "word": "tendresse",
+        "id": "fr:domination:noun",
+        "word": "domination",
         "pos": "noun",
-        "definition": "Sentiment d'affection douce et bienveillante.",
-        "example": "Dans 'Les uns contre les autres', la tendresse apparaît comme un rempart.",
-        "transcription": "/tɑ̃.dʁɛs/",
+        "definition": "Volonté de contrôler la planète et les ressources naturelles par la force.",
+        "example": "La volonté de domination de l'humain menace les écosystèmes.",
+        "transcription": "/dɔ.mi.na.sjɔ̃/",
         "article": "la",
         "gender": "feminine",
         "derivatives": [
-          "tendre (adjective)",
-          "tendrement (adverb)"
+          "dominer (verb)",
+          "dominateur (adjective)"
         ]
       },
       "C1": {
@@ -982,15 +980,15 @@
     },
     "2027-09-14": {
       "A1": {
-        "id": "fr:ventre:noun",
-        "word": "ventre",
+        "id": "fr:phrase:noun",
+        "word": "phrase",
         "pos": "noun",
-        "definition": "Le devant du corps entre la poitrine et les jambes.",
-        "example": "J'ai mal au ventre après ce repas.",
-        "transcription": "/vɑ̃tʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🫄"
+        "definition": "Ensemble de mots.",
+        "example": "Fais une phrase.",
+        "transcription": "/fʁaz/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "📝"
       },
       "A2": {
         "id": "fr:fil:noun",
@@ -1014,18 +1012,24 @@
         "emoji": "🌳"
       },
       "B2": {
-        "id": "fr:enseignement:noun",
-        "word": "enseignement",
+        "id": "fr:inclusion:noun",
+        "word": "inclusion",
         "pos": "noun",
-        "definition": "La transmission de connaissances.",
-        "example": "L'enseignement des langues est obligatoire.",
-        "transcription": "/ɑ̃.sɛɲ.mɑ̃/",
+        "definition": "La démarche visant à intégrer chaque individu pleinement dans la société.",
+        "example": "La politique d'inclusion garantit l'accès égal de tous aux opportunités professionnelles.",
+        "transcription": "/ɛ̃.kly.zjɔ̃/",
         "article": "l'",
-        "gender": "masculine",
-        "emoji": "🏫",
+        "gender": "feminine",
+        "emoji": "🤝",
+        "antonyms": [
+          "exclusion"
+        ],
+        "synonyms": [
+          "intégration"
+        ],
         "derivatives": [
-          "enseigner (verb)",
-          "enseignant (noun)"
+          "inclure (verb)",
+          "inclusif (adjective)"
         ]
       },
       "C1": {
@@ -1056,15 +1060,15 @@
     },
     "2027-09-15": {
       "A1": {
-        "id": "fr:ballon:noun",
-        "word": "ballon",
+        "id": "fr:promenade:noun",
+        "word": "promenade",
         "pos": "noun",
-        "definition": "Objet rond pour le sport.",
-        "example": "Jouons au ballon.",
-        "transcription": "/ba.lɔ̃/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "⚽"
+        "definition": "Action de se bouger à pied pour le plaisir.",
+        "example": "Nous faisons une longue promenade dans la forêt.",
+        "transcription": "/pʁɔm.nad/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🚶"
       },
       "A2": {
         "id": "fr:planete:noun",
@@ -1088,17 +1092,17 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:tenacite:noun",
-        "word": "ténacité",
+        "id": "fr:litige:noun",
+        "word": "litige",
         "pos": "noun",
-        "definition": "Qualité de quelqu'un qui persiste avec obstination.",
-        "example": "Sa ténacité porte ses fruits malgré les portes qui se ferment.",
-        "transcription": "/te.na.si.te/",
-        "article": "la",
-        "gender": "feminine",
+        "definition": "Un désaccord qui doit être réglé par la justice.",
+        "example": "Le litige porte sur un contrat.",
+        "transcription": "/li.tiʒ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "📑",
         "derivatives": [
-          "tenace (adjective)",
-          "tenacement (adverb)"
+          "litigieux (adjective)"
         ]
       },
       "C1": {
@@ -1163,18 +1167,25 @@
         ]
       },
       "B2": {
-        "id": "fr:voile:noun",
-        "word": "voile",
+        "id": "fr:persuasion:noun",
+        "word": "persuasion",
         "pos": "noun",
-        "definition": "Un tissu léger qui cache ou couvre quelque chose.",
-        "example": "Elle a posé un voile sur son chapeau.",
-        "transcription": "/vwal/",
-        "article": "le",
-        "gender": "masculine",
+        "definition": "L'action d'amener quelqu'un à croire ou à faire quelque chose par des arguments.",
+        "example": "Elle a fait preuve d'une grande force de persuasion lors des négociations internationales.",
+        "transcription": "/pɛʁ.sɥa.zjɔ̃/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🗣️",
+        "antonyms": [
+          "dissuasion"
+        ],
+        "synonyms": [
+          "conviction",
+          "influence"
+        ],
         "derivatives": [
-          "voiler (verb)",
-          "voilage (noun)",
-          "voilé (adjective)"
+          "persuader (verb)",
+          "persuasif (adjective)"
         ]
       },
       "C1": {
@@ -1204,18 +1215,15 @@
     },
     "2027-09-17": {
       "A1": {
-        "id": "fr:probleme:noun",
-        "word": "problème",
+        "id": "fr:douche:noun",
+        "word": "douche",
         "pos": "noun",
-        "definition": "Situation difficile qui demande une solution.",
-        "example": "Nous avons trouvé la solution à ce problème.",
-        "transcription": "/pʁɔ.blɛm/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🧩",
-        "antonyms": [
-          "solution"
-        ]
+        "definition": "Un endroit pour se laver.",
+        "example": "Prendre une douche.",
+        "transcription": "/duʃ/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🚿"
       },
       "A2": {
         "id": "fr:batiment:noun",
@@ -1239,17 +1247,17 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:elevation:noun",
-        "word": "élévation",
+        "id": "fr:tendresse:noun",
+        "word": "tendresse",
         "pos": "noun",
-        "definition": "Mouvement de l'esprit vers une compréhension plus noble et spirituelle.",
-        "example": "L'art et la musique favorisent l'élévation de l'âme humaine.",
-        "transcription": "/e.le.va.sjɔ̃/",
-        "article": "l'",
+        "definition": "Sentiment d'affection douce et bienveillante.",
+        "example": "Dans 'Les uns contre les autres', la tendresse apparaît comme un rempart.",
+        "transcription": "/tɑ̃.dʁɛs/",
+        "article": "la",
         "gender": "feminine",
         "derivatives": [
-          "élever (verb)",
-          "élevé (adjective)"
+          "tendre (adjective)",
+          "tendrement (adverb)"
         ]
       },
       "C1": {
@@ -1277,15 +1285,15 @@
     },
     "2027-09-18": {
       "A1": {
-        "id": "fr:volley-ball:noun",
-        "word": "volley-ball",
+        "id": "fr:parc:noun",
+        "word": "parc",
         "pos": "noun",
-        "definition": "Sport avec un filet et un ballon léger.",
-        "example": "L'équipe joue au volley-ball aujourd'hui.",
-        "transcription": "/vɔ.lɛ.bol/",
+        "definition": "Grand jardin public réservé à la promenade.",
+        "example": "Les enfants jouent joyeusement dans le parc.",
+        "transcription": "/paʁk/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🏐"
+        "emoji": "🛝"
       },
       "A2": {
         "id": "fr:noix:noun",
@@ -1309,15 +1317,19 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:corollaire:noun",
-        "word": "corollaire",
+        "id": "fr:enseignement:noun",
+        "word": "enseignement",
         "pos": "noun",
-        "definition": "Une conséquence directe d'un principe.",
-        "example": "Le corollaire de cette règle est évident.",
-        "transcription": "/kɔ.ʁɔ.lɛʁ/",
-        "article": "le",
+        "definition": "La transmission de connaissances.",
+        "example": "L'enseignement des langues est obligatoire.",
+        "transcription": "/ɑ̃.sɛɲ.mɑ̃/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "📌"
+        "emoji": "🏫",
+        "derivatives": [
+          "enseigner (verb)",
+          "enseignant (noun)"
+        ]
       },
       "C1": {
         "id": "fr:creancier:noun",
@@ -1347,15 +1359,15 @@
     },
     "2027-09-19": {
       "A1": {
-        "id": "fr:gramme:noun",
-        "word": "gramme",
+        "id": "fr:aout:noun",
+        "word": "août",
         "pos": "noun",
-        "definition": "Petite mesure de poids.",
-        "example": "Il faut deux cents grammes de fromage.",
-        "transcription": "/ɡʁam/",
-        "article": "le",
+        "definition": "le mois après juillet et avant septembre",
+        "example": "Les gens prennent des vacances en août.",
+        "transcription": "/ut/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "⚖️"
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "fr:message:noun",
@@ -1380,17 +1392,17 @@
         "emoji": "🚧"
       },
       "B2": {
-        "id": "fr:detachement:noun",
-        "word": "détachement",
+        "id": "fr:tenacite:noun",
+        "word": "ténacité",
         "pos": "noun",
-        "definition": "Attitude de sérénité et d'indifférence élégante.",
-        "example": "Elle affiche un détachement poli pour ne pas se laisser détruire.",
-        "transcription": "/de.taʃ.mɑ̃/",
-        "article": "le",
-        "gender": "masculine",
+        "definition": "Qualité de quelqu'un qui persiste avec obstination.",
+        "example": "Sa ténacité porte ses fruits malgré les portes qui se ferment.",
+        "transcription": "/te.na.si.te/",
+        "article": "la",
+        "gender": "feminine",
         "derivatives": [
-          "détacher (verb)",
-          "détaché (adjective)"
+          "tenace (adjective)",
+          "tenacement (adverb)"
         ]
       },
       "C1": {
@@ -1417,15 +1429,15 @@
     },
     "2027-09-20": {
       "A1": {
-        "id": "fr:tuque:noun",
-        "word": "tuque",
+        "id": "fr:pays:noun",
+        "word": "pays",
         "pos": "noun",
-        "definition": "Vêtement chaud pour la tête en hiver.",
-        "example": "Il porte une tuque en hiver.",
-        "transcription": "/tyk/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧢"
+        "definition": "Territoire habité par une nation.",
+        "example": "La France est un magnifique pays européen.",
+        "transcription": "/pe.i/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🌐"
       },
       "A2": {
         "id": "fr:electricien:noun",
@@ -1449,14 +1461,19 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:armistice:noun",
-        "word": "armistice",
+        "id": "fr:voile:noun",
+        "word": "voile",
         "pos": "noun",
-        "definition": "L'accord qui arrête les combats avant la paix définitive.",
-        "example": "L'armistice de 1918 a mis fin aux combats sur le front ouest.",
-        "transcription": "/aʁ.mis.tis/",
-        "article": "l'",
-        "gender": "masculine"
+        "definition": "Un tissu léger qui cache ou couvre quelque chose.",
+        "example": "Elle a posé un voile sur son chapeau.",
+        "transcription": "/vwal/",
+        "article": "le",
+        "gender": "masculine",
+        "derivatives": [
+          "voiler (verb)",
+          "voilage (noun)",
+          "voilé (adjective)"
+        ]
       },
       "C1": {
         "id": "fr:immutabilite:noun",
@@ -1485,15 +1502,15 @@
     },
     "2027-09-21": {
       "A1": {
-        "id": "fr:route:noun",
-        "word": "route",
+        "id": "fr:ecole:noun",
+        "word": "école",
         "pos": "noun",
-        "definition": "Voie aménagée pour la circulation des véhicules.",
-        "example": "La voiture roule sur la grande route.",
-        "transcription": "/ʁut/",
-        "article": "la",
+        "definition": "Un endroit où l'on apprend.",
+        "example": "Les enfants vont à l'école le matin.",
+        "transcription": "/e.kɔl/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "🛣️"
+        "emoji": "🏫"
       },
       "A2": {
         "id": "fr:infirmier:noun",
@@ -1521,18 +1538,17 @@
         ]
       },
       "B2": {
-        "id": "fr:habitation:noun",
-        "word": "habitation",
+        "id": "fr:elevation:noun",
+        "word": "élévation",
         "pos": "noun",
-        "definition": "Un lieu où des personnes vivent.",
-        "example": "Cette habitation ancienne a été rénovée.",
-        "transcription": "/a.bi.ta.sjɔ̃/",
+        "definition": "Mouvement de l'esprit vers une compréhension plus noble et spirituelle.",
+        "example": "L'art et la musique favorisent l'élévation de l'âme humaine.",
+        "transcription": "/e.le.va.sjɔ̃/",
         "article": "l'",
         "gender": "feminine",
         "derivatives": [
-          "habiter (verb)",
-          "habitant (noun)",
-          "habitable (adjective)"
+          "élever (verb)",
+          "élevé (adjective)"
         ]
       },
       "C1": {
@@ -1560,15 +1576,18 @@
     },
     "2027-09-22": {
       "A1": {
-        "id": "fr:fromage:noun",
-        "word": "fromage",
+        "id": "fr:homme:noun",
+        "word": "homme",
         "pos": "noun",
-        "definition": "Aliment préparé avec du lait fermenté.",
-        "example": "Le fromage français est délicieux.",
-        "transcription": "/fʁɔ.maʒ/",
-        "article": "le",
+        "definition": "Une personne adulte.",
+        "example": "Cet homme sympathique aide les voisins.",
+        "transcription": "/ɔm/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "🧀"
+        "emoji": "👨",
+        "antonyms": [
+          "femme"
+        ]
       },
       "A2": {
         "id": "fr:tigre:noun",
@@ -1592,19 +1611,15 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:epidemie:noun",
-        "word": "épidémie",
+        "id": "fr:corollaire:noun",
+        "word": "corollaire",
         "pos": "noun",
-        "definition": "La propagation rapide d'une maladie.",
-        "example": "L'épidémie de grippe a touché la région.",
-        "transcription": "/e.pi.de.mi/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🦠",
-        "derivatives": [
-          "épidémique (adjective)",
-          "épidémiologie (noun)"
-        ]
+        "definition": "Une conséquence directe d'un principe.",
+        "example": "Le corollaire de cette règle est évident.",
+        "transcription": "/kɔ.ʁɔ.lɛʁ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "📌"
       },
       "C1": {
         "id": "fr:debacle:noun",
@@ -1628,15 +1643,15 @@
     },
     "2027-09-23": {
       "A1": {
-        "id": "fr:saison:noun",
-        "word": "saison",
+        "id": "fr:telephone:noun",
+        "word": "téléphone",
         "pos": "noun",
-        "definition": "Une partie de l’année.",
-        "example": "L’été est une saison.",
-        "transcription": "/sɛ.zɔ̃/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🌦️"
+        "definition": "Machine pour parler avec une personne loin.",
+        "example": "Son téléphone sonne sur la table.",
+        "transcription": "/te.le.fɔn/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "📱"
       },
       "A2": {
         "id": "fr:liberte:noun",
@@ -1653,24 +1668,28 @@
         ]
       },
       "B1": {
-        "id": "fr:fusil:noun",
-        "word": "fusil",
+        "id": "fr:logement:noun",
+        "word": "logement",
         "pos": "noun",
-        "definition": "Une arme longue qui tire des balles.",
-        "example": "Le chasseur a posé son fusil contre l'arbre.",
-        "transcription": "/fy.zi/",
-        "article": "le",
+        "definition": "Lieu où l'on habite.",
+        "example": "Ce logement est proche du métro.",
+        "transcription": "/lɔ.ʒə.mɑ̃/",
+        "article": "un",
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:echo:noun",
-        "word": "écho",
+        "id": "fr:detachement:noun",
+        "word": "détachement",
         "pos": "noun",
-        "definition": "Répétition ou résurgence d'un sentiment ancien.",
-        "example": "Cette chanson est l'écho d'un bonheur lointain mais vivant.",
-        "transcription": "/e.ko/",
-        "article": "l'",
-        "gender": "masculine"
+        "definition": "Attitude de sérénité et d'indifférence élégante.",
+        "example": "Elle affiche un détachement poli pour ne pas se laisser détruire.",
+        "transcription": "/de.taʃ.mɑ̃/",
+        "article": "le",
+        "gender": "masculine",
+        "derivatives": [
+          "détacher (verb)",
+          "détaché (adjective)"
+        ]
       },
       "C1": {
         "id": "fr:perennite:noun",
@@ -1699,15 +1718,15 @@
     },
     "2027-09-24": {
       "A1": {
-        "id": "fr:pied:noun",
-        "word": "pied",
+        "id": "fr:foyer:noun",
+        "word": "foyer",
         "pos": "noun",
-        "definition": "Le bout de la jambe qui touche le sol.",
-        "example": "Nous allons à l'école à pied.",
-        "transcription": "/pje/",
+        "definition": "L'endroit où vous vivez.",
+        "example": "Je rentre à mon foyer à six heures.",
+        "transcription": "/fwa.je/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🦶"
+        "emoji": "🏠"
       },
       "A2": {
         "id": "fr:pollution:noun",
@@ -1731,17 +1750,14 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:prejuge:noun",
-        "word": "préjugé",
+        "id": "fr:armistice:noun",
+        "word": "armistice",
         "pos": "noun",
-        "definition": "Jugement préconçu sur une personne en raison de son origine ou de son apparence.",
-        "example": "Surmonter un préjugé demande de l'éducation et de l'ouverture d'esprit.",
-        "transcription": "/pʁe.ʒy.ʒe/",
-        "article": "le",
-        "gender": "masculine",
-        "derivatives": [
-          "préjuger (verb)"
-        ]
+        "definition": "L'accord qui arrête les combats avant la paix définitive.",
+        "example": "L'armistice de 1918 a mis fin aux combats sur le front ouest.",
+        "transcription": "/aʁ.mis.tis/",
+        "article": "l'",
+        "gender": "masculine"
       },
       "C1": {
         "id": "fr:fratrie:noun",
@@ -1768,18 +1784,15 @@
     },
     "2027-09-25": {
       "A1": {
-        "id": "fr:frere:noun",
-        "word": "frère",
+        "id": "fr:juillet:noun",
+        "word": "juillet",
         "pos": "noun",
-        "definition": "Garçon né des mêmes parents qu'une autre personne.",
-        "example": "Mon frère habite à Paris.",
-        "transcription": "/fʁɛʁ/",
+        "definition": "le mois après juin et avant août",
+        "example": "Juillet est généralement très chaud.",
+        "transcription": "/ʒɥi.jɛ/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "👦",
-        "antonyms": [
-          "sœur"
-        ]
+        "emoji": "🗓️"
       },
       "A2": {
         "id": "fr:chanson:noun",
@@ -1803,17 +1816,18 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:delinquance:noun",
-        "word": "délinquance",
+        "id": "fr:habitation:noun",
+        "word": "habitation",
         "pos": "noun",
-        "definition": "L'ensemble des actes interdits par la loi.",
-        "example": "La délinquance diminue dans ce quartier.",
-        "transcription": "/de.lɛ̃.kɑ̃s/",
-        "article": "la",
+        "definition": "Un lieu où des personnes vivent.",
+        "example": "Cette habitation ancienne a été rénovée.",
+        "transcription": "/a.bi.ta.sjɔ̃/",
+        "article": "l'",
         "gender": "feminine",
-        "emoji": "🚨",
         "derivatives": [
-          "délinquant (noun)"
+          "habiter (verb)",
+          "habitant (noun)",
+          "habitable (adjective)"
         ]
       },
       "C1": {
@@ -1843,15 +1857,15 @@
     },
     "2027-09-26": {
       "A1": {
-        "id": "fr:serviette:noun",
-        "word": "serviette",
+        "id": "fr:serveur:noun",
+        "word": "serveur",
         "pos": "noun",
-        "definition": "Un papier pour la table.",
-        "example": "Posez la serviette sur vos genoux.",
-        "transcription": "/sɛʁ.vjɛt/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧻"
+        "definition": "Une personne qui est de la nourriture et des boissons dans un restaurant.",
+        "example": "Le serveur apporte le menu.",
+        "transcription": "/sɛʁvœʁ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🤵"
       },
       "A2": {
         "id": "fr:president:noun",
@@ -1875,16 +1889,18 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:symbiose:noun",
-        "word": "symbiose",
+        "id": "fr:epidemie:noun",
+        "word": "épidémie",
         "pos": "noun",
-        "definition": "Union étroite et bénéfique entre deux êtres.",
-        "example": "Leur duo musical reflète une parfaite symbiose affective.",
-        "transcription": "/sɛ̃.bjoz/",
-        "article": "la",
+        "definition": "La propagation rapide d'une maladie.",
+        "example": "L'épidémie de grippe a touché la région.",
+        "transcription": "/e.pi.de.mi/",
+        "article": "l'",
         "gender": "feminine",
+        "emoji": "🦠",
         "derivatives": [
-          "symbiotique (adjective)"
+          "épidémique (adjective)",
+          "épidémiologie (noun)"
         ]
       },
       "C1": {
@@ -1914,15 +1930,15 @@
     },
     "2027-09-27": {
       "A1": {
-        "id": "fr:boutique:noun",
-        "word": "boutique",
+        "id": "fr:ouvrier:noun",
+        "word": "ouvrier",
         "pos": "noun",
-        "definition": "Commerce de petite corps où l'on vend des produits.",
-        "example": "Une boutique de mode.",
-        "transcription": "/bu.tik/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "👗"
+        "definition": "Personne qui exécute un travail manuel pour un salaire.",
+        "example": "L'ouvrier travaille dur dans la grande usine.",
+        "transcription": "/u.vʁi.je/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "👷"
       },
       "A2": {
         "id": "fr:compte:noun",
@@ -1946,18 +1962,14 @@
         "gender": "masculine"
       },
       "B2": {
-        "id": "fr:absurdite:noun",
-        "word": "absurdité",
+        "id": "fr:echo:noun",
+        "word": "écho",
         "pos": "noun",
-        "definition": "Caractère de ce qui manque de logique ou de sens.",
-        "example": "Elle contemple l'absurdité du rythme frénétique de la cité.",
-        "transcription": "/ap.syʁ.di.te/",
+        "definition": "Répétition ou résurgence d'un sentiment ancien.",
+        "example": "Cette chanson est l'écho d'un bonheur lointain mais vivant.",
+        "transcription": "/e.ko/",
         "article": "l'",
-        "gender": "feminine",
-        "derivatives": [
-          "absurde (adjective)",
-          "absurdement (adverb)"
-        ]
+        "gender": "masculine"
       },
       "C1": {
         "id": "fr:latence:noun",
@@ -1986,15 +1998,15 @@
     },
     "2027-09-28": {
       "A1": {
-        "id": "fr:air:noun",
-        "word": "air",
+        "id": "fr:kilogramme:noun",
+        "word": "kilogramme",
         "pos": "noun",
-        "definition": "Fluide gazeux que nous respirons.",
-        "example": "L'air frais de la montagne est pur.",
-        "transcription": "/ɛʁ/",
-        "article": "l'",
+        "definition": "Mesure qui vaut mille grammes.",
+        "example": "Je voudrais un kilogramme de pommes.",
+        "transcription": "/ki.lo.ɡʁam/",
+        "article": "le",
         "gender": "masculine",
-        "emoji": "💨"
+        "emoji": "⚖️"
       },
       "A2": {
         "id": "fr:rendez-vous:noun",
@@ -2018,18 +2030,16 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:sculpture:noun",
-        "word": "sculpture",
+        "id": "fr:prejuge:noun",
+        "word": "préjugé",
         "pos": "noun",
-        "definition": "L'art de créer des formes en volume.",
-        "example": "La sculpture de bronze trône dans le parc.",
-        "transcription": "/skyl.tyʁ/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🗿",
+        "definition": "Jugement préconçu sur une personne en raison de son origine ou de son apparence.",
+        "example": "Surmonter un préjugé demande de l'éducation et de l'ouverture d'esprit.",
+        "transcription": "/pʁe.ʒy.ʒe/",
+        "article": "le",
+        "gender": "masculine",
         "derivatives": [
-          "sculpter (verb)",
-          "sculpteur (noun)"
+          "préjuger (verb)"
         ]
       },
       "C1": {
@@ -2054,18 +2064,15 @@
     },
     "2027-09-29": {
       "A1": {
-        "id": "fr:amour:noun",
-        "word": "amour",
+        "id": "fr:collegue:noun",
+        "word": "collègue",
         "pos": "noun",
-        "definition": "Un sentiment fort pour quelqu’un.",
-        "example": "L'amour de la famille est précieux.",
-        "transcription": "/a.muʁ/",
-        "article": "l'",
+        "definition": "Personne qui travaille dans la même entreprise.",
+        "example": "Je mange avec mes collègues à midi.",
+        "transcription": "/kɔ.lɛɡ/",
+        "article": "le",
         "gender": "masculine",
-        "emoji": "❤️",
-        "antonyms": [
-          "haine"
-        ]
+        "emoji": "🧑‍💼"
       },
       "A2": {
         "id": "fr:artiste:noun",
@@ -2089,17 +2096,17 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:transparence:noun",
-        "word": "transparence",
+        "id": "fr:delinquance:noun",
+        "word": "délinquance",
         "pos": "noun",
-        "definition": "Le fait, pour une institution, de rendre publiques ses décisions et l'usage de son budget.",
-        "example": "Les électeurs réclament plus de transparence dans les marchés publics.",
-        "transcription": "/tʁɑ̃s.pa.ʁɑ̃s/",
+        "definition": "L'ensemble des actes interdits par la loi.",
+        "example": "La délinquance diminue dans ce quartier.",
+        "transcription": "/de.lɛ̃.kɑ̃s/",
         "article": "la",
         "gender": "feminine",
+        "emoji": "🚨",
         "derivatives": [
-          "transparent (adjective)",
-          "transparaître (verb)"
+          "délinquant (noun)"
         ]
       },
       "C1": {
@@ -2129,18 +2136,15 @@
     },
     "2027-09-30": {
       "A1": {
-        "id": "fr:pere:noun",
-        "word": "père",
+        "id": "fr:gramme:noun",
+        "word": "gramme",
         "pos": "noun",
-        "definition": "L'homme qui a un ou plusieurs enfants.",
-        "example": "Mon père travaille dans une grande entreprise.",
-        "transcription": "/pɛʁ/",
+        "definition": "Petite mesure de poids.",
+        "example": "Il faut deux cents grammes de fromage.",
+        "transcription": "/ɡʁam/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "👨",
-        "antonyms": [
-          "mère"
-        ]
+        "emoji": "⚖️"
       },
       "A2": {
         "id": "fr:bruit:noun",
@@ -2164,16 +2168,16 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "fr:sursaut:noun",
-        "word": "sursaut",
+        "id": "fr:symbiose:noun",
+        "word": "symbiose",
         "pos": "noun",
-        "definition": "Un mouvement brusque et involontaire.",
-        "example": "Il s'est réveillé en sursaut.",
-        "transcription": "/syʁ.so/",
-        "article": "le",
-        "gender": "masculine",
+        "definition": "Union étroite et bénéfique entre deux êtres.",
+        "example": "Leur duo musical reflète une parfaite symbiose affective.",
+        "transcription": "/sɛ̃.bjoz/",
+        "article": "la",
+        "gender": "feminine",
         "derivatives": [
-          "sursauter (verb)"
+          "symbiotique (adjective)"
         ]
       },
       "C1": {

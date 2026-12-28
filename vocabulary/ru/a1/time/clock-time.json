@@ -1,0 +1,215 @@
+[
+  {
+    "id": "ru:utro:noun",
+    "word": "утро",
+    "form": "noun",
+    "theme": "time",
+    "sub_theme": "general",
+    "transliteration": "utro",
+    "gender": "neuter",
+    "countability": "countable",
+    "plural_form": "утра",
+    "emoji": "🌅",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Начальная часть дня после восхода солнца."
+        ],
+        "examples": [
+          "Каждое утро я пью горячий чай."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:утро:noun",
+    "antonym_ids": [
+      "ru:vecher:noun"
+    ]
+  },
+  {
+    "id": "ru:vecher:noun",
+    "word": "вечер",
+    "form": "noun",
+    "theme": "time",
+    "sub_theme": "general",
+    "transliteration": "vecher",
+    "gender": "masculine",
+    "countability": "countable",
+    "plural_form": "вечера",
+    "emoji": "🌆",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Время суток перед наступлением ночи."
+        ],
+        "examples": [
+          "Каждый вечер семья ужинает вместе дома."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:вечер:noun",
+    "antonym_ids": [
+      "ru:utro:noun"
+    ]
+  },
+  {
+    "id": "ru:noch:noun",
+    "word": "ночь",
+    "form": "noun",
+    "theme": "time",
+    "sub_theme": "general",
+    "transliteration": "noch",
+    "gender": "feminine",
+    "countability": "countable",
+    "plural_form": "ночи",
+    "emoji": "🌙",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Тёмное время суток от заката до восхода солнца."
+        ],
+        "examples": [
+          "Ночью на тёмном небе светят луна и звёзды."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:ночь:noun",
+    "antonym_ids": [
+      "ru:den:noun"
+    ]
+  },
+  {
+    "id": "ru:chas:noun",
+    "word": "час",
+    "form": "noun",
+    "theme": "time",
+    "sub_theme": "general",
+    "transliteration": "chas",
+    "gender": "masculine",
+    "countability": "countable",
+    "plural_form": "часы",
+    "emoji": "⏰",
+    "no_antonym": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Единица времени, которая равна шестидесяти минутам."
+        ],
+        "examples": [
+          "Урок продолжается один час в школе."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:час:noun"
+  },
+  {
+    "id": "ru:minuta:noun",
+    "word": "минута",
+    "form": "noun",
+    "theme": "time",
+    "sub_theme": "general",
+    "transliteration": "minuta",
+    "gender": "feminine",
+    "countability": "countable",
+    "plural_form": "минуты",
+    "emoji": "⏱️",
+    "no_antonym": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Единица времени, равная шестидесяти секундам."
+        ],
+        "examples": [
+          "Подожди меня одну минуту возле дома."
+        ]
+      }
+    },
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "updated": "2026-12-28",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:минута:noun"
+  },
+  {
+    "id": "ru:dnem:adverb",
+    "word": "днём",
+    "language": "ru",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transliteration": "dnyom",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "В дневное время."
+        ],
+        "examples": [
+          "Дети гуляют в парке днём после уроков."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-28",
+    "emoji": "☀️",
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "ru:днём:adverb"
+  },
+  {
+    "id": "ru:sekunda:noun",
+    "word": "секунда",
+    "language": "ru",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "очень маленькая единица времени"
+        ],
+        "examples": [
+          "Подожди одну секунду.",
+          "В минуте шестьдесят секунд.",
+          "Он вернулся через несколько секунд."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "transliteration": "sekunda",
+    "emoji": "⏱️",
+    "no_antonym": true,
+    "countability": "countable",
+    "gender": "feminine",
+    "plural_form": "секунды",
+    "animacy": "inanimate",
+    "pos": "noun",
+    "sense_group": "ru:секунда:noun",
+    "updated": "2026-12-28"
+  }
+]

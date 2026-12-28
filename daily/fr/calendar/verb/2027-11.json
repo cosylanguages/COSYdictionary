@@ -5,16 +5,13 @@
   "days": {
     "2027-11-01": {
       "A1": {
-        "id": "fr:naitre:verb",
-        "word": "naître",
+        "id": "fr:annuler:verb",
+        "word": "annuler",
         "level": "A1",
-        "definition": "Venir au monde.",
-        "example": "Le bébé naît à l'hôpital.",
-        "transcription": "/nɛtʁ/",
-        "emoji": "👶",
-        "antonyms": [
-          "mourir"
-        ],
+        "definition": "Dire qu'une chose prévue ne se fera pas.",
+        "example": "Elle annule son voyage.",
+        "transcription": "/a.ny.le/",
+        "emoji": "❌",
         "slot_level": "A1",
         "review": false
       },
@@ -40,23 +37,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:persuader:verb",
-        "word": "persuader",
+        "id": "fr:parfaire:verb",
+        "word": "parfaire",
         "level": "B2",
-        "definition": "Amener une personne à adhérer pleinement à une idée ou une décision.",
-        "example": "Le candidat a réussi à persuader le jury grâce à la clarté de son exposé.",
-        "transcription": "/pɛʁ.sɥa.de/",
-        "emoji": "🗣️",
-        "antonyms": [
-          "dissuader"
-        ],
-        "synonyms": [
-          "convaincre",
-          "séduire"
-        ],
+        "definition": "Achever, rendre parfait.",
+        "example": "Il faut parfaire ce travail.",
+        "transcription": "/paʁ.fɛʁ/",
         "derivatives": [
-          "persuasion (noun)",
-          "persuasif (adjective)"
+          "parfait (adjective)",
+          "parfaitement (adverb)"
         ],
         "slot_level": "B2",
         "review": false
@@ -122,15 +111,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:s-approprier:verb",
-        "word": "s'approprier",
+        "id": "fr:entretenir:verb",
+        "word": "entretenir",
         "level": "B2",
-        "definition": "Faire sienne une chose.",
-        "example": "Il s’approprie l’idée du groupe.",
-        "transcription": "/sa.pʁɔ.pʁi.je/",
+        "definition": "Prendre soin de quelque chose pour qu'il reste en bon état.",
+        "example": "Il faut entretenir le jardin tout l'été.",
+        "transcription": "/ɑ̃.tʁə.tə.niʁ/",
         "derivatives": [
-          "appropriation (noun)",
-          "approprié (adjective)"
+          "entretien (noun)",
+          "entretenu (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -193,14 +182,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:guetter:verb",
-        "word": "guetter",
+        "id": "fr:recouvrir:verb",
+        "word": "recouvrir",
         "level": "B2",
-        "definition": "Observer avec attention dans l'attente d'un signe.",
-        "example": "Seule à sa fenêtre, elle semble guetter la moindre lumière.",
-        "transcription": "/ɡɥɛtəʀ/",
+        "definition": "Couvrir entièrement.",
+        "example": "La neige recouvre la route.",
+        "transcription": "/ʁə.ku.vʁiʁ/",
         "derivatives": [
-          "guet (noun)"
+          "recouvrement (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -269,14 +258,16 @@
         "review": false
       },
       "B2": {
-        "id": "fr:deposer:verb",
-        "word": "déposer",
+        "id": "fr:s-attribuer:verb",
+        "word": "s'attribuer",
         "level": "B2",
-        "definition": "Mettre en confiance ce qu'on a de plus cher entre des mains.",
-        "example": "Elle dépose tout ce qu'elle possède dans ses paroles.",
-        "transcription": "/depɔzəʀ/",
+        "definition": "Se donner quelque chose, souvent à tort.",
+        "example": "Il s'attribue tout le mérite du projet.",
+        "transcription": "/sa.tʁi.bɥe/",
         "derivatives": [
-          "dépôt (noun)"
+          "attribuer (verb)",
+          "attribution (noun)",
+          "attribut (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -340,14 +331,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:delivrer:verb",
-        "word": "délivrer",
+        "id": "fr:comporter:verb",
+        "word": "comporter",
         "level": "B2",
-        "definition": "Donner un document officiel.",
-        "example": "Le bureau délivre un papier.",
-        "transcription": "/de.li.vʁe/",
+        "definition": "Avoir en soi ou inclure.",
+        "example": "Ce texte comporte trois parties.",
+        "transcription": "/kɔ̃.pɔʁ.te/",
         "derivatives": [
-          "délivrance (noun)"
+          "comportement (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -416,15 +407,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:contrefaire:verb",
-        "word": "contrefaire",
+        "id": "fr:affiner:verb",
+        "word": "affiner",
         "level": "B2",
-        "definition": "Imiter frauduleusement ; faire le contraire de.",
-        "example": "Il tente de contrefaire la signature.",
-        "transcription": "/kɔ̃.tʁə.fɛʁ/",
+        "definition": "Rendre plus fin ou plus précis.",
+        "example": "Il affine son projet.",
+        "transcription": "/a.fi.ne/",
         "derivatives": [
-          "contrefaçon (noun)",
-          "contrefait (adjective)"
+          "affinage (noun)",
+          "finesse (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -458,15 +449,15 @@
     },
     "2027-11-07": {
       "A1": {
-        "id": "fr:telephoner:verb",
-        "word": "téléphoner",
+        "id": "fr:repondre:verb",
+        "word": "répondre",
         "level": "A1",
-        "definition": "Appeler au téléphone.",
-        "example": "Je téléphone à ma mère tous les soirs.",
-        "transcription": "/te.le.fɔ.ne/",
-        "emoji": "📞",
+        "definition": "Donner une réponse à une question.",
+        "example": "Le professeur répond gentiment à l'élève.",
+        "transcription": "/ʁe.pɔ̃dʁ/",
+        "emoji": "💬",
         "antonyms": [
-          "écrire"
+          "demander"
         ],
         "slot_level": "A1",
         "review": false
@@ -493,15 +484,17 @@
         "review": false
       },
       "B2": {
-        "id": "fr:parer:verb",
-        "word": "parer",
+        "id": "fr:envisager:verb",
+        "word": "envisager",
         "level": "B2",
-        "definition": "Éviter un danger ou se préparer à y faire face.",
-        "example": "Il faut parer aux problèmes avant qu'ils arrivent.",
-        "transcription": "/pa.ʁe/",
+        "definition": "Considérer comme possible pour l'avenir.",
+        "example": "Nous envisageons un voyage en Italie.",
+        "transcription": "/ɑ̃.vi.za.ʒe/",
+        "antonyms": [
+          "écarter"
+        ],
         "derivatives": [
-          "parade (noun)",
-          "parade (verb)"
+          "envisageable (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -569,15 +562,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:fremir:verb",
-        "word": "frémir",
+        "id": "fr:troquer:verb",
+        "word": "troquer",
         "level": "B2",
-        "definition": "Trembler de manière imperceptible sous le coup de l'émotion.",
-        "example": "L'enfant qu'on est resté frémira toujours à ce souvenir.",
-        "transcription": "/fʀemiʀ/",
+        "definition": "Échanger une chose contre une autre.",
+        "example": "Ils ont troqué leur maison contre un appartement.",
+        "transcription": "/tʁɔ.ke/",
         "derivatives": [
-          "frémissement (noun)",
-          "frémissant (adjective)"
+          "troc (noun)",
+          "troqueur (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -646,14 +639,23 @@
         "review": false
       },
       "B2": {
-        "id": "fr:habiliter:verb",
-        "word": "habiliter",
+        "id": "fr:persuader:verb",
+        "word": "persuader",
         "level": "B2",
-        "definition": "Donner le droit de faire quelque chose.",
-        "example": "La loi habilite le bureau.",
-        "transcription": "/a.bi.li.te/",
+        "definition": "Amener une personne à adhérer pleinement à une idée ou une décision.",
+        "example": "Le candidat a réussi à persuader le jury grâce à la clarté de son exposé.",
+        "transcription": "/pɛʁ.sɥa.de/",
+        "emoji": "🗣️",
+        "antonyms": [
+          "dissuader"
+        ],
+        "synonyms": [
+          "convaincre",
+          "séduire"
+        ],
         "derivatives": [
-          "habilitation (noun)"
+          "persuasion (noun)",
+          "persuasif (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -684,13 +686,13 @@
     },
     "2027-11-10": {
       "A1": {
-        "id": "fr:chanter:verb",
-        "word": "chanter",
+        "id": "fr:detester:verb",
+        "word": "détester",
         "level": "A1",
-        "definition": "Faire de la musique avec la voix.",
-        "example": "Elle chante une très jolie chanson.",
-        "transcription": "/ʃɑ̃.te/",
-        "emoji": "🎤",
+        "definition": "Fortement ne pas aimer.",
+        "example": "Il déteste faire le trajet en bus.",
+        "transcription": "/de.tɛs.te/",
+        "emoji": "😡",
         "slot_level": "A1",
         "review": false
       },
@@ -716,16 +718,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:s-incliner:verb",
-        "word": "s'incliner",
+        "id": "fr:s-approprier:verb",
+        "word": "s'approprier",
         "level": "B2",
-        "definition": "Baisser le corps en signe de respect, ou céder.",
-        "example": "Il s'incline devant le public à la fin du concert.",
-        "transcription": "/sɛ̃.kli.ne/",
+        "definition": "Faire sienne une chose.",
+        "example": "Il s’approprie l’idée du groupe.",
+        "transcription": "/sa.pʁɔ.pʁi.je/",
         "derivatives": [
-          "incliner (verb)",
-          "inclinaison (noun)",
-          "incliné (adjective)"
+          "appropriation (noun)",
+          "approprié (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -761,16 +762,13 @@
     },
     "2027-11-11": {
       "A1": {
-        "id": "fr:embrasser:verb",
-        "word": "embrasser",
+        "id": "fr:conduire:verb",
+        "word": "conduire",
         "level": "A1",
-        "definition": "Donner un baiser.",
-        "example": "Elle embrasse son fils avant de partir.",
-        "transcription": "/ɑ̃.bʁa.se/",
-        "emoji": "😘",
-        "antonyms": [
-          "repousser"
-        ],
+        "definition": "Aller avec une voiture.",
+        "example": "Mon frère conduit sa voiture prudemment.",
+        "transcription": "/kɔ̃.dɥiʁ/",
+        "emoji": "🚗",
         "slot_level": "A1",
         "review": false
       },
@@ -799,15 +797,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:convoiter:verb",
-        "word": "convoiter",
+        "id": "fr:guetter:verb",
+        "word": "guetter",
         "level": "B2",
-        "definition": "Vouloir une chose que l’on n’a pas.",
-        "example": "Elle convoite cette maison.",
-        "transcription": "/kɔ̃.vwa.te/",
+        "definition": "Observer avec attention dans l'attente d'un signe.",
+        "example": "Seule à sa fenêtre, elle semble guetter la moindre lumière.",
+        "transcription": "/ɡɥɛtəʀ/",
         "derivatives": [
-          "convoitise (noun)",
-          "convoité (adjective)"
+          "guet (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -873,15 +870,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:figer:verb",
-        "word": "figer",
+        "id": "fr:deposer:verb",
+        "word": "déposer",
         "level": "B2",
-        "definition": "Rendre immobile sous le coup d'une vive émotion.",
-        "example": "La peur de perdre l'autre peut figer nos paroles.",
-        "transcription": "/fiʒəʀ/",
+        "definition": "Mettre en confiance ce qu'on a de plus cher entre des mains.",
+        "example": "Elle dépose tout ce qu'elle possède dans ses paroles.",
+        "transcription": "/depɔzəʀ/",
         "derivatives": [
-          "figement (noun)",
-          "figé (adjective)"
+          "dépôt (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -916,16 +912,13 @@
     },
     "2027-11-13": {
       "A1": {
-        "id": "fr:repondre:verb",
-        "word": "répondre",
+        "id": "fr:aller:verb",
+        "word": "aller",
         "level": "A1",
-        "definition": "Donner une réponse à une question.",
-        "example": "Le professeur répond gentiment à l'élève.",
-        "transcription": "/ʁe.pɔ̃dʁ/",
-        "emoji": "💬",
-        "antonyms": [
-          "demander"
-        ],
+        "definition": "Bouger d'un endroit à un autre.",
+        "example": "Nous allons à la boulangerie le matin.",
+        "transcription": "/a.le/",
+        "emoji": "🚶",
         "slot_level": "A1",
         "review": false
       },
@@ -954,14 +947,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:cherir:verb",
-        "word": "chérir",
+        "id": "fr:delivrer:verb",
+        "word": "délivrer",
         "level": "B2",
-        "definition": "Aimer d'une affection tendre et constante.",
-        "example": "Chérir ses souvenirs ne nous empêche pas d'aimer au présent.",
-        "transcription": "/ʃeʀiʀ/",
+        "definition": "Donner un document officiel.",
+        "example": "Le bureau délivre un papier.",
+        "transcription": "/de.li.vʁe/",
         "derivatives": [
-          "chéri (adjective)"
+          "délivrance (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -996,13 +989,13 @@
     },
     "2027-11-14": {
       "A1": {
-        "id": "fr:ecrire:verb",
-        "word": "écrire",
+        "id": "fr:vouloir:verb",
+        "word": "vouloir",
         "level": "A1",
-        "definition": "Tracer des mots sur un papier ou un écran.",
-        "example": "Il écrit une lettre à son ami.",
-        "transcription": "/e.kʁiʁ/",
-        "emoji": "✍️",
+        "definition": "Avoir le désir de faire ou d'obtenir quelque chose.",
+        "example": "Je veux apprendre à parler français.",
+        "transcription": "/vu.lwaʁ/",
+        "emoji": "💭",
         "slot_level": "A1",
         "review": false
       },
@@ -1035,14 +1028,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:revetir:verb",
-        "word": "revêtir",
+        "id": "fr:contrefaire:verb",
+        "word": "contrefaire",
         "level": "B2",
-        "definition": "Mettre un vêtement ou une surface.",
-        "example": "Il revêt un manteau.",
-        "transcription": "/ʁə.vɛ.tiʁ/",
+        "definition": "Imiter frauduleusement ; faire le contraire de.",
+        "example": "Il tente de contrefaire la signature.",
+        "transcription": "/kɔ̃.tʁə.fɛʁ/",
         "derivatives": [
-          "revêtement (noun)"
+          "contrefaçon (noun)",
+          "contrefait (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1076,13 +1070,13 @@
     },
     "2027-11-15": {
       "A1": {
-        "id": "fr:bouger:verb",
-        "word": "bouger",
+        "id": "fr:couper:verb",
+        "word": "couper",
         "level": "A1",
-        "definition": "Aller d'un endroit à un autre.",
-        "example": "Ils ont emménagé dans un nouvel appartement.",
-        "transcription": "/bu.ʒe/",
-        "emoji": "📦",
+        "definition": "Diviser avec quelque chose de tranchant ; réduire.",
+        "example": "Elle écourte sa pause déjeuner.",
+        "transcription": "/ku.pe/",
+        "emoji": "✂️",
         "slot_level": "A1",
         "review": false
       },
@@ -1111,16 +1105,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:s-attirer:verb",
-        "word": "s'attirer",
+        "id": "fr:parer:verb",
+        "word": "parer",
         "level": "B2",
-        "definition": "Provoquer quelque chose envers soi.",
-        "example": "Il s'attire des critiques par ses propos.",
-        "transcription": "/sa.ti.ʁe/",
+        "definition": "Éviter un danger ou se préparer à y faire face.",
+        "example": "Il faut parer aux problèmes avant qu'ils arrivent.",
+        "transcription": "/pa.ʁe/",
         "derivatives": [
-          "attirer (verb)",
-          "attirance (noun)",
-          "attirant (adjective)"
+          "parade (noun)",
+          "parade (verb)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1194,14 +1187,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:prescrire:verb",
-        "word": "prescrire",
+        "id": "fr:fremir:verb",
+        "word": "frémir",
         "level": "B2",
-        "definition": "Demander un médicament ou une règle.",
-        "example": "Le médecin prescrit un sirop.",
-        "transcription": "/pʁɛs.kʁiʁ/",
+        "definition": "Trembler de manière imperceptible sous le coup de l'émotion.",
+        "example": "L'enfant qu'on est resté frémira toujours à ce souvenir.",
+        "transcription": "/fʀemiʀ/",
         "derivatives": [
-          "prescription (noun)"
+          "frémissement (noun)",
+          "frémissant (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1272,14 +1266,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:disposer:verb",
-        "word": "disposer",
+        "id": "fr:habiliter:verb",
+        "word": "habiliter",
         "level": "B2",
-        "definition": "Placer ou avoir à sa disposition.",
-        "example": "Elle dispose les livres sur la table.",
-        "transcription": "/dis.po.ze/",
+        "definition": "Donner le droit de faire quelque chose.",
+        "example": "La loi habilite le bureau.",
+        "transcription": "/a.bi.li.te/",
         "derivatives": [
-          "disposition (noun)"
+          "habilitation (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1315,13 +1309,13 @@
     },
     "2027-11-18": {
       "A1": {
-        "id": "fr:visiter:verb",
-        "word": "visiter",
+        "id": "fr:lire:verb",
+        "word": "lire",
         "level": "A1",
-        "definition": "Aller voir un endroit nouveau.",
-        "example": "Nous allons visiter le grand musée ce matin.",
-        "transcription": "/vi.zi.te/",
-        "emoji": "🏛️",
+        "definition": "Déchiffrer un texte écrit.",
+        "example": "J'aime lire un journal le matin.",
+        "transcription": "/liʁ/",
+        "emoji": "📖",
         "slot_level": "A1",
         "review": false
       },
@@ -1347,20 +1341,16 @@
         "review": false
       },
       "B2": {
-        "id": "fr:arbitrer:verb",
-        "word": "arbitrer",
+        "id": "fr:s-incliner:verb",
+        "word": "s'incliner",
         "level": "B2",
-        "definition": "Trancher un différend ou diriger un débat en tant que tiers impartial.",
-        "example": "Le médiateur a été nommé pour arbitrer le conflit entre les deux partenaires sociaux.",
-        "transcription": "/aʁ.bi.tʁe/",
-        "emoji": "⚖️",
-        "synonyms": [
-          "trancher",
-          "médiatiser"
-        ],
+        "definition": "Baisser le corps en signe de respect, ou céder.",
+        "example": "Il s'incline devant le public à la fin du concert.",
+        "transcription": "/sɛ̃.kli.ne/",
         "derivatives": [
-          "arbitrage (noun)",
-          "arbitre (noun)"
+          "incliner (verb)",
+          "inclinaison (noun)",
+          "incliné (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1396,13 +1386,13 @@
     },
     "2027-11-19": {
       "A1": {
-        "id": "fr:voler:verb",
-        "word": "voler",
+        "id": "fr:cuisiner:verb",
+        "word": "cuisiner",
         "level": "A1",
-        "definition": "Se bouger dans l'air.",
-        "example": "Les oiseaux volent haut dans le ciel.",
-        "transcription": "/vɔ.le/",
-        "emoji": "✈️",
+        "definition": "Préparer des repas ou des plats.",
+        "example": "Mon père aime cuisiner pour toute la famille.",
+        "transcription": "/kɥi.zi.ne/",
+        "emoji": "🍳",
         "slot_level": "A1",
         "review": false
       },
@@ -1428,14 +1418,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:jouir:verb",
-        "word": "jouir",
+        "id": "fr:convoiter:verb",
+        "word": "convoiter",
         "level": "B2",
-        "definition": "Avoir du plaisir.",
-        "example": "Il jouit de la vie.",
-        "transcription": "/ʒwiʁ/",
+        "definition": "Vouloir une chose que l’on n’a pas.",
+        "example": "Elle convoite cette maison.",
+        "transcription": "/kɔ̃.vwa.te/",
         "derivatives": [
-          "jouissance (noun)"
+          "convoitise (noun)",
+          "convoité (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1505,18 +1496,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:compromettre:verb",
-        "word": "compromettre",
+        "id": "fr:figer:verb",
+        "word": "figer",
         "level": "B2",
-        "definition": "Mettre en péril une situation ou une réputation.",
-        "example": "Cette décision compromet l'accord.",
-        "transcription": "/kɔ̃.pʁɔ.mɛtʁ/",
-        "antonyms": [
-          "garantir"
-        ],
+        "definition": "Rendre immobile sous le coup d'une vive émotion.",
+        "example": "La peur de perdre l'autre peut figer nos paroles.",
+        "transcription": "/fiʒəʀ/",
         "derivatives": [
-          "compromis (noun)",
-          "compromettant (adjective)"
+          "figement (noun)",
+          "figé (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1550,13 +1538,16 @@
     },
     "2027-11-21": {
       "A1": {
-        "id": "fr:vouloir:verb",
-        "word": "vouloir",
+        "id": "fr:naitre:verb",
+        "word": "naître",
         "level": "A1",
-        "definition": "Avoir le désir de faire ou d'obtenir quelque chose.",
-        "example": "Je veux apprendre à parler français.",
-        "transcription": "/vu.lwaʁ/",
-        "emoji": "💭",
+        "definition": "Venir au monde.",
+        "example": "Le bébé naît à l'hôpital.",
+        "transcription": "/nɛtʁ/",
+        "emoji": "👶",
+        "antonyms": [
+          "mourir"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1586,15 +1577,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:savourer:verb",
-        "word": "savourer",
+        "id": "fr:sous-louer:verb",
+        "word": "sous-louer",
         "level": "B2",
-        "definition": "Déguster lentement avec un plaisir profond.",
-        "example": "Il apprend à savourer chaque association de fromage et de fruits.",
-        "transcription": "/sa.vu.ʁe/",
+        "definition": "Louer à un tiers un logement dont on est locataire.",
+        "example": "Il est interdit de sous-louer sans accord.",
+        "transcription": "/su.lwe/",
         "derivatives": [
-          "saveur (noun)",
-          "savoureux (adjective)"
+          "sous-location (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1625,13 +1615,13 @@
     },
     "2027-11-22": {
       "A1": {
-        "id": "fr:lire:verb",
-        "word": "lire",
+        "id": "fr:diner:verb",
+        "word": "dîner",
         "level": "A1",
-        "definition": "Déchiffrer un texte écrit.",
-        "example": "J'aime lire un journal le matin.",
-        "transcription": "/liʁ/",
-        "emoji": "📖",
+        "definition": "Prendre le repas du soir.",
+        "example": "Nous dînons à huit heures ce soir.",
+        "transcription": "/di.ne/",
+        "emoji": "🍽️",
         "slot_level": "A1",
         "review": false
       },
@@ -1660,15 +1650,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:vaincre:verb",
-        "word": "vaincre",
+        "id": "fr:cherir:verb",
+        "word": "chérir",
         "level": "B2",
-        "definition": "Gagner contre quelqu’un.",
-        "example": "Il vainc son adversaire.",
-        "transcription": "/vɛ̃kʁ/",
+        "definition": "Aimer d'une affection tendre et constante.",
+        "example": "Chérir ses souvenirs ne nous empêche pas d'aimer au présent.",
+        "transcription": "/ʃeʀiʀ/",
         "derivatives": [
-          "victoire (noun)",
-          "vainqueur (noun)"
+          "chéri (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1702,13 +1691,13 @@
     },
     "2027-11-23": {
       "A1": {
-        "id": "fr:colorier:verb",
-        "word": "colorier",
+        "id": "fr:voler:verb",
+        "word": "voler",
         "level": "A1",
-        "definition": "Mettre du rouge, du bleu ou du vert sur un dessin.",
-        "example": "Je vais colorier le plan avec un crayon.",
-        "transcription": "/kɔ.lɔ.ʁje/",
-        "emoji": "🖍️",
+        "definition": "Se bouger dans l'air.",
+        "example": "Les oiseaux volent haut dans le ciel.",
+        "transcription": "/vɔ.le/",
+        "emoji": "✈️",
         "slot_level": "A1",
         "review": false
       },
@@ -1745,14 +1734,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:susciter:verb",
-        "word": "susciter",
+        "id": "fr:revetir:verb",
+        "word": "revêtir",
         "level": "B2",
-        "definition": "Faire naître un sentiment ou une réaction.",
-        "example": "Son discours suscite l’intérêt.",
-        "transcription": "/sy.si.te/",
+        "definition": "Mettre un vêtement ou une surface.",
+        "example": "Il revêt un manteau.",
+        "transcription": "/ʁə.vɛ.tiʁ/",
         "derivatives": [
-          "suscité (adjective)"
+          "revêtement (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1818,14 +1807,16 @@
         "review": false
       },
       "B2": {
-        "id": "fr:subir:verb",
-        "word": "subir",
+        "id": "fr:s-attirer:verb",
+        "word": "s'attirer",
         "level": "B2",
-        "definition": "Supporter quelque chose de pénible.",
-        "example": "Ils ont subi une longue attente.",
-        "transcription": "/sy.biʁ/",
+        "definition": "Provoquer quelque chose envers soi.",
+        "example": "Il s'attire des critiques par ses propos.",
+        "transcription": "/sa.ti.ʁe/",
         "derivatives": [
-          "subi (adjective)"
+          "attirer (verb)",
+          "attirance (noun)",
+          "attirant (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1861,13 +1852,13 @@
     },
     "2027-11-25": {
       "A1": {
-        "id": "fr:aller:verb",
-        "word": "aller",
+        "id": "fr:manger:verb",
+        "word": "manger",
         "level": "A1",
-        "definition": "Bouger d'un endroit à un autre.",
-        "example": "Nous allons à la boulangerie le matin.",
-        "transcription": "/a.le/",
-        "emoji": "🚶",
+        "definition": "Mâcher et avaler un aliment.",
+        "example": "Nous mangeons une bonne salade à midi.",
+        "transcription": "/mɑ̃.ʒe/",
+        "emoji": "🍽️",
         "slot_level": "A1",
         "review": false
       },
@@ -1893,14 +1884,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:border:verb",
-        "word": "border",
+        "id": "fr:prescrire:verb",
+        "word": "prescrire",
         "level": "B2",
-        "definition": "Être au bord de quelque chose.",
-        "example": "Les arbres bordent la route.",
-        "transcription": "/bɔʁ.de/",
+        "definition": "Demander un médicament ou une règle.",
+        "example": "Le médecin prescrit un sirop.",
+        "transcription": "/pʁɛs.kʁiʁ/",
         "derivatives": [
-          "bord (noun)"
+          "prescription (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -1934,16 +1925,13 @@
     },
     "2027-11-26": {
       "A1": {
-        "id": "fr:installer:verb",
-        "word": "installer",
+        "id": "fr:necessiter:verb",
+        "word": "nécessiter",
         "level": "A1",
-        "definition": "Mettre en place.",
-        "example": "Nous installons la nouvelle table dans le salon.",
-        "transcription": "/ɛ̃s.ta.le/",
-        "emoji": "🔧",
-        "antonyms": [
-          "enlever"
-        ],
+        "definition": "Avoir besoin de quelque chose.",
+        "example": "Ce travail nécessite beaucoup de patience.",
+        "transcription": "/ne.se.si.te/",
+        "emoji": "⚠️",
         "slot_level": "A1",
         "review": false
       },
@@ -1972,15 +1960,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:rejouir:verb",
-        "word": "réjouir",
+        "id": "fr:disposer:verb",
+        "word": "disposer",
         "level": "B2",
-        "definition": "Rendre heureux.",
-        "example": "La nouvelle a réjoui toute la famille.",
-        "transcription": "/ʁe.ʒwiʁ/",
+        "definition": "Placer ou avoir à sa disposition.",
+        "example": "Elle dispose les livres sur la table.",
+        "transcription": "/dis.po.ze/",
         "derivatives": [
-          "réjouissance (noun)",
-          "réjouissant (adjective)"
+          "disposition (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -2048,14 +2035,20 @@
         "review": false
       },
       "B2": {
-        "id": "fr:surfaire:verb",
-        "word": "surfaire",
+        "id": "fr:arbitrer:verb",
+        "word": "arbitrer",
         "level": "B2",
-        "definition": "Vanter excessivement ; faire payer trop cher.",
-        "example": "Le vendeur cherche à surfaire son produit.",
-        "transcription": "/syʁ.fɛʁ/",
+        "definition": "Trancher un différend ou diriger un débat en tant que tiers impartial.",
+        "example": "Le médiateur a été nommé pour arbitrer le conflit entre les deux partenaires sociaux.",
+        "transcription": "/aʁ.bi.tʁe/",
+        "emoji": "⚖️",
+        "synonyms": [
+          "trancher",
+          "médiatiser"
+        ],
         "derivatives": [
-          "surfait (adjective)"
+          "arbitrage (noun)",
+          "arbitre (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -2090,13 +2083,16 @@
     },
     "2027-11-28": {
       "A1": {
-        "id": "fr:laver:verb",
-        "word": "laver",
+        "id": "fr:savoir:verb",
+        "word": "savoir",
         "level": "A1",
-        "definition": "Nettoyer avec de l'eau et du savon.",
-        "example": "Lavez-vous les mains avant de manger.",
-        "transcription": "/la.ve/",
-        "emoji": "🧼",
+        "definition": "Avoir la connaissance de quelque chose.",
+        "example": "Je sais lire et écrire en français.",
+        "transcription": "/sa.vwaʁ/",
+        "emoji": "🧠",
+        "antonyms": [
+          "ignorer"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -2122,15 +2118,14 @@
         "review": false
       },
       "B2": {
-        "id": "fr:debattre:verb",
-        "word": "débattre",
+        "id": "fr:jouir:verb",
+        "word": "jouir",
         "level": "B2",
-        "definition": "Discuter longuement d'un sujet.",
-        "example": "Le conseil va débattre du budget ce soir.",
-        "transcription": "/de.batʁ/",
+        "definition": "Avoir du plaisir.",
+        "example": "Il jouit de la vie.",
+        "transcription": "/ʒwiʁ/",
         "derivatives": [
-          "débat (noun)",
-          "débatteur (noun)"
+          "jouissance (noun)"
         ],
         "slot_level": "B2",
         "review": false
@@ -2165,13 +2160,13 @@
     },
     "2027-11-29": {
       "A1": {
-        "id": "fr:payer:verb",
-        "word": "payer",
+        "id": "fr:pointer:verb",
+        "word": "pointer",
         "level": "A1",
-        "definition": "Donner de l'argent pour un achat.",
-        "example": "Je paye mon repas par carte bancaire.",
-        "transcription": "/pɛ.je/",
-        "emoji": "💳",
+        "definition": "Montrer quelque chose en tendant le doigt vers lui.",
+        "example": "Pointe la fenêtre du doigt.",
+        "transcription": "/pwɛ̃.te/",
+        "emoji": "☝️",
         "slot_level": "A1",
         "review": false
       },
@@ -2200,16 +2195,18 @@
         "review": false
       },
       "B2": {
-        "id": "fr:dorer:verb",
-        "word": "dorer",
+        "id": "fr:compromettre:verb",
+        "word": "compromettre",
         "level": "B2",
-        "definition": "Donner une couleur brune et dorée en cuisant.",
-        "example": "Faites dorer les oignons dans l'huile.",
-        "transcription": "/dɔ.ʁe/",
+        "definition": "Mettre en péril une situation ou une réputation.",
+        "example": "Cette décision compromet l'accord.",
+        "transcription": "/kɔ̃.pʁɔ.mɛtʁ/",
+        "antonyms": [
+          "garantir"
+        ],
         "derivatives": [
-          "dorure (noun)",
-          "doré (adjective)",
-          "doreur (noun)"
+          "compromis (noun)",
+          "compromettant (adjective)"
         ],
         "slot_level": "B2",
         "review": false
@@ -2245,13 +2242,16 @@
     },
     "2027-11-30": {
       "A1": {
-        "id": "fr:attendre:verb",
-        "word": "attendre",
+        "id": "fr:chercher:verb",
+        "word": "chercher",
         "level": "A1",
-        "definition": "Rester à un endroit sans partir.",
-        "example": "J'attends le bus depuis dix minutes.",
-        "transcription": "/a.tɑ̃dʁ/",
-        "emoji": "⏳",
+        "definition": "Faire des efforts pour trouver quelqu'un ou quelque chose.",
+        "example": "Je cherche mes clés dans mon sac.",
+        "transcription": "/ʃɛʁ.ʃe/",
+        "emoji": "🔍",
+        "antonyms": [
+          "trouver"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -2277,14 +2277,15 @@
         "review": false
       },
       "B2": {
-        "id": "fr:s-emparer:verb",
-        "word": "s'emparer",
+        "id": "fr:savourer:verb",
+        "word": "savourer",
         "level": "B2",
-        "definition": "Prendre une chose par la force.",
-        "example": "Les soldats s’emparent de la ville.",
-        "transcription": "/sɑ̃.pa.ʁe/",
+        "definition": "Déguster lentement avec un plaisir profond.",
+        "example": "Il apprend à savourer chaque association de fromage et de fruits.",
+        "transcription": "/sa.vu.ʁe/",
         "derivatives": [
-          "emprise (noun)"
+          "saveur (noun)",
+          "savoureux (adjective)"
         ],
         "slot_level": "B2",
         "review": false

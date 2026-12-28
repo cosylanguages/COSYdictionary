@@ -95,14 +95,7 @@ function vocabFiles(lang) {
   for (const dir of fs.readdirSync(base, { withFileTypes: true })) {
     if (!dir.isDirectory()) continue;
     const levelDir = path.join(base, dir.name);
-    if (lang === 'en') {
-      walk(levelDir, dir.name);
-      continue;
-    }
-    for (const item of fs.readdirSync(levelDir, { withFileTypes: true })) {
-      if (item.isDirectory() || !item.name.endsWith('.json') || /index|search/.test(item.name)) continue;
-      out.push({ dir: dir.name, file: path.join(levelDir, item.name), name: item.name });
-    }
+    walk(levelDir, dir.name);
   }
   return out.sort((a, b) => (a.file < b.file ? -1 : 1));
 }

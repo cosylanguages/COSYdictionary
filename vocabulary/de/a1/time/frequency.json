@@ -1,0 +1,883 @@
+[
+  {
+    "id": "de:kalender:noun",
+    "word": "Kalender",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/kaˈlɛndɐ/",
+    "emoji": "📅",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Die Tage und Termine."
+        ],
+        "examples": [
+          "Der Kalender hängt an der Wand."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "der",
+    "gender": "masculine",
+    "plural_form": "Kalender",
+    "pos": "noun",
+    "sense_group": "de:kalender:noun"
+  },
+  {
+    "id": "de:datum:noun",
+    "word": "Datum",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈdaːtʊm/",
+    "emoji": "🗓️",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Tag, Monat und Jahr."
+        ],
+        "examples": [
+          "Welches Datum ist heute?"
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "das",
+    "gender": "neuter",
+    "plural_form": "Daten",
+    "pos": "noun",
+    "sense_group": "de:datum:noun"
+  },
+  {
+    "id": "de:monat:noun",
+    "word": "Monat",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈmoːnat/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Zeitraum von etwa 30 Tagen."
+        ],
+        "examples": [
+          "Der Januar ist der erste Monat."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "updated": "2026-12-28",
+    "emoji": "🗓️",
+    "no_antonym": true,
+    "article": "der",
+    "gender": "masculine",
+    "countability": "countable",
+    "plural_form": "Monate",
+    "pos": "noun",
+    "sense_group": "de:monat:noun"
+  },
+  {
+    "id": "de:zeit:noun",
+    "word": "Zeit",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/tsaɪt/",
+    "emoji": "⏳",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ablauf von Stunden, Tagen und Jahren."
+        ],
+        "examples": [
+          "Ich habe heute keine Zeit für ein langes Gespräch."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "gender": "feminine",
+    "collocations": [
+      "Zeit haben",
+      "Zeit verbringen",
+      "sich Zeit nehmen"
+    ],
+    "article": "die",
+    "plural_form": "Zeiten",
+    "pos": "noun",
+    "sense_group": "de:zeit:noun"
+  },
+  {
+    "id": "de:tag:noun",
+    "word": "Tag",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/taːk/",
+    "emoji": "☀️",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Zeitraum von 24 Stunden."
+        ],
+        "examples": [
+          "Heute ist ein sehr schöner Tag."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "der",
+    "gender": "masculine",
+    "plural_form": "Tage",
+    "pos": "noun",
+    "sense_group": "de:tag:noun"
+  },
+  {
+    "id": "de:wochenende:noun",
+    "word": "Wochenende",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈvɔxənʔɛndə/",
+    "emoji": "📅",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Die zwei Tage Samstag und Sonntag."
+        ],
+        "examples": [
+          "Am Wochenende schlafe ich lange."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "updated": "2026-12-28",
+    "countability": "countable",
+    "article": "das",
+    "gender": "neuter",
+    "plural_form": "Wochenenden",
+    "pos": "noun",
+    "sense_group": "de:wochenende:noun",
+    "antonym_ids": [
+      "de:wochentag:noun"
+    ]
+  },
+  {
+    "id": "de:woche:noun",
+    "word": "Woche",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈvɔxə/",
+    "emoji": "📅",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein Zeitraum von sieben Tagen."
+        ],
+        "examples": [
+          "Eine Woche hat sieben Tage."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "die",
+    "gender": "feminine",
+    "plural_form": "Wochen",
+    "pos": "noun",
+    "sense_group": "de:woche:noun"
+  },
+  {
+    "id": "de:vergangenheit:noun",
+    "word": "Vergangenheit",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/fɛɐ̯ˈɡaŋənhaɪ̯t/",
+    "no_emoji": true,
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Die Zeit vor heute."
+        ],
+        "examples": [
+          "In der Vergangenheit war alles anders."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "die",
+    "gender": "feminine",
+    "plural_form": "Vergangenheiten",
+    "pos": "noun",
+    "sense_group": "de:vergangenheit:noun",
+    "emoji": "⌛"
+  },
+  {
+    "id": "de:zukunft:noun",
+    "word": "Zukunft",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈt͡suːkʊnft/",
+    "emoji": "🔮",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Die Zeit, die noch kommt."
+        ],
+        "examples": [
+          "Die Zukunft der Stadt ist offen."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "article": "die",
+    "gender": "feminine",
+    "pos": "noun",
+    "sense_group": "de:zukunft:noun"
+  },
+  {
+    "id": "de:jahreszeit:noun",
+    "word": "Jahreszeit",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "eine der vier Zeiten des Jahres mit eigenem Wetter"
+        ],
+        "examples": [
+          "Der Frühling ist meine liebste Jahreszeit.",
+          "Jede Jahreszeit bringt anderes Wetter.",
+          "Der Sommer ist die wärmste Jahreszeit."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "transcription": "/ˈjaːʁəsˌt͡saɪ̯t/",
+    "emoji": "🌦️",
+    "no_antonym": true,
+    "countability": "countable",
+    "gender": "feminine",
+    "article": "die",
+    "plural_form": "Jahreszeiten",
+    "pos": "noun",
+    "sense_group": "de:jahreszeit:noun",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "de:gegenwart:noun",
+    "word": "Gegenwart",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "die Zeit, in der wir jetzt leben"
+        ],
+        "examples": [
+          "Wir leben in der Gegenwart.",
+          "Die Gegenwart ist wichtig.",
+          "Er denkt nur an die Gegenwart."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "transcription": "/ˈɡeːɡn̩ˌvaʁt/",
+    "emoji": "⌛",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "gender": "feminine",
+    "article": "die",
+    "pos": "noun",
+    "sense_group": "de:gegenwart:noun",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "de:wochentag:noun",
+    "word": "Wochentag",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "ein Tag von Montag bis Freitag"
+        ],
+        "examples": [
+          "Der Montag ist ein Wochentag.",
+          "An Wochentagen gehe ich zur Arbeit.",
+          "Von Montag bis Freitag sind Wochentage."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "pos": "noun",
+    "sense_group": "de:wochentag:noun",
+    "status": "needs_review",
+    "updated": "2026-12-28",
+    "gender": "masculine",
+    "article": "der",
+    "countability": "countable",
+    "plural_form": "Wochentage",
+    "emoji": "📅",
+    "antonym_ids": [
+      "de:wochenende:noun"
+    ],
+    "transcription": "/ˈvɔxntaːk/"
+  },
+  {
+    "id": "de:heute-abend:phrase",
+    "word": "heute Abend",
+    "language": "de",
+    "form": "phrase",
+    "level": "A1",
+    "introduced_at": "A1",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "an diesem Abend"
+        ],
+        "examples": [
+          "Heute Abend gehe ich ins Kino.",
+          "Was machst du heute Abend?",
+          "Heute Abend bleibt sie zu Hause."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "days_months_seasons",
+    "pos": "adverb",
+    "sense_group": "de:heute-abend:adverb",
+    "status": "needs_review",
+    "updated": "2026-12-28",
+    "emoji": "🌙",
+    "transcription": "/ˈhɔʏtə ˈaːbn̩t/"
+  },
+  {
+    "id": "de:jetzt:adverb",
+    "word": "jetzt",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/jɛt͡st/",
+    "emoji": "⏰",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "In diesem Moment."
+        ],
+        "examples": [
+          "Jetzt bin ich zu Hause."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "de:jetzt:adverb"
+  },
+  {
+    "id": "de:mitternacht:noun",
+    "word": "Mitternacht",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈmɪtɐnaxt/",
+    "emoji": "🌙",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Zwölf Uhr in der Nacht."
+        ],
+        "examples": [
+          "Um Mitternacht ist die Stadt still."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "article": "die",
+    "gender": "feminine",
+    "pos": "noun",
+    "sense_group": "de:mitternacht:noun"
+  },
+  {
+    "id": "de:moment:noun",
+    "word": "Moment",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/moˈmɛnt/",
+    "emoji": "⏳",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Eine sehr kurze Zeit."
+        ],
+        "examples": [
+          "Warte einen Moment, bitte."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "der",
+    "gender": "masculine",
+    "plural_form": "Momente",
+    "pos": "noun",
+    "sense_group": "de:moment:noun"
+  },
+  {
+    "id": "de:augenblick:noun",
+    "word": "Augenblick",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈaʊɡənblɪk/",
+    "emoji": "⏲️",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Ein sehr kurzer Moment."
+        ],
+        "examples": [
+          "Im Augenblick bin ich beschäftigt."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "der",
+    "gender": "masculine",
+    "plural_form": "Augenblicke",
+    "pos": "noun",
+    "sense_group": "de:augenblick:noun"
+  },
+  {
+    "id": "de:ferien:noun",
+    "word": "Ferien",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈfeːʁiən/",
+    "emoji": "🏖️",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Die freien Tage ohne Schule."
+        ],
+        "examples": [
+          "In den Ferien fahren wir ans Meer."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "uncountable",
+    "article": "die",
+    "gender": "feminine",
+    "pos": "noun",
+    "sense_group": "de:ferien:noun"
+  },
+  {
+    "id": "de:frueh:adverb",
+    "word": "früh",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/fʁyː/",
+    "emoji": "🌄",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Am Anfang des Tages oder vor der üblichen Zeit."
+        ],
+        "examples": [
+          "Ich stehe früh auf."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "de:früh:adverb"
+  },
+  {
+    "id": "de:spaet:adverb",
+    "word": "spät",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ʃpɛːt/",
+    "emoji": "🌃",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Am Ende des Tages oder nach der üblichen Zeit."
+        ],
+        "examples": [
+          "Es ist schon spät."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "de:spät:adverb"
+  },
+  {
+    "id": "de:morgen:noun",
+    "word": "Morgen",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈmɔʁɡn̩/",
+    "emoji": "🌅",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Die Zeit vor dem Mittag."
+        ],
+        "examples": [
+          "Es ist kalt heute Morgen."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "der",
+    "gender": "masculine",
+    "plural_form": "Morgen",
+    "pos": "noun",
+    "sense_group": "de:morgen:noun"
+  },
+  {
+    "id": "de:abend:noun",
+    "word": "Abend",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈaːbn̩t/",
+    "emoji": "🌆",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Die Zeit nach dem Nachmittag."
+        ],
+        "examples": [
+          "Wir gehen heute Abend aus."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "der",
+    "gender": "masculine",
+    "plural_form": "Abende",
+    "pos": "noun",
+    "sense_group": "de:abend:noun"
+  },
+  {
+    "id": "de:nacht:noun",
+    "word": "Nacht",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/naxt/",
+    "emoji": "🌙",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Die Zeit der Dunkelheit."
+        ],
+        "examples": [
+          "Die Nacht ist heute sehr ruhig."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "die",
+    "gender": "feminine",
+    "plural_form": "Nächte",
+    "pos": "noun",
+    "sense_group": "de:nacht:noun"
+  },
+  {
+    "id": "de:heute:adverb",
+    "word": "heute",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈhɔɪ̯tə/",
+    "emoji": "📅",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "An diesem Tag."
+        ],
+        "examples": [
+          "Heute gehen wir zusammen ins Kino."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "general",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "de:heute:adverb"
+  },
+  {
+    "id": "de:jahr:noun",
+    "word": "Jahr",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/jaːɐ̯/",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Zeitraum von 12 Monaten."
+        ],
+        "examples": [
+          "Ein Jahr hat 365 Tage."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-28",
+    "emoji": "📆",
+    "no_antonym": true,
+    "article": "das",
+    "gender": "neuter",
+    "countability": "countable",
+    "plural_form": "Jahre",
+    "pos": "noun",
+    "sense_group": "de:jahr:noun"
+  },
+  {
+    "id": "de:stunde:noun",
+    "word": "Stunde",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈʃtʊndə/",
+    "emoji": "⏱️",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Zeitraum von sechzig Minuten."
+        ],
+        "examples": [
+          "Die Stunde ist lang."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "die",
+    "gender": "feminine",
+    "plural_form": "Stunden",
+    "pos": "noun",
+    "sense_group": "de:stunde:noun"
+  },
+  {
+    "id": "de:minute:noun",
+    "word": "Minute",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/miˈnuːtə/",
+    "emoji": "⏲️",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Zeitraum von sechzig Sekunden."
+        ],
+        "examples": [
+          "Die Minute ist kurz."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "die",
+    "gender": "feminine",
+    "plural_form": "Minuten",
+    "pos": "noun",
+    "sense_group": "de:minute:noun"
+  },
+  {
+    "id": "de:uhr:noun",
+    "word": "Uhr",
+    "language": "de",
+    "form": "noun",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/uːɐ̯/",
+    "emoji": "⌚",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Die Zeit."
+        ],
+        "examples": [
+          "Die Uhr ist neu."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "time_periods",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "countability": "countable",
+    "article": "die",
+    "gender": "feminine",
+    "plural_form": "Uhren",
+    "pos": "noun",
+    "sense_group": "de:uhr:noun"
+  },
+  {
+    "id": "de:oft:adverb",
+    "word": "oft",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ɔft/",
+    "emoji": "🔁",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Viele Male."
+        ],
+        "examples": [
+          "Ich lese oft."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "de:oft:adverb"
+  },
+  {
+    "id": "de:manchmal:adverb",
+    "word": "manchmal",
+    "language": "de",
+    "level": "A1",
+    "introduced_at": "A1",
+    "transcription": "/ˈmançmaːl/",
+    "emoji": "🔀",
+    "cefr_views": {
+      "A1": {
+        "definitions": [
+          "Nicht immer."
+        ],
+        "examples": [
+          "Manchmal koche ich."
+        ]
+      }
+    },
+    "theme": "time",
+    "sub_theme": "frequency_duration",
+    "updated": "2026-12-28",
+    "no_antonym": true,
+    "pos": "adverb",
+    "sense_group": "de:manchmal:adverb"
+  }
+]
