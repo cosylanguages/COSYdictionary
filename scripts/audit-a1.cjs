@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { canonicalTheme, canonicalSubTheme, canonicalSecondaryTheme } = require('./lib/metadata-aliases.cjs');
 const { viewDefinitions, viewExamples } = require('./lib/cefr-views.cjs');
+const { readEntries } = require('./lib/vocabulary-scan.cjs');
 
 const ALL_LANGS = [
   'ba', 'br', 'cv', 'de', 'el', 'en', 'es', 'fr', 'hy', 'it', 'ka', 'pt', 'ru', 'tt'
@@ -100,19 +101,12 @@ function loadThemes(rootDir) {
 function loadLevelEntries(rootDir, lang, level) {
   const dir = path.join(rootDir, 'vocabulary', lang, level);
   if (!fs.existsSync(dir)) return [];
-  const files = fs.readdirSync(dir).filter((f) => f.endsWith('.json'));
-  const entries = [];
-  files.forEach((f) => {
-    try {
-      const content = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8'));
-      if (Array.isArray(content)) {
-        entries.push(...content);
-      }
-    } catch (e) {
-      console.error(`Error reading ${path.join(dir, f)}: ${e.message}`);
-    }
-  });
-  return entries;
+  try {
+    return readEntries(dir).entries.map(({ entry }) => entry);
+  } catch (e) {
+    console.error(`Error reading ${dir}: ${e.message}`);
+    return [];
+  }
 }
 
 function loadHigherLevelEntries(rootDir, lang) {
