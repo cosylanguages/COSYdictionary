@@ -6,19 +6,19 @@ A term resolves only when its normalized headword matches exactly one entry in t
 or exactly one entry with the same part of speech. Ambiguous terms and terms with no matching entry
 stay in `unresolved_synonyms` / `unresolved_antonyms` rather than being linked to a guess.
 
-- Entries scanned: **58,897**
+- Entries scanned: **58,888**
 - Files changed: **0**
-- Current synonym IDs: **9,936**
+- Current synonym IDs: **9,934**
 - Current antonym IDs: **8,178**
 - Resolved this run: **0** (0 synonyms, 0 antonyms; 0 inflected forms, 0 phrase heads)
-- Still unresolved synonyms: **10,776**
+- Still unresolved synonyms: **10,775**
 - Still unresolved antonyms: **3,422**
-- Ambiguous terms: **345**
+- Ambiguous terms: **344**
 - Terms with no matching entry: **13,853**
 - Self-references skipped: **0**
-- Entries without synonyms: **49,683**
-- Entries without antonyms: **50,781**
-- Entries without either: **45,982**
+- Entries without synonyms: **49,674**
+- Entries without antonyms: **50,772**
+- Entries without either: **45,973**
 
 | Language | Entries | Synonym IDs now | Antonym IDs now | Unresolved synonyms | Unresolved antonyms | Ambiguous | Missing | Self |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -27,7 +27,7 @@ stay in `unresolved_synonyms` / `unresolved_antonyms` rather than being linked t
 | cv | 845 | 26 | 111 | 1 | 0 | 0 | 1 | 0 |
 | de | 3395 | 82 | 173 | 5 | 2 | 0 | 7 | 0 |
 | el | 3813 | 45 | 220 | 54 | 0 | 0 | 54 | 0 |
-| en | 18470 | 9157 | 5636 | 9730 | 2813 | 336 | 12207 | 0 |
+| en | 18461 | 9155 | 5636 | 9729 | 2813 | 335 | 12207 | 0 |
 | es | 2937 | 34 | 139 | 0 | 0 | 0 | 0 | 0 |
 | fr | 7912 | 108 | 403 | 92 | 62 | 4 | 150 | 0 |
 | hy | 1533 | 22 | 151 | 3 | 0 | 0 | 3 | 0 |
@@ -49,7 +49,7 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | cv | 845 | 829 | 743 | 736 |
 | de | 3395 | 3338 | 3244 | 3221 |
 | el | 3813 | 3748 | 3613 | 3573 |
-| en | 18470 | 10286 | 13144 | 8865 |
+| en | 18461 | 10277 | 13135 | 8856 |
 | es | 2937 | 2918 | 2814 | 2806 |
 | fr | 7912 | 7804 | 7488 | 7435 |
 | hy | 1533 | 1518 | 1393 | 1385 |
@@ -63,9 +63,23 @@ show where the dictionary has no relation at all, so later editorial work can ta
 
 | Entry | Term | Candidate ids |
 | --- | --- | --- |
-| `en:insect:noun` | `bug` | `en:bug-insect:noun`, `en:bug:noun` |
-| `en:dark:adjective` | `light` | `en:light:adjective`, `en:light:noun`, `en:light:verb`, `en:light-pale:adjective`, `en:light-notheavy:adjective` |
 | `en:see-you-later:phrase` | `now` | `en:now:adverb`, `en:now:noun` |
+| `en:closed:adjective` | `open` | `en:open:adjective`, `en:open:verb`, `en:open-available:adjective` |
+| `en:beginning:noun` | `end` | `en:end:noun`, `en:end:verb`, `en:end-purpose:noun` |
+| `en:whole:noun` | `part` | `en:part:noun`, `en:part-role:noun`, `en:part:verb` |
+| `en:insect:noun` | `bug` | `en:bug-insect:noun`, `en:bug:noun` |
+| `en:left:adjective` | `right` | `en:right:adjective`, `en:right:adverb`, `en:right:noun`, `en:right-moral:adjective`, `en:right-entitlement:noun` |
+| `en:here:noun` | `there` | `en:there:pronoun`, `en:there:adverb` |
+| `en:left:noun` | `right` | `en:right:adjective`, `en:right:adverb`, `en:right:noun`, `en:right-moral:adjective`, `en:right-entitlement:noun` |
+| `en:stop:verb` | `start` | `en:start:noun`, `en:start:verb`, `en:start-sudden:verb` |
+| `en:play:noun` | `work` | `en:work:verb`, `en:work:noun`, `en:work-function:verb`, `en:work-creation:noun` |
+| `en:play:verb` | `work` | `en:work:verb`, `en:work:noun`, `en:work-function:verb`, `en:work-creation:noun` |
+| `en:ceiling:noun` | `floor` | `en:floor:noun`, `en:floor-level:noun` |
+| `en:plus:preposition` | `addition` | `en:addition:adverb`, `en:addition:noun` |
+| `en:subtract:verb` | `minus` | `en:minus:noun`, `en:minus:preposition` |
+| `en:dark:adjective` | `light` | `en:light:noun`, `en:light:adjective`, `en:light:verb`, `en:light-pale:adjective`, `en:light-notheavy:adjective` |
+| `en:far:adverb` | `near` | `en:near:adjective`, `en:near:preposition` |
+| `en:far:adverb` | `close` | `en:close:adjective`, `en:close:verb` |
 | `en:busy:adjective` | `free` | `en:free:adjective`, `en:free-available:adjective`, `en:free:verb` |
 | `en:incorrect:adjective` | `right` | `en:right:adjective`, `en:right:adverb`, `en:right:noun`, `en:right-moral:adjective`, `en:right-entitlement:noun` |
 | `en:kind:adjective` | `mean` | `en:mean:verb`, `en:mean:adjective`, `en:mean-intend:verb`, `en:mean-unpleasant:adjective`, `en:mean:noun` |
@@ -74,23 +88,11 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | `en:shut:adjective` | `open` | `en:open:adjective`, `en:open:verb`, `en:open-available:adjective` |
 | `en:soft:adjective` | `hard` | `en:hard:adjective`, `en:hard:adverb`, `en:hard-difficult:adjective` |
 | `en:wrong:adjective` | `right` | `en:right:adjective`, `en:right:adverb`, `en:right:noun`, `en:right-moral:adjective`, `en:right-entitlement:noun` |
-| `en:left:adjective` | `right` | `en:right:adjective`, `en:right:adverb`, `en:right:noun`, `en:right-moral:adjective`, `en:right-entitlement:noun` |
-| `en:closed:adjective` | `open` | `en:open:adjective`, `en:open:verb`, `en:open-available:adjective` |
-| `en:beginning:noun` | `end` | `en:end:noun`, `en:end:verb`, `en:end-purpose:noun` |
-| `en:whole:noun` | `part` | `en:part:noun`, `en:part-role:noun`, `en:part:verb` |
 | `en:front:preposition` | `back` | `en:back:particle`, `en:back:noun`, `en:back:verb`, `en:back:adjective`, `en:back:adverb` |
 | `en:near:preposition` | `far` | `en:far:adjective`, `en:far:adverb` |
 | `en:there:pronoun` | `here` | `en:here:adverb`, `en:here:noun` |
-| `en:far:adverb` | `near` | `en:near:adjective`, `en:near:preposition` |
-| `en:far:adverb` | `close` | `en:close:adjective`, `en:close:verb` |
-| `en:ceiling:noun` | `floor` | `en:floor:noun`, `en:floor-level:noun` |
-| `en:play:noun` | `work` | `en:work:verb`, `en:work:noun`, `en:work-function:verb`, `en:work-creation:noun` |
-| `en:plus:preposition` | `addition` | `en:addition:adverb`, `en:addition:noun` |
-| `en:subtract:verb` | `minus` | `en:minus:noun`, `en:minus:preposition` |
 | `en:fall:noun` | `spring` | `en:spring:noun`, `en:spring:verb`, `en:spring-water:noun` |
 | `en:walk:noun` | `run` | `en:run:noun`, `en:run:verb`, `en:run-series:noun`, `en:run-manage:verb` |
-| `en:here:noun` | `there` | `en:there:pronoun`, `en:there:adverb` |
-| `en:left:noun` | `right` | `en:right:adjective`, `en:right:adverb`, `en:right:noun`, `en:right-moral:adjective`, `en:right-entitlement:noun` |
 | `en:exercise:verb` | `train` | `en:train:noun`, `en:train-teach:verb`, `en:train:verb` |
 | `en:come-here:phrase` | `go away` | `en:go-away-leave:phrasal_verb`, `en:go-away-holiday:phrasal_verb` |
 | `en:repair:verb` | `break` | `en:break:verb`, `en:break-rest:noun`, `en:break-rule:verb` |
@@ -98,11 +100,9 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | `en:drop:verb` | `hold` | `en:hold:noun`, `en:hold:verb`, `en:hold-event:verb`, `en:hold-contain:verb` |
 | `en:come-back:verb` | `go away` | `en:go-away-leave:phrasal_verb`, `en:go-away-holiday:phrasal_verb` |
 | `en:finish:verb` | `start` | `en:start:noun`, `en:start:verb`, `en:start-sudden:verb` |
-| `en:play:verb` | `work` | `en:work:verb`, `en:work:noun`, `en:work-function:verb`, `en:work-creation:noun` |
 | `en:put-on:verb` | `take off` | `en:take-off:verb`, `en:take-off-depart:phrasal_verb` |
-| `en:stop:verb` | `start` | `en:start:noun`, `en:start:verb`, `en:start-sudden:verb` |
-| `en:work:verb` | `play` | `en:play:noun`, `en:play:verb`, `en:play-music:verb`, `en:play-theatre:noun` |
 | `en:end:verb` | `start` | `en:start:noun`, `en:start:verb`, `en:start-sudden:verb` |
+| `en:work:verb` | `play` | `en:play:noun`, `en:play:verb`, `en:play-music:verb`, `en:play-theatre:noun` |
 | `en:throw-away:verb` | `keep` | `en:keep:verb`, `en:keep-continue:verb`, `en:keep-record:verb` |
 | `en:clean-up:verb` | `mess up` | `en:mess-up-do-badly:phrasal_verb`, `en:mess-up-make-untidy:phrasal_verb` |
 | `en:slow-down:verb` | `speed up` | `en:speed-up-go-faster:phrasal_verb`, `en:speed-up-make-faster:phrasal_verb` |
@@ -123,7 +123,7 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | `en:ring-phone:verb` | `call` | `en:call:noun`, `en:call:verb`, `en:call-shout:verb`, `en:call-name:verb` |
 | `en:lost:adjective` | `found` | `en:found:noun`, `en:found:verb` |
 | `en:missing:adjective` | `found` | `en:found:noun`, `en:found:verb` |
-| `en:heavy:adjective` | `light` | `en:light:adjective`, `en:light:noun`, `en:light:verb`, `en:light-pale:adjective`, `en:light-notheavy:adjective` |
+| `en:heavy:adjective` | `light` | `en:light:noun`, `en:light:adjective`, `en:light:verb`, `en:light-pale:adjective`, `en:light-notheavy:adjective` |
 | `en:available:adjective` | `free` | `en:free:adjective`, `en:free-available:adjective`, `en:free:verb` |
 | `en:copy:verb` | `original` | `en:original:noun`, `en:original:adjective` |
 | `en:absent:adjective` | `away` | `en:away:particle`, `en:away:adverb`, `en:away:postposition` |
@@ -154,7 +154,6 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | `en:rest:noun` | `work` | `en:work:verb`, `en:work:noun`, `en:work-function:verb`, `en:work-creation:noun` |
 | `en:stress:noun` | `calm` | `en:calm:adjective`, `en:calm:verb` |
 | `en:unfit:adjective` | `fit` | `en:fit:verb`, `en:fit-way-clothes-fit:noun` |
-| `en:architectural:adjective` | `design` | `en:design:noun`, `en:design:verb` |
 | `en:layout:noun` | `plan` | `en:plan:noun`, `en:plan:verb`, `en:plan-map:noun` |
 | `en:move-in:phrasal_verb` | `move out` | `en:move-out:phrasal_verb`, `en:move-out:verb` |
 | `en:move-out:phrasal_verb` | `move in` | `en:move-in:phrasal_verb`, `en:move-in:verb` |
@@ -183,7 +182,7 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | `en:pause:verb` | `play` | `en:play:noun`, `en:play:verb`, `en:play-music:verb`, `en:play-theatre:noun` |
 | `en:first:adverb` | `last` | `en:last:adjective`, `en:last-final:adjective`, `en:last-continue:verb` |
 | `en:next:adverb` | `last` | `en:last:adjective`, `en:last-final:adjective`, `en:last-continue:verb` |
-| `en:secondly:adverb` | `second` | `en:second:noun`, `en:second:number`, `en:second:adjective` |
+| `en:secondly:adverb` | `second` | `en:second:number`, `en:second:noun`, `en:second:adjective` |
 | `en:approach:verb` | `near` | `en:near:adjective`, `en:near:preposition` |
 | `en:pass-ticket:noun` | `card` | `en:card:noun`, `en:card-greeting:noun`, `en:card-playing:noun` |
 | `en:foggy:noun` | `clear` | `en:clear:verb`, `en:clear:adjective` |
@@ -263,3 +262,4 @@ show where the dictionary has no relation at all, so later editorial work can ta
 | `en:permit:noun` | `pass` | `en:pass:noun`, `en:pass:verb`, `en:pass-ticket:noun` |
 | `en:as-a-consequence:phrase` | `consequently` | `en:consequently:noun`, `en:consequently:adverb` |
 | `en:as-a-consequence:phrase` | `therefore` | `en:therefore:adverb`, `en:therefore:noun` |
+| `en:worsen:verb` | `better` | `en:better:adjective`, `en:better:adverb` |

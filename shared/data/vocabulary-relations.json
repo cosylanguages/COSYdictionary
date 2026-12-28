@@ -2,8 +2,8 @@
  "version": 1,
  "note": "Antonym and synonym relations compiled from vocabulary/ by scripts/build-relations.cjs. Keys are lower-cased word forms; homographs are merged. Do not edit by hand.",
  "totals": {
-  "words": 12524,
-  "antonyms": 11401,
+  "words": 12523,
+  "antonyms": 11399,
   "synonyms": 20548,
   "languages": 14
  },
@@ -1250,19 +1250,6 @@
    }
   },
   "cv": {
-   "çапла": {
-    "antonyms": [
-     "çук"
-    ],
-    "synonyms": []
-   },
-   "çук": {
-    "antonyms": [
-     "çапла",
-     "ҫапла"
-    ],
-    "synonyms": []
-   },
    "авалхи": {
     "antonyms": [
      "хальхи"
@@ -1386,7 +1373,7 @@
    },
    "карта": {
     "antonyms": [
-     "укçа"
+     "укҫа"
     ],
     "synonyms": []
    },
@@ -1423,7 +1410,7 @@
    "кӑшкӑрма": {
     "antonyms": [],
     "synonyms": [
-     "проблема çук",
+     "проблема ҫук",
      "ҫапла"
     ]
    },
@@ -1457,7 +1444,7 @@
     ],
     "synonyms": []
    },
-   "проблема çук": {
+   "проблема ҫук": {
     "antonyms": [],
     "synonyms": [
      "кӑшкӑрма",
@@ -1490,7 +1477,7 @@
    },
    "салам": {
     "antonyms": [
-     "сывă пул"
+     "сывӑ пул"
     ],
     "synonyms": [
      "салам",
@@ -1504,21 +1491,21 @@
     ],
     "synonyms": []
    },
-   "сывă пул": {
+   "сывӑ": {
+    "antonyms": [
+     "чирлӗ"
+    ],
+    "synonyms": []
+   },
+   "сывӑ пул": {
     "antonyms": [
      "салам",
      "ырӑ кун пултӑр",
      "эй"
     ],
     "synonyms": [
-     "сывă пул"
+     "сывӑ пул"
     ]
-   },
-   "сывӑ": {
-    "antonyms": [
-     "чирлӗ"
-    ],
-    "synonyms": []
    },
    "тав": {
     "antonyms": [
@@ -1571,7 +1558,7 @@
     ],
     "synonyms": []
    },
-   "укçа": {
+   "укҫа": {
     "antonyms": [
      "карта"
     ],
@@ -1748,7 +1735,7 @@
    },
    "ырӑ кун пултӑр": {
     "antonyms": [
-     "сывă пул"
+     "сывӑ пул"
     ],
     "synonyms": [
      "салам",
@@ -1757,7 +1744,7 @@
    },
    "эй": {
     "antonyms": [
-     "сывă пул"
+     "сывӑ пул"
     ],
     "synonyms": [
      "салам",
@@ -1802,11 +1789,11 @@
    },
    "ҫапла": {
     "antonyms": [
-     "çук"
+     "ҫук"
     ],
     "synonyms": [
      "кӑшкӑрма",
-     "проблема çук"
+     "проблема ҫук"
     ]
    },
    "ҫемҫе": {
@@ -1818,6 +1805,12 @@
    "ҫинҫе": {
     "antonyms": [
      "мӑнтӑр"
+    ],
+    "synonyms": []
+   },
+   "ҫук": {
+    "antonyms": [
+     "ҫапла"
     ],
     "synonyms": []
    },

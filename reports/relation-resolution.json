@@ -1,21 +1,21 @@
 {
   "generated": "2026-12-28",
   "totals": {
-    "entries": 58897,
+    "entries": 58888,
     "resolved_synonyms": 0,
     "resolved_antonyms": 0,
     "inflected_synonyms": 0,
     "inflected_antonyms": 0,
     "phrase_synonyms": 0,
     "phrase_antonyms": 0,
-    "synonym_ids_total": 9936,
+    "synonym_ids_total": 9934,
     "antonym_ids_total": 8178,
-    "entries_without_synonyms": 49683,
-    "entries_without_antonyms": 50781,
-    "entries_without_relations": 45982,
-    "unresolved_synonyms": 10776,
+    "entries_without_synonyms": 49674,
+    "entries_without_antonyms": 50772,
+    "entries_without_relations": 45973,
+    "unresolved_synonyms": 10775,
     "unresolved_antonyms": 3422,
-    "ambiguous_synonyms": 222,
+    "ambiguous_synonyms": 221,
     "ambiguous_antonyms": 123,
     "missing_synonyms": 10554,
     "missing_antonyms": 3299,
@@ -128,21 +128,21 @@
       "self_references": 0
     },
     "en": {
-      "entries": 18470,
+      "entries": 18461,
       "resolved_synonyms": 0,
       "resolved_antonyms": 0,
       "inflected_synonyms": 0,
       "inflected_antonyms": 0,
       "phrase_synonyms": 0,
       "phrase_antonyms": 0,
-      "synonym_ids_total": 9157,
+      "synonym_ids_total": 9155,
       "antonym_ids_total": 5636,
-      "entries_without_synonyms": 10286,
-      "entries_without_antonyms": 13144,
-      "entries_without_relations": 8865,
-      "unresolved_synonyms": 9730,
+      "entries_without_synonyms": 10277,
+      "entries_without_antonyms": 13135,
+      "entries_without_relations": 8856,
+      "unresolved_synonyms": 9729,
       "unresolved_antonyms": 2813,
-      "ambiguous_synonyms": 221,
+      "ambiguous_synonyms": 220,
       "ambiguous_antonyms": 115,
       "missing_synonyms": 9509,
       "missing_antonyms": 2698,
@@ -319,6 +319,41 @@
   },
   "ambiguous_samples": [
     {
+      "entry": "en:see-you-later:phrase",
+      "term": "now",
+      "candidates": [
+        "en:now:adverb",
+        "en:now:noun"
+      ]
+    },
+    {
+      "entry": "en:closed:adjective",
+      "term": "open",
+      "candidates": [
+        "en:open:adjective",
+        "en:open:verb",
+        "en:open-available:adjective"
+      ]
+    },
+    {
+      "entry": "en:beginning:noun",
+      "term": "end",
+      "candidates": [
+        "en:end:noun",
+        "en:end:verb",
+        "en:end-purpose:noun"
+      ]
+    },
+    {
+      "entry": "en:whole:noun",
+      "term": "part",
+      "candidates": [
+        "en:part:noun",
+        "en:part-role:noun",
+        "en:part:verb"
+      ]
+    },
+    {
       "entry": "en:insect:noun",
       "term": "bug",
       "candidates": [
@@ -327,22 +362,113 @@
       ]
     },
     {
+      "entry": "en:left:adjective",
+      "term": "right",
+      "candidates": [
+        "en:right:adjective",
+        "en:right:adverb",
+        "en:right:noun",
+        "en:right-moral:adjective",
+        "en:right-entitlement:noun"
+      ]
+    },
+    {
+      "entry": "en:here:noun",
+      "term": "there",
+      "candidates": [
+        "en:there:pronoun",
+        "en:there:adverb"
+      ]
+    },
+    {
+      "entry": "en:left:noun",
+      "term": "right",
+      "candidates": [
+        "en:right:adjective",
+        "en:right:adverb",
+        "en:right:noun",
+        "en:right-moral:adjective",
+        "en:right-entitlement:noun"
+      ]
+    },
+    {
+      "entry": "en:stop:verb",
+      "term": "start",
+      "candidates": [
+        "en:start:noun",
+        "en:start:verb",
+        "en:start-sudden:verb"
+      ]
+    },
+    {
+      "entry": "en:play:noun",
+      "term": "work",
+      "candidates": [
+        "en:work:verb",
+        "en:work:noun",
+        "en:work-function:verb",
+        "en:work-creation:noun"
+      ]
+    },
+    {
+      "entry": "en:play:verb",
+      "term": "work",
+      "candidates": [
+        "en:work:verb",
+        "en:work:noun",
+        "en:work-function:verb",
+        "en:work-creation:noun"
+      ]
+    },
+    {
+      "entry": "en:ceiling:noun",
+      "term": "floor",
+      "candidates": [
+        "en:floor:noun",
+        "en:floor-level:noun"
+      ]
+    },
+    {
+      "entry": "en:plus:preposition",
+      "term": "addition",
+      "candidates": [
+        "en:addition:adverb",
+        "en:addition:noun"
+      ]
+    },
+    {
+      "entry": "en:subtract:verb",
+      "term": "minus",
+      "candidates": [
+        "en:minus:noun",
+        "en:minus:preposition"
+      ]
+    },
+    {
       "entry": "en:dark:adjective",
       "term": "light",
       "candidates": [
-        "en:light:adjective",
         "en:light:noun",
+        "en:light:adjective",
         "en:light:verb",
         "en:light-pale:adjective",
         "en:light-notheavy:adjective"
       ]
     },
     {
-      "entry": "en:see-you-later:phrase",
-      "term": "now",
+      "entry": "en:far:adverb",
+      "term": "near",
       "candidates": [
-        "en:now:adverb",
-        "en:now:noun"
+        "en:near:adjective",
+        "en:near:preposition"
+      ]
+    },
+    {
+      "entry": "en:far:adverb",
+      "term": "close",
+      "candidates": [
+        "en:close:adjective",
+        "en:close:verb"
       ]
     },
     {
@@ -426,44 +552,6 @@
       ]
     },
     {
-      "entry": "en:left:adjective",
-      "term": "right",
-      "candidates": [
-        "en:right:adjective",
-        "en:right:adverb",
-        "en:right:noun",
-        "en:right-moral:adjective",
-        "en:right-entitlement:noun"
-      ]
-    },
-    {
-      "entry": "en:closed:adjective",
-      "term": "open",
-      "candidates": [
-        "en:open:adjective",
-        "en:open:verb",
-        "en:open-available:adjective"
-      ]
-    },
-    {
-      "entry": "en:beginning:noun",
-      "term": "end",
-      "candidates": [
-        "en:end:noun",
-        "en:end:verb",
-        "en:end-purpose:noun"
-      ]
-    },
-    {
-      "entry": "en:whole:noun",
-      "term": "part",
-      "candidates": [
-        "en:part:noun",
-        "en:part-role:noun",
-        "en:part:verb"
-      ]
-    },
-    {
       "entry": "en:front:preposition",
       "term": "back",
       "candidates": [
@@ -491,56 +579,6 @@
       ]
     },
     {
-      "entry": "en:far:adverb",
-      "term": "near",
-      "candidates": [
-        "en:near:adjective",
-        "en:near:preposition"
-      ]
-    },
-    {
-      "entry": "en:far:adverb",
-      "term": "close",
-      "candidates": [
-        "en:close:adjective",
-        "en:close:verb"
-      ]
-    },
-    {
-      "entry": "en:ceiling:noun",
-      "term": "floor",
-      "candidates": [
-        "en:floor:noun",
-        "en:floor-level:noun"
-      ]
-    },
-    {
-      "entry": "en:play:noun",
-      "term": "work",
-      "candidates": [
-        "en:work:verb",
-        "en:work:noun",
-        "en:work-function:verb",
-        "en:work-creation:noun"
-      ]
-    },
-    {
-      "entry": "en:plus:preposition",
-      "term": "addition",
-      "candidates": [
-        "en:addition:adverb",
-        "en:addition:noun"
-      ]
-    },
-    {
-      "entry": "en:subtract:verb",
-      "term": "minus",
-      "candidates": [
-        "en:minus:noun",
-        "en:minus:preposition"
-      ]
-    },
-    {
       "entry": "en:fall:noun",
       "term": "spring",
       "candidates": [
@@ -557,25 +595,6 @@
         "en:run:verb",
         "en:run-series:noun",
         "en:run-manage:verb"
-      ]
-    },
-    {
-      "entry": "en:here:noun",
-      "term": "there",
-      "candidates": [
-        "en:there:pronoun",
-        "en:there:adverb"
-      ]
-    },
-    {
-      "entry": "en:left:noun",
-      "term": "right",
-      "candidates": [
-        "en:right:adjective",
-        "en:right:adverb",
-        "en:right:noun",
-        "en:right-moral:adjective",
-        "en:right-entitlement:noun"
       ]
     },
     {
@@ -641,16 +660,6 @@
       ]
     },
     {
-      "entry": "en:play:verb",
-      "term": "work",
-      "candidates": [
-        "en:work:verb",
-        "en:work:noun",
-        "en:work-function:verb",
-        "en:work-creation:noun"
-      ]
-    },
-    {
       "entry": "en:put-on:verb",
       "term": "take off",
       "candidates": [
@@ -659,7 +668,7 @@
       ]
     },
     {
-      "entry": "en:stop:verb",
+      "entry": "en:end:verb",
       "term": "start",
       "candidates": [
         "en:start:noun",
@@ -675,15 +684,6 @@
         "en:play:verb",
         "en:play-music:verb",
         "en:play-theatre:noun"
-      ]
-    },
-    {
-      "entry": "en:end:verb",
-      "term": "start",
-      "candidates": [
-        "en:start:noun",
-        "en:start:verb",
-        "en:start-sudden:verb"
       ]
     },
     {
@@ -871,8 +871,8 @@
       "entry": "en:heavy:adjective",
       "term": "light",
       "candidates": [
-        "en:light:adjective",
         "en:light:noun",
+        "en:light:adjective",
         "en:light:verb",
         "en:light-pale:adjective",
         "en:light-notheavy:adjective"
@@ -1144,14 +1144,6 @@
       ]
     },
     {
-      "entry": "en:architectural:adjective",
-      "term": "design",
-      "candidates": [
-        "en:design:noun",
-        "en:design:verb"
-      ]
-    },
-    {
       "entry": "en:layout:noun",
       "term": "plan",
       "candidates": [
@@ -1409,8 +1401,8 @@
       "entry": "en:secondly:adverb",
       "term": "second",
       "candidates": [
-        "en:second:noun",
         "en:second:number",
+        "en:second:noun",
         "en:second:adjective"
       ]
     },
@@ -2101,6 +2093,14 @@
       "candidates": [
         "en:therefore:adverb",
         "en:therefore:noun"
+      ]
+    },
+    {
+      "entry": "en:worsen:verb",
+      "term": "better",
+      "candidates": [
+        "en:better:adjective",
+        "en:better:adverb"
       ]
     }
   ]

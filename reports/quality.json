@@ -3,14 +3,14 @@
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
   "entries": 58888,
-  "findings": 11,
-  "entries_with_findings": 11,
+  "findings": 12,
+  "entries_with_findings": 12,
   "findings_share": 0,
   "baseline": {
     "total": 0,
     "generated": "2026-12-10"
   },
-  "new": 11,
+  "new": 12,
   "resolved": 0,
   "rules": [
     {
@@ -148,8 +148,8 @@
     {
       "code": "definition-equals-word",
       "description": "A definition just repeats the headword.",
-      "findings": 7,
-      "new": 7
+      "findings": 8,
+      "new": 8
     },
     {
       "code": "definition-contains-word",
@@ -173,18 +173,19 @@
   "by_code": [
     {
       "code": "definition-equals-word",
-      "findings": 7,
+      "findings": 8,
       "examples": [
         "cv:chukhnepekh-kurashar:phrase",
         "cv:khashanta-kurashar:phrase",
         "cv:yra-kun-pultar:phrase",
         "cv:yra-kas-pultar:phrase",
         "cv:kayan:interjection",
+        "cv:tarkhasshan:phrase",
         "cv:kashkarma:phrase",
         "cv:sapla:phrase"
       ],
-      "new": 7,
-      "share": 63.6
+      "new": 8,
+      "share": 66.7
     },
     {
       "code": "definition-contains-word",
@@ -196,7 +197,7 @@
         "cv:salam-1:interjection"
       ],
       "new": 4,
-      "share": 36.4
+      "share": 33.3
     }
   ],
   "by_language": [
@@ -214,15 +215,15 @@
     },
     {
       "code": "cv",
-      "findings": 8,
+      "findings": 9,
       "entries": 845,
-      "share": 0.9
+      "share": 1.1
     }
   ],
   "by_level": [
     {
       "level": "A1",
-      "findings": 11,
+      "findings": 12,
       "entries": 17431,
       "share": 0.1
     }
@@ -272,6 +273,11 @@
       "code": "definition-equals-word",
       "subject": "cv:kayan:interjection",
       "detail": "definition repeats 'каян' at A1"
+    },
+    {
+      "code": "definition-equals-word",
+      "subject": "cv:tarkhasshan:phrase",
+      "detail": "definition repeats 'тархасшӑн' at A1"
     },
     {
       "code": "definition-equals-word",
