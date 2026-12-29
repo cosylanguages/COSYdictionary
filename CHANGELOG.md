@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Family and People: 23 words with two meanings now carry both definitions (man and husband, girl and daughter); Study Sets cards show every definition.
+
 - Family: every A1 family deck word now has the same theme and sub-theme in all 14 languages; pets keep Animals as a second tag. Words meaning adult man or woman moved from the Immediate family deck to People.
 
 - Colours: every A1 colour word now has the same theme (colors / general) in all 14 languages, French included; Italian cerchio and triangolo moved to shapes.

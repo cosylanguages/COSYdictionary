@@ -297,7 +297,8 @@
       emoji: entry.emoji || '',
       image: entry.image || '',
       tr: entry.transcription || entry.transliteration || '',
-      def: (view.definitions && view.definitions[0]) || '',
+      /* a word with two meanings shows both on one card */
+      def: (view.definitions || []).filter(Boolean).join(' · '),
       ex: (view.examples && view.examples[0]) || '',
       gender: entry.gender || '',
       article: entry.article || '',
