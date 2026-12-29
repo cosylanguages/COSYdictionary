@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Family: every A1 family deck word now has the same theme and sub-theme in all 14 languages; pets keep Animals as a second tag. Words meaning adult man or woman moved from the Immediate family deck to People.
+
 - Colours: every A1 colour word now has the same theme (colors / general) in all 14 languages, French included; Italian cerchio and triangolo moved to shapes.
 
 - Family and People decks added in hy, ka, ba, br, cv, tt from existing entries only; 11 moved to A1. Breton has no extended family words yet.
