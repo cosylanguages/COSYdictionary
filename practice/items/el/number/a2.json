@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A2",
-  "count": 735,
+  "count": 733,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2187,53 +2187,6 @@
       "tags": [
         "emotions",
         "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:anipsios:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "ανιψιός",
-        "emoji": "🧒",
-        "definition": "Το παιδί του αδερφού ή της αδερφής."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« ανιψιός » has a singular and a plural: « ανιψιοί ». Example: Ο ανιψιός μου είναι πέντε χρονών.",
-      "source": {
-        "entry": "el:anipsios:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B9%CF%88%CE%B9%CF%8C%CF%82"
-      },
-      "tags": [
-        "family",
-        "extended_family"
       ]
     },
     {
@@ -11314,53 +11267,6 @@
       "tags": [
         "travel",
         "transport"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:geitonas:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "γείτονας",
-        "emoji": "👥",
-        "definition": "Το πρόσωπο που μένει δίπλα στο σπίτι μου."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« γείτονας » has a singular and a plural: « γείτονες ». Example: Ο γείτονας χαιρετά κάθε πρωί.",
-      "source": {
-        "entry": "el:geitonas:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a2/society.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B5%CE%AF%CF%84%CE%BF%CE%BD%CE%B1%CF%82"
-      },
-      "tags": [
-        "society",
-        "community"
       ]
     },
     {

@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "B1",
-  "count": 206,
+  "count": 205,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -9101,53 +9101,6 @@
       "tags": [
         "work",
         "office_business"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:verwandte:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "B1",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "Verwandte",
-        "transcription": "/fɛɐ̯ˈvantə/",
-        "definition": "Eine weibliche Person, die zur Familie gehört."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« Verwandte » has a singular and a plural: « Verwandten ». Example: Meine Verwandte wohnt in Hamburg.",
-      "source": {
-        "entry": "de:verwandte:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/b1/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Verwandte"
-      },
-      "tags": [
-        "family",
-        "extended_family"
       ]
     },
     {

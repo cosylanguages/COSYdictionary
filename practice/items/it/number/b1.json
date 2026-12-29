@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "B1",
-  "count": 461,
+  "count": 460,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -12751,54 +12751,6 @@
       "tags": [
         "general",
         "miscellaneous"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:partner:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "B1",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "partner",
-        "emoji": "👩‍❤️‍👨",
-        "transcription": "/ˈpart.ner/",
-        "definition": "La persona con cui si condivide la vita sentimentale."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "invariable",
-      "explain": "« partner » has the same form in the singular and the plural. Example: Parlo sempre di tutto con il mio partner.",
-      "source": {
-        "entry": "it:partner:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/b1/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=partner"
-      },
-      "tags": [
-        "family",
-        "relationships"
       ]
     },
     {

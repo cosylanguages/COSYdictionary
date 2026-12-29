@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "B1",
-  "count": 461,
+  "count": 460,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -12217,52 +12217,6 @@
       "tags": [
         "general",
         "miscellaneous"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:partner:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "B1",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "partner",
-        "emoji": "👩‍❤️‍👨",
-        "transcription": "/ˈpart.ner/",
-        "definition": "La persona con cui si condivide la vita sentimentale.",
-        "example": "Parlo sempre di tutto con il mio partner."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« partner » is masculine. Example: Parlo sempre di tutto con il mio partner.",
-      "source": {
-        "entry": "it:partner:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/b1/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=partner",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
-      },
-      "tags": [
-        "family",
-        "relationships"
       ]
     },
     {

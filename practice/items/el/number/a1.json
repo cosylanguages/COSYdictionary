@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 569,
+  "count": 574,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1268,6 +1268,100 @@
       "tags": [
         "weather",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anipsia:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ανιψιά",
+        "emoji": "👧",
+        "definition": "Η κόρη του αδελφού ή της αδελφής."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ανιψιά » has a singular and a plural: « ανιψιές ». Example: Η ανιψιά μου σπουδάζει ιατρική.",
+      "source": {
+        "entry": "el:anipsia:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B9%CF%88%CE%B9%CE%AC"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anipsios:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ανιψιός",
+        "emoji": "🧒",
+        "definition": "Το παιδί του αδερφού ή της αδερφής."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ανιψιός » has a singular and a plural: « ανιψιοί ». Example: Ο ανιψιός μου είναι πέντε χρονών.",
+      "source": {
+        "entry": "el:anipsios:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B9%CF%88%CE%B9%CF%8C%CF%82"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -5208,6 +5302,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:engonos:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "εγγονός",
+        "emoji": "👦",
+        "definition": "Το αρσενικό παιδί του γιου ή της κόρης."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« εγγονός » has a singular and a plural: « εγγονοί ». Example: Ο εγγονός της μοιάζει πολύ.",
+      "source": {
+        "entry": "el:engonos:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%B3%CE%B3%CE%BF%CE%BD%CF%8C%CF%82"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:epistoli:noun#number",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -7166,6 +7307,53 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:geitonas:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "γείτονας",
+        "emoji": "👥",
+        "definition": "Το πρόσωπο που μένει δίπλα στο σπίτι μου."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« γείτονας » has a singular and a plural: « γείτονες ». Example: Ο γείτονας χαιρετά κάθε πρωί.",
+      "source": {
+        "entry": "el:geitonas:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B5%CE%AF%CF%84%CE%BF%CE%BD%CE%B1%CF%82"
+      },
+      "tags": [
+        "society",
+        "community"
       ]
     },
     {
@@ -22690,6 +22878,53 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:syngenis:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "συγγενής",
+        "emoji": "👪",
+        "definition": "Πρόσωπο που ανήκει στην ίδια οικογένεια."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« συγγενής » has a singular and a plural: « συγγενείς ». Example: Ο συγγενής μας ήρθε από το εξωτερικό.",
+      "source": {
+        "entry": "el:syngenis:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%B3%CE%B3%CE%B5%CE%BD%CE%AE%CF%82"
+      },
+      "tags": [
+        "family",
+        "general"
       ]
     },
     {

@@ -106,15 +106,14 @@
         "emoji": "🪟"
       },
       "B1": {
-        "id": "el:anakyklosi:noun",
-        "word": "ανακύκλωση",
+        "id": "el:stegasi:noun",
+        "word": "στέγαση",
         "pos": "noun",
-        "definition": "Η επεξεργασία υλικών για να ξαναχρησιμοποιηθούν.",
-        "example": "Η ανακύκλωση μειώνει τα σκουπίδια.",
-        "transcription": "anakýklosi",
+        "definition": "Η παροχή ή η χρήση κατοικίας.",
+        "example": "Η στέγαση των φοιτητών είναι δύσκολη.",
+        "transcription": "stégasi",
         "article": "η",
-        "gender": "feminine",
-        "emoji": "♻️"
+        "gender": "feminine"
       },
       "B2": {
         "id": "el:antagonismos:noun",
@@ -327,14 +326,19 @@
         "emoji": "💼"
       },
       "B1": {
-        "id": "el:stegasi:noun",
-        "word": "στέγαση",
+        "id": "el:thayma:noun",
+        "word": "θαύμα",
         "pos": "noun",
-        "definition": "Η παροχή ή η χρήση κατοικίας.",
-        "example": "Η στέγαση των φοιτητών είναι δύσκολη.",
-        "transcription": "stégasi",
-        "article": "η",
-        "gender": "feminine"
+        "definition": "Γεγονός που προκαλεί ανεξήγητη χαρά και κατάπληξη.",
+        "example": "Η συνάντηση δύο ανθρώπων μοιάζει συχνά με θαύμα.",
+        "transcription": "thaúma",
+        "article": "το",
+        "gender": "neuter",
+        "derivatives": [
+          "θαυμάσιος (adjective)",
+          "θαυμάζω (verb)",
+          "θαυμαστός (adjective)"
+        ]
       },
       "B2": {
         "id": "el:kodikos:noun",
@@ -469,15 +473,21 @@
         "emoji": "💊"
       },
       "B1": {
-        "id": "el:bataria:noun",
-        "word": "μπαταρία",
+        "id": "el:asfaleia:noun",
+        "word": "ασφάλεια",
         "pos": "noun",
-        "definition": "Συσκευή αποθήκευσης ενέργειας.",
-        "example": "Η μπαταρία του κινητού τελείωσε.",
-        "transcription": "mpataría",
+        "definition": "Μια συμφωνία όπου πληρώνετε τακτικά για να προστατεύεστε από απώλεια ή ζημιά.",
+        "example": "Η ασφάλεια υγείας είναι ακριβή σε ορισμένες χώρες.",
+        "transcription": "asfáleia",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🔋"
+        "emoji": "🛡️",
+        "derivatives": [
+          "ασφαλής (adjective)",
+          "ασφαλώς (adverb)",
+          "ασφαλίζω (verb)",
+          "ασφάλιση (noun)"
+        ]
       },
       "B2": {
         "id": "el:plithorismos:noun",
@@ -539,19 +549,15 @@
         "emoji": "👦"
       },
       "B1": {
-        "id": "el:thayma:noun",
-        "word": "θαύμα",
+        "id": "el:frouta:noun",
+        "word": "φρούτα",
         "pos": "noun",
-        "definition": "Γεγονός που προκαλεί ανεξήγητη χαρά και κατάπληξη.",
-        "example": "Η συνάντηση δύο ανθρώπων μοιάζει συχνά με θαύμα.",
-        "transcription": "thaúma",
-        "article": "το",
+        "definition": "Καρποί που τρώγονται.",
+        "example": "Τα φρούτα είναι πλούσια σε βιταμίνες.",
+        "transcription": "froúta",
+        "article": "τα",
         "gender": "neuter",
-        "derivatives": [
-          "θαυμάσιος (adjective)",
-          "θαυμάζω (verb)",
-          "θαυμαστός (adjective)"
-        ]
+        "emoji": "🍎"
       },
       "B2": {
         "id": "el:kinitro:noun",
@@ -617,21 +623,15 @@
         "emoji": "🦴"
       },
       "B1": {
-        "id": "el:asfaleia:noun",
-        "word": "ασφάλεια",
+        "id": "el:asthenis:noun",
+        "word": "ασθενής",
         "pos": "noun",
-        "definition": "Μια συμφωνία όπου πληρώνετε τακτικά για να προστατεύεστε από απώλεια ή ζημιά.",
-        "example": "Η ασφάλεια υγείας είναι ακριβή σε ορισμένες χώρες.",
-        "transcription": "asfáleia",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🛡️",
-        "derivatives": [
-          "ασφαλής (adjective)",
-          "ασφαλώς (adverb)",
-          "ασφαλίζω (verb)",
-          "ασφάλιση (noun)"
-        ]
+        "definition": "Το πρόσωπο που λαμβάνει θεραπεία.",
+        "example": "Ο ασθενής ανάρρωσε γρήγορα.",
+        "transcription": "asthenís",
+        "article": "ο/η",
+        "gender": "common",
+        "emoji": "🧑‍⚕️"
       },
       "B2": {
         "id": "el:zitima:noun",
@@ -693,15 +693,15 @@
         "emoji": "🧪"
       },
       "B1": {
-        "id": "el:frouta:noun",
-        "word": "φρούτα",
+        "id": "el:gnosi:noun",
+        "word": "γνώση",
         "pos": "noun",
-        "definition": "Καρποί που τρώγονται.",
-        "example": "Τα φρούτα είναι πλούσια σε βιταμίνες.",
-        "transcription": "froúta",
-        "article": "τα",
-        "gender": "neuter",
-        "emoji": "🍎"
+        "definition": "Το σύνολο των πληροφοριών που έχει κάποιος.",
+        "example": "Η γνώση της ιστορίας βοηθάει να καταλάβουμε το παρόν.",
+        "transcription": "gnósi",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "🧠"
       },
       "B2": {
         "id": "el:apopsilosi:noun",
@@ -766,15 +766,18 @@
         "emoji": "📺"
       },
       "B1": {
-        "id": "el:asthenis:noun",
-        "word": "ασθενής",
+        "id": "el:emmoni:noun",
+        "word": "εμμονή",
         "pos": "noun",
-        "definition": "Το πρόσωπο που λαμβάνει θεραπεία.",
-        "example": "Ο ασθενής ανάρρωσε γρήγορα.",
-        "transcription": "asthenís",
-        "article": "ο/η",
-        "gender": "common",
-        "emoji": "🧑‍⚕️"
+        "definition": "Η επίμονη και καθηλωτική προσκόλληση σε μια ιδέα ή ένα πρόσωπο.",
+        "example": "Όταν η αγάπη γίνεται εμμονή, τα όρια της λογικής χάνονται.",
+        "transcription": "emmoní",
+        "article": "η",
+        "gender": "feminine",
+        "derivatives": [
+          "εμμονικός (adjective)",
+          "εμμένω (verb)"
+        ]
       },
       "B2": {
         "id": "el:timoria:noun",
@@ -843,15 +846,20 @@
         "emoji": "⚡"
       },
       "B1": {
-        "id": "el:gnosi:noun",
-        "word": "γνώση",
+        "id": "el:eythyni:noun",
+        "word": "ευθύνη",
         "pos": "noun",
-        "definition": "Το σύνολο των πληροφοριών που έχει κάποιος.",
-        "example": "Η γνώση της ιστορίας βοηθάει να καταλάβουμε το παρόν.",
-        "transcription": "gnósi",
+        "definition": "Ένα καθήκον να φροντίζεις κάποιον ή κάτι.",
+        "example": "Οι γονείς έχουν ευθύνη για τα παιδιά τους.",
+        "transcription": "euthýni",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🧠"
+        "emoji": "⚖️",
+        "derivatives": [
+          "υπεύθυνος (adjective)",
+          "υπεύθυνα (adverb)",
+          "υπευθυνότητα (noun)"
+        ]
       },
       "B2": {
         "id": "el:epanastasi:noun",
@@ -919,18 +927,15 @@
         "emoji": "🗳️"
       },
       "B1": {
-        "id": "el:emmoni:noun",
-        "word": "εμμονή",
+        "id": "el:mnimeio:noun",
+        "word": "μνημείο",
         "pos": "noun",
-        "definition": "Η επίμονη και καθηλωτική προσκόλληση σε μια ιδέα ή ένα πρόσωπο.",
-        "example": "Όταν η αγάπη γίνεται εμμονή, τα όρια της λογικής χάνονται.",
-        "transcription": "emmoní",
-        "article": "η",
-        "gender": "feminine",
-        "derivatives": [
-          "εμμονικός (adjective)",
-          "εμμένω (verb)"
-        ]
+        "definition": "Ένα κτίριο ή έργο τέχνης που θυμίζει ένα γεγονός ή ένα πρόσωπο.",
+        "example": "Το μνημείο βρίσκεται στο κέντρο της πόλης.",
+        "transcription": "mnimeío",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "🏛️"
       },
       "B2": {
         "id": "el:logokrisia:noun",
@@ -993,20 +998,15 @@
         "emoji": "😐"
       },
       "B1": {
-        "id": "el:eythyni:noun",
-        "word": "ευθύνη",
+        "id": "el:apagorefsi:noun",
+        "word": "απαγόρευση",
         "pos": "noun",
-        "definition": "Ένα καθήκον να φροντίζεις κάποιον ή κάτι.",
-        "example": "Οι γονείς έχουν ευθύνη για τα παιδιά τους.",
-        "transcription": "euthýni",
+        "definition": "Η επίσημη απόφαση που δεν επιτρέπει κάτι.",
+        "example": "Η απαγόρευση του καπνίσματος ισχύει παντού.",
+        "transcription": "apagóreusi",
         "article": "η",
         "gender": "feminine",
-        "emoji": "⚖️",
-        "derivatives": [
-          "υπεύθυνος (adjective)",
-          "υπεύθυνα (adverb)",
-          "υπευθυνότητα (noun)"
-        ]
+        "emoji": "⛔"
       },
       "B2": {
         "id": "el:nomothesia:noun",
@@ -1073,15 +1073,15 @@
         "emoji": "💰"
       },
       "B1": {
-        "id": "el:mnimeio:noun",
-        "word": "μνημείο",
+        "id": "el:syskevi:noun",
+        "word": "συσκευή",
         "pos": "noun",
-        "definition": "Ένα κτίριο ή έργο τέχνης που θυμίζει ένα γεγονός ή ένα πρόσωπο.",
-        "example": "Το μνημείο βρίσκεται στο κέντρο της πόλης.",
-        "transcription": "mnimeío",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "🏛️"
+        "definition": "Ένα εργαλείο ή μηχάνημα που κάνει μια συγκεκριμένη δουλειά.",
+        "example": "Η συσκευή φορτίζεται με καλώδιο.",
+        "transcription": "syskeuí",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "🔌"
       },
       "B2": {
         "id": "el:niaoyrisma:noun",
@@ -1131,26 +1131,26 @@
         "emoji": "🍷"
       },
       "A2": {
-        "id": "el:aidia:noun",
-        "word": "αηδία",
+        "id": "el:anchost:noun",
+        "word": "άγχος",
         "pos": "noun",
-        "definition": "Το αίσθημα ότι θέλεις να κάνεις εμετό.",
-        "example": "Η μυρωδιά φέρνει αηδία.",
-        "transcription": "aidía",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🤢"
+        "definition": "Ένα αίσθημα έντασης ή ανησυχίας.",
+        "example": "Το άγχος πριν από την εξέταση είναι φυσιολογικό.",
+        "transcription": "ánchos",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "😟"
       },
       "B1": {
-        "id": "el:apagorefsi:noun",
-        "word": "απαγόρευση",
+        "id": "el:laxanika:noun",
+        "word": "λαχανικά",
         "pos": "noun",
-        "definition": "Η επίσημη απόφαση που δεν επιτρέπει κάτι.",
-        "example": "Η απαγόρευση του καπνίσματος ισχύει παντού.",
-        "transcription": "apagóreusi",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "⛔"
+        "definition": "Φυτικά τρόφιμα.",
+        "example": "Τα λαχανικά είναι απαραίτητα στη διατροφή.",
+        "transcription": "lachaniká",
+        "article": "τα",
+        "gender": "neuter",
+        "emoji": "🥦"
       },
       "B2": {
         "id": "el:ypothesi:noun",
@@ -1221,15 +1221,15 @@
         "emoji": "⛽"
       },
       "B1": {
-        "id": "el:syskevi:noun",
-        "word": "συσκευή",
+        "id": "el:dapani:noun",
+        "word": "δαπάνη",
         "pos": "noun",
-        "definition": "Ένα εργαλείο ή μηχάνημα που κάνει μια συγκεκριμένη δουλειά.",
-        "example": "Η συσκευή φορτίζεται με καλώδιο.",
-        "transcription": "syskeuí",
+        "definition": "Το χρηματικό ποσό που ξοδεύεται.",
+        "example": "Η δαπάνη για την υγεία αυξήθηκε.",
+        "transcription": "dapáni",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🔌"
+        "emoji": "💶"
       },
       "B2": {
         "id": "el:adikima:noun",
@@ -1292,15 +1292,15 @@
         "emoji": "🧠"
       },
       "B1": {
-        "id": "el:laxanika:noun",
-        "word": "λαχανικά",
+        "id": "el:okeanos:noun",
+        "word": "ωκεανός",
         "pos": "noun",
-        "definition": "Φυτικά τρόφιμα.",
-        "example": "Τα λαχανικά είναι απαραίτητα στη διατροφή.",
-        "transcription": "lachaniká",
-        "article": "τα",
-        "gender": "neuter",
-        "emoji": "🥦"
+        "definition": "Μια τεράστια έκταση θαλασσινού νερού.",
+        "example": "Ο ωκεανός καλύπτει μεγάλο μέρος της Γης.",
+        "transcription": "okeanós",
+        "article": "ο",
+        "gender": "masculine",
+        "emoji": "🌊"
       },
       "B2": {
         "id": "el:proodos:noun",
@@ -1369,15 +1369,17 @@
         "emoji": "🔊"
       },
       "B1": {
-        "id": "el:dapani:noun",
-        "word": "δαπάνη",
+        "id": "el:agkalia:noun",
+        "word": "αγκαλιά",
         "pos": "noun",
-        "definition": "Το χρηματικό ποσό που ξοδεύεται.",
-        "example": "Η δαπάνη για την υγεία αυξήθηκε.",
-        "transcription": "dapáni",
+        "definition": "Το άνοιγμα των χεριών ως σύμβολο προστασίας, ζεστασιάς και αγάπης.",
+        "example": "Στην αγκαλιά των αγαπημένων μας προσώπων βρίσκουμε καταφύγιο.",
+        "transcription": "agkaliá",
         "article": "η",
         "gender": "feminine",
-        "emoji": "💶"
+        "derivatives": [
+          "αγκαλιάζω (verb)"
+        ]
       },
       "B2": {
         "id": "el:epistimonas:noun",
@@ -1443,15 +1445,15 @@
         "emoji": "💰"
       },
       "B1": {
-        "id": "el:okeanos:noun",
-        "word": "ωκεανός",
+        "id": "el:paravasi:noun",
+        "word": "παράβαση",
         "pos": "noun",
-        "definition": "Μια τεράστια έκταση θαλασσινού νερού.",
-        "example": "Ο ωκεανός καλύπτει μεγάλο μέρος της Γης.",
-        "transcription": "okeanós",
-        "article": "ο",
-        "gender": "masculine",
-        "emoji": "🌊"
+        "definition": "Η μη τήρηση ενός κανόνα ή νόμου.",
+        "example": "Η παράβαση του ορίου ταχύτητας τιμωρείται.",
+        "transcription": "parávasi",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "🚫"
       },
       "B2": {
         "id": "el:ptychi:noun",
@@ -1513,17 +1515,15 @@
         "emoji": "💪"
       },
       "B1": {
-        "id": "el:agkalia:noun",
-        "word": "αγκαλιά",
+        "id": "el:arthro:noun",
+        "word": "άρθρο",
         "pos": "noun",
-        "definition": "Το άνοιγμα των χεριών ως σύμβολο προστασίας, ζεστασιάς και αγάπης.",
-        "example": "Στην αγκαλιά των αγαπημένων μας προσώπων βρίσκουμε καταφύγιο.",
-        "transcription": "agkaliá",
-        "article": "η",
-        "gender": "feminine",
-        "derivatives": [
-          "αγκαλιάζω (verb)"
-        ]
+        "definition": "Ένα κείμενο σε εφημερίδα ή περιοδικό.",
+        "example": "Διάβασα ένα ενδιαφέρον άρθρο στην εφημερίδα.",
+        "transcription": "árthro",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "📰"
       },
       "B2": {
         "id": "el:dikaiosyni:noun",
@@ -1578,26 +1578,30 @@
         "emoji": "🥚"
       },
       "A2": {
-        "id": "el:marmelada:noun",
-        "word": "μαρμελάδα",
+        "id": "el:spilia:noun",
+        "word": "σπηλιά",
         "pos": "noun",
-        "definition": "Γλυκό από φρούτα.",
-        "example": "Η μαρμελάδα είναι στο ψωμί.",
-        "transcription": "marmeláda",
+        "definition": "Μια τρύπα στον βράχο.",
+        "example": "Βρήκαμε καταφύγιο σε μια σπηλιά.",
+        "transcription": "spiliá",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🍓"
+        "emoji": "🕳️"
       },
       "B1": {
-        "id": "el:paravasi:noun",
-        "word": "παράβαση",
+        "id": "el:epitokio:noun",
+        "word": "επιτόκιο",
         "pos": "noun",
-        "definition": "Η μη τήρηση ενός κανόνα ή νόμου.",
-        "example": "Η παράβαση του ορίου ταχύτητας τιμωρείται.",
-        "transcription": "parávasi",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🚫"
+        "definition": "Το ποσοστό που χρεώνεται για τον δανεισμό χρημάτων ή κερδίζεται από τις αποταμιεύσεις.",
+        "example": "Το επιτόκιο του στεγαστικού δανείου είναι τρία τοις εκατό.",
+        "transcription": "epitókio",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "📊",
+        "derivatives": [
+          "τόκος (noun)",
+          "επιτοκιακός (adjective)"
+        ]
       },
       "B2": {
         "id": "el:ithiki:noun",
@@ -1663,15 +1667,15 @@
         "emoji": "📝"
       },
       "B1": {
-        "id": "el:arthro:noun",
-        "word": "άρθρο",
+        "id": "el:dimokratia:noun",
+        "word": "δημοκρατία",
         "pos": "noun",
-        "definition": "Ένα κείμενο σε εφημερίδα ή περιοδικό.",
-        "example": "Διάβασα ένα ενδιαφέρον άρθρο στην εφημερίδα.",
-        "transcription": "árthro",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "📰"
+        "definition": "Το πολίτευμα όπου ο λαός εκλέγει την κυβέρνηση.",
+        "example": "Η δημοκρατία βασίζεται στην ελεύθερη ψήφο.",
+        "transcription": "dimokratía",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "🗽"
       },
       "B2": {
         "id": "el:anosia:noun",
@@ -1736,19 +1740,15 @@
         "emoji": "🤫"
       },
       "B1": {
-        "id": "el:epitokio:noun",
-        "word": "επιτόκιο",
+        "id": "el:ithopios:noun",
+        "word": "ηθοποιός",
         "pos": "noun",
-        "definition": "Το ποσοστό που χρεώνεται για τον δανεισμό χρημάτων ή κερδίζεται από τις αποταμιεύσεις.",
-        "example": "Το επιτόκιο του στεγαστικού δανείου είναι τρία τοις εκατό.",
-        "transcription": "epitókio",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "📊",
-        "derivatives": [
-          "τόκος (noun)",
-          "επιτοκιακός (adjective)"
-        ]
+        "definition": "Ο καλλιτέχνης που ερμηνεύει ρόλους.",
+        "example": "Ο ηθοποιός κέρδισε το βραβείο.",
+        "transcription": "ithopoiós",
+        "article": "ο/η",
+        "gender": "common",
+        "emoji": "🎭"
       },
       "B2": {
         "id": "el:dimosiografia:noun",
@@ -1811,15 +1811,15 @@
         "emoji": "🎬"
       },
       "B1": {
-        "id": "el:dimokratia:noun",
-        "word": "δημοκρατία",
+        "id": "el:psema:noun",
+        "word": "ψέμα",
         "pos": "noun",
-        "definition": "Το πολίτευμα όπου ο λαός εκλέγει την κυβέρνηση.",
-        "example": "Η δημοκρατία βασίζεται στην ελεύθερη ψήφο.",
-        "transcription": "dimokratía",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🗽"
+        "definition": "Μια δήλωση που δεν είναι αληθινή.",
+        "example": "Το ψέμα δεν βοηθάει ποτέ.",
+        "transcription": "pséma",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "🤥"
       },
       "B2": {
         "id": "el:arthrografos:noun",
@@ -1874,26 +1874,26 @@
         "emoji": "🧑"
       },
       "A2": {
-        "id": "el:spilia:noun",
-        "word": "σπηλιά",
+        "id": "el:pliktrologio:noun",
+        "word": "πληκτρολόγιο",
         "pos": "noun",
-        "definition": "Μια τρύπα στον βράχο.",
-        "example": "Βρήκαμε καταφύγιο σε μια σπηλιά.",
-        "transcription": "spiliá",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🕳️"
+        "definition": "Το σύνολο των πλήκτρων με τα οποία γράφουμε σε έναν υπολογιστή.",
+        "example": "Το πληκτρολόγιο είναι καινούριο.",
+        "transcription": "pliktrológio",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "⌨️"
       },
       "B1": {
-        "id": "el:ithopios:noun",
-        "word": "ηθοποιός",
+        "id": "el:efarmogi:noun",
+        "word": "εφαρμογή",
         "pos": "noun",
-        "definition": "Ο καλλιτέχνης που ερμηνεύει ρόλους.",
-        "example": "Ο ηθοποιός κέρδισε το βραβείο.",
-        "transcription": "ithopoiós",
-        "article": "ο/η",
-        "gender": "common",
-        "emoji": "🎭"
+        "definition": "Ένα πρόγραμμα για κινητό ή υπολογιστή.",
+        "example": "Κατέβασα μια εφαρμογή για τον καιρό.",
+        "transcription": "efarmogí",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "📱"
       },
       "B2": {
         "id": "el:poiotita:noun",
@@ -1961,15 +1961,15 @@
         "emoji": "🏫"
       },
       "B1": {
-        "id": "el:psema:noun",
-        "word": "ψέμα",
+        "id": "el:diktyo:noun",
+        "word": "δίκτυο",
         "pos": "noun",
-        "definition": "Μια δήλωση που δεν είναι αληθινή.",
-        "example": "Το ψέμα δεν βοηθάει ποτέ.",
-        "transcription": "pséma",
+        "definition": "Ένα σύστημα που συνδέει ανθρώπους ή συσκευές.",
+        "example": "Το δίκτυο του μετρό καλύπτει όλη την πόλη.",
+        "transcription": "díktyo",
         "article": "το",
         "gender": "neuter",
-        "emoji": "🤥"
+        "emoji": "🌐"
       },
       "B2": {
         "id": "el:viopoikilotita:noun",
@@ -2030,26 +2030,30 @@
         ]
       },
       "A2": {
-        "id": "el:anchost:noun",
-        "word": "άγχος",
+        "id": "el:xarakas:noun",
+        "word": "χάρακας",
         "pos": "noun",
-        "definition": "Ένα αίσθημα έντασης ή ανησυχίας.",
-        "example": "Το άγχος πριν από την εξέταση είναι φυσιολογικό.",
-        "transcription": "ánchos",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "😟"
+        "definition": "Εργαλείο για ίσιες γραμμές.",
+        "example": "Ο χάρακας είναι στο θρανίο.",
+        "transcription": "chárakas",
+        "article": "ο",
+        "gender": "masculine",
+        "emoji": "📏"
       },
       "B1": {
-        "id": "el:efarmogi:noun",
-        "word": "εφαρμογή",
+        "id": "el:dimosiografos:noun",
+        "word": "δημοσιογράφος",
         "pos": "noun",
-        "definition": "Ένα πρόγραμμα για κινητό ή υπολογιστή.",
-        "example": "Κατέβασα μια εφαρμογή για τον καιρό.",
-        "transcription": "efarmogí",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "📱"
+        "definition": "Επαγγελματίας ενημέρωσης που ερευνά γεγονότα, παίρνει συνεντεύξεις και συντάσσει άρθρα.",
+        "example": "Ο έγκριτος δημοσιογράφος διεξήγαγε αναλυτικό ρεπορτάζ για τις κοινωνικές εξελίξεις.",
+        "transcription": "dimosiográfos",
+        "article": "ο",
+        "gender": "masculine",
+        "emoji": "📰",
+        "derivatives": [
+          "δημοσιογραφία (noun)",
+          "δημοσιογραφικός (adjective)"
+        ]
       },
       "B2": {
         "id": "el:symvoulos:noun",
@@ -2102,26 +2106,26 @@
         "emoji": "⛵"
       },
       "A2": {
-        "id": "el:xarakas:noun",
-        "word": "χάρακας",
+        "id": "el:akoustika:noun",
+        "word": "ακουστικά",
         "pos": "noun",
-        "definition": "Εργαλείο για ίσιες γραμμές.",
-        "example": "Ο χάρακας είναι στο θρανίο.",
-        "transcription": "chárakas",
-        "article": "ο",
-        "gender": "masculine",
-        "emoji": "📏"
+        "definition": "Μικρά ηχεία για τα αυτιά.",
+        "example": "Ακούω μουσική με τα ακουστικά.",
+        "transcription": "akoustiká",
+        "article": "τα",
+        "gender": "neuter",
+        "emoji": "🎧"
       },
       "B1": {
-        "id": "el:diktyo:noun",
-        "word": "δίκτυο",
+        "id": "el:protasi:noun",
+        "word": "πρόταση",
         "pos": "noun",
-        "definition": "Ένα σύστημα που συνδέει ανθρώπους ή συσκευές.",
-        "example": "Το δίκτυο του μετρό καλύπτει όλη την πόλη.",
-        "transcription": "díktyo",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "🌐"
+        "definition": "Μια ιδέα ή σχέδιο που προτείνεται σε κάποιον.",
+        "example": "Η πρόταση για το ταξίδι είναι καλή.",
+        "transcription": "prótasi",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "💡"
       },
       "B2": {
         "id": "el:parakinisi:noun",
@@ -2176,30 +2180,26 @@
         "emoji": "👨‍✈️"
       },
       "A2": {
-        "id": "el:pliktrologio:noun",
-        "word": "πληκτρολόγιο",
+        "id": "el:aima:noun",
+        "word": "αίμα",
         "pos": "noun",
-        "definition": "Το σύνολο των πλήκτρων με τα οποία γράφουμε σε έναν υπολογιστή.",
-        "example": "Το πληκτρολόγιο είναι καινούριο.",
-        "transcription": "pliktrológio",
+        "definition": "Το κόκκινο υγρό που κυλάει στο σώμα.",
+        "example": "Ο γιατρός μου παίρνει αίμα.",
+        "transcription": "aíma",
         "article": "το",
         "gender": "neuter",
-        "emoji": "⌨️"
+        "emoji": "🩸"
       },
       "B1": {
-        "id": "el:dimosiografos:noun",
-        "word": "δημοσιογράφος",
+        "id": "el:diki:noun",
+        "word": "δίκη",
         "pos": "noun",
-        "definition": "Επαγγελματίας ενημέρωσης που ερευνά γεγονότα, παίρνει συνεντεύξεις και συντάσσει άρθρα.",
-        "example": "Ο έγκριτος δημοσιογράφος διεξήγαγε αναλυτικό ρεπορτάζ για τις κοινωνικές εξελίξεις.",
-        "transcription": "dimosiográfos",
-        "article": "ο",
-        "gender": "masculine",
-        "emoji": "📰",
-        "derivatives": [
-          "δημοσιογραφία (noun)",
-          "δημοσιογραφικός (adjective)"
-        ]
+        "definition": "Η διαδικασία εκδίκασης μιας υπόθεσης.",
+        "example": "Η δίκη άρχισε το πρωί.",
+        "transcription": "díki",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "⚖️"
       },
       "B2": {
         "id": "el:tolmi:noun",

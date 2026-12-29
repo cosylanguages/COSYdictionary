@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "A1",
-  "count": 559,
+  "count": 564,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1322,6 +1322,104 @@
       "tags": [
         "weather",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anipsia:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ανιψιά",
+        "emoji": "👧",
+        "definition": "Η κόρη του αδελφού ή της αδελφής.",
+        "example": "Η ανιψιά μου σπουδάζει ιατρική."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« ανιψιά » is feminine. Example: Η ανιψιά μου σπουδάζει ιατρική.",
+      "source": {
+        "entry": "el:anipsia:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B9%CF%88%CE%B9%CE%AC",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anipsios:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "ανιψιός",
+        "emoji": "🧒",
+        "definition": "Το παιδί του αδερφού ή της αδερφής.",
+        "example": "Ο ανιψιός μου είναι πέντε χρονών."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« ανιψιός » is masculine. Example: Ο ανιψιός μου είναι πέντε χρονών.",
+      "source": {
+        "entry": "el:anipsios:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B9%CF%88%CE%B9%CF%8C%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -5334,6 +5432,55 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:engonos:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "εγγονός",
+        "emoji": "👦",
+        "definition": "Το αρσενικό παιδί του γιου ή της κόρης.",
+        "example": "Ο εγγονός της μοιάζει πολύ."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« εγγονός » is masculine. Example: Ο εγγονός της μοιάζει πολύ.",
+      "source": {
+        "entry": "el:engonos:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%B3%CE%B3%CE%BF%CE%BD%CF%8C%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:epistoli:noun#gender",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -7280,6 +7427,55 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:geitonas:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "γείτονας",
+        "emoji": "👥",
+        "definition": "Το πρόσωπο που μένει δίπλα στο σπίτι μου.",
+        "example": "Ο γείτονας χαιρετά κάθε πρωί."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« γείτονας » is masculine. Example: Ο γείτονας χαιρετά κάθε πρωί.",
+      "source": {
+        "entry": "el:geitonas:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B5%CE%AF%CF%84%CE%BF%CE%BD%CE%B1%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "society",
+        "community"
       ]
     },
     {
@@ -23228,6 +23424,55 @@
       "tags": [
         "general",
         "abstract_concepts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:syngenis:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "συγγενής",
+        "emoji": "👪",
+        "definition": "Πρόσωπο που ανήκει στην ίδια οικογένεια.",
+        "example": "Ο συγγενής μας ήρθε από το εξωτερικό."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "common",
+      "explain": "« συγγενής » is common. Example: Ο συγγενής μας ήρθε από το εξωτερικό.",
+      "source": {
+        "entry": "el:syngenis:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%B3%CE%B3%CE%B5%CE%BD%CE%AE%CF%82",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
+      },
+      "tags": [
+        "family",
+        "general"
       ]
     },
     {

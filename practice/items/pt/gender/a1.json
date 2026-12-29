@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.gender",
   "level": "A1",
-  "count": 463,
+  "count": 468,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5424,6 +5424,52 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:coelho:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "coelho",
+        "emoji": "🐰",
+        "transcription": "/ˈkweʎu/",
+        "definition": "Um animal pequeno com orelhas compridas.",
+        "example": "O coelho come cenouras."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« coelho » is masculine. Example: O coelho come cenouras.",
+      "source": {
+        "entry": "pt:coelho:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=coelho",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },
@@ -16515,6 +16561,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:primo:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "primo",
+        "emoji": "👦",
+        "transcription": "/ˈpɾimu/",
+        "definition": "O filho de um tio ou de uma tia.",
+        "example": "O meu primo vive em Lisboa."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« primo » is masculine. Example: O meu primo vive em Lisboa.",
+      "source": {
+        "entry": "pt:primo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=primo",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:problema:noun#gender",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -18699,6 +18791,98 @@
       "tags": [
         "housing",
         "home_fixtures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:sobrinha:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "sobrinha",
+        "emoji": "👧",
+        "transcription": "/suˈβɾiɲɐ/",
+        "definition": "A filha de um irmão ou de uma irmã.",
+        "example": "A minha sobrinha vai à escola."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« sobrinha » is feminine. Example: A minha sobrinha vai à escola.",
+      "source": {
+        "entry": "pt:sobrinha:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=sobrinha",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:sobrinho:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "sobrinho",
+        "emoji": "👦",
+        "transcription": "/suˈβɾiɲu/",
+        "definition": "O filho de um irmão ou de uma irmã.",
+        "example": "O meu sobrinho tem cinco anos."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« sobrinho » is masculine. Example: O meu sobrinho tem cinco anos.",
+      "source": {
+        "entry": "pt:sobrinho:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=sobrinho",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -21024,6 +21208,52 @@
       "tags": [
         "food",
         "drinks"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:vizinho:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "vizinho",
+        "emoji": "👥",
+        "transcription": "/viˈziɲu/",
+        "definition": "A pessoa que mora perto, no mesmo prédio ou na casa ao lado.",
+        "example": "O meu vizinho ajuda-me com as plantas."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« vizinho » is masculine. Example: O meu vizinho ajuda-me com as plantas.",
+      "source": {
+        "entry": "pt:vizinho:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=vizinho",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "housing",
+        "daily_life"
       ]
     },
     {

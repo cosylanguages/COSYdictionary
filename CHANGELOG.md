@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Family and People decks added in fr, es, it, de, pt, ru, el; missing nouns created and existing ones moved to A1.
+
 - Study Sets: added Family and People decks to the A1 menu (English first).
 - Study Sets: added an A1 topic menu (Personal information, Numbers, Colours) pointing at existing decks. No entries changed.
 

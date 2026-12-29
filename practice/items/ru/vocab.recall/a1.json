@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1279,
+  "count": 1290,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1165,6 +1165,33 @@
       "tags": [
         "descriptors",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:bliznets:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Один из двух детей, родившихся в один день."
+      },
+      "answer": "близнец",
+      "explain": "« близнец » means: Один из двух детей, родившихся в один день. Example: Он мой близнец.",
+      "source": {
+        "entry": "ru:bliznets:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D0%BB%D0%B8%D0%B7%D0%BD%D0%B5%D1%86"
+      },
+      "tags": [
+        "family",
+        "immediate_family"
       ]
     },
     {
@@ -5107,6 +5134,60 @@
       "tags": [
         "actions",
         "physical_movement"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:dvoyurodnaya-sestra:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Дочь дяди или тёти."
+      },
+      "answer": "двоюродная сестра",
+      "explain": "« двоюродная сестра » means: Дочь дяди или тёти. Example: Моя двоюродная сестра врач.",
+      "source": {
+        "entry": "ru:dvoyurodnaya-sestra:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B2%D0%BE%D1%8E%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D1%81%D0%B5%D1%81%D1%82%D1%80%D0%B0"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:dvoyurodnyi-brat:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Сын дяди или тёти."
+      },
+      "answer": "двоюродный брат",
+      "explain": "« двоюродный брат » means: Сын дяди или тёти. Example: Мой двоюродный брат студент.",
+      "source": {
+        "entry": "ru:dvoyurodnyi-brat:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B4%D0%B2%D0%BE%D1%8E%D1%80%D0%BE%D0%B4%D0%BD%D1%8B%D0%B9%20%D0%B1%D1%80%D0%B0%D1%82"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -10777,6 +10858,33 @@
       "tags": [
         "descriptors",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:malysh:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Очень маленький ребёнок."
+      },
+      "answer": "малыш",
+      "explain": "« малыш » means: Очень маленький ребёнок. Example: Малыш спит.",
+      "source": {
+        "entry": "ru:malysh:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BC%D0%B0%D0%BB%D1%8B%D1%88"
+      },
+      "tags": [
+        "family",
+        "immediate_family"
       ]
     },
     {
@@ -17099,6 +17207,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:plemyannik:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Сын брата или сестры."
+      },
+      "answer": "племянник",
+      "explain": "« племянник » means: Сын брата или сестры. Example: Наш племянник играет.",
+      "source": {
+        "entry": "ru:plemyannik:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BB%D0%B5%D0%BC%D1%8F%D0%BD%D0%BD%D0%B8%D0%BA"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:plemyannitsa:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Дочь брата или сестры."
+      },
+      "answer": "племянница",
+      "explain": "« племянница » means: Дочь брата или сестры. Example: Моя племянница поёт.",
+      "source": {
+        "entry": "ru:plemyannitsa:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BB%D0%B5%D0%BC%D1%8F%D0%BD%D0%BD%D0%B8%D1%86%D0%B0"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:plita:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -17662,6 +17824,33 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:podrostok:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Человек от тринадцати до восемнадцати лет."
+      },
+      "answer": "подросток",
+      "explain": "« подросток » means: Человек от тринадцати до восемнадцати лет. Example: Её сын уже подросток.",
+      "source": {
+        "entry": "ru:podrostok:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D0%BE%D0%B4%D1%80%D0%BE%D1%81%D1%82%D0%BE%D0%BA"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -22765,6 +22954,33 @@
       "tags": [
         "communication",
         "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:rodstvennik:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Человек из вашей семьи."
+      },
+      "answer": "родственник",
+      "explain": "« родственник » means: Человек из вашей семьи. Example: Это мой родственник.",
+      "source": {
+        "entry": "ru:rodstvennik:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%80%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -31139,6 +31355,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:vnuchka:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Девочка у вашего сына или дочери."
+      },
+      "answer": "внучка",
+      "explain": "« внучка » means: Девочка у вашего сына или дочери. Example: Моя внучка дома.",
+      "source": {
+        "entry": "ru:vnuchka:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BD%D1%83%D1%87%D0%BA%D0%B0"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vnuk:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Мальчик у вашего сына или дочери."
+      },
+      "answer": "внук",
+      "explain": "« внук » means: Мальчик у вашего сына или дочери. Example: Её внук ходит в школу.",
+      "source": {
+        "entry": "ru:vnuk:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%BD%D1%83%D0%BA"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:voda:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -32782,6 +33052,33 @@
       "tags": [
         "general",
         "miscellaneous"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:vzroslyi:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Человек, который уже не ребёнок."
+      },
+      "answer": "взрослый",
+      "explain": "« взрослый » means: Человек, который уже не ребёнок. Example: Один взрослый и двое детей.",
+      "source": {
+        "entry": "ru:vzroslyi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B2%D0%B7%D1%80%D0%BE%D1%81%D0%BB%D1%8B%D0%B9"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {

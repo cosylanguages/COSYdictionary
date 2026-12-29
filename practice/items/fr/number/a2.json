@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A2",
-  "count": 774,
+  "count": 770,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -18409,53 +18409,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:jumeau:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "jumeau",
-        "transcription": "/ʒy.mo/",
-        "definition": "Enfant né d'une même grossesse qu'un autre."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« jumeau » has a singular and a plural: « jumeaux ». Example: Mon frère jumeau me ressemble beaucoup.",
-      "source": {
-        "entry": "fr:jumeau:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=jumeau"
-      },
-      "tags": [
-        "Famille & Proches",
-        "Famille proche"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "fr:jumelle:noun#number",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -22602,100 +22555,6 @@
       "tags": [
         "Corps",
         "Parties du corps"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:neveu:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "neveu",
-        "transcription": "/nə.vø/",
-        "definition": "Fils du frère ou de la sœur."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« neveu » has a singular and a plural: « neveux ». Example: Mon neveu a six ans.",
-      "source": {
-        "entry": "fr:neveu:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=neveu"
-      },
-      "tags": [
-        "Famille & Proches",
-        "Famille élargie"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:niece:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "nièce",
-        "transcription": "/njɛs/",
-        "definition": "Fille du frère ou de la sœur."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« nièce » has a singular and a plural: « nièces ». Example: Ma nièce vient nous voir ce week-end.",
-      "source": {
-        "entry": "fr:niece:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=ni%C3%A8ce"
-      },
-      "tags": [
-        "Famille & Proches",
-        "Famille élargie"
       ]
     },
     {
@@ -36170,53 +36029,6 @@
       "tags": [
         "Logement & Maison",
         "Meubles"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:voisin:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "voisin",
-        "transcription": "/vwa.zɛ̃/",
-        "definition": "Une personne qui habite près de chez soi."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« voisin » has a singular and a plural: « voisins ». Example: Mon voisin m'a prêté sa perceuse.",
-      "source": {
-        "entry": "fr:voisin:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/society.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=voisin"
-      },
-      "tags": [
-        "Société & Politique",
-        "Communauté"
       ]
     },
     {

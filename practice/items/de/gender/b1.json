@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "B1",
-  "count": 206,
+  "count": 205,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -8717,51 +8717,6 @@
       "tags": [
         "work",
         "office_business"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:verwandte:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "B1",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "Verwandte",
-        "transcription": "/fɛɐ̯ˈvantə/",
-        "definition": "Eine weibliche Person, die zur Familie gehört.",
-        "example": "Meine Verwandte wohnt in Hamburg."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "neuter",
-          "label": "Neuter"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« Verwandte » is feminine. Example: Meine Verwandte wohnt in Hamburg.",
-      "source": {
-        "entry": "de:verwandte:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/b1/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Verwandte",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
-      },
-      "tags": [
-        "family",
-        "extended_family"
       ]
     },
     {

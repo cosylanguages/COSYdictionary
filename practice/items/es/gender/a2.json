@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.gender",
   "level": "A2",
-  "count": 937,
+  "count": 929,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -9606,52 +9606,6 @@
       },
       "tags": [
         "nature",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "es:conejo:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "conejo",
-        "emoji": "🐰",
-        "transcription": "/koˈnexo/",
-        "definition": "Un animal pequeño con orejas largas.",
-        "example": "El conejo come zanahorias."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« conejo » is masculine. Example: El conejo come zanahorias.",
-      "source": {
-        "entry": "es:conejo:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/animals.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=conejo",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "animals",
         "general"
       ]
     },
@@ -26369,52 +26323,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:nieto:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "nieto",
-        "emoji": "👦",
-        "transcription": "/ˈnjeto/",
-        "definition": "El hijo del hijo.",
-        "example": "El nieto es pequeño."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« nieto » is masculine. Example: El nieto es pequeño.",
-      "source": {
-        "entry": "es:nieto:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=nieto",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "family",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "es:nieve:noun#gender",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -28020,52 +27928,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:pareja:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "pareja",
-        "emoji": "💑",
-        "transcription": "/paˈɾexa/",
-        "definition": "Dos personas unidas por una relación.",
-        "example": "Mi pareja cocina muy bien."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« pareja » is feminine (la pareja). Example: Mi pareja cocina muy bien.",
-      "source": {
-        "entry": "es:pareja:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=pareja",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "family",
-        "relationships"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "es:parentesco:noun#gender",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -28103,52 +27965,6 @@
       },
       "links": {
         "entry": "vocabulary/es/index.html?word=parentesco",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "family",
-        "extended_family"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "es:pariente:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "pariente",
-        "emoji": "👪",
-        "transcription": "/paˈɾjente/",
-        "definition": "Persona de la misma familia.",
-        "example": "Un pariente vino de visita."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "common",
-      "explain": "« pariente » is common. Example: Un pariente vino de visita.",
-      "source": {
-        "entry": "es:pariente:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=pariente",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
       },
       "tags": [
@@ -31095,52 +30911,6 @@
       "tags": [
         "health",
         "medical_care"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "es:primo:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "primo",
-        "emoji": "👦",
-        "transcription": "/ˈpɾimo/",
-        "definition": "El hijo de un tío o de una tía.",
-        "example": "Mi primo vive en Sevilla."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« primo » is masculine. Example: Mi primo vive en Sevilla.",
-      "source": {
-        "entry": "es:primo:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=primo",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "family",
-        "extended_family"
       ]
     },
     {
@@ -36886,98 +36656,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "es:sobrina:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "sobrina",
-        "emoji": "👧",
-        "transcription": "/soˈβɾina/",
-        "definition": "La hija de un hermano o de una hermana.",
-        "example": "Mi sobrina va al colegio."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« sobrina » is feminine (la sobrina). Example: Mi sobrina va al colegio.",
-      "source": {
-        "entry": "es:sobrina:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=sobrina",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "family",
-        "extended_family"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "es:sobrino:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "sobrino",
-        "emoji": "👦",
-        "transcription": "/soˈβɾino/",
-        "definition": "El hijo de un hermano o de una hermana.",
-        "example": "Mi sobrino tiene cinco años."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« sobrino » is masculine. Example: Mi sobrino tiene cinco años.",
-      "source": {
-        "entry": "es:sobrino:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=sobrino",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "family",
-        "extended_family"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "es:socio:noun#gender",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -39132,52 +38810,6 @@
       },
       "tags": [
         "nature",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "es:tio:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "es",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "tío",
-        "emoji": "👨",
-        "transcription": "/ˈtio/",
-        "definition": "El hermano del padre o de la madre.",
-        "example": "El tío es simpático."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« tío » is masculine. Example: El tío es simpático.",
-      "source": {
-        "entry": "es:tio:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/es/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/es/index.html?word=t%C3%ADo",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/es/genre/"
-      },
-      "tags": [
-        "family",
         "general"
       ]
     },

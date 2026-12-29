@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A2",
-  "count": 458,
+  "count": 456,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -98,53 +98,6 @@
       },
       "tags": [
         "communication",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:adulto:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "adulto",
-        "transcription": "/aˈdul.to/",
-        "definition": "Persona che ha raggiunto la maturità."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« adulto » has a singular and a plural: « adulti ». Example: L'adulto accompagnava il bambino.",
-      "source": {
-        "entry": "it:adulto:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/a2/general.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=adulto"
-      },
-      "tags": [
-        "society",
         "general"
       ]
     },
@@ -9583,54 +9536,6 @@
       "tags": [
         "housing",
         "home_fixtures"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:gemello:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "gemello",
-        "emoji": "👬",
-        "transcription": "/dʒe.ˈmɛl.lo/",
-        "definition": "Uno dei due fratelli nati nello stesso parto."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« gemello » has a singular and a plural: « gemelli ». Example: I gemelli vanno a scuola insieme.",
-      "source": {
-        "entry": "it:gemello:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=gemello"
-      },
-      "tags": [
-        "family",
-        "general"
       ]
     },
     {

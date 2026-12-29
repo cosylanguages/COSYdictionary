@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A2",
-  "count": 1021,
+  "count": 1016,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7688,54 +7688,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "de:cousin:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "Cousin",
-        "emoji": "👦",
-        "transcription": "/kuˈzɛ̃ː/",
-        "definition": "Der Sohn von Onkel oder Tante."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« Cousin » has a singular and a plural: « Cousins ». Example: Mein Cousin wohnt in Berlin.",
-      "source": {
-        "entry": "de:cousin:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Cousin"
-      },
-      "tags": [
-        "family",
-        "extended_family"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "de:dach:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -9631,54 +9583,6 @@
       "tags": [
         "health",
         "body_parts"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:enkel:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "Enkel",
-        "emoji": "👦",
-        "transcription": "/ˈɛŋkl̩/",
-        "definition": "Das Kind vom Sohn oder von der Tochter."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "invariable",
-      "explain": "« Enkel » has the same form in the singular and the plural. Example: Der Enkel ist klein.",
-      "source": {
-        "entry": "de:enkel:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Enkel"
-      },
-      "tags": [
-        "family",
-        "general"
       ]
     },
     {
@@ -19493,54 +19397,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "de:kaninchen:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "Kaninchen",
-        "emoji": "🐰",
-        "transcription": "/kaˈniːnçən/",
-        "definition": "Ein kleines Tier mit langen Ohren."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "invariable",
-      "explain": "« Kaninchen » has the same form in the singular and the plural. Example: Das Kaninchen frisst Karotten.",
-      "source": {
-        "entry": "de:kaninchen:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/animals.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Kaninchen"
-      },
-      "tags": [
-        "animals",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "de:kantine:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -27557,54 +27413,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "de:neffe:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "Neffe",
-        "emoji": "👦",
-        "transcription": "/ˈnɛfə/",
-        "definition": "Der Sohn von Bruder oder Schwester."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« Neffe » has a singular and a plural: « Neffen ». Example: Mein Neffe ist fünf Jahre alt.",
-      "source": {
-        "entry": "de:neffe:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Neffe"
-      },
-      "tags": [
-        "family",
-        "extended_family"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "de:neid:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -27696,54 +27504,6 @@
       "tags": [
         "emotions",
         "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:nichte:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "Nichte",
-        "emoji": "👧",
-        "transcription": "/ˈnɪçtə/",
-        "definition": "Die Tochter von Bruder oder Schwester."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« Nichte » has a singular and a plural: « Nichten ». Example: Meine Nichte geht schon zur Schule.",
-      "source": {
-        "entry": "de:nichte:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Nichte"
-      },
-      "tags": [
-        "family",
-        "extended_family"
       ]
     },
     {

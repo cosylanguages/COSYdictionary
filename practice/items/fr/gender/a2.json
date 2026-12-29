@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A2",
-  "count": 774,
+  "count": 770,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -17631,51 +17631,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:jumeau:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "jumeau",
-        "transcription": "/ʒy.mo/",
-        "definition": "Enfant né d'une même grossesse qu'un autre.",
-        "example": "Mon frère jumeau me ressemble beaucoup."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« jumeau » is masculine (le jumeau). Example: Mon frère jumeau me ressemble beaucoup.",
-      "source": {
-        "entry": "fr:jumeau:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=jumeau",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
-      },
-      "tags": [
-        "Famille & Proches",
-        "Famille proche"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "fr:jumelle:noun#gender",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -21646,96 +21601,6 @@
       "tags": [
         "Corps",
         "Parties du corps"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:neveu:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "neveu",
-        "transcription": "/nə.vø/",
-        "definition": "Fils du frère ou de la sœur.",
-        "example": "Mon neveu a six ans."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« neveu » is masculine (le neveu). Example: Mon neveu a six ans.",
-      "source": {
-        "entry": "fr:neveu:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=neveu",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
-      },
-      "tags": [
-        "Famille & Proches",
-        "Famille élargie"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:niece:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "nièce",
-        "transcription": "/njɛs/",
-        "definition": "Fille du frère ou de la sœur.",
-        "example": "Ma nièce vient nous voir ce week-end."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« nièce » is feminine (la nièce). Example: Ma nièce vient nous voir ce week-end.",
-      "source": {
-        "entry": "fr:niece:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=ni%C3%A8ce",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
-      },
-      "tags": [
-        "Famille & Proches",
-        "Famille élargie"
       ]
     },
     {
@@ -34640,51 +34505,6 @@
       "tags": [
         "Logement & Maison",
         "Meubles"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:voisin:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "voisin",
-        "transcription": "/vwa.zɛ̃/",
-        "definition": "Une personne qui habite près de chez soi.",
-        "example": "Mon voisin m'a prêté sa perceuse."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« voisin » is masculine (le voisin). Example: Mon voisin m'a prêté sa perceuse.",
-      "source": {
-        "entry": "fr:voisin:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/society.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=voisin",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
-      },
-      "tags": [
-        "Société & Politique",
-        "Communauté"
       ]
     },
     {

@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.gender",
   "level": "B1",
-  "count": 260,
+  "count": 257,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -488,55 +488,6 @@
       "tags": [
         "work",
         "office_business"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:anipsia:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "B1",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "ανιψιά",
-        "emoji": "👧",
-        "definition": "Η κόρη του αδελφού ή της αδελφής.",
-        "example": "Η ανιψιά μου σπουδάζει ιατρική."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "neuter",
-          "label": "Neuter"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« ανιψιά » is feminine. Example: Η ανιψιά μου σπουδάζει ιατρική.",
-      "source": {
-        "entry": "el:anipsia:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/b1/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B9%CF%88%CE%B9%CE%AC",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
-      },
-      "tags": [
-        "family",
-        "general"
       ]
     },
     {
@@ -3843,55 +3794,6 @@
       },
       "tags": [
         "environment",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:engonos:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "B1",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "εγγονός",
-        "emoji": "👦",
-        "definition": "Το αρσενικό παιδί του γιου ή της κόρης.",
-        "example": "Ο εγγονός της μοιάζει πολύ."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "neuter",
-          "label": "Neuter"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« εγγονός » is masculine. Example: Ο εγγονός της μοιάζει πολύ.",
-      "source": {
-        "entry": "el:engonos:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/b1/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%B3%CE%B3%CE%BF%CE%BD%CF%8C%CF%82",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
-      },
-      "tags": [
-        "family",
         "general"
       ]
     },
@@ -11280,55 +11182,6 @@
       },
       "tags": [
         "politics",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:syngenis:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "B1",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "συγγενής",
-        "emoji": "👪",
-        "definition": "Πρόσωπο που ανήκει στην ίδια οικογένεια.",
-        "example": "Ο συγγενής μας ήρθε από το εξωτερικό."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "neuter",
-          "label": "Neuter"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "common",
-      "explain": "« συγγενής » is common. Example: Ο συγγενής μας ήρθε από το εξωτερικό.",
-      "source": {
-        "entry": "el:syngenis:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/b1/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%B3%CE%B3%CE%B5%CE%BD%CE%AE%CF%82",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/el/genre/"
-      },
-      "tags": [
-        "family",
         "general"
       ]
     },

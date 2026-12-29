@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1272,
+  "count": 1283,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1543,6 +1543,60 @@
       "tags": [
         "actions",
         "daily_routines"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anipsia:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Η κόρη του αδελφού ή της αδελφής."
+      },
+      "answer": "ανιψιά",
+      "explain": "« ανιψιά » means: Η κόρη του αδελφού ή της αδελφής. Example: Η ανιψιά μου σπουδάζει ιατρική.",
+      "source": {
+        "entry": "el:anipsia:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B9%CF%88%CE%B9%CE%AC"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anipsios:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Το παιδί του αδερφού ή της αδερφής."
+      },
+      "answer": "ανιψιός",
+      "explain": "« ανιψιός » means: Το παιδί του αδερφού ή της αδερφής. Example: Ο ανιψιός μου είναι πέντε χρονών.",
+      "source": {
+        "entry": "el:anipsios:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B9%CF%88%CE%B9%CF%8C%CF%82"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -6164,6 +6218,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:didymos:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ένα από δύο παιδιά που γεννήθηκαν την ίδια μέρα."
+      },
+      "answer": "δίδυμος",
+      "explain": "« δίδυμος » means: Ένα από δύο παιδιά που γεννήθηκαν την ίδια μέρα. Example: Ο αδελφός μου είναι δίδυμος.",
+      "source": {
+        "entry": "el:didymos:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%AF%CE%B4%CF%85%CE%BC%CE%BF%CF%82"
+      },
+      "tags": [
+        "family",
+        "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:diefthynsi-email:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -7078,6 +7159,33 @@
       "tags": [
         "communication",
         "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:efivos:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Άνθρωπος από δεκατριών έως δεκαοκτώ χρονών."
+      },
+      "answer": "έφηβος",
+      "explain": "« έφηβος » means: Άνθρωπος από δεκατριών έως δεκαοκτώ χρονών. Example: Ο γιος της είναι έφηβος.",
+      "source": {
+        "entry": "el:efivos:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AD%CF%86%CE%B7%CE%B2%CE%BF%CF%82"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -8725,6 +8833,87 @@
       "tags": [
         "descriptors",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:engoni-person:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Το κορίτσι του γιου ή της κόρης σας."
+      },
+      "answer": "εγγονή",
+      "explain": "« εγγονή » means: Το κορίτσι του γιου ή της κόρης σας. Example: Η εγγονή μου πάει σχολείο.",
+      "source": {
+        "entry": "el:engoni-person:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%B3%CE%B3%CE%BF%CE%BD%CE%AE"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:engonos:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Το αρσενικό παιδί του γιου ή της κόρης."
+      },
+      "answer": "εγγονός",
+      "explain": "« εγγονός » means: Το αρσενικό παιδί του γιου ή της κόρης. Example: Ο εγγονός της μοιάζει πολύ.",
+      "source": {
+        "entry": "el:engonos:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%B3%CE%B3%CE%BF%CE%BD%CF%8C%CF%82"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:enilikas:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Άνθρωπος που δεν είναι πια παιδί."
+      },
+      "answer": "ενήλικας",
+      "explain": "« ενήλικας » means: Άνθρωπος που δεν είναι πια παιδί. Example: Ένας ενήλικας πληρώνει δέκα ευρώ.",
+      "source": {
+        "entry": "el:enilikas:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BD%CE%AE%CE%BB%CE%B9%CE%BA%CE%B1%CF%82"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -11830,6 +12019,33 @@
       "tags": [
         "communication",
         "social_expressions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:geitonas:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Το πρόσωπο που μένει δίπλα στο σπίτι μου."
+      },
+      "answer": "γείτονας",
+      "explain": "« γείτονας » means: Το πρόσωπο που μένει δίπλα στο σπίτι μου. Example: Ο γείτονας χαιρετά κάθε πρωί.",
+      "source": {
+        "entry": "el:geitonas:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B3%CE%B5%CE%AF%CF%84%CE%BF%CE%BD%CE%B1%CF%82"
+      },
+      "tags": [
+        "society",
+        "community"
       ]
     },
     {
@@ -29978,6 +30194,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:syngenis:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Πρόσωπο που ανήκει στην ίδια οικογένεια."
+      },
+      "answer": "συγγενής",
+      "explain": "« συγγενής » means: Πρόσωπο που ανήκει στην ίδια οικογένεια. Example: Ο συγγενής μας ήρθε από το εξωτερικό.",
+      "source": {
+        "entry": "el:syngenis:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%B3%CE%B3%CE%B5%CE%BD%CE%AE%CF%82"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:synisto:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -30082,6 +30325,33 @@
       "tags": [
         "weather",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:syntrofos:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ο άνθρωπος με τον οποίο μοιράζεστε τη ζωή σας."
+      },
+      "answer": "σύντροφος",
+      "explain": "« σύντροφος » means: Ο άνθρωπος με τον οποίο μοιράζεστε τη ζωή σας. Example: Ο σύντροφος της μαγειρεύει.",
+      "source": {
+        "entry": "el:syntrofos:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%8D%CE%BD%CF%84%CF%81%CE%BF%CF%86%CE%BF%CF%82"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -33376,6 +33646,33 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:xadelfi:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Η κόρη του θείου ή της θείας."
+      },
+      "answer": "ξαδέλφη",
+      "explain": "« ξαδέλφη » means: Η κόρη του θείου ή της θείας. Example: Η ξαδέλφη μου μένει στην Αθήνα.",
+      "source": {
+        "entry": "el:xadelfi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BE%CE%B1%CE%B4%CE%AD%CE%BB%CF%86%CE%B7"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {

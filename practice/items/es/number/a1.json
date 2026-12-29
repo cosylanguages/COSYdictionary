@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "A1",
-  "count": 473,
+  "count": 481,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5083,6 +5083,54 @@
       },
       "tags": [
         "arts",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:conejo:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "conejo",
+        "emoji": "🐰",
+        "transcription": "/koˈnexo/",
+        "definition": "Un animal pequeño con orejas largas."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« conejo » has a singular and a plural: « conejos ». Example: El conejo come zanahorias.",
+      "source": {
+        "entry": "es:conejo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=conejo"
+      },
+      "tags": [
+        "animals",
         "general"
       ]
     },
@@ -14439,6 +14487,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:nieto:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "nieto",
+        "emoji": "👦",
+        "transcription": "/ˈnjeto/",
+        "definition": "El hijo del hijo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« nieto » has a singular and a plural: « nietos ». Example: El nieto es pequeño.",
+      "source": {
+        "entry": "es:nieto:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=nieto"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:nina:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -16161,6 +16257,102 @@
       "tags": [
         "housing",
         "rooms_spaces"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:pareja:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "pareja",
+        "emoji": "💑",
+        "transcription": "/paˈɾexa/",
+        "definition": "Dos personas unidas por una relación."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« pareja » has a singular and a plural: « parejas ». Example: Mi pareja cocina muy bien.",
+      "source": {
+        "entry": "es:pareja:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=pareja"
+      },
+      "tags": [
+        "family",
+        "relationships"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:pariente:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "pariente",
+        "emoji": "👪",
+        "transcription": "/paˈɾjente/",
+        "definition": "Persona de la misma familia."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« pariente » has a singular and a plural: « parientes ». Example: Un pariente vino de visita.",
+      "source": {
+        "entry": "es:pariente:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=pariente"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -18037,6 +18229,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:primo:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "primo",
+        "emoji": "👦",
+        "transcription": "/ˈpɾimo/",
+        "definition": "El hijo de un tío o de una tía."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« primo » has a singular and a plural: « primos ». Example: Mi primo vive en Sevilla.",
+      "source": {
+        "entry": "es:primo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=primo"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:problema:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -19811,6 +20051,102 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:sobrina:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sobrina",
+        "emoji": "👧",
+        "transcription": "/soˈβɾina/",
+        "definition": "La hija de un hermano o de una hermana."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sobrina » has a singular and a plural: « sobrinas ». Example: Mi sobrina va al colegio.",
+      "source": {
+        "entry": "es:sobrina:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=sobrina"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:sobrino:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sobrino",
+        "emoji": "👦",
+        "transcription": "/soˈβɾino/",
+        "definition": "El hijo de un hermano o de una hermana."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sobrino » has a singular and a plural: « sobrinos ». Example: Mi sobrino tiene cinco años.",
+      "source": {
+        "entry": "es:sobrino:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=sobrino"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:sofa:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -21198,6 +21534,54 @@
       "tags": [
         "housing",
         "home_fixtures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:tio:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "tío",
+        "emoji": "👨",
+        "transcription": "/ˈtio/",
+        "definition": "El hermano del padre o de la madre."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« tío » has a singular and a plural: « tíos ». Example: El tío es simpático.",
+      "source": {
+        "entry": "es:tio:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=t%C3%ADo"
+      },
+      "tags": [
+        "family",
+        "general"
       ]
     },
     {

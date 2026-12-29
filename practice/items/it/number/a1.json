@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 680,
+  "count": 683,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -195,6 +195,53 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:adulto:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "adulto",
+        "transcription": "/aˈdul.to/",
+        "definition": "Persona che ha raggiunto la maturità."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« adulto » has a singular and a plural: « adulti ». Example: L'adulto accompagnava il bambino.",
+      "source": {
+        "entry": "it:adulto:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=adulto"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -12354,6 +12401,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:gemello:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "gemello",
+        "emoji": "👬",
+        "transcription": "/dʒe.ˈmɛl.lo/",
+        "definition": "Uno dei due fratelli nati nello stesso parto."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« gemello » has a singular and a plural: « gemelli ». Example: I gemelli vanno a scuola insieme.",
+      "source": {
+        "entry": "it:gemello:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=gemello"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:genitore:noun#number",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -20878,6 +20973,54 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:partner:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "partner",
+        "emoji": "👩‍❤️‍👨",
+        "transcription": "/ˈpart.ner/",
+        "definition": "La persona con cui si condivide la vita sentimentale."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« partner » has the same form in the singular and the plural. Example: Parlo sempre di tutto con il mio partner.",
+      "source": {
+        "entry": "it:partner:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=partner"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {

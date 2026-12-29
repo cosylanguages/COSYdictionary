@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.number",
   "level": "A1",
-  "count": 475,
+  "count": 480,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5710,6 +5710,54 @@
       "tags": [
         "communication",
         "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:coelho:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "coelho",
+        "emoji": "🐰",
+        "transcription": "/ˈkweʎu/",
+        "definition": "Um animal pequeno com orelhas compridas."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« coelho » has a singular and a plural: « coelhos ». Example: O coelho come cenouras.",
+      "source": {
+        "entry": "pt:coelho:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=coelho"
+      },
+      "tags": [
+        "animals",
+        "general"
       ]
     },
     {
@@ -17662,6 +17710,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:primo:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "primo",
+        "emoji": "👦",
+        "transcription": "/ˈpɾimu/",
+        "definition": "O filho de um tio ou de uma tia."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« primo » has a singular and a plural: « primos ». Example: O meu primo vive em Lisboa.",
+      "source": {
+        "entry": "pt:primo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=primo"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:problema:noun#number",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -20083,6 +20179,102 @@
       "tags": [
         "communication",
         "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:sobrinha:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sobrinha",
+        "emoji": "👧",
+        "transcription": "/suˈβɾiɲɐ/",
+        "definition": "A filha de um irmão ou de uma irmã."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sobrinha » has a singular and a plural: « sobrinhas ». Example: A minha sobrinha vai à escola.",
+      "source": {
+        "entry": "pt:sobrinha:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=sobrinha"
+      },
+      "tags": [
+        "family",
+        "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:sobrinho:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sobrinho",
+        "emoji": "👦",
+        "transcription": "/suˈβɾiɲu/",
+        "definition": "O filho de um irmão ou de uma irmã."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sobrinho » has a singular and a plural: « sobrinhos ». Example: O meu sobrinho tem cinco anos.",
+      "source": {
+        "entry": "pt:sobrinho:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=sobrinho"
+      },
+      "tags": [
+        "family",
+        "extended_family"
       ]
     },
     {
@@ -22510,6 +22702,54 @@
       "tags": [
         "food",
         "drinks"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:vizinho:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "vizinho",
+        "emoji": "👥",
+        "transcription": "/viˈziɲu/",
+        "definition": "A pessoa que mora perto, no mesmo prédio ou na casa ao lado."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« vizinho » has a singular and a plural: « vizinhos ». Example: O meu vizinho ajuda-me com as plantas.",
+      "source": {
+        "entry": "pt:vizinho:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=vizinho"
+      },
+      "tags": [
+        "housing",
+        "daily_life"
       ]
     },
     {

@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A1",
-  "count": 673,
+  "count": 676,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -187,6 +187,51 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:adulto:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "adulto",
+        "transcription": "/aˈdul.to/",
+        "definition": "Persona che ha raggiunto la maturità.",
+        "example": "L'adulto accompagnava il bambino."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« adulto » is masculine (l'adulto). Example: L'adulto accompagnava il bambino.",
+      "source": {
+        "entry": "it:adulto:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=adulto",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "society",
         "general"
       ]
     },
@@ -11658,6 +11703,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:gemello:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "gemello",
+        "emoji": "👬",
+        "transcription": "/dʒe.ˈmɛl.lo/",
+        "definition": "Uno dei due fratelli nati nello stesso parto.",
+        "example": "I gemelli vanno a scuola insieme."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« gemello » is masculine. Example: I gemelli vanno a scuola insieme.",
+      "source": {
+        "entry": "it:gemello:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=gemello",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "family",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:genitore:noun#gender",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -19736,6 +19827,52 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:partner:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "partner",
+        "emoji": "👩‍❤️‍👨",
+        "transcription": "/ˈpart.ner/",
+        "definition": "La persona con cui si condivide la vita sentimentale.",
+        "example": "Parlo sempre di tutto con il mio partner."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« partner » is masculine. Example: Parlo sempre di tutto con il mio partner.",
+      "source": {
+        "entry": "it:partner:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/family.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=partner",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "family",
+        "relationships"
       ]
     },
     {

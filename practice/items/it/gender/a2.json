@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A2",
-  "count": 458,
+  "count": 456,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -94,51 +94,6 @@
       },
       "tags": [
         "communication",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:adulto:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "adulto",
-        "transcription": "/aˈdul.to/",
-        "definition": "Persona che ha raggiunto la maturità.",
-        "example": "L'adulto accompagnava il bambino."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« adulto » is masculine (l'adulto). Example: L'adulto accompagnava il bambino.",
-      "source": {
-        "entry": "it:adulto:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/a2/general.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=adulto",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
-      },
-      "tags": [
-        "society",
         "general"
       ]
     },
@@ -9181,52 +9136,6 @@
       "tags": [
         "housing",
         "home_fixtures"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:gemello:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "gemello",
-        "emoji": "👬",
-        "transcription": "/dʒe.ˈmɛl.lo/",
-        "definition": "Uno dei due fratelli nati nello stesso parto.",
-        "example": "I gemelli vanno a scuola insieme."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« gemello » is masculine. Example: I gemelli vanno a scuola insieme.",
-      "source": {
-        "entry": "it:gemello:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/a2/family.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=gemello",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
-      },
-      "tags": [
-        "family",
-        "general"
       ]
     },
     {
