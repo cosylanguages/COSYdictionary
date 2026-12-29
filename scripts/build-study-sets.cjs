@@ -65,7 +65,7 @@ const CATEGORIES = [
     ],
     groups: [
       { id: 'numbers:math', label: 'Mathematics', subThemes: ['general'] },
-      { id: 'numbers:ordinal', label: 'Ordinal numbers', subThemes: ['ordinal_numbers'], maxValue: 10, uniqueValues: true, level: 'A2' }
+      { id: 'numbers:ordinal', label: 'Ordinal numbers', subThemes: ['ordinal_numbers'], maxValue: 10, uniqueValues: true, level: 'A1' }
     ],
     catchAll: { id: 'numbers:all', label: 'All numbers' }
   }

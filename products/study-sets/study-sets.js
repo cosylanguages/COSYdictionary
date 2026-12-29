@@ -1169,16 +1169,16 @@
      reviewed row fall back to English. */
   var SET_NAMES = { 'numbers:math': 'math', 'numbers:all': 'allNumbers', 'numbers:large': 'large',
     'numbers:ordinal': 'ordinals', 'numbers:quantities': 'quantities', 'colors:all': 'colours', 'social:all': 'social', 'personal:all': 'personal' };
-  var UI_KEYS = 'title lang level theme deck flash learn write match browse all math allNumbers left finished check next correct accents answer first redo turn again good large ordinals quantities spell unscramble browseThemes colours social personal'.split(' ');
+  var UI_KEYS = 'title lang level theme deck flash learn write match browse all math allNumbers left finished check next correct accents answer first redo turn again good large ordinals quantities spell unscramble browseThemes colours social personal topics basics'.split(' ');
   var UI = {
-    en: 'Practise a deck|Language|Level|Theme|Deck|Flashcards|Learn|Write|Match|Word list|All words|Mathematics|All numbers|left|finished|Check|Next|Correct:|Check the accents:|The answer is|right first time:|Practise again|Turn over|Again|Good|Large numbers|Ordinal numbers|Quantities|Spell|Unscramble|Browse themes|Colours|Social language|Personal information',
-    fr: 'S’entraîner|Langue|Niveau|Thème|Série|Cartes|Apprendre|Écrire|Associer|Liste de mots|Tous les mots|Mathématiques|Tous les nombres|à faire|terminé|Vérifier|Suivant|Bravo :|Attention aux accents :|La réponse est|réussis du premier coup :|Recommencer|Retourner|À revoir|Je sais|Grands nombres|Nombres ordinaux|Quantités|Spell|Unscramble|Parcourir les thèmes|Couleurs|Formules sociales|Informations personnelles',
-    es: 'Practicar|Idioma|Nivel|Tema|Mazo|Tarjetas|Aprender|Escribir|Relacionar|Lista de palabras|Todas las palabras|Matemáticas|Todos los números|pendientes|terminado|Comprobar|Siguiente|Correcto:|Revisa las tildes:|La respuesta es|aciertos a la primera:|Practicar otra vez|Dar la vuelta|Repetir|Bien|Números grandes|Números ordinales|Cantidades|Spell|Unscramble|Explorar temas|Colores|Lenguaje social|Datos personales',
-    it: 'Esercitati|Lingua|Livello|Tema|Mazzo|Schede|Impara|Scrivi|Abbina|Elenco di parole|Tutte le parole|Matematica|Tutti i numeri|da fare|finito|Controlla|Avanti|Giusto:|Controlla gli accenti:|La risposta è|giuste al primo tentativo:|Ricomincia|Gira|Ripeti|Bene|Numeri grandi|Numeri ordinali|Quantità|Spell|Unscramble|Esplora i temi|Colori|Frasi di cortesia|Dati personali',
-    de: 'Üben|Sprache|Niveau|Thema|Kartenset|Karteikarten|Lernen|Schreiben|Zuordnen|Wortliste|Alle Wörter|Mathematik|Alle Zahlen|übrig|fertig|Prüfen|Weiter|Richtig:|Achte auf die Sonderzeichen:|Die Antwort ist|beim ersten Versuch richtig:|Noch einmal üben|Umdrehen|Nochmal|Gut|Große Zahlen|Ordnungszahlen|Mengenangaben|Spell|Unscramble|Themen durchsuchen|Farben|Alltagsfloskeln|Angaben zur Person',
-    pt: 'Praticar|Língua|Nível|Tema|Baralho|Cartões|Aprender|Escrever|Associar|Lista de palavras|Todas as palavras|Matemática|Todos os números|por fazer|concluído|Verificar|Seguinte|Certo:|Atenção aos acentos:|A resposta é|certas à primeira:|Praticar outra vez|Virar|Repetir|Bom|Números grandes|Números ordinais|Quantidades|Spell|Unscramble|Explorar temas|Cores|Linguagem social|Dados pessoais',
-    ru: 'Тренировка|Язык|Уровень|Тема|Набор|Карточки|Учить|Писать|Пары|Список слов|Все слова|Математика|Все числа|осталось|готово|Проверить|Дальше|Верно:|Проверьте буквы:|Правильный ответ:|с первой попытки:|Ещё раз|Перевернуть|Повторить|Знаю|Большие числа|Порядковые числительные|Количество|Spell|Unscramble|Темы|Цвета|Фразы вежливости|Личные данные',
-    el: 'Εξάσκηση|Γλώσσα|Επίπεδο|Θέμα|Σετ|Κάρτες|Μάθηση|Γραφή|Αντιστοίχιση|Λίστα λέξεων|Όλες οι λέξεις|Μαθηματικά|Όλοι οι αριθμοί|απομένουν|τέλος|Έλεγχος|Επόμενο|Σωστά:|Πρόσεξε τους τόνους:|Η απάντηση είναι|σωστά με την πρώτη:|Ξανά από την αρχή|Γύρισμα|Πάλι|Καλά|Μεγάλοι αριθμοί|Τακτικοί αριθμοί|Ποσότητες|Spell|Unscramble|Θέματα|Χρώματα|Κοινωνικές εκφράσεις|Προσωπικά στοιχεία',
+    en: 'Practise a deck|Language|Level|Theme|Deck|Flashcards|Learn|Write|Match|Word list|All words|Mathematics|All numbers|left|finished|Check|Next|Correct:|Check the accents:|The answer is|right first time:|Practise again|Turn over|Again|Good|Large numbers|Ordinal numbers|Quantities|Spell|Unscramble|Browse themes|Colours|Social language|Personal information|A1 topics|Basics',
+    fr: 'S’entraîner|Langue|Niveau|Thème|Série|Cartes|Apprendre|Écrire|Associer|Liste de mots|Tous les mots|Mathématiques|Tous les nombres|à faire|terminé|Vérifier|Suivant|Bravo :|Attention aux accents :|La réponse est|réussis du premier coup :|Recommencer|Retourner|À revoir|Je sais|Grands nombres|Nombres ordinaux|Quantités|Spell|Unscramble|Parcourir les thèmes|Couleurs|Formules sociales|Informations personnelles|Thèmes A1|L’essentiel',
+    es: 'Practicar|Idioma|Nivel|Tema|Mazo|Tarjetas|Aprender|Escribir|Relacionar|Lista de palabras|Todas las palabras|Matemáticas|Todos los números|pendientes|terminado|Comprobar|Siguiente|Correcto:|Revisa las tildes:|La respuesta es|aciertos a la primera:|Practicar otra vez|Dar la vuelta|Repetir|Bien|Números grandes|Números ordinales|Cantidades|Spell|Unscramble|Explorar temas|Colores|Lenguaje social|Datos personales|Temas A1|Lo básico',
+    it: 'Esercitati|Lingua|Livello|Tema|Mazzo|Schede|Impara|Scrivi|Abbina|Elenco di parole|Tutte le parole|Matematica|Tutti i numeri|da fare|finito|Controlla|Avanti|Giusto:|Controlla gli accenti:|La risposta è|giuste al primo tentativo:|Ricomincia|Gira|Ripeti|Bene|Numeri grandi|Numeri ordinali|Quantità|Spell|Unscramble|Esplora i temi|Colori|Frasi di cortesia|Dati personali|Temi A1|Le basi',
+    de: 'Üben|Sprache|Niveau|Thema|Kartenset|Karteikarten|Lernen|Schreiben|Zuordnen|Wortliste|Alle Wörter|Mathematik|Alle Zahlen|übrig|fertig|Prüfen|Weiter|Richtig:|Achte auf die Sonderzeichen:|Die Antwort ist|beim ersten Versuch richtig:|Noch einmal üben|Umdrehen|Nochmal|Gut|Große Zahlen|Ordnungszahlen|Mengenangaben|Spell|Unscramble|Themen durchsuchen|Farben|Alltagsfloskeln|Angaben zur Person|A1-Themen|Grundlagen',
+    pt: 'Praticar|Língua|Nível|Tema|Baralho|Cartões|Aprender|Escrever|Associar|Lista de palavras|Todas as palavras|Matemática|Todos os números|por fazer|concluído|Verificar|Seguinte|Certo:|Atenção aos acentos:|A resposta é|certas à primeira:|Praticar outra vez|Virar|Repetir|Bom|Números grandes|Números ordinais|Quantidades|Spell|Unscramble|Explorar temas|Cores|Linguagem social|Dados pessoais|Temas A1|O essencial',
+    ru: 'Тренировка|Язык|Уровень|Тема|Набор|Карточки|Учить|Писать|Пары|Список слов|Все слова|Математика|Все числа|осталось|готово|Проверить|Дальше|Верно:|Проверьте буквы:|Правильный ответ:|с первой попытки:|Ещё раз|Перевернуть|Повторить|Знаю|Большие числа|Порядковые числительные|Количество|Spell|Unscramble|Темы|Цвета|Фразы вежливости|Личные данные|Темы A1|Основное',
+    el: 'Εξάσκηση|Γλώσσα|Επίπεδο|Θέμα|Σετ|Κάρτες|Μάθηση|Γραφή|Αντιστοίχιση|Λίστα λέξεων|Όλες οι λέξεις|Μαθηματικά|Όλοι οι αριθμοί|απομένουν|τέλος|Έλεγχος|Επόμενο|Σωστά:|Πρόσεξε τους τόνους:|Η απάντηση είναι|σωστά με την πρώτη:|Ξανά από την αρχή|Γύρισμα|Πάλι|Καλά|Μεγάλοι αριθμοί|Τακτικοί αριθμοί|Ποσότητες|Spell|Unscramble|Θέματα|Χρώματα|Κοινωνικές εκφράσεις|Προσωπικά στοιχεία|Θέματα A1|Τα βασικά',
   };
 
   /* Labels added after the original wording table. Keeping them separate avoids
@@ -1481,6 +1481,46 @@
     }).join('');
   }
 
+  /* The new A1 menu: main theme → sub-theme. It only points at published decks,
+     so entries keep their theme in the dictionary. */
+  var A1_MENU = [
+    { title: function () { return t('personal'); }, items: [['personal:all', 'basics'], ['social:all', 'social']] },
+    { title: function () { return themeName('numbers'); }, items: [['numbers:0-9', '0–9'], ['numbers:10-99', '10–99'],
+      ['numbers:large', 'large'], ['numbers:math', 'math'], ['numbers:ordinal', 'ordinals']] },
+    { title: function () { return t('colours'); }, items: [['colors:all', 'colours']] }
+  ];
+
+  function menuDeck(setId) {
+    var found = null;
+    ((state.decks && state.decks.categories) || []).forEach(function (category) {
+      category.sets.forEach(function (set) {
+        if (set.id !== setId) return;
+        var first = byId(category.sets[0].ids[0]);
+        var count = set.ids.filter(function (id) {
+          var entry = byId(id);
+          return entry && (set.level ? set.level === 'A1' : entry.level === 'A1');
+        }).length;
+        if (first && count) found = { theme: first.theme, count: count };
+      });
+    });
+    return found;
+  }
+
+  function renderMenu() {
+    var node = $('ss-menu');
+    var groups = quick.level !== 'A1' ? '' : A1_MENU.map(function (group) {
+      var buttons = group.items.map(function (item) {
+        var deck = menuDeck(item[0]);
+        if (!deck) return '';
+        var label = UI_KEYS.indexOf(item[1]) >= 0 ? t(item[1]) : item[1];
+        return '<button type="button" class="ss-btn" data-menu="' + item[0] + '">' + escapeHtml(label) + ' (' + deck.count + ')</button>';
+      }).join('');
+      return buttons ? '<div class="ss-menu-group"><h3>' + escapeHtml(group.title()) + '</h3><div class="ss-toolbar">' + buttons + '</div></div>' : '';
+    }).join('');
+    node.hidden = !groups;
+    node.innerHTML = groups ? '<p class="ss-modes-label">' + escapeHtml(t('topics')) + '</p>' + groups : '';
+  }
+
   function renderQuick() {
     var shown = UI[state.lang] ? state.lang : 'en';
     $('ss-quick').lang = shown;
@@ -1504,6 +1544,7 @@
       quick.autoTheme = true;
     }
 
+    renderMenu();
     renderThemeBrowser();
     refreshVoicePicker();
   }
@@ -1834,6 +1875,19 @@
       quick.deck = 'all';
       quick.autoTheme = false;
       renderThemeBrowser();
+    });
+    $('ss-menu').addEventListener('click', function (event) {
+      var button = event.target.closest('[data-menu]');
+      var deck = button && menuDeck(button.dataset.menu);
+      if (!deck) return;
+      state.statusIds = [];
+      quick.theme = deck.theme;
+      quick.deck = button.dataset.menu;
+      quick.autoTheme = false;
+      quick.search = '';
+      $('ss-theme-search').value = '';
+      renderThemeBrowser();
+      $('ss-theme-panel').scrollIntoView({ block: 'nearest' });
     });
     $('ss-theme-panel').addEventListener('click', function (event) {
       var button = event.target.closest('.ss-deck');
