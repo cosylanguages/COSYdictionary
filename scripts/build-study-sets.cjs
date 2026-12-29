@@ -31,6 +31,16 @@ const COLOURS = require('../shared/audit/colour-set.json');
 
 const SOCIAL = require('../shared/audit/social-set.json');
 const PERSONAL = require('../shared/audit/personal-set.json');
+const FAMILY = require('../shared/audit/family-set.json');
+
+/** Several explicit decks under one new main theme. */
+function buildGroup(lang, category, label, decks) {
+  const lists = FAMILY.languages[lang];
+  if (!lists) return null;
+  const sets = decks.map(([key, id, name]) => buildList(lang, { level: FAMILY.level, languages: { [lang]: lists[key] } }, id, name))
+    .filter(Boolean).map((built) => built.sets[0]);
+  return sets.length ? { id: category, label, sets } : null;
+}
 
 /** An explicit, ordered id list shown as one deck. */
 function buildList(lang, config, category, label) {
@@ -324,6 +334,9 @@ function main() {
       if (social) data.categories.push(social);
       const personal = buildList(lang, PERSONAL, 'personal', 'Personal information');
       if (personal) data.categories.push(personal);
+      [buildGroup(lang, 'family', 'Family', [['immediate', 'family-immediate', 'Immediate family'], ['extended', 'family-extended', 'Extended family']]),
+        buildGroup(lang, 'people', 'People', [['people', 'people-general', 'People']])]
+        .filter(Boolean).forEach((category) => data.categories.push(category));
       files.set(path.join(OUT_DIR, `${lang}.json`), `${JSON.stringify(data, null, 2)}\n`);
       entry.languages[lang] = {
         file: `${lang}.json`,

@@ -4,6 +4,7 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Study Sets: added Family and People decks to the A1 menu (English first).
 - Study Sets: added an A1 topic menu (Personal information, Numbers, Colours) pointing at existing decks. No entries changed.
 
 - Chuvash: replaced Latin look-alike letters (ă, ĕ, ç) with the Cyrillic ӑ, ӗ, ҫ in 16 entries, so typed answers match.
