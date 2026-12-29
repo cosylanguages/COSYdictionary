@@ -6,7 +6,7 @@ Each old string is an ID only when it exactly matches an existing entry id; ever
 kept as an unresolved term. Old `synonyms`/`antonyms` keys are removed, empty arrays are omitted,
 and `no_antonym` is removed when an antonym list is present.
 
-- Entries scanned: **58,947**
+- Entries scanned: **58,946**
 - Files changed: **0**
 - Synonym items: **0** (0 IDs, 0 unresolved)
 - Antonym items: **0** (0 IDs, 0 unresolved)
@@ -26,5 +26,5 @@ and `no_antonym` is removed when an antonym list is present.
 | it | 4858 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ka | 2948 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | pt | 2795 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| ru | 4076 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| ru | 4075 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | tt | 2279 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
