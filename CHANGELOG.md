@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Colours: every A1 colour word now has the same theme (colors / general) in all 14 languages, French included; Italian cerchio and triangolo moved to shapes.
+
 - Family and People decks added in hy, ka, ba, br, cv, tt from existing entries only; 11 moved to A1. Breton has no extended family words yet.
 
 - Family and People decks added in fr, es, it, de, pt, ru, el; missing nouns created and existing ones moved to A1.
