@@ -78,6 +78,10 @@ function main() {
           continue;
         }
         const theme = canonicalTheme(entry.theme, lang);
+        // French stores display labels; a bare key would list the theme twice.
+        if (lang === 'fr' && theme === entry.theme) {
+          errors.push(`${relPath} (${entry.id}): theme '${entry.theme}' must use its French label`);
+        }
         if (!THEME_KEYS.has(theme)) {
           errors.push(`${relPath} (${entry.id}): theme '${entry.theme}' is not in schemas/themes.json`);
           continue;

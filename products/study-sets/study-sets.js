@@ -467,7 +467,7 @@
     var query = plainKey(state.query);
     return state.entries.filter(function (entry) {
       if (!state.levels.has(entry.level)) return false;
-      if (state.theme && entry.theme !== state.theme) return false;
+      if (state.theme && themeName(entry.theme) !== state.theme) return false;
       if (state.sub && entry.sub !== state.sub) return false;
       if (state.pos && entry.pos !== state.pos) return false;
       if (query) {
@@ -489,15 +489,15 @@
     }).join('');
 
     var levelsInUse = state.entries.filter(function (entry) { return state.levels.has(entry.level); });
-    var themes = uniqueSorted(levelsInUse.map(function (entry) { return entry.theme; }));
+    var themes = uniqueSorted(levelsInUse.map(function (entry) { return themeName(entry.theme); }));
     if (themes.indexOf(state.theme) < 0) state.theme = '';
     $('ss-theme').innerHTML = '<option value="">All themes</option>' + themes.map(function (theme) {
       var selected = theme === state.theme ? ' selected' : '';
-      return '<option value="' + escapeHtml(theme) + '"' + selected + '>' + escapeHtml(themeName(theme)) + '</option>';
+      return '<option value="' + escapeHtml(theme) + '"' + selected + '>' + escapeHtml(theme) + '</option>';
     }).join('');
 
     var subs = uniqueSorted(levelsInUse
-      .filter(function (entry) { return !state.theme || entry.theme === state.theme; })
+      .filter(function (entry) { return !state.theme || themeName(entry.theme) === state.theme; })
       .map(function (entry) { return entry.sub; }));
     if (subs.indexOf(state.sub) < 0) state.sub = '';
     $('ss-sub').innerHTML = '<option value="">All sub-themes</option>' + subs.map(function (sub) {
@@ -1169,7 +1169,7 @@
   /* Practice wording in the language being practised. Languages without a
      reviewed row fall back to English. */
   var SET_NAMES = { 'numbers:math': 'math', 'numbers:all': 'allNumbers', 'numbers:large': 'large',
-    'numbers:ordinal': 'ordinals', 'numbers:quantities': 'quantities', 'colors:all': 'colours', 'social:all': 'social', 'personal:all': 'personal', 'family-immediate:all': 'immediate', 'family-extended:all': 'extended', 'people-general:all': 'general' };
+    'numbers:ordinal': 'ordinals', 'numbers:quantities': 'quantities', 'colors:all': 'colours', 'social:all': 'social', 'personal:all': 'basics', 'family-immediate:all': 'immediate', 'family-extended:all': 'extended', 'people-general:all': 'general' };
   var UI_KEYS = 'title lang level theme deck flash learn write match browse all math allNumbers left finished check next correct accents answer first redo turn again good large ordinals quantities spell unscramble browseThemes colours social personal topics basics immediate extended people general'.split(' ');
   var UI = {
     en: 'Practise a deck|Language|Level|Theme|Deck|Flashcards|Learn|Write|Match|Word list|All words|Mathematics|All numbers|left|finished|Check|Next|Correct:|Check the accents:|The answer is|right first time:|Practise again|Turn over|Again|Good|Large numbers|Ordinal numbers|Quantities|Spell|Unscramble|Browse themes|Colours|Social language|Personal information|A1 topics|Basics|Immediate family|Extended family|People|General',
@@ -1212,7 +1212,10 @@
     if (state.entries.length) { render(); renderQuick(); }
   }).catch(function () { /* raw theme keys still work */ });
 
+  /* Themes are grouped by the name shown: the data may spell one theme two ways
+     (`family` and `Famille & Proches`). */
   function themeName(value) {
+    if (value === 'people') return t('people');
     var label = labels ? labels.formatThemeLabel(value, state.lang) : '';
     return label || pretty(value);
   }
@@ -1234,26 +1237,44 @@
     return node.value;
   }
 
+  /* Some published decks define their theme: their words are listed there and
+     nowhere else, whatever theme each entry is stored under. */
+  var DECK_HOMES = { personal: 'personal', social: 'personal', people: 'people' };
+
+  function deckHomes() {
+    var homes = {};
+    ((state.decks && state.decks.categories) || []).forEach(function (category) {
+      if (!DECK_HOMES[category.id]) return;
+      category.sets.forEach(function (set) {
+        if (set.level !== quick.level) return;
+        set.ids.forEach(function (id) { homes[id] = t(DECK_HOMES[category.id]); });
+      });
+    });
+    return homes;
+  }
+
   function quickThemes(pool) {
     var groups = {};
+    var homes = deckHomes();
     pool.forEach(function (entry) {
-      (groups[entry.theme] = groups[entry.theme] || []).push(entry);
+      var name = homes[entry.id] || themeName(entry.theme);
+      (groups[name] = groups[name] || []).push(entry);
     });
     return Object.keys(groups)
-      .filter(function (theme) { return groups[theme].length >= 2; })
-      .map(function (theme) {
-        return { key: theme, label: themeName(theme), count: groups[theme].length, entries: groups[theme] };
+      .filter(function (name) { return groups[name].length >= 2; })
+      .map(function (name) {
+        return { key: name, label: name, count: groups[name].length, entries: groups[name] };
       })
       .sort(function (a, b) { return a.label.localeCompare(b.label, state.lang); });
   }
 
   function isNumbersTheme(themeKey) {
-    if (themeKey === 'numbers') return true;
+    if (themeKey === themeName('numbers')) return true;
     var category = ((state.decks && state.decks.categories) || []).find(function (candidate) {
       return candidate.id === 'numbers';
     });
     var first = category && category.sets[0] && byId(category.sets[0].ids[0]);
-    return Boolean(first && first.theme === themeKey);
+    return Boolean(first && themeName(first.theme) === themeKey);
   }
 
   function themeDecks(themeKey, pool) {
@@ -1263,7 +1284,9 @@
     var curated = [];
     ((state.decks && state.decks.categories) || []).forEach(function (category) {
       var first = category.sets[0] && byId(category.sets[0].ids[0]);
-      if (!first || first.theme !== themeKey) return;
+      if (!first) return;
+      var home = DECK_HOMES[category.id] ? t(DECK_HOMES[category.id]) : themeName(first.theme);
+      if (home !== themeKey) return;
       category.sets.forEach(function (set) {
         if (set.id === 'numbers:all') return;
         /* a set with its own level keeps every word, whatever each entry's level */
@@ -1285,17 +1308,28 @@
     var extra = curated.filter(function (deck) { return /^(social|personal|family-immediate|family-extended|people-general):/.test(deck.value); });
     if (curated.length > extra.length) return [all].concat(curated);
 
+    if (themeKey === t('personal') || themeKey === t('people')) return [all].concat(extra);
+
     var subs = {};
     pool.forEach(function (entry) {
-      (subs[entry.sub] = subs[entry.sub] || []).push(entry);
+      var name = subName(entry.sub);
+      (subs[name] = subs[name] || []).push(entry);
+    });
+    /* a sub-theme named like a published deck adds its words to that deck */
+    extra.forEach(function (deck) {
+      (subs[deck.label] || []).forEach(function (entry) {
+        if (deck.ids.indexOf(entry.id) < 0) deck.ids.push(entry.id);
+      });
+      deck.count = deck.ids.length;
+      delete subs[deck.label];
     });
     var keys = Object.keys(subs).filter(function (sub) { return subs[sub].length >= 2; });
-    if (keys.length > 1) {
-      keys.sort(function (a, b) { return subName(a).localeCompare(subName(b), state.lang); });
+    if (keys.length > 1 || extra.length) {
+      keys.sort(function (a, b) { return a.localeCompare(b, state.lang); });
       return [all].concat(extra, keys.map(function (sub) {
         return {
           value: 'sub:' + sub,
-          label: subName(sub),
+          label: sub,
           count: subs[sub].length,
           ids: subs[sub].map(function (entry) { return entry.id; })
         };
@@ -1482,48 +1516,6 @@
     }).join('');
   }
 
-  /* The new A1 menu: main theme → sub-theme. It only points at published decks,
-     so entries keep their theme in the dictionary. */
-  var A1_MENU = [
-    { title: function () { return t('personal'); }, items: [['personal:all', 'basics'], ['social:all', 'social']] },
-    { title: function () { return themeName('family'); }, items: [['family-immediate:all', 'immediate'], ['family-extended:all', 'extended']] },
-    { title: function () { return t('people'); }, items: [['people-general:all', 'general']] },
-    { title: function () { return themeName('numbers'); }, items: [['numbers:0-9', '0–9'], ['numbers:10-99', '10–99'],
-      ['numbers:large', 'large'], ['numbers:math', 'math'], ['numbers:ordinal', 'ordinals']] },
-    { title: function () { return t('colours'); }, items: [['colors:all', 'colours']] }
-  ];
-
-  function menuDeck(setId) {
-    var found = null;
-    ((state.decks && state.decks.categories) || []).forEach(function (category) {
-      category.sets.forEach(function (set) {
-        if (set.id !== setId) return;
-        var first = byId(category.sets[0].ids[0]);
-        var count = set.ids.filter(function (id) {
-          var entry = byId(id);
-          return entry && (set.level ? set.level === 'A1' : entry.level === 'A1');
-        }).length;
-        if (first && count) found = { theme: first.theme, count: count };
-      });
-    });
-    return found;
-  }
-
-  function renderMenu() {
-    var node = $('ss-menu');
-    var groups = quick.level !== 'A1' ? '' : A1_MENU.map(function (group) {
-      var buttons = group.items.map(function (item) {
-        var deck = menuDeck(item[0]);
-        if (!deck) return '';
-        var label = UI_KEYS.indexOf(item[1]) >= 0 ? t(item[1]) : item[1];
-        return '<button type="button" class="ss-btn" data-menu="' + item[0] + '">' + escapeHtml(label) + ' (' + deck.count + ')</button>';
-      }).join('');
-      return buttons ? '<div class="ss-menu-group"><h3>' + escapeHtml(group.title()) + '</h3><div class="ss-toolbar">' + buttons + '</div></div>' : '';
-    }).join('');
-    node.hidden = !groups;
-    node.innerHTML = groups ? '<p class="ss-modes-label">' + escapeHtml(t('topics')) + '</p>' + groups : '';
-  }
-
   function renderQuick() {
     var shown = UI[state.lang] ? state.lang : 'en';
     $('ss-quick').lang = shown;
@@ -1547,7 +1539,6 @@
       quick.autoTheme = true;
     }
 
-    renderMenu();
     renderThemeBrowser();
     refreshVoicePicker();
   }
@@ -1641,7 +1632,7 @@
     var answer;
     if (mode === 'learn') {
       var others = shuffle(drill.all).concat(shuffle(state.entries.filter(function (e) {
-        return e.level === entry.level && e.theme === entry.theme;
+        return e.level === entry.level && themeName(e.theme) === themeName(entry.theme);
       })));
       var words = [entry.word];
       others.forEach(function (e) {
@@ -1878,19 +1869,6 @@
       quick.deck = 'all';
       quick.autoTheme = false;
       renderThemeBrowser();
-    });
-    $('ss-menu').addEventListener('click', function (event) {
-      var button = event.target.closest('[data-menu]');
-      var deck = button && menuDeck(button.dataset.menu);
-      if (!deck) return;
-      state.statusIds = [];
-      quick.theme = deck.theme;
-      quick.deck = button.dataset.menu;
-      quick.autoTheme = false;
-      quick.search = '';
-      $('ss-theme-search').value = '';
-      renderThemeBrowser();
-      $('ss-theme-panel').scrollIntoView({ block: 'nearest' });
     });
     $('ss-theme-panel').addEventListener('click', function (event) {
       var button = event.target.closest('.ss-deck');
