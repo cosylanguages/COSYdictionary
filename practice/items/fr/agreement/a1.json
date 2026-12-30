@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.agreement",
   "level": "A1",
-  "count": 100,
+  "count": 102,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -288,6 +288,102 @@
       "tags": [
         "Descriptions & Adjectifs",
         "Apparence physique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:amical:adjective#agreement:fs",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "la demande ___",
+        "emoji": "😊",
+        "transcription": "/a.mi.kal/",
+        "definition": "Qui parle et sourit volontiers aux autres."
+      },
+      "options": [
+        {
+          "value": "amical",
+          "label": "amical"
+        },
+        {
+          "value": "amicale",
+          "label": "amicale"
+        },
+        {
+          "value": "amicaux",
+          "label": "amicaux"
+        },
+        {
+          "value": "amicales",
+          "label": "amicales"
+        }
+      ],
+      "answer": "amicale",
+      "explain": "« la demande » is feminine singular, so « amical » becomes « amicale ».",
+      "source": {
+        "entry": "fr:amical:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=amical"
+      },
+      "tags": [
+        "Les gens",
+        "Traits de personnalité"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:amical:adjective#agreement:ms",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.agreement",
+      "format": "choice",
+      "prompt": "Choose the form that agrees.",
+      "stimulus": {
+        "text": "le pantalon ___",
+        "emoji": "😊",
+        "transcription": "/a.mi.kal/",
+        "definition": "Qui parle et sourit volontiers aux autres."
+      },
+      "options": [
+        {
+          "value": "amical",
+          "label": "amical"
+        },
+        {
+          "value": "amicale",
+          "label": "amicale"
+        },
+        {
+          "value": "amicaux",
+          "label": "amicaux"
+        },
+        {
+          "value": "amicales",
+          "label": "amicales"
+        }
+      ],
+      "answer": "amical",
+      "explain": "« le pantalon » is masculine singular, so « amical » stays « amical ».",
+      "source": {
+        "entry": "fr:amical:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=amical"
+      },
+      "tags": [
+        "Les gens",
+        "Traits de personnalité"
       ]
     },
     {

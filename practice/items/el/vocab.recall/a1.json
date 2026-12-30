@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1278,
+  "count": 1280,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2986,10 +2986,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που προκαλεί γέλιο και χαρά"
+        "text": "Κάνει τους άλλους να γελούν."
       },
       "answer": "αστείος",
-      "explain": "« αστείος » means: που προκαλεί γέλιο και χαρά Example: Ο φίλος μου λέει αστεία ιστορία.",
+      "explain": "« αστείος » means: Κάνει τους άλλους να γελούν. Example: Ο αδελφός σου είναι αστείος.",
       "source": {
         "entry": "el:asteios:adjective",
         "repo": "COSYdictionary",
@@ -2999,8 +2999,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B1%CF%83%CF%84%CE%B5%CE%AF%CE%BF%CF%82"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -10573,10 +10573,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που δείχνει καλούς τρόπους και σεβασμό"
+        "text": "Φέρεται καλά και βοηθά τους άλλους."
       },
       "answer": "ευγενικός",
-      "explain": "« ευγενικός » means: που δείχνει καλούς τρόπους και σεβασμό Example: Είναι πολύ ευγενικός με τους ηλικιωμένους.",
+      "explain": "« ευγενικός » means: Φέρεται καλά και βοηθά τους άλλους. Example: Είναι ευγενικός μαζί μου.",
       "source": {
         "entry": "el:eygenikos:adjective",
         "repo": "COSYdictionary",
@@ -10586,8 +10586,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B5%CF%85%CE%B3%CE%B5%CE%BD%CE%B9%CE%BA%CF%8C%CF%82"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -10978,10 +10978,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που συμπεριφέρεται σαν φίλος"
+        "text": "Μιλάει και χαμογελάει εύκολα στους άλλους."
       },
       "answer": "φιλικός",
-      "explain": "« φιλικός » means: που συμπεριφέρεται σαν φίλος Example: Ο νέος γείτονας είναι πολύ φιλικός.",
+      "explain": "« φιλικός » means: Μιλάει και χαμογελάει εύκολα στους άλλους. Example: Ο γείτονας μου είναι φιλικός.",
       "source": {
         "entry": "el:filikos:adjective",
         "repo": "COSYdictionary",
@@ -10991,8 +10991,8 @@
         "entry": "vocabulary/el/index.html?word=%CF%86%CE%B9%CE%BB%CE%B9%CE%BA%CF%8C%CF%82"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -13894,10 +13894,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που δεν κάνει θόρυβο"
+        "text": "Κάνει λίγο θόρυβο και μιλάει σιγά."
       },
       "answer": "ήσυχος",
-      "explain": "« ήσυχος » means: που δεν κάνει θόρυβο Example: Το δωμάτιο είναι ήσυχο για διάβασμα.",
+      "explain": "« ήσυχος » means: Κάνει λίγο θόρυβο και μιλάει σιγά. Example: Είναι ήσυχος μαθητής.",
       "source": {
         "entry": "el:isychos:adjective",
         "repo": "COSYdictionary",
@@ -13907,8 +13907,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%AE%CF%83%CF%85%CF%87%CE%BF%CF%82"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -21145,6 +21145,33 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:ntropalos:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Φοβάται λίγο να μιλήσει με άλλους."
+      },
+      "answer": "ντροπαλός",
+      "explain": "« ντροπαλός » means: Φοβάται λίγο να μιλήσει με άλλους. Example: Ο Παύλος είναι ντροπαλός.",
+      "source": {
+        "entry": "el:ntropalos:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BD%CF%84%CF%81%CE%BF%CF%80%CE%B1%CE%BB%CF%8C%CF%82"
+      },
+      "tags": [
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -29897,6 +29924,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:sympathitikos:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Τον συμπαθούμε αμέσως."
+      },
+      "answer": "συμπαθητικός",
+      "explain": "« συμπαθητικός » means: Τον συμπαθούμε αμέσως. Example: Ο φίλος σου είναι συμπαθητικός.",
+      "source": {
+        "entry": "el:sympathitikos:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BC%CF%80%CE%B1%CE%B8%CE%B7%CF%84%CE%B9%CE%BA%CF%8C%CF%82"
+      },
+      "tags": [
+        "people",
+        "personality_traits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:symvainei:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -30796,10 +30850,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που αποφεύγει τη δουλειά και την προσπάθεια"
+        "text": "Δεν θέλει να δουλεύει."
       },
       "answer": "τεμπέλης",
-      "explain": "« τεμπέλης » means: που αποφεύγει τη δουλειά και την προσπάθεια Example: Ο γάτος είναι τεμπέλης και κοιμάται όλη μέρα.",
+      "explain": "« τεμπέλης » means: Δεν θέλει να δουλεύει. Example: Ο γάτος μου είναι τεμπέλης.",
       "source": {
         "entry": "el:tempelis:adjective",
         "repo": "COSYdictionary",
@@ -30809,8 +30863,8 @@
         "entry": "vocabulary/el/index.html?word=%CF%84%CE%B5%CE%BC%CF%80%CE%AD%CE%BB%CE%B7%CF%82"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {

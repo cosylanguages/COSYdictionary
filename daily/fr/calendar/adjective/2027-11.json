@@ -5,25 +5,28 @@
   "days": {
     "2027-11-01": {
       "A1": {
-        "id": "fr:faible:adjective",
-        "word": "faible",
+        "id": "fr:proche:adjective",
+        "word": "proche",
         "pos": "adjective",
-        "definition": "Qui n'est pas fort.",
-        "example": "Le malade est encore un peu faible.",
-        "transcription": "/fɛbl/",
-        "emoji": "🪶",
+        "definition": "Qui est près.",
+        "example": "La gare est très proche de ma maison.",
+        "transcription": "/pʁɔʃ/",
+        "emoji": "📍",
         "antonyms": [
-          "fort"
+          "lointain"
         ]
       },
       "A2": {
-        "id": "fr:national:adjective",
-        "word": "national",
+        "id": "fr:patient:adjective",
+        "word": "patient",
         "pos": "adjective",
-        "definition": "Qui concerne toute la nation.",
-        "example": "Le quatorze juillet est la fête nationale.",
-        "transcription": "/na.sjɔ.nal/",
-        "emoji": "🇫🇷"
+        "definition": "Qui sait attendre sans s'énerver.",
+        "example": "Le professeur est très patient avec ses élèves.",
+        "transcription": "/pa.sjɑ̃/",
+        "emoji": "⏳",
+        "antonyms": [
+          "impatient"
+        ]
       },
       "B1": {
         "id": "fr:municipal:adjective",
@@ -53,40 +56,37 @@
         "transcription": "/ɑ̃.tal.ʒik/"
       },
       "C2": {
-        "id": "fr:materialiste:adjective",
-        "word": "matérialiste",
+        "id": "fr:tahitien:adjective",
+        "word": "tahitien",
         "pos": "adjective",
-        "definition": "Qui explique tout par la matière.",
-        "example": "Une thèse matérialiste nie l'esprit séparé.",
-        "transcription": "/ma.te.ʁja.list/",
-        "derivatives": [
-          "matérialisme (noun)"
-        ]
+        "definition": "Qui vient de Tahiti.",
+        "example": "C’est un danseur tahitien.",
+        "transcription": "/taisjɛ̃/"
       }
     },
     "2027-11-02": {
       "A1": {
-        "id": "fr:froid:adjective",
-        "word": "froid",
+        "id": "fr:tardif:adjective",
+        "word": "tardif",
         "pos": "adjective",
-        "definition": "Qui a une basse température.",
-        "example": "L'eau de la rivière est très froide.",
-        "transcription": "/fʁwa/",
-        "emoji": "❄️",
+        "definition": "Qui se produit tard dans la journée.",
+        "example": "Nous avons pris un repas tardif.",
+        "transcription": "/taʁ.dif/",
+        "emoji": "🌙",
         "antonyms": [
-          "chaud"
+          "matinal"
         ]
       },
       "A2": {
-        "id": "fr:bonde:adjective",
-        "word": "bondé",
+        "id": "fr:dangereux:adjective",
+        "word": "dangereux",
         "pos": "adjective",
-        "definition": "Rempli d'une grande foule de personnes.",
-        "example": "Le métro était bondé ce matin à huit heures.",
-        "transcription": "/bɔ̃.de/",
-        "emoji": "👥",
+        "definition": "Qui présente un risque de blessure.",
+        "example": "Il est dangereux de courir au bord de la route.",
+        "transcription": "/dɑ̃.ʒə.ʁø/",
+        "emoji": "⚠️",
         "antonyms": [
-          "vide"
+          "sûr"
         ]
       },
       "B1": {
@@ -118,32 +118,32 @@
         "transcription": "/bakteʁjɛ̃/"
       },
       "C2": {
-        "id": "fr:exponentiel:adjective",
-        "word": "exponentiel",
+        "id": "fr:tyrannique:adjective",
+        "word": "tyrannique",
         "pos": "adjective",
-        "definition": "Qui augmente très vite.",
-        "example": "C’est une croissance exponentielle.",
-        "transcription": "/ɛkspɔnɑ̃sjɛl/"
+        "definition": "Qui utilise son pouvoir de façon dure.",
+        "example": "C’est un chef tyrannique.",
+        "transcription": "/tiʁanik/"
       }
     },
     "2027-11-03": {
       "A1": {
-        "id": "fr:frais:adjective",
-        "word": "frais",
+        "id": "fr:actif:adjective",
+        "word": "actif",
         "pos": "adjective",
-        "definition": "Un peu froid.",
-        "example": "Elle préfère le temps frais pour travailler.",
-        "transcription": "/fʁɛ/",
-        "emoji": "🌬️"
+        "definition": "Qui aime bouger et faire des activités.",
+        "example": "Mon petit frère est très actif.",
+        "transcription": "/ak.tif/",
+        "emoji": "🏃"
       },
       "A2": {
-        "id": "fr:surpris:adjective",
-        "word": "surpris",
+        "id": "fr:spectaculaire:adjective",
+        "word": "spectaculaire",
         "pos": "adjective",
-        "definition": "Étonné par un événement inattendu.",
-        "example": "Elle était très surprise de voir ses amis chez elle.",
-        "transcription": "/syʁ.pʁi/",
-        "emoji": "😲"
+        "definition": "Qui est très beau.",
+        "example": "La fête est spectaculaire.",
+        "transcription": "/spɛktakylɛʁ/",
+        "emoji": "🎆"
       },
       "B1": {
         "id": "fr:bavard:adjective",
@@ -179,34 +179,40 @@
         ]
       },
       "C2": {
-        "id": "fr:tahitien:adjective",
-        "word": "tahitien",
+        "id": "fr:correlationnel:adjective",
+        "word": "corrélationnel",
         "pos": "adjective",
-        "definition": "Qui vient de Tahiti.",
-        "example": "C’est un danseur tahitien.",
-        "transcription": "/taisjɛ̃/"
+        "definition": "Qui concerne une corrélation.",
+        "example": "Un lien corrélationnel ne prouve pas la cause.",
+        "transcription": "/kɔ.ʁe.la.sjɔ.nɛl/",
+        "derivatives": [
+          "corrélation (noun)"
+        ]
       }
     },
     "2027-11-04": {
       "A1": {
-        "id": "fr:seul:adjective",
-        "word": "seul",
+        "id": "fr:jaune:adjective",
+        "word": "jaune",
         "pos": "adjective",
-        "definition": "Sans autres personnes ; sans compagnie.",
-        "example": "Elle vit seule.",
-        "transcription": "/sœl/",
-        "emoji": "👤"
+        "definition": "Comme une banane ou le soleil.",
+        "example": "Le taxi est jaune.",
+        "transcription": "/ʒon/",
+        "emoji": "🟡",
+        "antonyms": [
+          "violet"
+        ]
       },
       "A2": {
-        "id": "fr:entier:adjective",
-        "word": "entier",
+        "id": "fr:impoli:adjective",
+        "word": "impoli",
         "pos": "adjective",
-        "definition": "Qui ne manque d'aucune partie.",
-        "example": "Il a lu le livre entier en une journée.",
-        "transcription": "/ɑ̃.tje/",
-        "emoji": "🌕",
+        "definition": "Qui manque de politesse.",
+        "example": "Il est impoli de couper la parole aux gens.",
+        "transcription": "/ɛ̃.pɔ.li/",
+        "emoji": "🗣️",
         "antonyms": [
-          "partiel"
+          "poli"
         ]
       },
       "B1": {
@@ -237,37 +243,34 @@
         "transcription": "/melɑ̃kolik/"
       },
       "C2": {
-        "id": "fr:tyrannique:adjective",
-        "word": "tyrannique",
+        "id": "fr:soussigne:adjective",
+        "word": "soussigné",
         "pos": "adjective",
-        "definition": "Qui utilise son pouvoir de façon dure.",
-        "example": "C’est un chef tyrannique.",
-        "transcription": "/tiʁanik/"
+        "definition": "Qui a signé le document.",
+        "example": "C’est l’auteur soussigné.",
+        "transcription": "/susiɲe/"
       }
     },
     "2027-11-05": {
       "A1": {
-        "id": "fr:celibataire:adjective",
-        "word": "célibataire",
+        "id": "fr:ideal:adjective",
+        "word": "idéal",
         "pos": "adjective",
-        "definition": "Qui n'est pas marié.",
-        "example": "Il est encore célibataire.",
-        "transcription": "/se.li.ba.tɛʁ/",
-        "emoji": "👤",
-        "antonyms": [
-          "marié"
-        ]
+        "definition": "Qui est très bien.",
+        "example": "C’est la maison idéale.",
+        "transcription": "/i.de.al/",
+        "emoji": "💎"
       },
       "A2": {
-        "id": "fr:cru:adjective",
-        "word": "cru",
+        "id": "fr:courageux:adjective",
+        "word": "courageux",
         "pos": "adjective",
-        "definition": "Qui n'a pas été cuit.",
-        "example": "Nous mangeons des légumes crus en salade.",
-        "transcription": "/kʁy/",
-        "emoji": "🥗",
+        "definition": "Qui fait preuve de bravoure devant le danger.",
+        "example": "Ce pompier courageux sauve des personnes.",
+        "transcription": "/ku.ʁa.ʒø/",
+        "emoji": "🦁",
         "antonyms": [
-          "cuit"
+          "peureux"
         ]
       },
       "B1": {
@@ -299,40 +302,37 @@
         "transcription": "/ɛ̃fim/"
       },
       "C2": {
-        "id": "fr:correlationnel:adjective",
-        "word": "corrélationnel",
+        "id": "fr:paramedical:adjective",
+        "word": "paramédical",
         "pos": "adjective",
-        "definition": "Qui concerne une corrélation.",
-        "example": "Un lien corrélationnel ne prouve pas la cause.",
-        "transcription": "/kɔ.ʁe.la.sjɔ.nɛl/",
-        "derivatives": [
-          "corrélation (noun)"
-        ]
+        "definition": "Qui aide les médecins.",
+        "example": "C’est un métier paramédical.",
+        "transcription": "/paʁamedikal/"
       }
     },
     "2027-11-06": {
       "A1": {
-        "id": "fr:joyeux:adjective",
-        "word": "joyeux",
+        "id": "fr:rapide:adjective",
+        "word": "rapide",
         "pos": "adjective",
-        "definition": "Qui est content.",
-        "example": "Les enfants sont joyeux.",
-        "transcription": "/ʒwajø/",
-        "emoji": "😊",
+        "definition": "Qui se déplace à une grande vitesse.",
+        "example": "Le train rapide arrive à l'heure.",
+        "transcription": "/ʁa.pid/",
+        "emoji": "⚡",
         "antonyms": [
-          "triste"
+          "lent"
         ]
       },
       "A2": {
-        "id": "fr:celebre:adjective",
-        "word": "célèbre",
+        "id": "fr:joli:adjective",
+        "word": "joli",
         "pos": "adjective",
-        "definition": "Très connu par un grand nombre de personnes.",
-        "example": "Cet acteur célèbre est connu dans le monde entier.",
-        "transcription": "/se.lɛbʁ/",
-        "emoji": "🌟",
+        "definition": "Qui est agréable à regarder.",
+        "example": "Elle porte une jolie robe d'été.",
+        "transcription": "/ʒɔ.li/",
+        "emoji": "🌸",
         "antonyms": [
-          "inconnu"
+          "laid"
         ]
       },
       "B1": {
@@ -363,32 +363,35 @@
         "transcription": "/deʁɔgatwaʁ/"
       },
       "C2": {
-        "id": "fr:soussigne:adjective",
-        "word": "soussigné",
+        "id": "fr:semiotique:adjective",
+        "word": "sémiotique",
         "pos": "adjective",
-        "definition": "Qui a signé le document.",
-        "example": "C’est l’auteur soussigné.",
-        "transcription": "/susiɲe/"
+        "definition": "Qui concerne les signes.",
+        "example": "Une analyse sémiotique décode l'image.",
+        "transcription": "/se.mjɔ.tik/",
+        "derivatives": [
+          "sémiotique (noun)"
+        ]
       }
     },
     "2027-11-07": {
       "A1": {
-        "id": "fr:pratique:adjective",
-        "word": "pratique",
+        "id": "fr:decu:adjective",
+        "word": "déçu",
         "pos": "adjective",
-        "definition": "Utile dans des situations réelles ; sensé.",
-        "example": "Elle a donné des conseils très pratiques.",
-        "transcription": "/pʁa.tik/",
-        "emoji": "🛠️"
+        "definition": "Triste parce qu'une attente n'a pas été satisfaite.",
+        "example": "Elle a été déçue de ne pas obtenir le poste.",
+        "transcription": "/de.sy/",
+        "emoji": "✨"
       },
       "A2": {
-        "id": "fr:direct:adjective",
-        "word": "direct",
+        "id": "fr:responsable:adjective",
+        "word": "responsable",
         "pos": "adjective",
-        "definition": "Allant droit au but ; pas indirect.",
-        "example": "Il est très direct et dit exactement ce qu'il pense.",
-        "transcription": "/di.ʁɛkt/",
-        "emoji": "➡️"
+        "definition": "Ayant le devoir de s'occuper de quelque chose ; fiable.",
+        "example": "Il est responsable de l'ensemble du budget marketing.",
+        "transcription": "/ʁɛs.pɔ̃.sabl/",
+        "emoji": "🛡️"
       },
       "B1": {
         "id": "fr:isole:adjective",
@@ -418,38 +421,35 @@
         "transcription": "/kalitatif/"
       },
       "C2": {
-        "id": "fr:paramedical:adjective",
-        "word": "paramédical",
+        "id": "fr:observable:adjective",
+        "word": "observable",
         "pos": "adjective",
-        "definition": "Qui aide les médecins.",
-        "example": "C’est un métier paramédical.",
-        "transcription": "/paʁamedikal/"
+        "definition": "Qui peut être observé.",
+        "example": "C’est un phénomène observable.",
+        "transcription": "/ɔpsɛʁvabl/"
       }
     },
     "2027-11-08": {
       "A1": {
-        "id": "fr:sucre:adjective",
-        "word": "sucré",
+        "id": "fr:gauche:adjective",
+        "word": "gauche",
         "pos": "adjective",
-        "definition": "Qui a un goût doux, comme le miel.",
-        "example": "Cette pomme rouge est bien sucrée.",
-        "transcription": "/sy.kʁe/",
-        "emoji": "🍬",
+        "definition": "Qui est du côté opposé à la droite.",
+        "example": "La boulangerie se trouve sur la gauche.",
+        "transcription": "/ɡoʃ/",
+        "emoji": "⬅️",
         "antonyms": [
-          "amer"
+          "droit"
         ]
       },
       "A2": {
-        "id": "fr:silencieux:adjective",
-        "word": "silencieux",
+        "id": "fr:neigeux:adjective",
+        "word": "neigeux",
         "pos": "adjective",
-        "definition": "Qui ne fait aucun bruit.",
-        "example": "La bibliothèque est un lieu très silencieux.",
-        "transcription": "/si.lɑ̃.sjø/",
-        "emoji": "🤫",
-        "antonyms": [
-          "bruyant"
-        ]
+        "definition": "Couvert de neige ou caractérisé par la neige.",
+        "example": "Le paysage est neigeux en janvier.",
+        "transcription": "/nɛ.ʒø/",
+        "emoji": "❄️"
       },
       "B1": {
         "id": "fr:immense:adjective",
@@ -483,38 +483,39 @@
         ]
       },
       "C2": {
-        "id": "fr:semiotique:adjective",
-        "word": "sémiotique",
+        "id": "fr:lexical:adjective",
+        "word": "lexical",
         "pos": "adjective",
-        "definition": "Qui concerne les signes.",
-        "example": "Une analyse sémiotique décode l'image.",
-        "transcription": "/se.mjɔ.tik/",
+        "definition": "Qui concerne le vocabulaire d'une langue.",
+        "example": "Le champ lexical de la mer domine le poème.",
+        "transcription": "/lɛk.si.kal/",
         "derivatives": [
-          "sémiotique (noun)"
+          "lexique (noun)",
+          "lexicalement (adverb)"
         ]
       }
     },
     "2027-11-09": {
       "A1": {
-        "id": "fr:sportif:adjective",
-        "word": "sportif",
+        "id": "fr:doux:adjective",
+        "word": "doux",
         "pos": "adjective",
-        "definition": "Qui aime le sport ou qui concerne le sport.",
-        "example": "Mon frère est très sportif.",
-        "transcription": "/spɔʁtif/",
-        "emoji": "⚽"
+        "definition": "Qui est bon au toucher et au goût.",
+        "example": "Ce petit chaton a un pelage très doux.",
+        "transcription": "/du/",
+        "emoji": "🧸",
+        "antonyms": [
+          "dur"
+        ]
       },
       "A2": {
-        "id": "fr:elegant:adjective",
-        "word": "élégant",
+        "id": "fr:chic:adjective",
+        "word": "chic",
         "pos": "adjective",
-        "definition": "Qui a du goût dans ses vêtements.",
-        "example": "Cet homme porte un costume très élégant.",
-        "transcription": "/e.le.ɡɑ̃/",
-        "emoji": "✨",
-        "antonyms": [
-          "inélégant"
-        ]
+        "definition": "Qui est élégant.",
+        "example": "Elle porte une robe chic.",
+        "transcription": "/ʃik/",
+        "emoji": "👗"
       },
       "B1": {
         "id": "fr:caracteristique:adjective",
@@ -545,34 +546,34 @@
         "emoji": "🛠️"
       },
       "C2": {
-        "id": "fr:observable:adjective",
-        "word": "observable",
+        "id": "fr:affirmatif:adjective",
+        "word": "affirmatif",
         "pos": "adjective",
-        "definition": "Qui peut être observé.",
-        "example": "C’est un phénomène observable.",
-        "transcription": "/ɔpsɛʁvabl/"
+        "definition": "Qui exprime un accord.",
+        "example": "C’est une réponse affirmative.",
+        "transcription": "/afiʁmatif/"
       }
     },
     "2027-11-10": {
       "A1": {
-        "id": "fr:haut:adjective",
-        "word": "haut",
+        "id": "fr:incroyable:adjective",
+        "word": "incroyable",
         "pos": "adjective",
-        "definition": "Qui est loin du sol.",
-        "example": "Le plafond de cette pièce est très haut.",
-        "transcription": "/o/",
-        "emoji": "📈"
+        "definition": "Provoquant une grande surprise ou admiration.",
+        "example": "Elle a fait une présentation incroyable.",
+        "transcription": "/ɛ̃.kʁwa.jabl/",
+        "emoji": "😲"
       },
       "A2": {
-        "id": "fr:serieux:adjective",
-        "word": "sérieux",
+        "id": "fr:inquiet:adjective",
+        "word": "inquiet",
         "pos": "adjective",
-        "definition": "Qui est calme et qui pense bien.",
-        "example": "Le médecin a un air très sérieux.",
-        "transcription": "/se.ʁjø/",
-        "emoji": "😐",
+        "definition": "Qui ressent de la crainte et de l'angoisse.",
+        "example": "Ses parents sont inquiets quand il rentre tard.",
+        "transcription": "/ɛ̃.kjɛ/",
+        "emoji": "😟",
         "antonyms": [
-          "drôle"
+          "rassuré"
         ]
       },
       "B1": {
@@ -605,36 +606,32 @@
         "emoji": "📚"
       },
       "C2": {
-        "id": "fr:lexical:adjective",
-        "word": "lexical",
+        "id": "fr:miscible:adjective",
+        "word": "miscible",
         "pos": "adjective",
-        "definition": "Qui concerne le vocabulaire d'une langue.",
-        "example": "Le champ lexical de la mer domine le poème.",
-        "transcription": "/lɛk.si.kal/",
-        "derivatives": [
-          "lexique (noun)",
-          "lexicalement (adverb)"
-        ]
+        "definition": "Qui peut se mélanger.",
+        "example": "C’est un liquide miscible.",
+        "transcription": "/misibl/"
       }
     },
     "2027-11-11": {
       "A1": {
-        "id": "fr:parfait:adjective",
-        "word": "parfait",
+        "id": "fr:adorable:adjective",
+        "word": "adorable",
         "pos": "adjective",
-        "definition": "Qui est très bien.",
-        "example": "Le moment du lancement était parfait.",
-        "transcription": "/paʁ.fɛ/",
-        "emoji": "✨"
+        "definition": "Très agréable et attendrissant.",
+        "example": "Ce bébé est adorable.",
+        "transcription": "/adɔʁabl/",
+        "emoji": "🥰"
       },
       "A2": {
-        "id": "fr:mignon:adjective",
-        "word": "mignon",
+        "id": "fr:chaleureux:adjective",
+        "word": "chaleureux",
         "pos": "adjective",
-        "definition": "Qui est joli et agréable.",
-        "example": "Ce chat est mignon.",
-        "transcription": "/miɲɔ̃/",
-        "emoji": "🥰"
+        "definition": "Qui est amical et agréable.",
+        "example": "Ils nous ont réservé un accueil chaleureux.",
+        "transcription": "/ʃa.lœ.ʁø/",
+        "emoji": "🤗"
       },
       "B1": {
         "id": "fr:maghrebin:adjective",
@@ -664,32 +661,32 @@
         "transcription": "/patʁimonjal/"
       },
       "C2": {
-        "id": "fr:affirmatif:adjective",
-        "word": "affirmatif",
+        "id": "fr:propositionnel:adjective",
+        "word": "propositionnel",
         "pos": "adjective",
-        "definition": "Qui exprime un accord.",
-        "example": "C’est une réponse affirmative.",
-        "transcription": "/afiʁmatif/"
+        "definition": "Qui concerne une proposition.",
+        "example": "Un calcul propositionnel évalue les énoncés.",
+        "transcription": "/pʁɔ.pɔ.zi.sjɔ.nɛl/"
       }
     },
     "2027-11-12": {
       "A1": {
-        "id": "fr:sympathique:adjective",
-        "word": "sympathique",
+        "id": "fr:important:adjective",
+        "word": "important",
         "pos": "adjective",
-        "definition": "Qui est agréable et facile à aimer.",
-        "example": "Ton professeur est sympathique.",
-        "transcription": "/sɛ̃patik/",
-        "emoji": "😊"
+        "definition": "Qui compte beaucoup.",
+        "example": "C'est une décision très importante pour lui.",
+        "transcription": "/ɛ̃.pɔʁ.tɑ̃/",
+        "emoji": "⭐"
       },
       "A2": {
-        "id": "fr:marrant:adjective",
-        "word": "marrant",
+        "id": "fr:jaloux:adjective",
+        "word": "jaloux",
         "pos": "adjective",
-        "definition": "Qui fait rire.",
-        "example": "Cette histoire est marrante.",
-        "transcription": "/maʁɑ̃/",
-        "emoji": "😄"
+        "definition": "Envieux du succès ou des biens des autres.",
+        "example": "Le petit garçon est jaloux de son frère.",
+        "transcription": "/ʒa.lu/",
+        "emoji": "😒"
       },
       "B1": {
         "id": "fr:sonore:adjective",
@@ -719,38 +716,32 @@
         "transcription": "/siklist/"
       },
       "C2": {
-        "id": "fr:miscible:adjective",
-        "word": "miscible",
+        "id": "fr:vulgaire:adjective",
+        "word": "vulgaire",
         "pos": "adjective",
-        "definition": "Qui peut se mélanger.",
-        "example": "C’est un liquide miscible.",
-        "transcription": "/misibl/"
+        "definition": "Qui manque de finesse.",
+        "example": "C’est une blague vulgaire.",
+        "transcription": "/vylgɛʁ/"
       }
     },
     "2027-11-13": {
       "A1": {
-        "id": "fr:blanc:adjective",
-        "word": "blanc",
+        "id": "fr:bas:adjective",
+        "word": "bas",
         "pos": "adjective",
-        "definition": "Comme la neige ou le lait.",
-        "example": "Le mur est blanc.",
-        "transcription": "/blɑ̃/",
-        "emoji": "⚪",
-        "antonyms": [
-          "noir"
-        ]
+        "definition": "Qui est près du sol.",
+        "example": "Le salaire est trop bas.",
+        "transcription": "/ba/",
+        "emoji": "📉"
       },
       "A2": {
-        "id": "fr:complique:adjective",
-        "word": "compliqué",
+        "id": "fr:fier:adjective",
+        "word": "fier",
         "pos": "adjective",
-        "definition": "Difficile à comprendre en raison de nombreux détails.",
-        "example": "Ce problème de mathématiques est compliqué.",
-        "transcription": "/kɔ̃.pli.ke/",
-        "emoji": "🧩",
-        "antonyms": [
-          "simple"
-        ]
+        "definition": "Qui est content de lui.",
+        "example": "Mon père est très fier de mes progrès en français.",
+        "transcription": "/fjɛʁ/",
+        "emoji": "🦁"
       },
       "B1": {
         "id": "fr:artistique:adjective",
@@ -781,32 +772,38 @@
         "transcription": "/ʁɛgləmɑ̃tɛʁ/"
       },
       "C2": {
-        "id": "fr:propositionnel:adjective",
-        "word": "propositionnel",
+        "id": "fr:irresponsable:adjective",
+        "word": "irresponsable",
         "pos": "adjective",
-        "definition": "Qui concerne une proposition.",
-        "example": "Un calcul propositionnel évalue les énoncés.",
-        "transcription": "/pʁɔ.pɔ.zi.sjɔ.nɛl/"
+        "definition": "Qui ne mesure pas les conséquences.",
+        "example": "C’est un conducteur irresponsable.",
+        "transcription": "/iʁɛspɔ̃sabl/"
       }
     },
     "2027-11-14": {
       "A1": {
-        "id": "fr:superbe:adjective",
-        "word": "superbe",
+        "id": "fr:lent:adjective",
+        "word": "lent",
         "pos": "adjective",
-        "definition": "Qui est très beau.",
-        "example": "Elle a une robe superbe.",
-        "transcription": "/sypɛʁb/",
-        "emoji": "😍"
+        "definition": "Qui se déplace avec une faible vitesse.",
+        "example": "La tortue est un animal très lent.",
+        "transcription": "/lɑ̃/",
+        "emoji": "🐢",
+        "antonyms": [
+          "rapide"
+        ]
       },
       "A2": {
-        "id": "fr:admirable:adjective",
-        "word": "admirable",
+        "id": "fr:ennuyeux:adjective",
+        "word": "ennuyeux",
         "pos": "adjective",
-        "definition": "Qui est très bien.",
-        "example": "Elle a fait un travail admirable.",
-        "transcription": "/admiʁabl/",
-        "emoji": "👏"
+        "definition": "Qui manque d'intérêt et provoque l'ennui.",
+        "example": "Ce long film est vraiment ennuyeux.",
+        "transcription": "/ɑ̃.nɥi.jø/",
+        "emoji": "🥱",
+        "antonyms": [
+          "intéressant"
+        ]
       },
       "B1": {
         "id": "fr:olympique:adjective",
@@ -837,35 +834,35 @@
         "transcription": "/pøzɑ̃/"
       },
       "C2": {
-        "id": "fr:vulgaire:adjective",
-        "word": "vulgaire",
+        "id": "fr:formaliste:adjective",
+        "word": "formaliste",
         "pos": "adjective",
-        "definition": "Qui manque de finesse.",
-        "example": "C’est une blague vulgaire.",
-        "transcription": "/vylgɛʁ/"
+        "definition": "Qui privilégie la forme ou la règle.",
+        "example": "Une approche formaliste néglige le contexte.",
+        "transcription": "/fɔʁ.ma.list/",
+        "derivatives": [
+          "formalisme (noun)"
+        ]
       }
     },
     "2027-11-15": {
       "A1": {
-        "id": "fr:enorme:adjective",
-        "word": "énorme",
+        "id": "fr:finlandais:adjective",
+        "word": "finlandais",
         "pos": "adjective",
-        "definition": "Qui est très grand.",
-        "example": "Ils ont une maison énorme.",
-        "transcription": "/enɔʁm/",
-        "emoji": "🐘"
+        "definition": "Qui concerne la Finlande ou ses habitants.",
+        "example": "Le sauna finlandais est célèbre.",
+        "transcription": "/fɛ̃.lɑ̃.dɛ/",
+        "emoji": "🇫🇮"
       },
       "A2": {
-        "id": "fr:patient:adjective",
-        "word": "patient",
+        "id": "fr:professionnel:adjective",
+        "word": "professionnel",
         "pos": "adjective",
-        "definition": "Qui sait attendre sans s'énerver.",
-        "example": "Le professeur est très patient avec ses élèves.",
-        "transcription": "/pa.sjɑ̃/",
-        "emoji": "⏳",
-        "antonyms": [
-          "impatient"
-        ]
+        "definition": "Qui fait bien son travail.",
+        "example": "Elle a toujours l'air très professionnelle en réunion.",
+        "transcription": "/pʁɔ.fɛ.sjɔ.nɛl/",
+        "emoji": "👔"
       },
       "B1": {
         "id": "fr:adroit:adjective",
@@ -895,37 +892,37 @@
         "transcription": "/ɛgy/"
       },
       "C2": {
-        "id": "fr:irresponsable:adjective",
-        "word": "irresponsable",
+        "id": "fr:inflexible:adjective",
+        "word": "inflexible",
         "pos": "adjective",
-        "definition": "Qui ne mesure pas les conséquences.",
-        "example": "C’est un conducteur irresponsable.",
-        "transcription": "/iʁɛspɔ̃sabl/"
+        "definition": "Qui ne change pas d’avis.",
+        "example": "C’est un juge inflexible.",
+        "transcription": "/ɛ̃flɛksibl/"
       }
     },
     "2027-11-16": {
       "A1": {
-        "id": "fr:sale:adjective",
-        "word": "sale",
+        "id": "fr:faible:adjective",
+        "word": "faible",
         "pos": "adjective",
-        "definition": "Qui contient de la saleté.",
-        "example": "Ses vêtements sont sales après le sport.",
-        "transcription": "/sal/",
-        "emoji": "🧦",
+        "definition": "Qui n'est pas fort.",
+        "example": "Le malade est encore un peu faible.",
+        "transcription": "/fɛbl/",
+        "emoji": "🪶",
         "antonyms": [
-          "propre"
+          "fort"
         ]
       },
       "A2": {
-        "id": "fr:dangereux:adjective",
-        "word": "dangereux",
+        "id": "fr:correct:adjective",
+        "word": "correct",
         "pos": "adjective",
-        "definition": "Qui présente un risque de blessure.",
-        "example": "Il est dangereux de courir au bord de la route.",
-        "transcription": "/dɑ̃.ʒə.ʁø/",
-        "emoji": "⚠️",
+        "definition": "Qui est exact et sans erreur.",
+        "example": "Votre exercice de grammaire est parfaitement correct.",
+        "transcription": "/kɔ.ʁɛkt/",
+        "emoji": "✅",
         "antonyms": [
-          "sûr"
+          "faux"
         ]
       },
       "B1": {
@@ -956,35 +953,38 @@
         "transcription": "/byd.ʒe.tɛʁ/"
       },
       "C2": {
-        "id": "fr:formaliste:adjective",
-        "word": "formaliste",
+        "id": "fr:metonymique:adjective",
+        "word": "métonymique",
         "pos": "adjective",
-        "definition": "Qui privilégie la forme ou la règle.",
-        "example": "Une approche formaliste néglige le contexte.",
-        "transcription": "/fɔʁ.ma.list/",
+        "definition": "Qui repose sur une métonymie.",
+        "example": "Un glissement métonymique change le sens.",
+        "transcription": "/me.tɔ.ni.mik/",
         "derivatives": [
-          "formalisme (noun)"
+          "métonymie (noun)"
         ]
       }
     },
     "2027-11-17": {
       "A1": {
-        "id": "fr:extraordinaire:adjective",
-        "word": "extraordinaire",
+        "id": "fr:froid:adjective",
+        "word": "froid",
         "pos": "adjective",
-        "definition": "Qui est très étonnant et sort de l’ordinaire.",
-        "example": "Elle a une idée extraordinaire.",
-        "transcription": "/ɛkstʁaɔʁdinɛʁ/",
-        "emoji": "✨"
+        "definition": "Qui a une basse température.",
+        "example": "L'eau de la rivière est très froide.",
+        "transcription": "/fʁwa/",
+        "emoji": "❄️",
+        "antonyms": [
+          "chaud"
+        ]
       },
       "A2": {
-        "id": "fr:spectaculaire:adjective",
-        "word": "spectaculaire",
+        "id": "fr:clair:adjective",
+        "word": "clair",
         "pos": "adjective",
-        "definition": "Qui est très beau.",
-        "example": "La fête est spectaculaire.",
-        "transcription": "/spɛktakylɛʁ/",
-        "emoji": "🎆"
+        "definition": "Facile à comprendre ; exempt de confusion.",
+        "example": "Les instructions sont très claires.",
+        "transcription": "/klɛʁ/",
+        "emoji": "🔍"
       },
       "B1": {
         "id": "fr:diplomatique:adjective",
@@ -1015,32 +1015,35 @@
         "transcription": "/ɑ̃tʁəpʁənɑ̃/"
       },
       "C2": {
-        "id": "fr:inflexible:adjective",
-        "word": "inflexible",
+        "id": "fr:manifeste:adjective",
+        "word": "manifeste",
         "pos": "adjective",
-        "definition": "Qui ne change pas d’avis.",
-        "example": "C’est un juge inflexible.",
-        "transcription": "/ɛ̃flɛksibl/"
+        "definition": "Qui est clair et visible.",
+        "example": "C’est une erreur manifeste.",
+        "transcription": "/manifɛst/"
       }
     },
     "2027-11-18": {
       "A1": {
-        "id": "fr:formidable:adjective",
-        "word": "formidable",
+        "id": "fr:frais:adjective",
+        "word": "frais",
         "pos": "adjective",
-        "definition": "Qui est très bien.",
-        "example": "Ton idée est formidable.",
-        "transcription": "/fɔʁmidabl/",
-        "emoji": "👏"
+        "definition": "Un peu froid.",
+        "example": "Elle préfère le temps frais pour travailler.",
+        "transcription": "/fʁɛ/",
+        "emoji": "🌬️"
       },
       "A2": {
-        "id": "fr:gentil:adjective",
-        "word": "gentil",
+        "id": "fr:pluvieux:adjective",
+        "word": "pluvieux",
         "pos": "adjective",
-        "definition": "Généreux et attentionné envers les autres.",
-        "example": "Elle est gentille avec tout le monde, même sous pression.",
-        "transcription": "/ʒɑ̃.ti/",
-        "emoji": "❤️"
+        "definition": "Qui apporte beaucoup de pluie.",
+        "example": "C'est une triste journée pluvieuse.",
+        "transcription": "/ply.vjø/",
+        "emoji": "🌧️",
+        "antonyms": [
+          "sec"
+        ]
       },
       "B1": {
         "id": "fr:noble:adjective",
@@ -1074,41 +1077,35 @@
         ]
       },
       "C2": {
-        "id": "fr:metonymique:adjective",
-        "word": "métonymique",
+        "id": "fr:biaise:adjective",
+        "word": "biaisé",
         "pos": "adjective",
-        "definition": "Qui repose sur une métonymie.",
-        "example": "Un glissement métonymique change le sens.",
-        "transcription": "/me.tɔ.ni.mik/",
+        "definition": "Qui manque d'objectivité.",
+        "example": "Un sondage biaisé fausse le résultat.",
+        "transcription": "/bje.ze/",
         "derivatives": [
-          "métonymie (noun)"
+          "biais (noun)"
         ]
       }
     },
     "2027-11-19": {
       "A1": {
-        "id": "fr:cher:adjective",
-        "word": "cher",
+        "id": "fr:seul:adjective",
+        "word": "seul",
         "pos": "adjective",
-        "definition": "Qui a un prix élevé.",
-        "example": "Cet ordinateur portable est trop cher pour mon budget.",
-        "transcription": "/ʃɛʁ/",
-        "emoji": "💎",
-        "antonyms": [
-          "bon marché"
-        ]
+        "definition": "Sans autres personnes ; sans compagnie.",
+        "example": "Elle vit seule.",
+        "transcription": "/sœl/",
+        "emoji": "👤"
       },
       "A2": {
-        "id": "fr:impoli:adjective",
-        "word": "impoli",
+        "id": "fr:grille:adjective",
+        "word": "grillé",
         "pos": "adjective",
-        "definition": "Qui manque de politesse.",
-        "example": "Il est impoli de couper la parole aux gens.",
-        "transcription": "/ɛ̃.pɔ.li/",
-        "emoji": "🗣️",
-        "antonyms": [
-          "poli"
-        ]
+        "definition": "Cuit au gril ou au barbecue.",
+        "example": "Nous préparons de la viande grillée en été.",
+        "transcription": "/ɡʁi.je/",
+        "emoji": "🥩"
       },
       "B1": {
         "id": "fr:medical:adjective",
@@ -1138,38 +1135,35 @@
         "transcription": "/inɛkstɛ̃gibl/"
       },
       "C2": {
-        "id": "fr:manifeste:adjective",
-        "word": "manifeste",
+        "id": "fr:vaillant:adjective",
+        "word": "vaillant",
         "pos": "adjective",
-        "definition": "Qui est clair et visible.",
-        "example": "C’est une erreur manifeste.",
-        "transcription": "/manifɛst/"
+        "definition": "Qui est courageux.",
+        "example": "C’est un soldat vaillant.",
+        "transcription": "/vajɑ̃/"
       }
     },
     "2027-11-20": {
       "A1": {
-        "id": "fr:ordinaire:adjective",
-        "word": "ordinaire",
+        "id": "fr:celibataire:adjective",
+        "word": "célibataire",
         "pos": "adjective",
-        "definition": "Qui est comme toujours.",
-        "example": "C'était une journée ordinaire.",
-        "transcription": "/ɔʁ.di.nɛʁ/",
-        "emoji": "✨",
+        "definition": "Qui n'est pas marié.",
+        "example": "Il est encore célibataire.",
+        "transcription": "/se.li.ba.tɛʁ/",
+        "emoji": "👤",
         "antonyms": [
-          "spécial"
+          "marié"
         ]
       },
       "A2": {
-        "id": "fr:courageux:adjective",
-        "word": "courageux",
+        "id": "fr:frit:adjective",
+        "word": "frit",
         "pos": "adjective",
-        "definition": "Qui fait preuve de bravoure devant le danger.",
-        "example": "Ce pompier courageux sauve des personnes.",
-        "transcription": "/ku.ʁa.ʒø/",
-        "emoji": "🦁",
-        "antonyms": [
-          "peureux"
-        ]
+        "definition": "Cuit dans de la matière grasse très chaude.",
+        "example": "Il aime manger du poisson frit.",
+        "transcription": "/fʁi/",
+        "emoji": "🍟"
       },
       "B1": {
         "id": "fr:immobile:adjective",
@@ -1200,41 +1194,37 @@
         "transcription": "/kɔ.ʁɔ.lɛʁ/"
       },
       "C2": {
-        "id": "fr:biaise:adjective",
-        "word": "biaisé",
+        "id": "fr:boiteux:adjective",
+        "word": "boiteux",
         "pos": "adjective",
-        "definition": "Qui manque d'objectivité.",
-        "example": "Un sondage biaisé fausse le résultat.",
-        "transcription": "/bje.ze/",
-        "derivatives": [
-          "biais (noun)"
-        ]
+        "definition": "Qui marche mal.",
+        "example": "C’est un chien boiteux.",
+        "transcription": "/bwatø/"
       }
     },
     "2027-11-21": {
       "A1": {
-        "id": "fr:petit:adjective",
-        "word": "petit",
+        "id": "fr:joyeux:adjective",
+        "word": "joyeux",
         "pos": "adjective",
-        "definition": "Qui n'est pas grand.",
-        "example": "Il a un petit chien très joueur.",
-        "transcription": "/pə.ti/",
-        "emoji": "🐥",
+        "definition": "Qui est content.",
+        "example": "Les enfants sont joyeux.",
+        "transcription": "/ʒwajø/",
+        "emoji": "😊",
         "antonyms": [
-          "grand",
-          "gros"
+          "triste"
         ]
       },
       "A2": {
-        "id": "fr:joli:adjective",
-        "word": "joli",
+        "id": "fr:intelligent:adjective",
+        "word": "intelligent",
         "pos": "adjective",
-        "definition": "Qui est agréable à regarder.",
-        "example": "Elle porte une jolie robe d'été.",
-        "transcription": "/ʒɔ.li/",
-        "emoji": "🌸",
+        "definition": "Qui comprend et apprend facilement.",
+        "example": "Elle est une élève très intelligente.",
+        "transcription": "/ɛ̃.te.li.ʒɑ̃/",
+        "emoji": "🧠",
         "antonyms": [
-          "laid"
+          "bête"
         ]
       },
       "B1": {
@@ -1265,35 +1255,36 @@
         "transcription": "/senjɔʁ/"
       },
       "C2": {
-        "id": "fr:vaillant:adjective",
-        "word": "vaillant",
+        "id": "fr:elliptique:adjective",
+        "word": "elliptique",
         "pos": "adjective",
-        "definition": "Qui est courageux.",
-        "example": "C’est un soldat vaillant.",
-        "transcription": "/vajɑ̃/"
+        "definition": "Qui omet des mots nécessaires à la compréhension.",
+        "example": "Une phrase elliptique reste compréhensible.",
+        "transcription": "/e.lip.tik/",
+        "derivatives": [
+          "ellipse (noun)",
+          "elliptiquement (adverb)"
+        ]
       }
     },
     "2027-11-22": {
       "A1": {
-        "id": "fr:nouveau:adjective",
-        "word": "nouveau",
+        "id": "fr:pratique:adjective",
+        "word": "pratique",
         "pos": "adjective",
-        "definition": "Qui existe depuis peu de temps.",
-        "example": "J'ai un nouveau livre de français.",
-        "transcription": "/nu.vo/",
-        "emoji": "🆕",
-        "antonyms": [
-          "vieux"
-        ]
+        "definition": "Utile dans des situations réelles ; sensé.",
+        "example": "Elle a donné des conseils très pratiques.",
+        "transcription": "/pʁa.tik/",
+        "emoji": "🛠️"
       },
       "A2": {
-        "id": "fr:responsable:adjective",
-        "word": "responsable",
+        "id": "fr:certain:adjective",
+        "word": "certain",
         "pos": "adjective",
-        "definition": "Ayant le devoir de s'occuper de quelque chose ; fiable.",
-        "example": "Il est responsable de l'ensemble du budget marketing.",
-        "transcription": "/ʁɛs.pɔ̃.sabl/",
-        "emoji": "🛡️"
+        "definition": "Qui est sûr.",
+        "example": "Elle est certaine d'avoir fait le bon choix.",
+        "transcription": "/sɛʁ.tɛ̃/",
+        "emoji": "🎯"
       },
       "B1": {
         "id": "fr:algerien:adjective",
@@ -1323,35 +1314,37 @@
         "transcription": "/pʁɛ̃tanje/"
       },
       "C2": {
-        "id": "fr:boiteux:adjective",
-        "word": "boiteux",
+        "id": "fr:dualiste:adjective",
+        "word": "dualiste",
         "pos": "adjective",
-        "definition": "Qui marche mal.",
-        "example": "C’est un chien boiteux.",
-        "transcription": "/bwatø/"
+        "definition": "Qui admet deux principes.",
+        "example": "Une conception dualiste sépare corps et esprit.",
+        "transcription": "/dɥa.list/",
+        "derivatives": [
+          "dualisme (noun)"
+        ]
       }
     },
     "2027-11-23": {
       "A1": {
-        "id": "fr:court:adjective",
-        "word": "court",
+        "id": "fr:sucre:adjective",
+        "word": "sucré",
         "pos": "adjective",
-        "definition": "Qui n'est pas long.",
-        "example": "Elle porte une jupe courte en été.",
-        "transcription": "/kuʁ/",
-        "emoji": "📏",
+        "definition": "Qui a un goût doux, comme le miel.",
+        "example": "Cette pomme rouge est bien sucrée.",
+        "transcription": "/sy.kʁe/",
+        "emoji": "🍬",
         "antonyms": [
-          "long"
+          "amer"
         ]
       },
       "A2": {
-        "id": "fr:neigeux:adjective",
-        "word": "neigeux",
+        "id": "fr:athletique:adjective",
+        "word": "athlétique",
         "pos": "adjective",
-        "definition": "Couvert de neige ou caractérisé par la neige.",
-        "example": "Le paysage est neigeux en janvier.",
-        "transcription": "/nɛ.ʒø/",
-        "emoji": "❄️"
+        "definition": "Qui a la constitution d'un athlète ; robuste.",
+        "example": "Il a une carrure athlétique parce qu'il joue au football tous les jours.",
+        "emoji": "🏃"
       },
       "B1": {
         "id": "fr:nostalgique:adjective",
@@ -1386,39 +1379,35 @@
         "emoji": "⛰️"
       },
       "C2": {
-        "id": "fr:elliptique:adjective",
-        "word": "elliptique",
+        "id": "fr:discursif:adjective",
+        "word": "discursif",
         "pos": "adjective",
-        "definition": "Qui omet des mots nécessaires à la compréhension.",
-        "example": "Une phrase elliptique reste compréhensible.",
-        "transcription": "/e.lip.tik/",
+        "definition": "Qui procède par étapes successives.",
+        "example": "Un exposé discursif suit un plan clair.",
+        "transcription": "/dis.kyʁ.sif/",
         "derivatives": [
-          "ellipse (noun)",
-          "elliptiquement (adverb)"
+          "discursivité (noun)"
         ]
       }
     },
     "2027-11-24": {
       "A1": {
-        "id": "fr:detendu:adjective",
-        "word": "détendu",
+        "id": "fr:sportif:adjective",
+        "word": "sportif",
         "pos": "adjective",
-        "definition": "Qui est calme et sans peur.",
-        "example": "Je me sens détendu le week-end.",
-        "transcription": "/de.tɑ̃.dy/",
-        "emoji": "✨",
-        "antonyms": [
-          "stressé"
-        ]
+        "definition": "Qui aime le sport ou qui concerne le sport.",
+        "example": "Mon frère est très sportif.",
+        "transcription": "/spɔʁtif/",
+        "emoji": "⚽"
       },
       "A2": {
-        "id": "fr:chic:adjective",
-        "word": "chic",
+        "id": "fr:productif:adjective",
+        "word": "productif",
         "pos": "adjective",
-        "definition": "Qui est élégant.",
-        "example": "Elle porte une robe chic.",
-        "transcription": "/ʃik/",
-        "emoji": "👗"
+        "definition": "Qui fait ou produit beaucoup de travail utile.",
+        "example": "Le nouveau logiciel rend le travail productif.",
+        "transcription": "/pʁɔ.dyk.tif/",
+        "emoji": "⚙️"
       },
       "B1": {
         "id": "fr:solitaire:adjective",
@@ -1453,41 +1442,31 @@
         "emoji": "🌫️"
       },
       "C2": {
-        "id": "fr:dualiste:adjective",
-        "word": "dualiste",
+        "id": "fr:obese:adjective",
+        "word": "obèse",
         "pos": "adjective",
-        "definition": "Qui admet deux principes.",
-        "example": "Une conception dualiste sépare corps et esprit.",
-        "transcription": "/dɥa.list/",
-        "derivatives": [
-          "dualisme (noun)"
-        ]
+        "definition": "Qui a un excès de poids.",
+        "example": "C’est un chat obèse.",
+        "transcription": "/obɛz/"
       }
     },
     "2027-11-25": {
       "A1": {
-        "id": "fr:occupe:adjective",
-        "word": "occupé",
+        "id": "fr:haut:adjective",
+        "word": "haut",
         "pos": "adjective",
-        "definition": "Qui a beaucoup de travail à faire.",
-        "example": "Le médecin est très occupé ce matin.",
-        "transcription": "/ɔ.ky.pe/",
-        "emoji": "💼",
-        "antonyms": [
-          "libre"
-        ]
+        "definition": "Qui est loin du sol.",
+        "example": "Le plafond de cette pièce est très haut.",
+        "transcription": "/o/",
+        "emoji": "📈"
       },
       "A2": {
-        "id": "fr:inquiet:adjective",
-        "word": "inquiet",
+        "id": "fr:creatif:adjective",
+        "word": "créatif",
         "pos": "adjective",
-        "definition": "Qui ressent de la crainte et de l'angoisse.",
-        "example": "Ses parents sont inquiets quand il rentre tard.",
-        "transcription": "/ɛ̃.kjɛ/",
-        "emoji": "😟",
-        "antonyms": [
-          "rassuré"
-        ]
+        "definition": "Capable de produire des idées nouvelles et originales.",
+        "example": "Cet enfant est très créatif.",
+        "emoji": "🎨"
       },
       "B1": {
         "id": "fr:maladroit:adjective",
@@ -1522,38 +1501,38 @@
         "transcription": "/ɛ̃pʁevizibl/"
       },
       "C2": {
-        "id": "fr:discursif:adjective",
-        "word": "discursif",
+        "id": "fr:concomitant:adjective",
+        "word": "concomitant",
         "pos": "adjective",
-        "definition": "Qui procède par étapes successives.",
-        "example": "Un exposé discursif suit un plan clair.",
-        "transcription": "/dis.kyʁ.sif/",
+        "definition": "Qui accompagne un autre fait.",
+        "example": "Un effet concomitant accompagne la réforme.",
+        "transcription": "/kɔ̃.kɔ.mi.tɑ̃/",
         "derivatives": [
-          "discursivité (noun)"
+          "concomitance (noun)"
         ]
       }
     },
     "2027-11-26": {
       "A1": {
-        "id": "fr:ferme:adjective",
-        "word": "fermé",
+        "id": "fr:parfait:adjective",
+        "word": "parfait",
         "pos": "adjective",
-        "definition": "Qui n'est pas accessible ou ouvert.",
-        "example": "La porte principale est fermée le soir.",
-        "transcription": "/fɛʁ.me/",
-        "emoji": "🔒",
-        "antonyms": [
-          "ouvert"
-        ]
+        "definition": "Qui est très bien.",
+        "example": "Le moment du lancement était parfait.",
+        "transcription": "/paʁ.fɛ/",
+        "emoji": "✨"
       },
       "A2": {
-        "id": "fr:chaleureux:adjective",
-        "word": "chaleureux",
+        "id": "fr:pire:adjective",
+        "word": "pire",
         "pos": "adjective",
-        "definition": "Qui est amical et agréable.",
-        "example": "Ils nous ont réservé un accueil chaleureux.",
-        "transcription": "/ʃa.lœ.ʁø/",
-        "emoji": "🤗"
+        "definition": "Plus mauvais qu'un autre.",
+        "example": "C'est la pire journée de la semaine.",
+        "transcription": "/piʁ/",
+        "emoji": "👎",
+        "antonyms": [
+          "meilleur"
+        ]
       },
       "B1": {
         "id": "fr:conscient:adjective",
@@ -1598,35 +1577,35 @@
         "transcription": "/kɔ̃kɔʁdɑ̃/"
       },
       "C2": {
-        "id": "fr:corroborant:adjective",
-        "word": "corroborant",
+        "id": "fr:afferent:adjective",
+        "word": "afférent",
         "pos": "adjective",
-        "definition": "Qui confirme une idée.",
-        "example": "C’est un indice corroborant.",
-        "transcription": "/kɔʁɔbɔʁɑ̃/"
+        "definition": "Qui se rapporte à un sujet donné.",
+        "example": "Le document afférent au dossier est classé.",
+        "transcription": "/a.fe.ʁɑ̃/"
       }
     },
     "2027-11-27": {
       "A1": {
-        "id": "fr:leger:adjective",
-        "word": "léger",
+        "id": "fr:sympathique:adjective",
+        "word": "sympathique",
         "pos": "adjective",
-        "definition": "Qui a un poids très faible.",
-        "example": "Ce petit sac de sport est léger.",
-        "transcription": "/le.ʒe/",
-        "emoji": "🪶",
-        "antonyms": [
-          "lourd"
-        ]
+        "definition": "Qui est agréable et facile à aimer.",
+        "example": "Ton professeur est sympathique.",
+        "transcription": "/sɛ̃patik/",
+        "emoji": "😊"
       },
       "A2": {
-        "id": "fr:jaloux:adjective",
-        "word": "jaloux",
+        "id": "fr:meilleur:adjective",
+        "word": "meilleur",
         "pos": "adjective",
-        "definition": "Envieux du succès ou des biens des autres.",
-        "example": "Le petit garçon est jaloux de son frère.",
-        "transcription": "/ʒa.lu/",
-        "emoji": "😒"
+        "definition": "Plus bon qu'un autre.",
+        "example": "C'est le meilleur pain de la boulangerie.",
+        "transcription": "/mɛ.jœʁ/",
+        "emoji": "🌟",
+        "antonyms": [
+          "pire"
+        ]
       },
       "B1": {
         "id": "fr:inebranlable:adjective",
@@ -1660,38 +1639,34 @@
         "transcription": "/kuʁb/"
       },
       "C2": {
-        "id": "fr:concomitant:adjective",
-        "word": "concomitant",
+        "id": "fr:degoutant:adjective",
+        "word": "dégoûtant",
         "pos": "adjective",
-        "definition": "Qui accompagne un autre fait.",
-        "example": "Un effet concomitant accompagne la réforme.",
-        "transcription": "/kɔ̃.kɔ.mi.tɑ̃/",
-        "derivatives": [
-          "concomitance (noun)"
-        ]
+        "definition": "Qui provoque du dégoût.",
+        "example": "C’est un goût dégoûtant.",
+        "transcription": "/degutɑ̃/"
       }
     },
     "2027-11-28": {
       "A1": {
-        "id": "fr:triste:adjective",
-        "word": "triste",
+        "id": "fr:blanc:adjective",
+        "word": "blanc",
         "pos": "adjective",
-        "definition": "Qui n'est pas content.",
-        "example": "L'enfant est triste parce qu'il a perdu son jouet.",
-        "transcription": "/tʁist/",
-        "emoji": "😢",
+        "definition": "Comme la neige ou le lait.",
+        "example": "Le mur est blanc.",
+        "transcription": "/blɑ̃/",
+        "emoji": "⚪",
         "antonyms": [
-          "heureux"
+          "noir"
         ]
       },
       "A2": {
-        "id": "fr:fier:adjective",
-        "word": "fier",
+        "id": "fr:stresse:adjective",
+        "word": "stressé",
         "pos": "adjective",
-        "definition": "Qui est content de lui.",
-        "example": "Mon père est très fier de mes progrès en français.",
-        "transcription": "/fjɛʁ/",
-        "emoji": "🦁"
+        "definition": "Se sentir inquiet et tendu.",
+        "example": "Elle se sent stressée par la présentation à venir.",
+        "emoji": "😫"
       },
       "B1": {
         "id": "fr:logique:adjective",
@@ -1735,34 +1710,34 @@
         "transcription": "/ɛ̃fɛksjø/"
       },
       "C2": {
-        "id": "fr:afferent:adjective",
-        "word": "afférent",
+        "id": "fr:provisionnel:adjective",
+        "word": "provisionnel",
         "pos": "adjective",
-        "definition": "Qui se rapporte à un sujet donné.",
-        "example": "Le document afférent au dossier est classé.",
-        "transcription": "/a.fe.ʁɑ̃/"
+        "definition": "Qui est prévu à l’avance.",
+        "example": "C’est un budget provisionnel.",
+        "transcription": "/pʁovizjonɛl/"
       }
     },
     "2027-11-29": {
       "A1": {
-        "id": "fr:genial:adjective",
-        "word": "génial",
+        "id": "fr:superbe:adjective",
+        "word": "superbe",
         "pos": "adjective",
-        "definition": "Extrêmement bon ou impressionnant.",
-        "example": "Ce film est vraiment génial.",
-        "transcription": "/ʒe.njal/",
-        "emoji": "🌟"
+        "definition": "Qui est très beau.",
+        "example": "Elle a une robe superbe.",
+        "transcription": "/sypɛʁb/",
+        "emoji": "😍"
       },
       "A2": {
-        "id": "fr:ennuyeux:adjective",
-        "word": "ennuyeux",
+        "id": "fr:ancien:adjective",
+        "word": "ancien",
         "pos": "adjective",
-        "definition": "Qui manque d'intérêt et provoque l'ennui.",
-        "example": "Ce long film est vraiment ennuyeux.",
-        "transcription": "/ɑ̃.nɥi.jø/",
-        "emoji": "🥱",
+        "definition": "Qui est très vieux.",
+        "example": "Nous visitons un château très ancien.",
+        "transcription": "/ɑ̃.sjɛ̃/",
+        "emoji": "🏛️",
         "antonyms": [
-          "intéressant"
+          "moderne"
         ]
       },
       "B1": {
@@ -1806,32 +1781,32 @@
         "transcription": "/idʁodinamik/"
       },
       "C2": {
-        "id": "fr:degoutant:adjective",
-        "word": "dégoûtant",
+        "id": "fr:surrenal:adjective",
+        "word": "surrénal",
         "pos": "adjective",
-        "definition": "Qui provoque du dégoût.",
-        "example": "C’est un goût dégoûtant.",
-        "transcription": "/degutɑ̃/"
+        "definition": "Qui concerne les glandes au-dessus des reins.",
+        "example": "C’est une glande surrénale.",
+        "transcription": "/syʁʁenal/"
       }
     },
     "2027-11-30": {
       "A1": {
-        "id": "fr:necessaire:adjective",
-        "word": "nécessaire",
+        "id": "fr:enorme:adjective",
+        "word": "énorme",
         "pos": "adjective",
-        "definition": "Dont on a besoin pour faire quelque chose.",
-        "example": "L'eau est nécessaire pour vivre.",
-        "transcription": "/ne.se.sɛʁ/",
-        "emoji": "✨"
+        "definition": "Qui est très grand.",
+        "example": "Ils ont une maison énorme.",
+        "transcription": "/enɔʁm/",
+        "emoji": "🐘"
       },
       "A2": {
-        "id": "fr:professionnel:adjective",
-        "word": "professionnel",
+        "id": "fr:enceinte:adjective",
+        "word": "enceinte",
         "pos": "adjective",
-        "definition": "Qui fait bien son travail.",
-        "example": "Elle a toujours l'air très professionnelle en réunion.",
-        "transcription": "/pʁɔ.fɛ.sjɔ.nɛl/",
-        "emoji": "👔"
+        "definition": "Se dit d'une femme qui attend un bébé.",
+        "example": "Sa sœur est enceinte de cinq mois.",
+        "transcription": "/ɑ̃.sɛ̃t/",
+        "emoji": "🤰"
       },
       "B1": {
         "id": "fr:solaire:adjective",
@@ -1862,12 +1837,12 @@
         "transcription": "/ʁetisɑ̃/"
       },
       "C2": {
-        "id": "fr:provisionnel:adjective",
-        "word": "provisionnel",
+        "id": "fr:indiscret:adjective",
+        "word": "indiscret",
         "pos": "adjective",
-        "definition": "Qui est prévu à l’avance.",
-        "example": "C’est un budget provisionnel.",
-        "transcription": "/pʁovizjonɛl/"
+        "definition": "Qui pose trop de questions.",
+        "example": "C’est un voisin indiscret.",
+        "transcription": "/ɛ̃diskʁɛ/"
       }
     }
   }

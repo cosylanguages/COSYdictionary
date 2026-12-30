@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1051,
+  "count": 1052,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -853,10 +853,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que trata a los demás con cortesía y afecto."
+        "text": "Que trata bien a la gente y sonríe."
       },
       "answer": "amable",
-      "explain": "« amable » means: Que trata a los demás con cortesía y afecto. Example: La profesora es amable con sus alumnos.",
+      "explain": "« amable » means: Que trata bien a la gente y sonríe. Example: Mi vecino es muy amable.",
       "source": {
         "entry": "es:amable:adjective",
         "repo": "COSYdictionary",
@@ -866,7 +866,7 @@
         "entry": "vocabulary/es/index.html?word=amable"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -2542,6 +2542,33 @@
       "tags": [
         "housing",
         "home_fixtures"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:bondadoso:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Que ayuda a los demás y piensa en ellos."
+      },
+      "answer": "bondadoso",
+      "explain": "« bondadoso » means: Que ayuda a los demás y piensa en ellos. Example: Mi abuelo es bondadoso.",
+      "source": {
+        "entry": "es:bondadoso:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=bondadoso"
+      },
+      "tags": [
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -7927,10 +7954,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que hace reír."
+        "text": "Que hace reír a los demás."
       },
       "answer": "divertido",
-      "explain": "« divertido » means: Que hace reír. Example: La fiesta fue muy divertida.",
+      "explain": "« divertido » means: Que hace reír a los demás. Example: Tu hermano es divertido.",
       "source": {
         "entry": "es:divertido:adjective",
         "repo": "COSYdictionary",
@@ -7940,7 +7967,7 @@
         "entry": "vocabulary/es/index.html?word=divertido"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -19834,10 +19861,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "No dispuesto a trabajar."
+        "text": "Que no quiere trabajar."
       },
       "answer": "perezoso",
-      "explain": "« perezoso » means: No dispuesto a trabajar. Example: El gato es muy perezoso.",
+      "explain": "« perezoso » means: Que no quiere trabajar. Example: Mi gato es perezoso.",
       "source": {
         "entry": "es:perezoso:adjective",
         "repo": "COSYdictionary",
@@ -19847,8 +19874,8 @@
         "entry": "vocabulary/es/index.html?word=perezoso"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -24289,10 +24316,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Agradable o amable."
+        "text": "Agradable con la gente."
       },
       "answer": "simpático",
-      "explain": "« simpático » means: Agradable o amable. Example: Es un día muy simpático.",
+      "explain": "« simpático » means: Agradable con la gente. Example: Tu amigo es simpático.",
       "source": {
         "entry": "es:simpatico:adjective",
         "repo": "COSYdictionary",
@@ -24302,7 +24329,7 @@
         "entry": "vocabulary/es/index.html?word=simp%C3%A1tico"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -25666,10 +25693,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que siente vergüenza ante los demás."
+        "text": "Que tiene un poco de miedo de hablar con otros."
       },
       "answer": "tímido",
-      "explain": "« tímido » means: Que siente vergüenza ante los demás. Example: Es un chico tímido.",
+      "explain": "« tímido » means: Que tiene un poco de miedo de hablar con otros. Example: Pablo es tímido.",
       "source": {
         "entry": "es:timido:adjective",
         "repo": "COSYdictionary",
@@ -25679,7 +25706,7 @@
         "entry": "vocabulary/es/index.html?word=t%C3%ADmido"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -26071,10 +26098,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que está en calma o hace poco ruido."
+        "text": "Que hace poco ruido y habla bajo."
       },
       "answer": "tranquilo",
-      "explain": "« tranquilo » means: Que está en calma o hace poco ruido. Example: El parque está tranquilo por la mañana.",
+      "explain": "« tranquilo » means: Que hace poco ruido y habla bajo. Example: Es un niño tranquilo.",
       "source": {
         "entry": "es:tranquilo:adjective",
         "repo": "COSYdictionary",
@@ -26084,8 +26111,8 @@
         "entry": "vocabulary/es/index.html?word=tranquilo"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {

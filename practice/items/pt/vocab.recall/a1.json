@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1069,
+  "count": 1071,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1285,10 +1285,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "que demonstra amizade e simpatia"
+        "text": "Que fala e sorri com gosto aos outros."
       },
       "answer": "amigável",
-      "explain": "« amigável » means: que demonstra amizade e simpatia Example: O novo vizinho é muito amigável.",
+      "explain": "« amigável » means: Que fala e sorri com gosto aos outros. Example: O meu vizinho é amigável.",
       "source": {
         "entry": "pt:amigavel:adjective",
         "repo": "COSYdictionary",
@@ -1298,8 +1298,8 @@
         "entry": "vocabulary/pt/index.html?word=amig%C3%A1vel"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -3784,6 +3784,33 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:calmo:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Que faz pouco barulho e fala baixo."
+      },
+      "answer": "calmo",
+      "explain": "« calmo » means: Que faz pouco barulho e fala baixo. Example: É um menino calmo.",
+      "source": {
+        "entry": "pt:calmo:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=calmo"
+      },
+      "tags": [
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -8818,10 +8845,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "que faz rir e tem graça"
+        "text": "Que faz os outros rir."
       },
       "answer": "engraçado",
-      "explain": "« engraçado » means: que faz rir e tem graça Example: O filme de comédia é muito engraçado.",
+      "explain": "« engraçado » means: Que faz os outros rir. Example: O teu irmão é engraçado.",
       "source": {
         "entry": "pt:engracado:adjective",
         "repo": "COSYdictionary",
@@ -8831,7 +8858,7 @@
         "entry": "vocabulary/pt/index.html?word=engra%C3%A7ado"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -11506,6 +11533,33 @@
       "tags": [
         "society",
         "community"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:gentil:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Que ajuda os outros e pensa neles."
+      },
+      "answer": "gentil",
+      "explain": "« gentil » means: Que ajuda os outros e pensa neles. Example: Ele é gentil comigo.",
+      "source": {
+        "entry": "pt:gentil:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=gentil"
+      },
+      "tags": [
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -20509,10 +20563,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "que evita o trabalho ou esforço"
+        "text": "Que não gosta de trabalhar."
       },
       "answer": "preguiçoso",
-      "explain": "« preguiçoso » means: que evita o trabalho ou esforço Example: O gato preguiçoso dorme no sol.",
+      "explain": "« preguiçoso » means: Que não gosta de trabalhar. Example: O meu gato é preguiçoso.",
       "source": {
         "entry": "pt:preguicoso:adjective",
         "repo": "COSYdictionary",
@@ -20522,8 +20576,8 @@
         "entry": "vocabulary/pt/index.html?word=pregui%C3%A7oso"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -24586,10 +24640,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "que inspira simpatia e agrado"
+        "text": "Agradável com as pessoas."
       },
       "answer": "simpático",
-      "explain": "« simpático » means: que inspira simpatia e agrado Example: A empregada da loja é simpática.",
+      "explain": "« simpático » means: Agradável com as pessoas. Example: O teu amigo é simpático.",
       "source": {
         "entry": "pt:simpatico:adjective",
         "repo": "COSYdictionary",
@@ -24599,7 +24653,7 @@
         "entry": "vocabulary/pt/index.html?word=simp%C3%A1tico"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -26152,10 +26206,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "que sente vergonha na presença de outros"
+        "text": "Que tem um pouco de medo de falar com os outros."
       },
       "answer": "tímido",
-      "explain": "« tímido » means: que sente vergonha na presença de outros Example: O menino é tímido com estranhos.",
+      "explain": "« tímido » means: Que tem um pouco de medo de falar com os outros. Example: O Paulo é tímido.",
       "source": {
         "entry": "pt:timido:adjective",
         "repo": "COSYdictionary",
@@ -26165,7 +26219,7 @@
         "entry": "vocabulary/pt/index.html?word=t%C3%ADmido"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },

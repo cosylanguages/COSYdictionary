@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1180,
+  "count": 1183,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -8440,10 +8440,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Nicht bereit zu arbeiten."
+        "text": "Will nicht gern arbeiten."
       },
       "answer": "faul",
-      "explain": "« faul » means: Nicht bereit zu arbeiten. Example: Er ist faul.",
+      "explain": "« faul » means: Will nicht gern arbeiten. Example: Meine Katze ist faul.",
       "source": {
         "entry": "de:faul:adjective",
         "repo": "COSYdictionary",
@@ -8453,7 +8453,7 @@
         "entry": "vocabulary/de/index.html?word=faul"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -9466,10 +9466,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Nett und angenehm."
+        "text": "Nett zu anderen und oft mit einem Lächeln."
       },
       "answer": "freundlich",
-      "explain": "« freundlich » means: Nett und angenehm. Example: Der neue Manager ist sehr freundlich.",
+      "explain": "« freundlich » means: Nett zu anderen und oft mit einem Lächeln. Example: Mein Nachbar ist freundlich.",
       "source": {
         "entry": "de:freundlich:adjective",
         "repo": "COSYdictionary",
@@ -9479,7 +9479,7 @@
         "entry": "vocabulary/de/index.html?word=freundlich"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -16891,10 +16891,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Menschen zum Lachen bringend."
+        "text": "So, dass andere lachen."
       },
       "answer": "lustig",
-      "explain": "« lustig » means: Menschen zum Lachen bringend. Example: Er hat eine lustige Art.",
+      "explain": "« lustig » means: So, dass andere lachen. Example: Dein Bruder ist lustig.",
       "source": {
         "entry": "de:lustig:adjective",
         "repo": "COSYdictionary",
@@ -16904,7 +16904,7 @@
         "entry": "vocabulary/de/index.html?word=lustig"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -18673,10 +18673,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Angenehm oder freundlich."
+        "text": "Hilft anderen und denkt an sie."
       },
       "answer": "nett",
-      "explain": "« nett » means: Angenehm oder freundlich. Example: Das neue Büro ist sehr nett.",
+      "explain": "« nett » means: Hilft anderen und denkt an sie. Example: Er ist nett zu mir.",
       "source": {
         "entry": "de:nett:adjective",
         "repo": "COSYdictionary",
@@ -18686,7 +18686,7 @@
         "entry": "vocabulary/de/index.html?word=nett"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -21770,6 +21770,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:ruhig:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Macht wenig Lärm und spricht leise."
+      },
+      "answer": "ruhig",
+      "explain": "« ruhig » means: Macht wenig Lärm und spricht leise. Example: Das Kind ist ruhig.",
+      "source": {
+        "entry": "de:ruhig:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=ruhig"
+      },
+      "tags": [
+        "people",
+        "personality_traits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:russe:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -22927,6 +22954,33 @@
       "tags": [
         "actions",
         "daily_routines"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:schuechtern:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Hat ein bisschen Angst, mit anderen zu sprechen."
+      },
+      "answer": "schüchtern",
+      "explain": "« schüchtern » means: Hat ein bisschen Angst, mit anderen zu sprechen. Example: Paul ist schüchtern.",
+      "source": {
+        "entry": "de:schuechtern:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=sch%C3%BCchtern"
+      },
+      "tags": [
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -26032,6 +26086,33 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:sympathisch:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Man mag diese Person gleich."
+      },
+      "answer": "sympathisch",
+      "explain": "« sympathisch » means: Man mag diese Person gleich. Example: Dein Freund ist sympathisch.",
+      "source": {
+        "entry": "de:sympathisch:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=sympathisch"
+      },
+      "tags": [
+        "people",
+        "personality_traits"
       ]
     },
     {

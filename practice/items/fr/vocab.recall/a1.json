@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1912,
+  "count": 1917,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1921,6 +1921,33 @@
       "tags": [
         "Les gens",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:amical:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Qui parle et sourit volontiers aux autres."
+      },
+      "answer": "amical",
+      "explain": "« amical » means: Qui parle et sourit volontiers aux autres. Example: Mon voisin est très amical.",
+      "source": {
+        "entry": "fr:amical:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=amical"
+      },
+      "tags": [
+        "Les gens",
+        "Traits de personnalité"
       ]
     },
     {
@@ -7468,10 +7495,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Tranquille et paisible."
+        "text": "Qui fait peu de bruit et parle doucement."
       },
       "answer": "calme",
-      "explain": "« calme » means: Tranquille et paisible. Example: Restez calme.",
+      "explain": "« calme » means: Qui fait peu de bruit et parle doucement. Example: C’est un élève calme.",
       "source": {
         "entry": "fr:calme:adjective",
         "repo": "COSYdictionary",
@@ -7481,8 +7508,8 @@
         "entry": "vocabulary/fr/index.html?word=calme"
       },
       "tags": [
-        "Émotions & Sentiments",
-        "Sentiments positifs"
+        "Les gens",
+        "Traits de personnalité"
       ]
     },
     {
@@ -15749,6 +15776,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:drole:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Qui fait rire les autres."
+      },
+      "answer": "drôle",
+      "explain": "« drôle » means: Qui fait rire les autres. Example: Ce garçon est drôle.",
+      "source": {
+        "entry": "fr:drole:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=dr%C3%B4le"
+      },
+      "tags": [
+        "Les gens",
+        "Traits de personnalité"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:du-coup:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -22009,6 +22063,33 @@
       "tags": [
         "Famille & Proches",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:gentil:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Qui aide les autres et pense à eux."
+      },
+      "answer": "gentil",
+      "explain": "« gentil » means: Qui aide les autres et pense à eux. Example: Il est gentil avec moi.",
+      "source": {
+        "entry": "fr:gentil:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=gentil"
+      },
+      "tags": [
+        "Les gens",
+        "Traits de personnalité"
       ]
     },
     {
@@ -33079,6 +33160,33 @@
       "tags": [
         "Famille & Proches",
         "Famille proche"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:paresseux:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Qui n’aime pas travailler."
+      },
+      "answer": "paresseux",
+      "explain": "« paresseux » means: Qui n’aime pas travailler. Example: Mon chat est paresseux.",
+      "source": {
+        "entry": "fr:paresseux:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=paresseux"
+      },
+      "tags": [
+        "Les gens",
+        "Traits de personnalité"
       ]
     },
     {
@@ -45268,10 +45376,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Qui est bon avec les autres."
+        "text": "Agréable avec les gens."
       },
       "answer": "sympa",
-      "explain": "« sympa » means: Qui est bon avec les autres. Example: Le nouveau bureau est très sympa.",
+      "explain": "« sympa » means: Agréable avec les gens. Example: Ton ami est sympa.",
       "source": {
         "entry": "fr:sympa:adjective",
         "repo": "COSYdictionary",
@@ -45281,8 +45389,8 @@
         "entry": "vocabulary/fr/index.html?word=sympa"
       },
       "tags": [
-        "Descriptions & Adjectifs",
-        "Général"
+        "Les gens",
+        "Traits de personnalité"
       ]
     },
     {
@@ -46363,6 +46471,33 @@
       "tags": [
         "Communication",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:timide:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Qui a un peu peur de parler aux autres."
+      },
+      "answer": "timide",
+      "explain": "« timide » means: Qui a un peu peur de parler aux autres. Example: Paul est timide.",
+      "source": {
+        "entry": "fr:timide:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=timide"
+      },
+      "tags": [
+        "Les gens",
+        "Traits de personnalité"
       ]
     },
     {

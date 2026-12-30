@@ -5,20 +5,23 @@
   "days": {
     "2027-06-01": {
       "A1": {
-        "id": "ru:otlichnyy:adjective",
-        "word": "отличный",
+        "id": "ru:pravilnyi:adjective",
+        "word": "правильный",
         "pos": "adjective",
-        "definition": "Чрезвычайно хороший; высокого стандарта.",
-        "example": "Студент получил самый отличный результат на экзамене.",
-        "emoji": "✨"
+        "definition": "Свободный от ошибок, верный по смыслу.",
+        "example": "Студент назвал правильный ответ на уроке учителю.",
+        "emoji": "✅",
+        "antonyms": [
+          "неправильный"
+        ]
       },
       "A2": {
-        "id": "ru:gotovyi:adjective",
-        "word": "готовый",
+        "id": "ru:otvetstvennyi:adjective",
+        "word": "ответственный",
         "pos": "adjective",
-        "definition": "Сделанный полностью, подготовленный к использованию.",
-        "example": "Вкусный горячий ужин уже был полностью готовым.",
-        "emoji": "✅"
+        "definition": "Сознающий важность своих обязанностей.",
+        "example": "Ответственный работник не опаздывает.",
+        "emoji": "🛡️"
       },
       "B2": {
         "id": "ru:preventivnyy:adjective",
@@ -49,23 +52,26 @@
     },
     "2027-06-02": {
       "A1": {
-        "id": "ru:bogatyi:adjective",
-        "word": "богатый",
+        "id": "ru:golodnyi:adjective",
+        "word": "голодный",
         "pos": "adjective",
-        "definition": "Имеющий много денег и большого имущества.",
-        "example": "Богатый человек купил большой красивый дом.",
-        "emoji": "💎",
+        "definition": "Испытывающий потребность в приёме пищи.",
+        "example": "Голодный котёнок просит свежее теплое молоко.",
+        "emoji": "🍕",
         "antonyms": [
-          "бедный"
+          "сытый"
         ]
       },
       "A2": {
-        "id": "ru:gordyi:adjective",
-        "word": "гордый",
+        "id": "ru:zharenyi:adjective",
+        "word": "жареный",
         "pos": "adjective",
-        "definition": "Испытывающий чувство самоуважения и гордости.",
-        "example": "Гордый отец радовался успеху своего взрослого сына.",
-        "emoji": "🦁"
+        "definition": "Приготовленный на сковороде в горячем масле.",
+        "example": "На обед мы ели вкусный жареный картофель.",
+        "emoji": "🍳",
+        "antonyms": [
+          "вареный"
+        ]
       },
       "B2": {
         "id": "ru:vozobnovlyaemyy:adjective",
@@ -101,26 +107,20 @@
     },
     "2027-06-03": {
       "A1": {
-        "id": "ru:chistyi:adjective",
-        "word": "чистый",
+        "id": "ru:uzhasnyy:adjective",
+        "word": "ужасный",
         "pos": "adjective",
-        "definition": "Не имеющий грязи, аккуратный и вымытый.",
-        "example": "На столе лежит чистая белая скатерть.",
-        "emoji": "✨",
-        "antonyms": [
-          "грязный"
-        ]
+        "definition": "Очень плохой; вызывающий сильный страх или неприязнь.",
+        "example": "Сегодня был ужасный день.",
+        "emoji": "😫"
       },
       "A2": {
-        "id": "ru:zanyatyi:adjective",
-        "word": "занятый",
+        "id": "ru:lysyi:adjective",
+        "word": "лысый",
         "pos": "adjective",
-        "definition": "Поглощённый работой, имеющий много разных дел.",
-        "example": "Мой отец сегодня очень занятый человек на работе.",
-        "emoji": "💼",
-        "antonyms": [
-          "свободный"
-        ]
+        "definition": "Не имеющий волос на своей голове.",
+        "example": "Лысый мужчина снял шляпу при входе.",
+        "emoji": "👨‍🦲"
       },
       "B2": {
         "id": "ru:dostizhimyy:adjective",
@@ -156,23 +156,23 @@
     },
     "2027-06-04": {
       "A1": {
-        "id": "ru:ispanskiy:adjective",
-        "word": "испанский",
+        "id": "ru:bednyi:adjective",
+        "word": "бедный",
         "pos": "adjective",
-        "definition": "Относящийся к Испании.",
-        "example": "Он учит испанский язык.",
-        "emoji": "🇪🇸"
+        "definition": "Не имеющий достаточного количества денег.",
+        "example": "Бедный человек живёт в маленьком доме.",
+        "emoji": "🛖",
+        "antonyms": [
+          "богатый"
+        ]
       },
       "A2": {
-        "id": "ru:solnechnyi:adjective",
-        "word": "солнечный",
+        "id": "ru:obshchii:adjective",
+        "word": "общий",
         "pos": "adjective",
-        "definition": "Освёщенный ярким светом нашего солнца день.",
-        "example": "Сегодня был замечательный тёплый солнечный день для прогулки.",
-        "emoji": "☀️",
-        "antonyms": [
-          "пасмурный"
-        ]
+        "definition": "Относящийся ко всем; совместный.",
+        "example": "Общий проект объединил студентов.",
+        "emoji": "📍"
       },
       "B2": {
         "id": "ru:adaptivnyy:adjective",
@@ -208,24 +208,20 @@
     },
     "2027-06-05": {
       "A1": {
-        "id": "ru:staryi:adjective",
-        "word": "старый",
+        "id": "ru:udivitelnyy:adjective",
+        "word": "удивительный",
         "pos": "adjective",
-        "definition": "Существующий долгое время, не новый.",
-        "example": "Дедушка читает старую интересную книгу.",
-        "emoji": "🏚️",
-        "antonyms": [
-          "новый",
-          "молодой"
-        ]
+        "definition": "Вызывающий большое удивление или восхищение.",
+        "example": "Учитель рассказал нам очень удивительный факты сегодня.",
+        "emoji": "😲"
       },
       "A2": {
-        "id": "ru:beremennaya:adjective",
-        "word": "беременная",
+        "id": "ru:praktichnyi:adjective",
+        "word": "практичный",
         "pos": "adjective",
-        "definition": "Женщина, носящая плод в своем чреве.",
-        "example": "Беременная женщина пришла на приём в медицинский центр.",
-        "emoji": "🤰"
+        "definition": "Удобный и полезный в использовании.",
+        "example": "Практичный рюкзак удобен в поездке.",
+        "emoji": "🛠️"
       },
       "B2": {
         "id": "ru:innovatsionnyy:adjective",
@@ -261,20 +257,23 @@
     },
     "2027-06-06": {
       "A1": {
-        "id": "ru:italyanskiy:adjective",
-        "word": "итальянский",
+        "id": "ru:odinokiy:adjective",
+        "word": "одинокий",
         "pos": "adjective",
-        "definition": "Относящийся к Италии.",
-        "example": "Я люблю итальянский язык.",
-        "emoji": "🇮🇹"
+        "definition": "Без других людей; сам по себе.",
+        "example": "В старом парке стоял одинокий красивый дом.",
+        "emoji": "👤",
+        "antonyms": [
+          "вместе"
+        ]
       },
       "A2": {
-        "id": "ru:lyubopytnyi:adjective",
-        "word": "любопытный",
+        "id": "ru:snezhnyi:adjective",
+        "word": "снежный",
         "pos": "adjective",
-        "definition": "Проявляющий повышенный интерес ко всему новому.",
-        "example": "Любопытный ребенок задаёт много разных вопросов взрослым.",
-        "emoji": "🧐"
+        "definition": "Связанный со снегом; покрытый снегом.",
+        "example": "Снежный покров лежал всю зиму.",
+        "emoji": "❄️"
       },
       "B2": {
         "id": "ru:obsuzhdaemyy:adjective",
@@ -309,20 +308,20 @@
     },
     "2027-06-07": {
       "A1": {
-        "id": "ru:zolotoi:adjective",
-        "word": "золотой",
+        "id": "ru:velikolepnyy:adjective",
+        "word": "великолепный",
         "pos": "adjective",
-        "definition": "Как дорогой жёлтый металл.",
-        "example": "У неё золотой браслет.",
-        "emoji": "🟡"
+        "definition": "Очень красивый и очень хороший.",
+        "example": "Они посмотрели самый великолепный фильм этого сезона.",
+        "emoji": "🌟"
       },
       "A2": {
-        "id": "ru:milyi:adjective",
-        "word": "милый",
+        "id": "ru:yasnyi:adjective",
+        "word": "ясный",
         "pos": "adjective",
-        "definition": "Вызывающий симпатию и приятное впечатление.",
-        "example": "Этот маленький котёнок выглядит очень милым.",
-        "emoji": "🥰"
+        "definition": "Понятный; хорошо освещённый.",
+        "example": "Ясный ответ помог всем.",
+        "emoji": "🔍"
       },
       "B2": {
         "id": "ru:nravstvennyy:adjective",
@@ -359,20 +358,26 @@
     },
     "2027-06-08": {
       "A1": {
-        "id": "ru:fioletovyi:adjective",
-        "word": "фиолетовый",
+        "id": "ru:chornyi:adjective",
+        "word": "чёрный",
         "pos": "adjective",
-        "definition": "Между красным и синим.",
-        "example": "У меня фиолетовый зонт.",
-        "emoji": "🟣"
+        "definition": "Самый тёмный, как ночь.",
+        "example": "Я пью чёрный кофе.",
+        "emoji": "⚫",
+        "antonyms": [
+          "белый"
+        ]
       },
       "A2": {
-        "id": "ru:atletichnyi:adjective",
-        "word": "атлетичный",
+        "id": "ru:ispugannyi:adjective",
+        "word": "испуганный",
         "pos": "adjective",
-        "definition": "С крепким, спортивным телосложением.",
-        "example": "Атлетичный юноша легко подтянулся.",
-        "emoji": "🏃"
+        "definition": "Охваченный страхом при резком шуме.",
+        "example": "Испуганный маленький котёнок спрятался под деревянный стул.",
+        "emoji": "😨",
+        "antonyms": [
+          "смелый"
+        ]
       },
       "B2": {
         "id": "ru:etichnyy:adjective",
@@ -410,26 +415,23 @@
     },
     "2027-06-09": {
       "A1": {
-        "id": "ru:dorogoi:adjective",
-        "word": "дорогой",
+        "id": "ru:kholodnyi:adjective",
+        "word": "холодный",
         "pos": "adjective",
-        "definition": "Имеющий высокую цену, стоящий больших денег.",
-        "example": "Отец купил дорогой новый автомобиль в автосалоне города.",
-        "emoji": "💎",
+        "definition": "Имеющий низкую температуру, не тёплый.",
+        "example": "Зимой дует холодный сильный ветер.",
+        "emoji": "❄️",
         "antonyms": [
-          "дешёвый"
+          "горячий"
         ]
       },
       "A2": {
-        "id": "ru:nervnyi:adjective",
-        "word": "нервный",
+        "id": "ru:napryazhennyi:adjective",
+        "word": "напряженный",
         "pos": "adjective",
-        "definition": "Легко возбудимый, находящийся в напряжении.",
-        "example": "Нервный человек тяжело переносит громкие шумы вокруг.",
-        "emoji": "😬",
-        "antonyms": [
-          "спокойный"
-        ]
+        "definition": "Требующий больших усилий; полный напряжения.",
+        "example": "Напряженный график утомляет.",
+        "emoji": "😫"
       },
       "B2": {
         "id": "ru:podderzhivaemyy:adjective",
@@ -461,23 +463,23 @@
     },
     "2027-06-10": {
       "A1": {
-        "id": "ru:bystryi:adjective",
-        "word": "быстрый",
+        "id": "ru:korotkyi:adjective",
+        "word": "короткий",
         "pos": "adjective",
-        "definition": "Двигающийся с высокой скоростью.",
-        "example": "Быстрый красный поезд едет по рельсам.",
-        "emoji": "⚡",
+        "definition": "Небольшой по протяжённости или длине.",
+        "example": "У девочки короткий синий карандаш в руке.",
+        "emoji": "📏",
         "antonyms": [
-          "медленный"
+          "длинный"
         ]
       },
       "A2": {
-        "id": "ru:otvetstvennyi:adjective",
-        "word": "ответственный",
+        "id": "ru:osobennyi:adjective",
+        "word": "особенный",
         "pos": "adjective",
-        "definition": "Сознающий важность своих обязанностей.",
-        "example": "Ответственный работник не опаздывает.",
-        "emoji": "🛡️"
+        "definition": "Отличающийся от обычного редкими качествами.",
+        "example": "Сегодня для нашей семьи особенный праздничный день.",
+        "emoji": "✨"
       },
       "B2": {
         "id": "ru:adaptiruemyy:adjective",
@@ -508,23 +510,20 @@
     },
     "2027-06-11": {
       "A1": {
-        "id": "ru:polskiy:adjective",
-        "word": "польский",
+        "id": "ru:rozovyi:adjective",
+        "word": "розовый",
         "pos": "adjective",
-        "definition": "Относящийся к Польше.",
-        "example": "Польская кухня разнообразна.",
-        "emoji": "🇵🇱"
+        "definition": "Между красным и белым.",
+        "example": "На нём розовый свитер.",
+        "emoji": "🩷"
       },
       "A2": {
-        "id": "ru:zharenyi:adjective",
-        "word": "жареный",
+        "id": "ru:svezhiy:adjective",
+        "word": "свежий",
         "pos": "adjective",
-        "definition": "Приготовленный на сковороде в горячем масле.",
-        "example": "На обед мы ели вкусный жареный картофель.",
-        "emoji": "🍳",
-        "antonyms": [
-          "вареный"
-        ]
+        "definition": "Недавно сделанный, не старый.",
+        "example": "Свежий хлеб вкуснее.",
+        "emoji": "🍞"
       },
       "B2": {
         "id": "ru:khronicheskiy:adjective",
@@ -560,23 +559,26 @@
     },
     "2027-06-12": {
       "A1": {
-        "id": "ru:novyi:adjective",
-        "word": "новый",
+        "id": "ru:medlennyi:adjective",
+        "word": "медленный",
         "pos": "adjective",
-        "definition": "Недавно сделанный, купленный или созданный.",
-        "example": "Я купил новый синий портфель вчера.",
-        "emoji": "🆕",
+        "definition": "Двигающийся с низкой скоростью.",
+        "example": "Медленная черепаха ползёт по зелёной траве.",
+        "emoji": "🐢",
         "antonyms": [
-          "старый"
+          "быстрый"
         ]
       },
       "A2": {
-        "id": "ru:lysyi:adjective",
-        "word": "лысый",
+        "id": "ru:prostoi:adjective",
+        "word": "простой",
         "pos": "adjective",
-        "definition": "Не имеющий волос на своей голове.",
-        "example": "Лысый мужчина снял шляпу при входе.",
-        "emoji": "👨‍🦲"
+        "definition": "Несложный для понимания, доступный всем.",
+        "example": "Учитель задал нам простую и понятную задачу.",
+        "emoji": "🧩",
+        "antonyms": [
+          "сложный"
+        ]
       },
       "B2": {
         "id": "ru:znachitelnyy:adjective",
@@ -612,23 +614,20 @@
     },
     "2027-06-13": {
       "A1": {
-        "id": "ru:gryaznyi:adjective",
-        "word": "грязный",
+        "id": "ru:sredniy:adjective",
+        "word": "средний",
         "pos": "adjective",
-        "definition": "Испачканный грязью или пылью, немытый.",
-        "example": "Мальчик снял свою грязную старую обувь.",
-        "emoji": "🪰",
-        "antonyms": [
-          "чистый"
-        ]
+        "definition": "Который находится между большим и маленьким.",
+        "example": "Мне нужен средний размер.",
+        "emoji": "📏"
       },
       "A2": {
-        "id": "ru:obshchii:adjective",
-        "word": "общий",
+        "id": "ru:obshchitelnyi:adjective",
+        "word": "общительный",
         "pos": "adjective",
-        "definition": "Относящийся ко всем; совместный.",
-        "example": "Общий проект объединил студентов.",
-        "emoji": "📍"
+        "definition": "Легко вступающий в общение.",
+        "example": "Общительный студент быстро нашёл друзей.",
+        "emoji": "🗣️"
       },
       "B2": {
         "id": "ru:grazhdanskiy:adjective",
@@ -665,20 +664,23 @@
     },
     "2027-06-14": {
       "A1": {
-        "id": "ru:irlandskiy:adjective",
-        "word": "ирландский",
+        "id": "ru:slabyi:adjective",
+        "word": "слабый",
         "pos": "adjective",
-        "definition": "Относящийся к Ирландии.",
-        "example": "Ирландская погода переменчива.",
-        "emoji": "🇮🇪"
+        "definition": "Не обладающий достаточной физической силой.",
+        "example": "Больной человек чувствует себя весьма слабым.",
+        "emoji": "🥀",
+        "antonyms": [
+          "сильный"
+        ]
       },
       "A2": {
-        "id": "ru:praktichnyi:adjective",
-        "word": "практичный",
+        "id": "ru:nadezhnyi:adjective",
+        "word": "надежный",
         "pos": "adjective",
-        "definition": "Удобный и полезный в использовании.",
-        "example": "Практичный рюкзак удобен в поездке.",
-        "emoji": "🛠️"
+        "definition": "Такой, на которого можно положиться.",
+        "example": "Надежный друг всегда поможет.",
+        "emoji": "🤝"
       },
       "B2": {
         "id": "ru:preobrazuemyy:adjective",
@@ -716,20 +718,20 @@
     },
     "2027-06-15": {
       "A1": {
-        "id": "ru:seryi:adjective",
-        "word": "серый",
+        "id": "ru:otlichnyy:adjective",
+        "word": "отличный",
         "pos": "adjective",
-        "definition": "Между чёрным и белым.",
-        "example": "Сегодня день серый.",
-        "emoji": "🩶"
+        "definition": "Чрезвычайно хороший; высокого стандарта.",
+        "example": "Студент получил самый отличный результат на экзамене.",
+        "emoji": "✨"
       },
       "A2": {
-        "id": "ru:snezhnyi:adjective",
-        "word": "снежный",
+        "id": "ru:predydushchii:adjective",
+        "word": "предыдущий",
         "pos": "adjective",
-        "definition": "Связанный со снегом; покрытый снегом.",
-        "example": "Снежный покров лежал всю зиму.",
-        "emoji": "❄️"
+        "definition": "Который был перед текущим.",
+        "example": "Предыдущий вариант был лучше.",
+        "emoji": "⬅️"
       },
       "B2": {
         "id": "ru:relevantnyy:adjective",
@@ -765,20 +767,23 @@
     },
     "2027-06-16": {
       "A1": {
-        "id": "ru:kanadskiy:adjective",
-        "word": "канадский",
+        "id": "ru:bogatyi:adjective",
+        "word": "богатый",
         "pos": "adjective",
-        "definition": "Относящийся к Канаде.",
-        "example": "Канадский хоккей очень популярен.",
-        "emoji": "🇨🇦"
+        "definition": "Имеющий много денег и большого имущества.",
+        "example": "Богатый человек купил большой красивый дом.",
+        "emoji": "💎",
+        "antonyms": [
+          "бедный"
+        ]
       },
       "A2": {
-        "id": "ru:yasnyi:adjective",
-        "word": "ясный",
+        "id": "ru:normalnyi:adjective",
+        "word": "нормальный",
         "pos": "adjective",
-        "definition": "Понятный; хорошо освещённый.",
-        "example": "Ясный ответ помог всем.",
-        "emoji": "🔍"
+        "definition": "Соответствующий установленной норме или стандарту.",
+        "example": "Это вполне нормальная температура воздуха для нашего лета.",
+        "emoji": "👌"
       },
       "B2": {
         "id": "ru:preventivnyy:adjective",
@@ -813,27 +818,23 @@
     },
     "2027-06-17": {
       "A1": {
-        "id": "ru:lyogkyi:adjective",
-        "word": "лёгкий",
+        "id": "ru:chistyi:adjective",
+        "word": "чистый",
         "pos": "adjective",
-        "definition": "Не имеющий большого веса или несложный.",
-        "example": "Это был очень лёгкий урок сегодня.",
-        "emoji": "🪶",
+        "definition": "Не имеющий грязи, аккуратный и вымытый.",
+        "example": "На столе лежит чистая белая скатерть.",
+        "emoji": "✨",
         "antonyms": [
-          "тяжёлый",
-          "трудный"
+          "грязный"
         ]
       },
       "A2": {
-        "id": "ru:ispugannyi:adjective",
-        "word": "испуганный",
+        "id": "ru:mestnyi:adjective",
+        "word": "местный",
         "pos": "adjective",
-        "definition": "Охваченный страхом при резком шуме.",
-        "example": "Испуганный маленький котёнок спрятался под деревянный стул.",
-        "emoji": "😨",
-        "antonyms": [
-          "смелый"
-        ]
+        "definition": "Относящийся к данной местности.",
+        "example": "Местный рынок работает утром.",
+        "emoji": "📍"
       },
       "B2": {
         "id": "ru:vozobnovlyaemyy:adjective",
@@ -867,23 +868,23 @@
     },
     "2027-06-18": {
       "A1": {
-        "id": "ru:deshyovyi:adjective",
-        "word": "дешёвый",
+        "id": "ru:ispanskiy:adjective",
+        "word": "испанский",
         "pos": "adjective",
-        "definition": "Имеющий низкую цену, доступную для всех.",
-        "example": "На распродаже продавали дешёвые свежие фрукты и овощи.",
-        "emoji": "🏷️",
-        "antonyms": [
-          "дорогой"
-        ]
+        "definition": "Относящийся к Испании.",
+        "example": "Он учит испанский язык.",
+        "emoji": "🇪🇸"
       },
       "A2": {
-        "id": "ru:napryazhennyi:adjective",
-        "word": "напряженный",
+        "id": "ru:bespoleznyi:adjective",
+        "word": "бесполезный",
         "pos": "adjective",
-        "definition": "Требующий больших усилий; полный напряжения.",
-        "example": "Напряженный график утомляет.",
-        "emoji": "😫"
+        "definition": "Не приносящий никакой пользы и результатов.",
+        "example": "Этот старый сломанный прибор оказался абсолютно бесполезным.",
+        "emoji": "🚫",
+        "antonyms": [
+          "полезный"
+        ]
       },
       "B2": {
         "id": "ru:dostizhimyy:adjective",
@@ -915,23 +916,24 @@
     },
     "2027-06-19": {
       "A1": {
-        "id": "ru:bolshoi:adjective",
-        "word": "большой",
+        "id": "ru:staryi:adjective",
+        "word": "старый",
         "pos": "adjective",
-        "definition": "Значительного размера, превосходящий средний размер.",
-        "example": "Мы видим большой дом на улице.",
-        "emoji": "🐘",
+        "definition": "Существующий долгое время, не новый.",
+        "example": "Дедушка читает старую интересную книгу.",
+        "emoji": "🏚️",
         "antonyms": [
-          "маленький"
+          "новый",
+          "молодой"
         ]
       },
       "A2": {
-        "id": "ru:osobennyi:adjective",
-        "word": "особенный",
+        "id": "ru:nedavnii:adjective",
+        "word": "недавний",
         "pos": "adjective",
-        "definition": "Отличающийся от обычного редкими качествами.",
-        "example": "Сегодня для нашей семьи особенный праздничный день.",
-        "emoji": "✨"
+        "definition": "Произошедший недавно.",
+        "example": "Недавний разговор многое изменил.",
+        "emoji": "🕒"
       },
       "B2": {
         "id": "ru:adaptivnyy:adjective",
@@ -967,20 +969,20 @@
     },
     "2027-06-20": {
       "A1": {
-        "id": "ru:angliyskiy:adjective",
-        "word": "английский",
+        "id": "ru:italyanskiy:adjective",
+        "word": "итальянский",
         "pos": "adjective",
-        "definition": "Относящийся к Англии или к её языку.",
-        "example": "Я изучаю английский язык.",
-        "emoji": "🇬🇧"
+        "definition": "Относящийся к Италии.",
+        "example": "Я люблю итальянский язык.",
+        "emoji": "🇮🇹"
       },
       "A2": {
-        "id": "ru:svezhiy:adjective",
-        "word": "свежий",
+        "id": "ru:elegantnyi:adjective",
+        "word": "элегантный",
         "pos": "adjective",
-        "definition": "Недавно сделанный, не старый.",
-        "example": "Свежий хлеб вкуснее.",
-        "emoji": "🍞"
+        "definition": "Изысканный, изящный в одежде и манерах.",
+        "example": "На вечеринку он надел элегантный чёрный костюм.",
+        "emoji": "🎩"
       },
       "B2": {
         "id": "ru:innovatsionnyy:adjective",
@@ -1015,23 +1017,20 @@
     },
     "2027-06-21": {
       "A1": {
-        "id": "ru:gromkiy:adjective",
-        "word": "громкий",
+        "id": "ru:zolotoi:adjective",
+        "word": "золотой",
         "pos": "adjective",
-        "definition": "Издающий много шума.",
-        "example": "В соседней комнате раздался громкий детский смех.",
-        "emoji": "🔊"
+        "definition": "Как дорогой жёлтый металл.",
+        "example": "У неё золотой браслет.",
+        "emoji": "🟡"
       },
       "A2": {
-        "id": "ru:prostoi:adjective",
-        "word": "простой",
+        "id": "ru:professionalnyi:adjective",
+        "word": "профессиональный",
         "pos": "adjective",
-        "definition": "Несложный для понимания, доступный всем.",
-        "example": "Учитель задал нам простую и понятную задачу.",
-        "emoji": "🧩",
-        "antonyms": [
-          "сложный"
-        ]
+        "definition": "Относящийся к профессии; выполняемый на высоком уровне.",
+        "example": "Профессиональный переводчик работает быстро.",
+        "emoji": "👔"
       },
       "B2": {
         "id": "ru:obsuzhdaemyy:adjective",
@@ -1066,23 +1065,20 @@
     },
     "2027-06-22": {
       "A1": {
-        "id": "ru:molodoi:adjective",
-        "word": "молодой",
+        "id": "ru:fioletovyi:adjective",
+        "word": "фиолетовый",
         "pos": "adjective",
-        "definition": "Не проживший ещё долгого времени.",
-        "example": "Молодой учитель преподаёт наш урок сегодня.",
-        "emoji": "🧑",
-        "antonyms": [
-          "старый"
-        ]
+        "definition": "Между красным и синим.",
+        "example": "У меня фиолетовый зонт.",
+        "emoji": "🟣"
       },
       "A2": {
-        "id": "ru:obshchitelnyi:adjective",
-        "word": "общительный",
+        "id": "ru:stydyashchiysya:adjective",
+        "word": "стыдящийся",
         "pos": "adjective",
-        "definition": "Легко вступающий в общение.",
-        "example": "Общительный студент быстро нашёл друзей.",
-        "emoji": "🗣️"
+        "definition": "Испытывающий стыд за свой плохой поступок.",
+        "example": "Стыдящийся мальчик опустил глаза перед своим учителем.",
+        "emoji": "😳"
       },
       "B2": {
         "id": "ru:nravstvennyy:adjective",
@@ -1120,20 +1116,23 @@
     },
     "2027-06-23": {
       "A1": {
-        "id": "ru:ukrainskiy:adjective",
-        "word": "украинский",
+        "id": "ru:dorogoi:adjective",
+        "word": "дорогой",
         "pos": "adjective",
-        "definition": "Относящийся к Украине.",
-        "example": "Украинский язык мелодичен.",
-        "emoji": "🇺🇦"
+        "definition": "Имеющий высокую цену, стоящий больших денег.",
+        "example": "Отец купил дорогой новый автомобиль в автосалоне города.",
+        "emoji": "💎",
+        "antonyms": [
+          "дешёвый"
+        ]
       },
       "A2": {
-        "id": "ru:nadezhnyi:adjective",
-        "word": "надежный",
+        "id": "ru:kvalifitsirovannyi:adjective",
+        "word": "квалифицированный",
         "pos": "adjective",
-        "definition": "Такой, на которого можно положиться.",
-        "example": "Надежный друг всегда поможет.",
-        "emoji": "🤝"
+        "definition": "Имеющий необходимую подготовку и квалификацию.",
+        "example": "Квалифицированный мастер выполнил ремонт.",
+        "emoji": "✅"
       },
       "B2": {
         "id": "ru:etichnyy:adjective",
@@ -1170,20 +1169,26 @@
     },
     "2027-06-24": {
       "A1": {
-        "id": "ru:besplatnyi:adjective",
-        "word": "бесплатный",
+        "id": "ru:bystryi:adjective",
+        "word": "быстрый",
         "pos": "adjective",
-        "definition": "Не требующий оплаты.",
-        "example": "Вход в музей бесплатный.",
-        "emoji": "🎁"
+        "definition": "Двигающийся с высокой скоростью.",
+        "example": "Быстрый красный поезд едет по рельсам.",
+        "emoji": "⚡",
+        "antonyms": [
+          "медленный"
+        ]
       },
       "A2": {
-        "id": "ru:predydushchii:adjective",
-        "word": "предыдущий",
+        "id": "ru:obshchestvennyi:adjective",
+        "word": "общественный",
         "pos": "adjective",
-        "definition": "Который был перед текущим.",
-        "example": "Предыдущий вариант был лучше.",
-        "emoji": "⬅️"
+        "definition": "Принадлежащий всему обществу, публичный для граждан.",
+        "example": "Общественный транспорт быстро перевозит жителей по городу.",
+        "emoji": "👥",
+        "antonyms": [
+          "частный"
+        ]
       },
       "B2": {
         "id": "ru:podderzhivaemyy:adjective",
@@ -1226,20 +1231,20 @@
     },
     "2027-06-25": {
       "A1": {
-        "id": "ru:niderlandskiy:adjective",
-        "word": "нидерландский",
+        "id": "ru:polskiy:adjective",
+        "word": "польский",
         "pos": "adjective",
-        "definition": "Относящийся к Нидерландам.",
-        "example": "Нидерландские каналы красивы.",
-        "emoji": "🇳🇱"
+        "definition": "Относящийся к Польше.",
+        "example": "Польская кухня разнообразна.",
+        "emoji": "🇵🇱"
       },
       "A2": {
-        "id": "ru:normalnyi:adjective",
-        "word": "нормальный",
+        "id": "ru:tipichnyi:adjective",
+        "word": "типичный",
         "pos": "adjective",
-        "definition": "Соответствующий установленной норме или стандарту.",
-        "example": "Это вполне нормальная температура воздуха для нашего лета.",
-        "emoji": "👌"
+        "definition": "Характерный для большинства.",
+        "example": "Типичный пример показывает правило.",
+        "emoji": "🔄"
       },
       "B2": {
         "id": "ru:adaptiruemyy:adjective",
@@ -1275,23 +1280,23 @@
     },
     "2027-06-26": {
       "A1": {
-        "id": "ru:vezhlivyi:adjective",
-        "word": "вежливый",
+        "id": "ru:novyi:adjective",
+        "word": "новый",
         "pos": "adjective",
-        "definition": "Соблюдающий правила приличия и хорошего тона.",
-        "example": "Вежливый мальчик уступил своё место пожилой женщине.",
-        "emoji": "🤝",
+        "definition": "Недавно сделанный, купленный или созданный.",
+        "example": "Я купил новый синий портфель вчера.",
+        "emoji": "🆕",
         "antonyms": [
-          "грубый"
+          "старый"
         ]
       },
       "A2": {
-        "id": "ru:mestnyi:adjective",
-        "word": "местный",
+        "id": "ru:ambitsioznyi:adjective",
+        "word": "амбициозный",
         "pos": "adjective",
-        "definition": "Относящийся к данной местности.",
-        "example": "Местный рынок работает утром.",
-        "emoji": "📍"
+        "definition": "Стремящийся к большим целям.",
+        "example": "Амбициозный план требует времени.",
+        "emoji": "🚀"
       },
       "B2": {
         "id": "ru:khronicheskiy:adjective",
@@ -1327,23 +1332,23 @@
     },
     "2027-06-27": {
       "A1": {
-        "id": "ru:zholtyi:adjective",
-        "word": "жёлтый",
+        "id": "ru:gryaznyi:adjective",
+        "word": "грязный",
         "pos": "adjective",
-        "definition": "Как банан или солнце.",
-        "example": "Этот автобус жёлтый.",
-        "emoji": "🟡"
+        "definition": "Испачканный грязью или пылью, немытый.",
+        "example": "Мальчик снял свою грязную старую обувь.",
+        "emoji": "🪰",
+        "antonyms": [
+          "чистый"
+        ]
       },
       "A2": {
-        "id": "ru:bespoleznyi:adjective",
-        "word": "бесполезный",
+        "id": "ru:opytnyi:adjective",
+        "word": "опытный",
         "pos": "adjective",
-        "definition": "Не приносящий никакой пользы и результатов.",
-        "example": "Этот старый сломанный прибор оказался абсолютно бесполезным.",
-        "emoji": "🚫",
-        "antonyms": [
-          "полезный"
-        ]
+        "definition": "Имеющий большой опыт.",
+        "example": "Опытный врач быстро поставил диагноз.",
+        "emoji": "🎓"
       },
       "B2": {
         "id": "ru:znachitelnyy:adjective",
@@ -1375,23 +1380,23 @@
     },
     "2027-06-28": {
       "A1": {
-        "id": "ru:pravyi:adjective",
-        "word": "правый",
+        "id": "ru:irlandskiy:adjective",
+        "word": "ирландский",
         "pos": "adjective",
-        "definition": "Находящийся со стороны правой руки.",
-        "example": "На правой руке он носит часы.",
-        "emoji": "➡️",
-        "antonyms": [
-          "левый"
-        ]
+        "definition": "Относящийся к Ирландии.",
+        "example": "Ирландская погода переменчива.",
+        "emoji": "🇮🇪"
       },
       "A2": {
-        "id": "ru:nedavnii:adjective",
-        "word": "недавний",
+        "id": "ru:seryoznyi:adjective",
+        "word": "серьёзный",
         "pos": "adjective",
-        "definition": "Произошедший недавно.",
-        "example": "Недавний разговор многое изменил.",
-        "emoji": "🕒"
+        "definition": "Вдумчивый, рассудительный, настроенный на работу.",
+        "example": "Серьёзный студент внимательно слушает объяснения своего учителя.",
+        "emoji": "🧐",
+        "antonyms": [
+          "смешной"
+        ]
       },
       "B2": {
         "id": "ru:grazhdanskiy:adjective",
@@ -1427,23 +1432,20 @@
     },
     "2027-06-29": {
       "A1": {
-        "id": "ru:blizkyi:adjective",
-        "word": "близкий",
+        "id": "ru:seryi:adjective",
+        "word": "серый",
         "pos": "adjective",
-        "definition": "Находящийся на небольшом расстоянии отсюда.",
-        "example": "Близкий магазин находится рядом с домом.",
-        "emoji": "📍",
-        "antonyms": [
-          "далёкий"
-        ]
+        "definition": "Между чёрным и белым.",
+        "example": "Сегодня день серый.",
+        "emoji": "🩶"
       },
       "A2": {
-        "id": "ru:elegantnyi:adjective",
-        "word": "элегантный",
+        "id": "ru:neispravnyy:adjective",
+        "word": "неисправный",
         "pos": "adjective",
-        "definition": "Изысканный, изящный в одежде и манерах.",
-        "example": "На вечеринку он надел элегантный чёрный костюм.",
-        "emoji": "🎩"
+        "definition": "Который не работает.",
+        "example": "Неисправный прибор можно вернуть.",
+        "emoji": "🔧"
       },
       "B2": {
         "id": "ru:preobrazuemyy:adjective",
@@ -1474,20 +1476,20 @@
     },
     "2027-06-30": {
       "A1": {
-        "id": "ru:sinii:adjective",
-        "word": "синий",
+        "id": "ru:kanadskiy:adjective",
+        "word": "канадский",
         "pos": "adjective",
-        "definition": "Как море или вечернее небо.",
-        "example": "У него синий свитер.",
-        "emoji": "🔵"
+        "definition": "Относящийся к Канаде.",
+        "example": "Канадский хоккей очень популярен.",
+        "emoji": "🇨🇦"
       },
       "A2": {
-        "id": "ru:professionalnyi:adjective",
-        "word": "профессиональный",
+        "id": "ru:mezhdunarodnyi:adjective",
+        "word": "международный",
         "pos": "adjective",
-        "definition": "Относящийся к профессии; выполняемый на высоком уровне.",
-        "example": "Профессиональный переводчик работает быстро.",
-        "emoji": "👔"
+        "definition": "Связанный с несколькими странами.",
+        "example": "Международный форум прошёл в Москве.",
+        "emoji": "🌎"
       },
       "B2": {
         "id": "ru:relevantnyy:adjective",
