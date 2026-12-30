@@ -133,15 +133,13 @@
     "sense": "hello",
     "sense_label": "hallo",
     "synonym_ids": [
-      "de:hallo-1:interjection",
       "de:hey:interjection",
       "de:guten-tag:phrase"
     ],
     "antonym_ids": [
       "de:auf-wiedersehen:phrase",
       "de:tschuess:interjection"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "de:guten-morgen:phrase",
@@ -306,7 +304,6 @@
     ],
     "antonym_ids": [
       "de:hallo:interjection",
-      "de:hallo-1:interjection",
       "de:hey:interjection",
       "de:guten-tag:phrase"
     ]
@@ -346,14 +343,12 @@
     "sense": "thank-you",
     "sense_label": "danke",
     "synonym_ids": [
-      "de:danke-1:interjection",
       "de:vielen-dank:phrase"
     ],
     "antonym_ids": [
       "de:bitte-1:phrase",
       "de:gern-geschehen:phrase"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "de:bitte:interjection",
@@ -422,7 +417,6 @@
     ],
     "antonym_ids": [
       "de:hallo:interjection",
-      "de:hallo-1:interjection",
       "de:hey:interjection",
       "de:guten-tag:phrase"
     ]
@@ -726,7 +720,6 @@
     "sense_label": "hey",
     "synonym_ids": [
       "de:hallo:interjection",
-      "de:hallo-1:interjection",
       "de:guten-tag:phrase"
     ],
     "antonym_ids": [
@@ -892,44 +885,6 @@
     ]
   },
   {
-    "id": "de:hallo-1:interjection",
-    "word": "hallo",
-    "language": "de",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ein Wort oder eine Formel zur Begrüßung."
-        ],
-        "examples": [
-          "hallo!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "hi",
-    "sense_label": "hallo",
-    "transcription": "/hallo/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "de:hallo:interjection",
-      "de:hey:interjection"
-    ],
-    "antonym_ids": [
-      "de:auf-wiedersehen:phrase",
-      "de:tschuess:interjection"
-    ],
-    "sense_group": "de:hallo:interjection",
-    "sense_index": 2
-  },
-  {
     "id": "de:bis-spater:phrase",
     "word": "Bis später",
     "language": "de",
@@ -1023,42 +978,6 @@
     "sense_group": "de:einen-schönen-abend:interjection"
   },
   {
-    "id": "de:danke-1:interjection",
-    "word": "danke",
-    "language": "de",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ein Wort für Dank."
-        ],
-        "examples": [
-          "Danke!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "thanks",
-    "sense_label": "danke",
-    "transcription": "/danke/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "de:danke:interjection"
-    ],
-    "antonym_ids": [
-      "de:bitte-1:phrase"
-    ],
-    "sense_group": "de:danke:interjection",
-    "sense_index": 2
-  },
-  {
     "id": "de:bitte-1:phrase",
     "word": "bitte",
     "language": "de",
@@ -1087,8 +1006,7 @@
     "transcription": "/bitte/",
     "status": "needs_review",
     "antonym_ids": [
-      "de:danke:interjection",
-      "de:danke-1:interjection"
+      "de:danke:interjection"
     ],
     "sense_group": "de:bitte:interjection",
     "sense_index": 2

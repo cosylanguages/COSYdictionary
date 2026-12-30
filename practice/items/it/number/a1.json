@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 683,
+  "count": 681,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6752,100 +6752,6 @@
       },
       "links": {
         "entry": "vocabulary/it/index.html?word=codice%20postale"
-      },
-      "tags": [
-        "communication",
-        "personal_info"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:cognome-1:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "A1",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "cognome",
-        "transcription": "/cognome/",
-        "definition": "Il nome trasmesso dalla famiglia."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« cognome » has a singular and a plural: « cognomi ». Example: Il mio cognome è Rossi.",
-      "source": {
-        "entry": "it:cognome-1:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/a1/personal-information/basics.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=cognome"
-      },
-      "tags": [
-        "communication",
-        "personal_info"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:cognome-2:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "A1",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "cognome",
-        "transcription": "/cognome/",
-        "definition": "Il nome comune a una famiglia."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« cognome » has a singular and a plural: « cognomi ». Example: Il cognome di Anna è Bianchi.",
-      "source": {
-        "entry": "it:cognome-2:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/a1/personal-information/basics.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=cognome"
       },
       "tags": [
         "communication",

@@ -298,7 +298,6 @@
     ],
     "antonym_ids": [
       "cv:salam:interjection",
-      "cv:salam-1:interjection",
       "cv:yra-kun-pultar:phrase",
       "cv:ey:interjection"
     ],
@@ -337,49 +336,6 @@
     "sense": "please",
     "sense_label": "тархасшăн",
     "no_antonym": true,
-    "sense_index": 1
-  },
-  {
-    "id": "cv:tav-1:interjection",
-    "word": "тав",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "tav",
-    "emoji": "🙏",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "ырӑ сӑмах"
-        ],
-        "examples": [
-          "Тав!",
-          "Тав, Анна!",
-          "Тав, кофешӗн!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "pos": "interjection",
-    "unit_type": "word",
-    "sense_group": "cv:тав:interjection",
-    "status": "needs_review",
-    "related_content": [
-      "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
-    ],
-    "unresolved_synonyms": [
-      "тавтапуҫ"
-    ],
-    "sense": "thank-you",
-    "sense_label": "тав",
-    "synonym_ids": [
-      "cv:tav:interjection"
-    ],
-    "antonym_ids": [
-      "cv:suk-mar:phrase"
-    ],
     "sense_index": 1
   },
   {
@@ -452,8 +408,7 @@
     "sense": "no",
     "sense_label": "çук",
     "antonym_ids": [
-      "cv:shapla:particle",
-      "cv:sapla:phrase"
+      "cv:shapla:particle"
     ]
   },
   {
@@ -489,10 +444,6 @@
     "status": "needs_review",
     "sense": "no-problem",
     "sense_label": "проблема çук",
-    "synonym_ids": [
-      "cv:kashkarma:phrase",
-      "cv:sapla:phrase"
-    ],
     "no_antonym": true
   },
   {
@@ -556,7 +507,6 @@
     "transliteration": "salam",
     "status": "needs_review",
     "synonym_ids": [
-      "cv:salam-1:interjection",
       "cv:yra-kun-pultar:phrase",
       "cv:ey:interjection"
     ],
@@ -564,45 +514,7 @@
       "cv:syva-pul:phrase",
       "cv:syva-pul:interjection"
     ],
-    "sense_group": "cv:салам:interjection",
-    "sense_index": 1
-  },
-  {
-    "id": "cv:salam-1:interjection",
-    "word": "салам",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Салам сӑмах."
-        ],
-        "examples": [
-          "Салам, Анна!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "hi",
-    "sense_label": "салам",
-    "transliteration": "salam",
-    "status": "needs_review",
-    "synonym_ids": [
-      "cv:salam:interjection"
-    ],
-    "antonym_ids": [
-      "cv:syva-pul:phrase",
-      "cv:syva-pul:interjection"
-    ],
-    "sense_group": "cv:салам:interjection",
-    "sense_index": 2
+    "sense_group": "cv:салам:interjection"
   },
   {
     "id": "cv:yra-ir:phrase",
@@ -695,40 +607,7 @@
     "form": "phrase",
     "transliteration": "yră kaś",
     "status": "needs_review",
-    "sense_group": "cv:ырӑ-каҫ:interjection",
-    "sense_index": 1
-  },
-  {
-    "id": "cv:yra-kas-1:phrase",
-    "word": "ырӑ каҫ",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Киҫки каҫ сӑмах."
-        ],
-        "examples": [
-          "Ырӑ каҫ, Анна!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "good-night",
-    "sense_label": "ырӑ каҫ",
-    "no_antonym": true,
-    "form": "phrase",
-    "transliteration": "yră kaś",
-    "status": "needs_review",
-    "sense_group": "cv:ырӑ-каҫ:interjection",
-    "sense_index": 2
+    "sense_group": "cv:ырӑ-каҫ:interjection"
   },
   {
     "id": "cv:syva-pul:interjection",
@@ -761,73 +640,10 @@
       "cv:syva-pul:phrase"
     ],
     "antonym_ids": [
-      "cv:salam:interjection",
-      "cv:salam-1:interjection"
+      "cv:salam:interjection"
     ],
     "sense_group": "cv:сывă-пул:interjection",
     "sense_index": 2
-  },
-  {
-    "id": "cv:chukhnepekh-kurashar:phrase",
-    "word": "чухнепех курӑшӑр",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Чухнепех курӑшӑр."
-        ],
-        "examples": [
-          "Чухнепех курӑшӑр."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "see-you-soon",
-    "sense_label": "чухнепех курӑшӑр",
-    "no_antonym": true,
-    "form": "phrase",
-    "transliteration": "chukhnepekh kurăshăr",
-    "status": "needs_review",
-    "sense_group": "cv:чухнепех-курӑшӑр:interjection"
-  },
-  {
-    "id": "cv:khashanta-kurashar:phrase",
-    "word": "хӑшӑнта курӑшӑр",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Хӑшӑнта курӑшӑр."
-        ],
-        "examples": [
-          "Хӑшӑнта курӑшӑр."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "see-you-later",
-    "sense_label": "хӑшӑнта курӑшӑр",
-    "no_antonym": true,
-    "form": "phrase",
-    "transliteration": "khăshănta kurăshăr",
-    "status": "needs_review",
-    "sense_group": "cv:хӑшӑнта-курӑшӑр:interjection"
   },
   {
     "id": "cv:yra-kun-pultar:phrase",
@@ -838,7 +654,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Ырӑ кун пултӑр."
+          "Кун лайӑх пултӑр тесе сунни."
         ],
         "examples": [
           "Ырӑ кун пултӑр!"
@@ -875,7 +691,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Ырӑ каҫ пултӑр."
+          "Каҫ лайӑх пултӑр тесе сунни."
         ],
         "examples": [
           "Ырӑ каҫ пултӑр!"
@@ -916,7 +732,6 @@
     "theme": "communication",
     "sub_theme": "social_expressions",
     "updated": "2026-12-28",
-    "no_emoji": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -924,14 +739,17 @@
     "sense_label": "тав",
     "transliteration": "tav",
     "status": "needs_review",
-    "synonym_ids": [
-      "cv:tav-1:interjection"
-    ],
     "antonym_ids": [
       "cv:suk-mar:phrase"
     ],
     "sense_group": "cv:тав:interjection",
-    "sense_index": 2
+    "unresolved_synonyms": [
+      "тавтапуҫ"
+    ],
+    "emoji": "🙏",
+    "related_content": [
+      "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
+    ]
   },
   {
     "id": "cv:suk-mar:phrase",
@@ -962,144 +780,9 @@
     "transliteration": "śuk mar",
     "status": "needs_review",
     "antonym_ids": [
-      "cv:tav-1:interjection",
       "cv:tav:interjection"
     ],
     "sense_group": "cv:ҫук-мар:interjection"
-  },
-  {
-    "id": "cv:kayan:interjection",
-    "word": "каян",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Каян."
-        ],
-        "examples": [
-          "Каян!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "sorry",
-    "sense_label": "каян",
-    "no_antonym": true,
-    "transliteration": "kayan",
-    "status": "needs_review",
-    "sense_group": "cv:каян:interjection"
-  },
-  {
-    "id": "cv:tarkhasshan:phrase",
-    "word": "тархасшӑн",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Тархасшӑн."
-        ],
-        "examples": [
-          "Тархасшӑн, Анна."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "excuse-me",
-    "sense_label": "тархасшăн",
-    "no_antonym": true,
-    "form": "phrase",
-    "transliteration": "tarkhasshăn",
-    "status": "needs_review",
-    "sense_group": "cv:тархасшăн:interjection",
-    "sense_index": 2
-  },
-  {
-    "id": "cv:kashkarma:phrase",
-    "word": "кӑшкӑрма",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Кӑшкӑрма."
-        ],
-        "examples": [
-          "Кӑшкӑрма."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "don-t-worry",
-    "sense_label": "кӑшкӑрма",
-    "form": "phrase",
-    "transliteration": "kăshkărma",
-    "status": "needs_review",
-    "synonym_ids": [
-      "cv:problema-shuk:phrase",
-      "cv:sapla:phrase"
-    ],
-    "sense_group": "cv:кӑшкӑрма:interjection",
-    "no_antonym": true
-  },
-  {
-    "id": "cv:sapla:phrase",
-    "word": "ҫапла",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ҫапла."
-        ],
-        "examples": [
-          "Ҫапла."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "that-s-ok",
-    "sense_label": "ҫапла",
-    "form": "phrase",
-    "transliteration": "śapla",
-    "status": "needs_review",
-    "synonym_ids": [
-      "cv:problema-shuk:phrase",
-      "cv:kashkarma:phrase"
-    ],
-    "sense_group": "cv:ҫапла:interjection",
-    "antonym_ids": [
-      "cv:shuk:particle"
-    ]
   },
   {
     "id": "cv:pakhalla:adverb",

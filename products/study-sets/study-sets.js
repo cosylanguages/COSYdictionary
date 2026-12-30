@@ -1239,7 +1239,7 @@
 
   /* Some published decks define their theme: their words are listed there and
      nowhere else, whatever theme each entry is stored under. */
-  var DECK_HOMES = { personal: 'personal', social: 'personal', people: 'people' };
+  var DECK_HOMES = { personal: 'personal', social: 'personal', people: 'people', 'people-traits': 'people' };
 
   function deckHomes() {
     var homes = {};

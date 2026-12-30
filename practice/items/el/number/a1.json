@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 574,
+  "count": 572,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5438,98 +5438,6 @@
       "tags": [
         "time",
         "days_months_seasons"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:eponymo-1:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A1",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "επώνυμο",
-        "definition": "Το όνομα που κληροδοτείται από την οικογένεια."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« επώνυμο » has a singular and a plural: « επώνυμα ». Example: Το επώνυμο μου είναι Παπαδάκης.",
-      "source": {
-        "entry": "el:eponymo-1:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/personal-information/basics.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CF%8E%CE%BD%CF%85%CE%BC%CE%BF"
-      },
-      "tags": [
-        "communication",
-        "personal_info"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:eponymo-2:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A1",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "επώνυμο",
-        "definition": "Το επίσημο οικογενειακό όνομα."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« επώνυμο » has a singular and a plural: « επώνυμα ». Example: Το επώνυμο της είναι Καραλή.",
-      "source": {
-        "entry": "el:eponymo-2:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/personal-information/basics.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B5%CF%80%CF%8E%CE%BD%CF%85%CE%BC%CE%BF"
-      },
-      "tags": [
-        "communication",
-        "personal_info"
       ]
     },
     {

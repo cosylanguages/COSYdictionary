@@ -2,15 +2,15 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 58941,
-  "findings": 12,
-  "entries_with_findings": 12,
+  "entries": 58877,
+  "findings": 0,
+  "entries_with_findings": 0,
   "findings_share": 0,
   "baseline": {
     "total": 0,
     "generated": "2026-12-10"
   },
-  "new": 12,
+  "new": 0,
   "resolved": 0,
   "rules": [
     {
@@ -148,14 +148,14 @@
     {
       "code": "definition-equals-word",
       "description": "A definition just repeats the headword.",
-      "findings": 8,
-      "new": 8
+      "findings": 0,
+      "new": 0
     },
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 4,
-      "new": 4
+      "findings": 0,
+      "new": 0
     },
     {
       "code": "template-example",
@@ -170,124 +170,8 @@
       "new": 0
     }
   ],
-  "by_code": [
-    {
-      "code": "definition-equals-word",
-      "findings": 8,
-      "examples": [
-        "cv:chukhnepekh-kurashar:phrase",
-        "cv:khashanta-kurashar:phrase",
-        "cv:yra-kun-pultar:phrase",
-        "cv:yra-kas-pultar:phrase",
-        "cv:kayan:interjection",
-        "cv:tarkhasshan:phrase",
-        "cv:kashkarma:phrase",
-        "cv:sapla:phrase"
-      ],
-      "new": 8,
-      "share": 66.7
-    },
-    {
-      "code": "definition-contains-word",
-      "findings": 4,
-      "examples": [
-        "ba:yaqshy:phrase",
-        "br:ken-ar-c-hoazh:phrase",
-        "br:ken-al-loar:phrase",
-        "cv:salam-1:interjection"
-      ],
-      "new": 4,
-      "share": 33.3
-    }
-  ],
-  "by_language": [
-    {
-      "code": "ba",
-      "findings": 1,
-      "entries": 2295,
-      "share": 0
-    },
-    {
-      "code": "br",
-      "findings": 2,
-      "entries": 765,
-      "share": 0.3
-    },
-    {
-      "code": "cv",
-      "findings": 9,
-      "entries": 845,
-      "share": 1.1
-    }
-  ],
-  "by_level": [
-    {
-      "level": "A1",
-      "findings": 12,
-      "entries": 17532,
-      "share": 0.1
-    }
-  ],
-  "sample": [
-    {
-      "code": "definition-contains-word",
-      "subject": "ba:yaqshy:phrase",
-      "detail": "definition contains 'яҡшы' at A1"
-    },
-    {
-      "code": "definition-contains-word",
-      "subject": "br:ken-ar-c-hoazh:phrase",
-      "detail": "definition contains 'ken ar c’hoazh' at A1"
-    },
-    {
-      "code": "definition-contains-word",
-      "subject": "cv:salam-1:interjection",
-      "detail": "definition contains 'салам' at A1"
-    },
-    {
-      "code": "definition-contains-word",
-      "subject": "br:ken-al-loar:phrase",
-      "detail": "definition contains 'ken al loar' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:chukhnepekh-kurashar:phrase",
-      "detail": "definition repeats 'чухнепех курӑшӑр' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:khashanta-kurashar:phrase",
-      "detail": "definition repeats 'хӑшӑнта курӑшӑр' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:yra-kun-pultar:phrase",
-      "detail": "definition repeats 'ырӑ кун пултӑр' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:yra-kas-pultar:phrase",
-      "detail": "definition repeats 'ырӑ каҫ пултӑр' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:kayan:interjection",
-      "detail": "definition repeats 'каян' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:tarkhasshan:phrase",
-      "detail": "definition repeats 'тархасшӑн' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:kashkarma:phrase",
-      "detail": "definition repeats 'кӑшкӑрма' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:sapla:phrase",
-      "detail": "definition repeats 'ҫапла' at A1"
-    }
-  ]
+  "by_code": [],
+  "by_language": [],
+  "by_level": [],
+  "sample": []
 }

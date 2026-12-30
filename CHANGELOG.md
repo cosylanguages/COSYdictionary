@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- One entry per word and meaning: 56 repeated greeting, thanks and surname entries merged across 14 languages; real differences keep separate labels.
+
+- Eight unconfirmed Breton and Chuvash phrases moved to `_quarantine.jsonl`; contradicting greeting relations fixed (fr, it, el).
+
 - French themes use one label each (English keys are now rejected by validation); Mesures, Corps and Loisirs merged into Nombres & Mesures, Santé & Corps and Sports & Loisirs; five repeated A1 entries removed.
 - Study Sets: one theme list without repeated names; the separate A1 topic menu is gone.
 - People (en): added A1 Appearance, Character and Feelings & Emotions decks and sub-themes; beard, blond, curly, slim and moustache moved to A1.

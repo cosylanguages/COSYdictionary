@@ -65,14 +65,11 @@
     "sense": "hello",
     "sense_label": "demat",
     "synonym_ids": [
-      "br:demat-1:interjection",
       "br:eh:interjection"
     ],
     "antonym_ids": [
-      "br:kenavo:interjection",
-      "br:kenavo-1:interjection"
-    ],
-    "sense_index": 1
+      "br:kenavo:interjection"
+    ]
   },
   {
     "id": "br:kenavo:interjection",
@@ -107,16 +104,10 @@
     ],
     "sense": "goodbye",
     "sense_label": "kenavo",
-    "synonym_ids": [
-      "br:kenavo-1:interjection"
-    ],
     "antonym_ids": [
       "br:demat:interjection",
-      "br:demat-1:interjection",
-      "br:eh:interjection",
-      "br:demat-2:phrase"
-    ],
-    "sense_index": 1
+      "br:eh:interjection"
+    ]
   },
   {
     "id": "br:trugarez:interjection",
@@ -151,45 +142,9 @@
     ],
     "sense": "thank-you",
     "sense_label": "trugarez",
-    "synonym_ids": [
-      "br:trugarez-1:interjection"
-    ],
     "antonym_ids": [
       "br:a-galon-vat:phrase"
-    ],
-    "sense_index": 1
-  },
-  {
-    "id": "br:noz-vat-1:phrase",
-    "word": "noz vat",
-    "language": "br",
-    "form": "phrase",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transcription": "/ˈnoːz vɑːt/",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ger evit saludiñ e fin an deiz."
-        ],
-        "examples": [
-          "Noz vat d'an holl!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "emoji": "🌙",
-    "no_antonym": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "status": "needs_review",
-    "sense_group": "br:noz-vat:interjection",
-    "sense": "good-evening",
-    "sense_label": "noz vat",
-    "sense_index": 1
+    ]
   },
   {
     "id": "br:o:interjection",
@@ -378,8 +333,7 @@
     "sense": "you-re-welcome",
     "sense_label": "a galon vat",
     "antonym_ids": [
-      "br:trugarez:interjection",
-      "br:trugarez-1:interjection"
+      "br:trugarez:interjection"
     ]
   },
   {
@@ -453,44 +407,6 @@
     ]
   },
   {
-    "id": "br:demat-1:interjection",
-    "word": "demat",
-    "language": "br",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ger evit saludiñ pa vo ur gevren."
-        ],
-        "examples": [
-          "Demat!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "hi",
-    "sense_label": "demat",
-    "transcription": "/demat/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "br:demat:interjection",
-      "br:eh:interjection"
-    ],
-    "antonym_ids": [
-      "br:kenavo:interjection",
-      "br:kenavo-1:interjection"
-    ],
-    "sense_group": "br:demat:interjection",
-    "sense_index": 2
-  },
-  {
     "id": "br:eh:interjection",
     "word": "eh",
     "language": "br",
@@ -518,80 +434,12 @@
     "transcription": "/eh/",
     "status": "needs_review",
     "synonym_ids": [
-      "br:demat:interjection",
-      "br:demat-1:interjection"
+      "br:demat:interjection"
     ],
-    "antonym_ids": [
-      "br:kenavo:interjection",
-      "br:kenavo-1:interjection"
-    ],
-    "sense_group": "br:eh:interjection"
-  },
-  {
-    "id": "br:demat-2:phrase",
-    "word": "demat",
-    "language": "br",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Salud a-raok ur gevren."
-        ],
-        "examples": [
-          "Demat, peseurt?"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "good-morning",
-    "sense_label": "demat",
-    "form": "phrase",
-    "transcription": "/demat/",
-    "status": "needs_review",
-    "sense_group": "br:demat:interjection",
-    "sense_index": 3,
     "antonym_ids": [
       "br:kenavo:interjection"
-    ]
-  },
-  {
-    "id": "br:demat-3:phrase",
-    "word": "demat",
-    "language": "br",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ur saludoù evit ur gevren."
-        ],
-        "examples": [
-          "Demat deoc’h!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "good-afternoon",
-    "sense_label": "demat",
-    "no_antonym": true,
-    "form": "phrase",
-    "transcription": "/demat/",
-    "status": "needs_review",
-    "sense_group": "br:demat:interjection",
-    "sense_index": 4
+    ],
+    "sense_group": "br:eh:interjection"
   },
   {
     "id": "br:noz-vat:phrase",
@@ -612,7 +460,6 @@
     "theme": "communication",
     "sub_theme": "social_expressions",
     "updated": "2026-12-28",
-    "no_emoji": true,
     "pos": "interjection",
     "unit_type": "formula",
     "register": "neutral",
@@ -623,107 +470,7 @@
     "transcription": "/noz vat/",
     "status": "needs_review",
     "sense_group": "br:noz-vat:interjection",
-    "sense_index": 2
-  },
-  {
-    "id": "br:kenavo-1:interjection",
-    "word": "kenavo",
-    "language": "br",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ger evit selaou ur gevren."
-        ],
-        "examples": [
-          "Kenavo!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "bye",
-    "sense_label": "kenavo",
-    "transcription": "/kenavo/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "br:kenavo:interjection"
-    ],
-    "antonym_ids": [
-      "br:demat:interjection",
-      "br:demat-1:interjection",
-      "br:eh:interjection"
-    ],
-    "sense_group": "br:kenavo:interjection",
-    "sense_index": 2
-  },
-  {
-    "id": "br:ken-ar-c-hoazh:phrase",
-    "word": "ken ar c’hoazh",
-    "language": "br",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ger evit lavaret ken ar c’hoazh."
-        ],
-        "examples": [
-          "Ken ar c’hoazh!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "see-you-soon",
-    "sense_label": "ken ar c’hoazh",
-    "no_antonym": true,
-    "form": "phrase",
-    "transcription": "/ken ar c’hoazh/",
-    "status": "needs_review",
-    "sense_group": "br:ken-ar-choazh:interjection"
-  },
-  {
-    "id": "br:ken-al-loar:phrase",
-    "word": "ken al loar",
-    "language": "br",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ger evit lavaret ken al loar."
-        ],
-        "examples": [
-          "Ken al loar!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "see-you-later",
-    "sense_label": "ken al loar",
-    "no_antonym": true,
-    "form": "phrase",
-    "transcription": "/ken al loar/",
-    "status": "needs_review",
-    "sense_group": "br:ken-al-loar:interjection"
+    "emoji": "🌙"
   },
   {
     "id": "br:bevet-ur-devezh-vat:phrase",
@@ -786,42 +533,6 @@
     "transcription": "/bevet un noz vat/",
     "status": "needs_review",
     "sense_group": "br:bevet-un-noz-vat:interjection"
-  },
-  {
-    "id": "br:trugarez-1:interjection",
-    "word": "trugarez",
-    "language": "br",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ger evit trugarekaat."
-        ],
-        "examples": [
-          "trugarez!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "thanks",
-    "sense_label": "trugarez",
-    "transcription": "/trugarez/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "br:trugarez:interjection"
-    ],
-    "antonym_ids": [
-      "br:a-galon-vat:phrase"
-    ],
-    "sense_group": "br:trugarez:interjection",
-    "sense_index": 2
   },
   {
     "id": "br:digarezit:interjection",

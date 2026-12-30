@@ -88,16 +88,13 @@
     "sense": "hello",
     "sense_label": "γεια",
     "synonym_ids": [
-      "el:geia-1:interjection",
       "el:ei:interjection",
       "el:chairete:interjection"
     ],
     "antonym_ids": [
       "el:antio:interjection",
-      "el:antio-1:interjection",
       "el:geia-sou:phrase"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "el:geia-sou:phrase",
@@ -133,13 +130,11 @@
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l1-geia-sou-kafes-i-tsai"
     ],
     "synonym_ids": [
-      "el:geia:interjection",
-      "el:antio:interjection"
+      "el:geia:interjection"
     ],
     "antonym_ids": [
       "el:antio:interjection",
       "el:chairete:interjection",
-      "el:geia:interjection",
       "el:ei:interjection"
     ]
   },
@@ -176,16 +171,13 @@
     "sense": "goodbye",
     "sense_label": "αντίο",
     "synonym_ids": [
-      "el:antio-1:interjection",
       "el:geia-sou:phrase"
     ],
     "antonym_ids": [
       "el:geia:interjection",
-      "el:geia-1:interjection",
       "el:ei:interjection",
       "el:chairete:interjection"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "el:parakalo:interjection",
@@ -211,7 +203,7 @@
     "updated": "2026-12-28",
     "no_antonym": true,
     "sense": "please",
-    "sense_label": "παρακαλώ",
+    "sense_label": "παρακαλώ (αίτημα)",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -255,14 +247,12 @@
     "sense": "thank-you",
     "sense_label": "ευχαριστώ",
     "synonym_ids": [
-      "el:efcharisto-1:interjection",
       "el:efcharisto-poly:phrase"
     ],
     "antonym_ids": [
       "el:parakalo-welcome:interjection",
       "el:tipota:interjection"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "el:parakalo-welcome:interjection",
@@ -289,7 +279,7 @@
     "sub_theme": "social_expressions",
     "updated": "2026-12-28",
     "sense": "you-re-welcome",
-    "sense_label": "παρακαλώ",
+    "sense_label": "παρακαλώ (απάντηση)",
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -300,8 +290,7 @@
       "COSYplatform:lesson:general-greek-a1:el-a1-w1-l1-geia-sou-kafes-i-tsai"
     ],
     "antonym_ids": [
-      "el:efcharisto:interjection",
-      "el:efcharisto-1:interjection"
+      "el:efcharisto:interjection"
     ]
   },
   {
@@ -755,12 +744,10 @@
     "sense_label": "έι",
     "synonym_ids": [
       "el:geia:interjection",
-      "el:geia-1:interjection",
       "el:chairete:interjection"
     ],
     "antonym_ids": [
       "el:antio:interjection",
-      "el:antio-1:interjection",
       "el:geia-sou:phrase"
     ]
   },
@@ -859,44 +846,6 @@
     "no_antonym": true
   },
   {
-    "id": "el:geia-1:interjection",
-    "word": "γεια",
-    "language": "el",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Ένας χαιρετισμός όταν συναντάμε κάποιον."
-        ],
-        "examples": [
-          "Γεια!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "hi",
-    "sense_label": "γεια",
-    "transliteration": "geia",
-    "status": "needs_review",
-    "synonym_ids": [
-      "el:geia:interjection",
-      "el:ei:interjection"
-    ],
-    "antonym_ids": [
-      "el:antio:interjection",
-      "el:antio-1:interjection"
-    ],
-    "sense_group": "el:γεια:interjection",
-    "sense_index": 2
-  },
-  {
     "id": "el:kalo-apogeuma:phrase",
     "word": "καλό απόγευμα",
     "language": "el",
@@ -926,44 +875,6 @@
     "transliteration": "kaló apógevma",
     "status": "needs_review",
     "sense_group": "el:καλό-απόγευμα:interjection"
-  },
-  {
-    "id": "el:antio-1:interjection",
-    "word": "αντίο",
-    "language": "el",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Μια λέξη για αποχαιρετισμό."
-        ],
-        "examples": [
-          "Αντίο!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "bye",
-    "sense_label": "αντίο",
-    "transliteration": "antío",
-    "status": "needs_review",
-    "synonym_ids": [
-      "el:antio:interjection"
-    ],
-    "antonym_ids": [
-      "el:geia:interjection",
-      "el:geia-1:interjection",
-      "el:ei:interjection"
-    ],
-    "sense_group": "el:αντίο:interjection",
-    "sense_index": 2
   },
   {
     "id": "el:ta-leme-syntoma:phrase",
@@ -1088,42 +999,6 @@
     "transliteration": "na écheis kaló vrády",
     "status": "needs_review",
     "sense_group": "el:να-έχεις-καλό-βράδυ:interjection"
-  },
-  {
-    "id": "el:efcharisto-1:interjection",
-    "word": "ευχαριστώ",
-    "language": "el",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Μια λέξη που εκφράζει ευχαριστία."
-        ],
-        "examples": [
-          "ευχαριστώ!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "thanks",
-    "sense_label": "ευχαριστώ",
-    "transliteration": "efcharistó",
-    "status": "needs_review",
-    "synonym_ids": [
-      "el:efcharisto:interjection"
-    ],
-    "antonym_ids": [
-      "el:parakalo-welcome:interjection"
-    ],
-    "sense_group": "el:ευχαριστώ:interjection",
-    "sense_index": 2
   },
   {
     "id": "el:min-anisyheis:phrase",
