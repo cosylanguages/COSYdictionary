@@ -2,7 +2,7 @@
 'use strict';
 
 const LANG = "br";
-const VERSION = "581f8978e1d6";
+const VERSION = "c45c00d1fe89";
 const CACHE_PREFIX = "cosy-pwa-br-";
 const SHELL_CACHE = CACHE_PREFIX + 'shell-' + VERSION;
 const PACK_CACHE = CACHE_PREFIX + 'pack-' + VERSION;

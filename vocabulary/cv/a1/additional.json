@@ -298,7 +298,6 @@
     ],
     "antonym_ids": [
       "cv:salam:interjection",
-      "cv:salam-1:interjection",
       "cv:yra-kun-pultar:phrase",
       "cv:ey:interjection"
     ],
@@ -337,49 +336,6 @@
     "sense": "please",
     "sense_label": "тархасшăн",
     "no_antonym": true,
-    "sense_index": 1
-  },
-  {
-    "id": "cv:tav-1:interjection",
-    "word": "тав",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "transliteration": "tav",
-    "emoji": "🙏",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "ырӑ сӑмах"
-        ],
-        "examples": [
-          "Тав!",
-          "Тав, Анна!",
-          "Тав, кофешӗн!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "pos": "interjection",
-    "unit_type": "word",
-    "sense_group": "cv:тав:interjection",
-    "status": "needs_review",
-    "related_content": [
-      "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
-    ],
-    "unresolved_synonyms": [
-      "тавтапуҫ"
-    ],
-    "sense": "thank-you",
-    "sense_label": "тав",
-    "synonym_ids": [
-      "cv:tav:interjection"
-    ],
-    "antonym_ids": [
-      "cv:suk-mar:phrase"
-    ],
     "sense_index": 1
   },
   {
@@ -551,7 +507,6 @@
     "transliteration": "salam",
     "status": "needs_review",
     "synonym_ids": [
-      "cv:salam-1:interjection",
       "cv:yra-kun-pultar:phrase",
       "cv:ey:interjection"
     ],
@@ -559,45 +514,7 @@
       "cv:syva-pul:phrase",
       "cv:syva-pul:interjection"
     ],
-    "sense_group": "cv:салам:interjection",
-    "sense_index": 1
-  },
-  {
-    "id": "cv:salam-1:interjection",
-    "word": "салам",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Тӗл пулнӑ чух калакан сӑмах."
-        ],
-        "examples": [
-          "Салам, Анна!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "hi",
-    "sense_label": "салам",
-    "transliteration": "salam",
-    "status": "needs_review",
-    "synonym_ids": [
-      "cv:salam:interjection"
-    ],
-    "antonym_ids": [
-      "cv:syva-pul:phrase",
-      "cv:syva-pul:interjection"
-    ],
-    "sense_group": "cv:салам:interjection",
-    "sense_index": 2
+    "sense_group": "cv:салам:interjection"
   },
   {
     "id": "cv:yra-ir:phrase",
@@ -690,40 +607,7 @@
     "form": "phrase",
     "transliteration": "yră kaś",
     "status": "needs_review",
-    "sense_group": "cv:ырӑ-каҫ:interjection",
-    "sense_index": 1
-  },
-  {
-    "id": "cv:yra-kas-1:phrase",
-    "word": "ырӑ каҫ",
-    "language": "cv",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Киҫки каҫ сӑмах."
-        ],
-        "examples": [
-          "Ырӑ каҫ, Анна!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "formula",
-    "register": "neutral",
-    "sense": "good-night",
-    "sense_label": "ырӑ каҫ",
-    "no_antonym": true,
-    "form": "phrase",
-    "transliteration": "yră kaś",
-    "status": "needs_review",
-    "sense_group": "cv:ырӑ-каҫ:interjection",
-    "sense_index": 2
+    "sense_group": "cv:ырӑ-каҫ:interjection"
   },
   {
     "id": "cv:syva-pul:interjection",
@@ -756,8 +640,7 @@
       "cv:syva-pul:phrase"
     ],
     "antonym_ids": [
-      "cv:salam:interjection",
-      "cv:salam-1:interjection"
+      "cv:salam:interjection"
     ],
     "sense_group": "cv:сывă-пул:interjection",
     "sense_index": 2
@@ -849,7 +732,6 @@
     "theme": "communication",
     "sub_theme": "social_expressions",
     "updated": "2026-12-28",
-    "no_emoji": true,
     "pos": "interjection",
     "unit_type": "word",
     "register": "neutral",
@@ -857,14 +739,17 @@
     "sense_label": "тав",
     "transliteration": "tav",
     "status": "needs_review",
-    "synonym_ids": [
-      "cv:tav-1:interjection"
-    ],
     "antonym_ids": [
       "cv:suk-mar:phrase"
     ],
     "sense_group": "cv:тав:interjection",
-    "sense_index": 2
+    "unresolved_synonyms": [
+      "тавтапуҫ"
+    ],
+    "emoji": "🙏",
+    "related_content": [
+      "COSYplatform:lesson:general-english-a1:en-a1-w1-l1-hello-coffee-or-tea"
+    ]
   },
   {
     "id": "cv:suk-mar:phrase",
@@ -895,7 +780,6 @@
     "transliteration": "śuk mar",
     "status": "needs_review",
     "antonym_ids": [
-      "cv:tav-1:interjection",
       "cv:tav:interjection"
     ],
     "sense_group": "cv:ҫук-мар:interjection"

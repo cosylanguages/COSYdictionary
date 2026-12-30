@@ -98,13 +98,11 @@
     "sense": "thank-you",
     "sense_label": "obrigado",
     "synonym_ids": [
-      "pt:obrigado-1:interjection",
       "pt:muito-obrigado:phrase"
     ],
     "antonym_ids": [
       "pt:de-nada:phrase"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "pt:ola:interjection",
@@ -138,16 +136,13 @@
     "sense": "hello",
     "sense_label": "olá",
     "synonym_ids": [
-      "pt:ola-1:interjection",
       "pt:oi:interjection",
       "pt:ei:interjection"
     ],
     "antonym_ids": [
       "pt:adeus:interjection",
-      "pt:adeus-1:interjection",
       "pt:tchau:interjection"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "pt:adeus:interjection",
@@ -181,16 +176,13 @@
     "sense": "goodbye",
     "sense_label": "adeus",
     "synonym_ids": [
-      "pt:adeus-1:interjection",
       "pt:tchau:interjection"
     ],
     "antonym_ids": [
       "pt:ola:interjection",
-      "pt:ola-1:interjection",
       "pt:oi:interjection",
       "pt:ei:interjection"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "pt:com-licenca:phrase",
@@ -515,7 +507,6 @@
     "sense_label": "de nada",
     "antonym_ids": [
       "pt:obrigado:interjection",
-      "pt:obrigado-1:interjection",
       "pt:muito-obrigado:phrase"
     ]
   },
@@ -590,44 +581,6 @@
     ]
   },
   {
-    "id": "pt:ola-1:interjection",
-    "word": "olá",
-    "language": "pt",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Uma palavra usada ao encontrar alguém."
-        ],
-        "examples": [
-          "Olá!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "hi",
-    "sense_label": "olá",
-    "transcription": "/olá/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "pt:ola:interjection",
-      "pt:oi:interjection"
-    ],
-    "antonym_ids": [
-      "pt:adeus:interjection",
-      "pt:adeus-1:interjection"
-    ],
-    "sense_group": "pt:olá:interjection",
-    "sense_index": 2
-  },
-  {
     "id": "pt:oi:interjection",
     "word": "oi",
     "language": "pt",
@@ -656,12 +609,10 @@
     "status": "needs_review",
     "synonym_ids": [
       "pt:ola:interjection",
-      "pt:ola-1:interjection",
       "pt:ei:interjection"
     ],
     "antonym_ids": [
       "pt:adeus:interjection",
-      "pt:adeus-1:interjection",
       "pt:tchau:interjection"
     ],
     "sense_group": "pt:oi:interjection"
@@ -752,7 +703,7 @@
     "unit_type": "formula",
     "register": "neutral",
     "sense": "good-evening",
-    "sense_label": "boa noite",
+    "sense_label": "boa noite (saudação)",
     "no_antonym": true,
     "form": "phrase",
     "transcription": "/boa noite/",
@@ -784,50 +735,12 @@
     "unit_type": "formula",
     "register": "neutral",
     "sense": "good-night",
-    "sense_label": "boa noite",
+    "sense_label": "boa noite (antes de dormir)",
     "no_antonym": true,
     "form": "phrase",
     "transcription": "/boa noite/",
     "status": "needs_review",
     "sense_group": "pt:boa-noite:interjection",
-    "sense_index": 2
-  },
-  {
-    "id": "pt:adeus-1:interjection",
-    "word": "adeus",
-    "language": "pt",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Uma palavra usada ao despedir-se."
-        ],
-        "examples": [
-          "Adeus!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "bye",
-    "sense_label": "adeus",
-    "transcription": "/adeus/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "pt:adeus:interjection"
-    ],
-    "antonym_ids": [
-      "pt:ola:interjection",
-      "pt:ola-1:interjection",
-      "pt:oi:interjection"
-    ],
-    "sense_group": "pt:adeus:interjection",
     "sense_index": 2
   },
   {
@@ -953,42 +866,6 @@
     "transcription": "/tenha uma boa noite/",
     "status": "needs_review",
     "sense_group": "pt:tenha-uma-boa-noite:interjection"
-  },
-  {
-    "id": "pt:obrigado-1:interjection",
-    "word": "obrigado",
-    "language": "pt",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Uma palavra que exprime agradecimento."
-        ],
-        "examples": [
-          "obrigado!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "thanks",
-    "sense_label": "obrigado",
-    "transcription": "/obrigado/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "pt:obrigado:interjection"
-    ],
-    "antonym_ids": [
-      "pt:de-nada:phrase"
-    ],
-    "sense_group": "pt:obrigado:interjection",
-    "sense_index": 2
   },
   {
     "id": "pt:desculpa:interjection",

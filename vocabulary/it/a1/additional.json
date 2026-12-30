@@ -8,7 +8,7 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Un saluto amichevole quando arrivi o vai via."
+          "Un saluto amichevole quando arrivi."
         ],
         "examples": [
           "Ciao, Marco!"
@@ -26,20 +26,19 @@
     "unit_type": "word",
     "register": "informal",
     "sense": "hello",
-    "sense_label": "ciao",
+    "sense_label": "ciao (arrivo)",
     "sense_group": "it:ciao:interjection",
     "sense_index": 1,
     "related_content": [
       "COSYplatform:lesson:general-italian-a1:it-a1-w1-l1-ciao-caffe-o-te"
     ],
     "synonym_ids": [
-      "it:ciao-congedo:interjection",
-      "it:ehi:interjection",
       "it:salve:interjection"
     ],
     "antonym_ids": [
       "it:arrivederci:interjection",
-      "it:ciao-1:interjection"
+      "it:ciao-congedo:interjection",
+      "it:ehi:interjection"
     ]
   },
   {
@@ -69,16 +68,15 @@
     "unit_type": "word",
     "register": "informal",
     "sense": "hi",
-    "sense_label": "ciao",
+    "sense_label": "ciao (congedo)",
     "sense_group": "it:ciao:interjection",
     "sense_index": 2,
     "synonym_ids": [
-      "it:ciao:interjection",
       "it:ehi:interjection"
     ],
     "antonym_ids": [
       "it:arrivederci:interjection",
-      "it:ciao-1:interjection"
+      "it:ciao:interjection"
     ]
   },
   {
@@ -188,13 +186,11 @@
     "sense": "thank-you",
     "sense_label": "grazie",
     "synonym_ids": [
-      "it:grazie-1:interjection",
       "it:grazie-mille:idiom"
     ],
     "antonym_ids": [
       "it:prego:interjection"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "it:prego:interjection",
@@ -230,7 +226,6 @@
     "sense_label": "prego",
     "antonym_ids": [
       "it:grazie:interjection",
-      "it:grazie-1:interjection",
       "it:grazie-mille:idiom"
     ]
   },
@@ -1109,13 +1104,11 @@
     "sense": "hey",
     "sense_label": "ehi",
     "synonym_ids": [
-      "it:ciao:interjection",
-      "it:ciao-congedo:interjection",
       "it:salve:interjection"
     ],
     "antonym_ids": [
       "it:arrivederci:interjection",
-      "it:ciao-1:interjection"
+      "it:ciao:interjection"
     ]
   },
   {
@@ -1216,44 +1209,6 @@
     "sense_group": "it:buon-pomeriggio:interjection"
   },
   {
-    "id": "it:ciao-1:interjection",
-    "word": "ciao",
-    "language": "it",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Una parola usata per salutare."
-        ],
-        "examples": [
-          "Ciao!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "bye",
-    "sense_label": "ciao",
-    "transcription": "/ciao/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "it:arrivederci:interjection"
-    ],
-    "antonym_ids": [
-      "it:ciao:interjection",
-      "it:ciao-congedo:interjection",
-      "it:ehi:interjection"
-    ],
-    "sense_group": "it:ciao:interjection",
-    "sense_index": 3
-  },
-  {
     "id": "it:a-dopo:phrase",
     "word": "a dopo",
     "language": "it",
@@ -1315,42 +1270,6 @@
     "transcription": "/buona serata/",
     "status": "needs_review",
     "sense_group": "it:buona-serata:interjection"
-  },
-  {
-    "id": "it:grazie-1:interjection",
-    "word": "grazie",
-    "language": "it",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Una parola che esprime ringraziamento."
-        ],
-        "examples": [
-          "grazie!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "thanks",
-    "sense_label": "grazie",
-    "transcription": "/grazie/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "it:grazie:interjection"
-    ],
-    "antonym_ids": [
-      "it:prego:interjection"
-    ],
-    "sense_group": "it:grazie:interjection",
-    "sense_index": 2
   },
   {
     "id": "it:non-preoccuparti:phrase",

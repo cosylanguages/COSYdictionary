@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "generator": "scripts/build-exports.cjs",
   "source": "vocabulary/<language>/<level>/*.json",
-  "rows": 58933,
+  "rows": 58877,
   "ordering": "sorted by id",
   "csv_columns": [
     {
@@ -86,27 +86,27 @@
   "languages": [
     {
       "code": "ba",
-      "rows": 2295,
+      "rows": 2292,
       "csv": "by-language/ba.csv"
     },
     {
       "code": "br",
-      "rows": 763,
+      "rows": 755,
       "csv": "by-language/br.csv"
     },
     {
       "code": "cv",
-      "rows": 839,
+      "rows": 834,
       "csv": "by-language/cv.csv"
     },
     {
       "code": "de",
-      "rows": 3405,
+      "rows": 3402,
       "csv": "by-language/de.csv"
     },
     {
       "code": "el",
-      "rows": 3819,
+      "rows": 3814,
       "csv": "by-language/el.csv"
     },
     {
@@ -116,42 +116,42 @@
     },
     {
       "code": "es",
-      "rows": 2945,
+      "rows": 2940,
       "csv": "by-language/es.csv"
     },
     {
       "code": "fr",
-      "rows": 7918,
+      "rows": 7916,
       "csv": "by-language/fr.csv"
     },
     {
       "code": "hy",
-      "rows": 1533,
+      "rows": 1526,
       "csv": "by-language/hy.csv"
     },
     {
       "code": "it",
-      "rows": 4858,
+      "rows": 4854,
       "csv": "by-language/it.csv"
     },
     {
       "code": "ka",
-      "rows": 2948,
+      "rows": 2944,
       "csv": "by-language/ka.csv"
     },
     {
       "code": "pt",
-      "rows": 2795,
+      "rows": 2791,
       "csv": "by-language/pt.csv"
     },
     {
       "code": "ru",
-      "rows": 4075,
+      "rows": 4072,
       "csv": "by-language/ru.csv"
     },
     {
       "code": "tt",
-      "rows": 2279,
+      "rows": 2276,
       "csv": "by-language/tt.csv"
     }
   ],
@@ -159,51 +159,51 @@
     {
       "path": "vocabulary.jsonl",
       "format": "jsonl",
-      "rows": 58933,
-      "bytes": 34413699,
-      "sha256": "affcd1aab248347bc60fb936cbc95ec8c049fdbe4d3303feee1d6398f780af90"
+      "rows": 58877,
+      "bytes": 34374046,
+      "sha256": "492d39e3f4e3e3a5d87756177a3042678978088f4e1d1664b9d582cadf801d97"
     },
     {
       "path": "vocabulary.csv",
       "format": "csv",
-      "rows": 58933,
-      "bytes": 13632170,
-      "sha256": "c96b97b274ee0a306bd53cb2a8fde83156ea8e75c42b1d03d98e722325775a2f"
+      "rows": 58877,
+      "bytes": 13617007,
+      "sha256": "1a4c519b805a3bf2a152f06543d35cfa12b7e054627c4634fdcc364d944496e9"
     },
     {
       "path": "by-language/ba.csv",
       "format": "csv",
-      "rows": 2295,
-      "bytes": 441755,
-      "sha256": "9678cd248cc8b39deb77ee38a9a8524017f59b8935b8f66eceafba5f13d401f7"
+      "rows": 2292,
+      "bytes": 440981,
+      "sha256": "f885dbdd22f387d4d3184f096c85dbd1423f942aef4334ab071db983d793b9b9"
     },
     {
       "path": "by-language/br.csv",
       "format": "csv",
-      "rows": 763,
-      "bytes": 132031,
-      "sha256": "5881b057dc90700b8c625f657cbd86214a886ac598bf8ca09a3866000ef8cf77"
+      "rows": 755,
+      "bytes": 130212,
+      "sha256": "743e8995e96d0e2bbc923ad08c7b5a35fd7e2cd53c60d30b249c6887af298e9a"
     },
     {
       "path": "by-language/cv.csv",
       "format": "csv",
-      "rows": 839,
-      "bytes": 168035,
-      "sha256": "c27de2c33b2f8b7cf9555dee768e2adedf929a6dbaf7bd0f254a4a741781cfb6"
+      "rows": 834,
+      "bytes": 166842,
+      "sha256": "06c25181e754261713b3e38917686f7845da755a1ae7b372b690e91a49cce49e"
     },
     {
       "path": "by-language/de.csv",
       "format": "csv",
-      "rows": 3405,
-      "bytes": 614274,
-      "sha256": "a3ff73eeab1262269110912055e126f223d56755e39826784e2e2a93505763d6"
+      "rows": 3402,
+      "bytes": 613439,
+      "sha256": "eeb2560f79840b6236ddf0db09c1e8a8ee0ae4c8468354d40bfac1edea99867d"
     },
     {
       "path": "by-language/el.csv",
       "format": "csv",
-      "rows": 3819,
-      "bytes": 964740,
-      "sha256": "77978e4795737b951e64ac668fcad8eab9fdf72ef169422090d845fc942f4f5f"
+      "rows": 3814,
+      "bytes": 963138,
+      "sha256": "891694da04f8e00e8c6e6c8f7652dfd7141f688ba23a519d80f31ddc0e51399a"
     },
     {
       "path": "by-language/en.csv",
@@ -215,58 +215,58 @@
     {
       "path": "by-language/es.csv",
       "format": "csv",
-      "rows": 2945,
-      "bytes": 514286,
-      "sha256": "833644703f8603b8eeccf9cde2412ae94a17d5e3b8b04119aba54055edcc3247"
+      "rows": 2940,
+      "bytes": 512950,
+      "sha256": "73cd478bf543b72b8d5706a23a3c9ffa24a8d122146a613fee4f089317aec1e7"
     },
     {
       "path": "by-language/fr.csv",
       "format": "csv",
-      "rows": 7918,
-      "bytes": 1618207,
-      "sha256": "b690b854c3d722b3aaee54101433c1bc9455f1c8a336749d36f958e9255261f2"
+      "rows": 7916,
+      "bytes": 1617586,
+      "sha256": "8ab4e9dd22c28cbecceeebaa3cc1997187858985f09d96fb59544ff66479757e"
     },
     {
       "path": "by-language/hy.csv",
       "format": "csv",
-      "rows": 1533,
-      "bytes": 342618,
-      "sha256": "723a0a139e3bfc814d797a1ace16fc4db34f8e0a14f579089f2d3b5b2c607d77"
+      "rows": 1526,
+      "bytes": 340664,
+      "sha256": "aed7be938aba22ed6b9e4173885e1eaae9d6b336d6065f574c44d080419d4bbf"
     },
     {
       "path": "by-language/it.csv",
       "format": "csv",
-      "rows": 4858,
-      "bytes": 1084834,
-      "sha256": "ba657499f198d252eaa88aa060c4654cb5b4b4fa29b423cc25d8d6e019786c8a"
+      "rows": 4854,
+      "bytes": 1083795,
+      "sha256": "cc0b4215edc3bd2f7f1e3f139655dced8f1a8dd926889a9b5caf4f832c1542b2"
     },
     {
       "path": "by-language/ka.csv",
       "format": "csv",
-      "rows": 2948,
-      "bytes": 858209,
-      "sha256": "bd56ed5b3db54dcd0a426d474221bb9a3a584f937151eeca4ec61ff6aa03012a"
+      "rows": 2944,
+      "bytes": 856914,
+      "sha256": "3334b9039dd7fab2a2a46e001c07053e34ab25b3373848e6f0fa7b53f1971fc4"
     },
     {
       "path": "by-language/pt.csv",
       "format": "csv",
-      "rows": 2795,
-      "bytes": 469864,
-      "sha256": "d06423bb5f3f379081937e72916ffaef86db62885ee2aa734220bc41648d56c1"
+      "rows": 2791,
+      "bytes": 468732,
+      "sha256": "5abbeb22a1c5c03e3ee833a5986e5a3f8e3e912c3de51ece22ff66646dbda094"
     },
     {
       "path": "by-language/ru.csv",
       "format": "csv",
-      "rows": 4075,
-      "bytes": 1098244,
-      "sha256": "10a8590fc36274f96003980a00e7768b50dd8182eb0dc9fed5c44c6a68a40f1d"
+      "rows": 4072,
+      "bytes": 1097465,
+      "sha256": "82c0ed840322130cd182cbb6422e56db2ac4dbd78bae0a0cf49ee78d332c36f4"
     },
     {
       "path": "by-language/tt.csv",
       "format": "csv",
-      "rows": 2279,
-      "bytes": 408104,
-      "sha256": "ce76abd774c54b534575571e57da56e64077d9fa39f696aa0b6e6684402b45ae"
+      "rows": 2276,
+      "bytes": 407320,
+      "sha256": "974230d1edaf0412577c7b078d5caaeb248fde9f840dfc0e77a7e6b71eab9a38"
     }
   ]
 }

@@ -31,17 +31,14 @@
     "sense": "goodbye",
     "sense_label": "adiós",
     "synonym_ids": [
-      "es:adios-1:interjection",
       "es:chao:interjection"
     ],
     "antonym_ids": [
       "es:hola:interjection",
-      "es:hola-1:interjection",
       "es:ey:interjection",
       "es:buenas:interjection",
       "es:oye:interjection"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "es:bienvenido:interjection",
@@ -133,13 +130,11 @@
     "sense": "thank-you",
     "sense_label": "gracias",
     "synonym_ids": [
-      "es:gracias-1:interjection",
       "es:muchas-gracias:phrase"
     ],
     "antonym_ids": [
       "es:de-nada:phrase"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "es:hola:interjection",
@@ -173,17 +168,14 @@
     "sense": "hello",
     "sense_label": "hola",
     "synonym_ids": [
-      "es:hola-1:interjection",
       "es:ey:interjection",
       "es:buenas:interjection",
       "es:oye:interjection"
     ],
     "antonym_ids": [
       "es:adios:interjection",
-      "es:adios-1:interjection",
       "es:chao:interjection"
-    ],
-    "sense_index": 1
+    ]
   },
   {
     "id": "es:ordenador:noun",
@@ -596,7 +588,6 @@
     "sense_label": "de nada",
     "antonym_ids": [
       "es:gracias:interjection",
-      "es:gracias-1:interjection",
       "es:muchas-gracias:phrase"
     ]
   },
@@ -669,44 +660,6 @@
     ]
   },
   {
-    "id": "es:hola-1:interjection",
-    "word": "hola",
-    "language": "es",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Una palabra usada al encontrarse."
-        ],
-        "examples": [
-          "¡Hola!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "hi",
-    "sense_label": "hola",
-    "transcription": "/hola/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "es:hola:interjection",
-      "es:ey:interjection"
-    ],
-    "antonym_ids": [
-      "es:adios:interjection",
-      "es:adios-1:interjection"
-    ],
-    "sense_group": "es:hola:interjection",
-    "sense_index": 2
-  },
-  {
     "id": "es:ey:interjection",
     "word": "ey",
     "language": "es",
@@ -734,12 +687,10 @@
     "transcription": "/ey/",
     "status": "needs_review",
     "synonym_ids": [
-      "es:hola:interjection",
-      "es:hola-1:interjection"
+      "es:hola:interjection"
     ],
     "antonym_ids": [
-      "es:adios:interjection",
-      "es:adios-1:interjection"
+      "es:adios:interjection"
     ],
     "sense_group": "es:ey:interjection"
   },
@@ -829,7 +780,7 @@
     "unit_type": "formula",
     "register": "neutral",
     "sense": "good-evening",
-    "sense_label": "buenas noches",
+    "sense_label": "buenas noches (saludo)",
     "no_antonym": true,
     "form": "phrase",
     "transcription": "/buenas noches/",
@@ -861,50 +812,12 @@
     "unit_type": "formula",
     "register": "neutral",
     "sense": "good-night",
-    "sense_label": "buenas noches",
+    "sense_label": "buenas noches (antes de dormir)",
     "no_antonym": true,
     "form": "phrase",
     "transcription": "/buenas noches/",
     "status": "needs_review",
     "sense_group": "es:buenas-noches:interjection",
-    "sense_index": 2
-  },
-  {
-    "id": "es:adios-1:interjection",
-    "word": "adiós",
-    "language": "es",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Una palabra usada al despedirse."
-        ],
-        "examples": [
-          "¡Adiós!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "bye",
-    "sense_label": "adiós",
-    "transcription": "/adiós/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "es:adios:interjection"
-    ],
-    "antonym_ids": [
-      "es:hola:interjection",
-      "es:hola-1:interjection",
-      "es:ey:interjection"
-    ],
-    "sense_group": "es:adiós:interjection",
     "sense_index": 2
   },
   {
@@ -1030,42 +943,6 @@
     "transcription": "/que tengas una buena noche/",
     "status": "needs_review",
     "sense_group": "es:que-tengas-una-buena-noche:interjection"
-  },
-  {
-    "id": "es:gracias-1:interjection",
-    "word": "gracias",
-    "language": "es",
-    "level": "A1",
-    "introduced_at": "A1",
-    "cefr_views": {
-      "A1": {
-        "definitions": [
-          "Una palabra que expresa agradecimiento."
-        ],
-        "examples": [
-          "gracias!"
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "social_expressions",
-    "updated": "2026-12-28",
-    "no_emoji": true,
-    "pos": "interjection",
-    "unit_type": "word",
-    "register": "neutral",
-    "sense": "thanks",
-    "sense_label": "gracias",
-    "transcription": "/gracias/",
-    "status": "needs_review",
-    "synonym_ids": [
-      "es:gracias:interjection"
-    ],
-    "antonym_ids": [
-      "es:de-nada:phrase"
-    ],
-    "sense_group": "es:gracias:interjection",
-    "sense_index": 2
   },
   {
     "id": "es:disculpe:phrase",

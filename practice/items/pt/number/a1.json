@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.number",
   "level": "A1",
-  "count": 480,
+  "count": 479,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -20085,53 +20085,6 @@
       "tags": [
         "housing",
         "home_fixtures"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "pt:sobrenome-1:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "pt",
-      "level": "A1",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "sobrenome",
-        "transcription": "/sobrenome/",
-        "definition": "O nome comum a uma família."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« sobrenome » has a singular and a plural: « sobrenomes ». Example: O sobrenome dela é Costa.",
-      "source": {
-        "entry": "pt:sobrenome-1:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/pt/a1/personal-information/basics.json"
-      },
-      "links": {
-        "entry": "vocabulary/pt/index.html?word=sobrenome"
-      },
-      "tags": [
-        "communication",
-        "personal_info"
       ]
     },
     {
