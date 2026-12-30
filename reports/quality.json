@@ -2,15 +2,15 @@
   "schema_version": "1.0.0",
   "source": "scripts/quality-audit.cjs",
   "counting_rule": "One finding per (rule, subject). A subject is an entry id, or several ids joined by \"|\" for a duplicate group.",
-  "entries": 58941,
-  "findings": 8,
-  "entries_with_findings": 8,
+  "entries": 58933,
+  "findings": 0,
+  "entries_with_findings": 0,
   "findings_share": 0,
   "baseline": {
     "total": 0,
     "generated": "2026-12-10"
   },
-  "new": 8,
+  "new": 0,
   "resolved": 0,
   "rules": [
     {
@@ -148,14 +148,14 @@
     {
       "code": "definition-equals-word",
       "description": "A definition just repeats the headword.",
-      "findings": 6,
-      "new": 6
+      "findings": 0,
+      "new": 0
     },
     {
       "code": "definition-contains-word",
       "description": "A definition contains the word it defines.",
-      "findings": 2,
-      "new": 2
+      "findings": 0,
+      "new": 0
     },
     {
       "code": "template-example",
@@ -170,94 +170,8 @@
       "new": 0
     }
   ],
-  "by_code": [
-    {
-      "code": "definition-equals-word",
-      "findings": 6,
-      "examples": [
-        "cv:chukhnepekh-kurashar:phrase",
-        "cv:khashanta-kurashar:phrase",
-        "cv:kayan:interjection",
-        "cv:tarkhasshan:phrase",
-        "cv:kashkarma:phrase",
-        "cv:sapla:phrase"
-      ],
-      "new": 6,
-      "share": 75
-    },
-    {
-      "code": "definition-contains-word",
-      "findings": 2,
-      "examples": [
-        "br:ken-ar-c-hoazh:phrase",
-        "br:ken-al-loar:phrase"
-      ],
-      "new": 2,
-      "share": 25
-    }
-  ],
-  "by_language": [
-    {
-      "code": "br",
-      "findings": 2,
-      "entries": 765,
-      "share": 0.3
-    },
-    {
-      "code": "cv",
-      "findings": 6,
-      "entries": 845,
-      "share": 0.7
-    }
-  ],
-  "by_level": [
-    {
-      "level": "A1",
-      "findings": 8,
-      "entries": 17526,
-      "share": 0
-    }
-  ],
-  "sample": [
-    {
-      "code": "definition-contains-word",
-      "subject": "br:ken-ar-c-hoazh:phrase",
-      "detail": "definition contains 'ken ar c’hoazh' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:chukhnepekh-kurashar:phrase",
-      "detail": "definition repeats 'чухнепех курӑшӑр' at A1"
-    },
-    {
-      "code": "definition-contains-word",
-      "subject": "br:ken-al-loar:phrase",
-      "detail": "definition contains 'ken al loar' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:khashanta-kurashar:phrase",
-      "detail": "definition repeats 'хӑшӑнта курӑшӑр' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:kayan:interjection",
-      "detail": "definition repeats 'каян' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:tarkhasshan:phrase",
-      "detail": "definition repeats 'тархасшӑн' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:kashkarma:phrase",
-      "detail": "definition repeats 'кӑшкӑрма' at A1"
-    },
-    {
-      "code": "definition-equals-word",
-      "subject": "cv:sapla:phrase",
-      "detail": "definition repeats 'ҫапла' at A1"
-    }
-  ]
+  "by_code": [],
+  "by_language": [],
+  "by_level": [],
+  "sample": []
 }
