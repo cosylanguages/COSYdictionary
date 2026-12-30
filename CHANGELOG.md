@@ -4,6 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- French themes use one label each (English keys are now rejected by validation); Mesures, Corps and Loisirs merged into Nombres & Mesures, Santé & Corps and Sports & Loisirs; five repeated A1 entries removed.
+- Study Sets: one theme list without repeated names; the separate A1 topic menu is gone.
+
 - Added the People theme (translated in 14 languages); A1 People deck words are now people / general in every language, with People as a second tag on family words.
 
 - Family and People: 23 words with two meanings now carry both definitions (man and husband, girl and daughter); Study Sets cards show every definition.

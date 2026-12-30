@@ -1227,7 +1227,3 @@ img.ss-glyph-emoji { width: 64px; height: 64px; object-fit: contain; }
   .ss-register td,
   .ss-register th { border-color: #999; }
 }
-
-.ss-menu { display: grid; gap: var(--cosy-space-md); margin-bottom: var(--cosy-space-lg); }
-.ss-menu[hidden] { display: none; }
-.ss-menu h3 { margin: 0 0 var(--cosy-space-xs, 4px); font-size: 1rem; }
