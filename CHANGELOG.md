@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Eight unconfirmed Breton and Chuvash phrases moved to `_quarantine.jsonl`; contradicting greeting relations fixed (fr, it, el).
+
 - French themes use one label each (English keys are now rejected by validation); Mesures, Corps and Loisirs merged into Nombres & Mesures, Santé & Corps and Sports & Loisirs; five repeated A1 entries removed.
 - Study Sets: one theme list without repeated names; the separate A1 topic menu is gone.
 
