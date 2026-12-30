@@ -5,24 +5,30 @@
   "days": {
     "2027-10-01": {
       "A1": {
-        "id": "en:eat:verb",
-        "word": "eat",
+        "id": "en:buy:verb",
+        "word": "buy",
         "level": "A1",
-        "definition": "to put food in your mouth and swallow it",
-        "example": "We eat bread with butter for breakfast.",
-        "transcription": "/iːt/",
-        "emoji": "🍽️",
+        "definition": "to get something by paying money",
+        "example": "Buy fresh bread at the market.",
+        "transcription": "/baɪ/",
+        "emoji": "🛒",
+        "antonyms": [
+          "sell"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:ring-phone:verb",
-        "word": "ring",
+        "id": "en:swell:verb",
+        "word": "swell",
         "level": "A2",
-        "definition": "to make a phone call or make a phone sound",
-        "example": "I will ring you tonight.",
-        "transcription": "/rɪŋ/",
-        "emoji": "📞",
+        "definition": "Become larger or rounder in size.",
+        "example": "His ankle started to swell after the twist.",
+        "transcription": "/swel/",
+        "emoji": "🟣",
+        "antonyms": [
+          "shrink"
+        ],
         "slot_level": "A2",
         "review": false
       },
@@ -54,29 +60,30 @@
     },
     "2027-10-02": {
       "A1": {
-        "id": "en:wake:verb",
-        "word": "wake",
+        "id": "en:keep:verb",
+        "word": "keep",
         "level": "A1",
-        "definition": "to become awake from sleep",
-        "example": "Wake early for school.",
-        "transcription": "/weɪk/",
-        "emoji": "👁️",
+        "definition": "to continue holding or preserving",
+        "example": "Keep your room clean always.",
+        "transcription": "/kiːp/",
+        "emoji": "🔒",
         "antonyms": [
-          "sleep"
+          "give away",
+          "discard"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:fight:verb",
-        "word": "fight",
+        "id": "en:withdraw:verb",
+        "word": "withdraw",
         "level": "A2",
-        "definition": "To argue or quarrel angrily with someone.",
-        "example": "Brothers sometimes fight over toys.",
-        "transcription": "/faɪt/",
-        "emoji": "🥊",
+        "definition": "To take money out of a bank account.",
+        "example": "I withdraw cash every Monday for the week.",
+        "transcription": "/wɪðˈdrɔː/",
+        "emoji": "🏧",
         "antonyms": [
-          "make peace"
+          "deposit"
         ],
         "slot_level": "A2",
         "review": false
@@ -111,26 +118,26 @@
     },
     "2027-10-03": {
       "A1": {
-        "id": "en:read:verb",
-        "word": "read",
+        "id": "en:pay:verb",
+        "word": "pay",
         "level": "A1",
-        "definition": "to look at written words and understand them",
-        "example": "I read a book every evening in bed.",
-        "transcription": "/riːd/",
-        "emoji": "📖",
+        "definition": "to give money for goods",
+        "example": "Pay cash for green apples.",
+        "transcription": "/peɪ/",
+        "emoji": "💳",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:oversleep:verb",
-        "word": "oversleep",
+        "id": "en:become:verb",
+        "word": "become",
         "level": "A2",
-        "definition": "To sleep longer than you intended to.",
-        "example": "If you oversleep, you will miss your train.",
-        "transcription": "/ˌəʊ.vəˈsliːp/",
-        "emoji": "😴",
+        "definition": "To start to be something.",
+        "example": "She became a manager after just two years in the role.",
+        "transcription": "/bɪˈkəm/",
+        "emoji": "✨",
         "antonyms": [
-          "wake up early"
+          "remain"
         ],
         "slot_level": "A2",
         "review": false
@@ -167,24 +174,23 @@
     },
     "2027-10-04": {
       "A1": {
-        "id": "en:fly:verb",
-        "word": "fly",
+        "id": "en:shave:verb",
+        "word": "shave",
         "level": "A1",
-        "definition": "to move through air using wings",
-        "example": "Birds fly high in the blue sky.",
-        "transcription": "/flaɪ/",
-        "emoji": "✈️",
+        "definition": "to remove beard hair with razor",
+        "example": "He shaves his face every morning.",
+        "transcription": "/ʃeɪv/",
+        "emoji": "🪒",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:breed:verb",
-        "word": "breed",
+        "id": "en:set-place:verb",
+        "word": "set",
         "level": "A2",
-        "definition": "To keep animals or plants to produce young ones.",
-        "example": "They breed dogs on their family farm.",
-        "transcription": "/briːd/",
-        "emoji": "🐕",
+        "definition": "to put something in a particular place",
+        "example": "She set the plates on the table.",
+        "emoji": "🍽️",
         "slot_level": "A2",
         "review": false
       },
@@ -219,27 +225,26 @@
     },
     "2027-10-05": {
       "A1": {
-        "id": "en:drink:verb",
-        "word": "drink",
+        "id": "en:eat:verb",
+        "word": "eat",
         "level": "A1",
-        "definition": "to take liquid into your body",
-        "example": "I drink a glass of water with lunch.",
-        "transcription": "/drɪŋk/",
-        "emoji": "🥤",
+        "definition": "to put food in your mouth and swallow it",
+        "example": "We eat bread with butter for breakfast.",
+        "transcription": "/iːt/",
+        "emoji": "🍽️",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:forbid:verb",
-        "word": "forbid",
+        "id": "en:prove:verb",
+        "word": "prove",
         "level": "A2",
-        "definition": "Order someone not to do something; prohibit.",
-        "example": "Park rules forbid swimming in the pond.",
-        "transcription": "/fəˈbɪd/",
-        "emoji": "🚫",
+        "definition": "to show that something is true using evidence",
+        "example": "You must prove your identity when opening a bank account.",
+        "transcription": "/pruːv/",
+        "emoji": "✔️",
         "antonyms": [
-          "allow",
-          "permit"
+          "disprove"
         ],
         "slot_level": "A2",
         "review": false
@@ -279,24 +284,27 @@
     },
     "2027-10-06": {
       "A1": {
-        "id": "en:cost:verb",
-        "word": "cost",
+        "id": "en:wake:verb",
+        "word": "wake",
         "level": "A1",
-        "definition": "to require payment of price",
-        "example": "The coat costs twenty pounds.",
-        "transcription": "/kɒst/",
-        "emoji": "🏷️",
+        "definition": "to become awake from sleep",
+        "example": "Wake early for school.",
+        "transcription": "/weɪk/",
+        "emoji": "👁️",
+        "antonyms": [
+          "sleep"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:blow:verb",
-        "word": "blow",
+        "id": "en:hurt:verb",
+        "word": "hurt",
         "level": "A2",
-        "definition": "To move creating an air current (of wind).",
-        "example": "Strong wind blew autumn leaves across the lawn.",
-        "transcription": "/bləʊ/",
-        "emoji": "💨",
+        "definition": "To cause physical pain or injury to someone.",
+        "example": "Be careful not to hurt yourself with that sharp tool.",
+        "transcription": "/hɜːt/",
+        "emoji": "🩹",
         "slot_level": "A2",
         "review": false
       },
@@ -335,27 +343,27 @@
     },
     "2027-10-07": {
       "A1": {
-        "id": "en:sleep:verb",
-        "word": "sleep",
+        "id": "en:read:verb",
+        "word": "read",
         "level": "A1",
-        "definition": "to rest your body and mind with your eyes closed at night",
-        "example": "Sleep eight hours every night.",
-        "transcription": "/sliːp/",
-        "emoji": "😴",
-        "antonyms": [
-          "wake up"
-        ],
+        "definition": "to look at written words and understand them",
+        "example": "I read a book every evening in bed.",
+        "transcription": "/riːd/",
+        "emoji": "📖",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:bleed:verb",
-        "word": "bleed",
+        "id": "en:lie:verb",
+        "word": "lie",
         "level": "A2",
-        "definition": "Lose blood as a result of an injury or illness.",
-        "example": "Clean the cut carefully if it begins to bleed.",
-        "transcription": "/bliːd/",
-        "emoji": "🩸",
+        "definition": "to be flat on a bed or the ground",
+        "example": "I like to lie on the beach.",
+        "transcription": "/laɪ/",
+        "emoji": "🛌",
+        "antonyms": [
+          "stand"
+        ],
         "slot_level": "A2",
         "review": false
       },
@@ -380,26 +388,24 @@
     },
     "2027-10-08": {
       "A1": {
-        "id": "en:stand:verb",
-        "word": "stand",
+        "id": "en:fly:verb",
+        "word": "fly",
         "level": "A1",
-        "definition": "to be upright on feet",
-        "example": "Please stand near the window.",
-        "transcription": "/stænd/",
-        "emoji": "🧍",
-        "antonyms": [
-          "sit"
-        ],
+        "definition": "to move through air using wings",
+        "example": "Birds fly high in the blue sky.",
+        "transcription": "/flaɪ/",
+        "emoji": "✈️",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:bet:verb",
-        "word": "bet",
+        "id": "en:overtake:verb",
+        "word": "overtake",
         "level": "A2",
-        "definition": "to risk money on the result of a game or race",
-        "example": "I bet five dollars on the horse race.",
-        "emoji": "🎲",
+        "definition": "To come from behind another vehicle and go past it.",
+        "example": "It's dangerous to overtake on a corner.",
+        "transcription": "/ˌoʊvərˈteɪk/",
+        "emoji": "🏎️",
         "slot_level": "A2",
         "review": false
       },
@@ -424,27 +430,24 @@
     },
     "2027-10-09": {
       "A1": {
-        "id": "en:leave:verb",
-        "word": "leave",
+        "id": "en:drink:verb",
+        "word": "drink",
         "level": "A1",
-        "definition": "to go away from place",
-        "example": "We leave the house at eight.",
-        "transcription": "/liːv/",
-        "emoji": "🛫",
-        "antonyms": [
-          "arrive",
-          "stay"
-        ],
+        "definition": "to take liquid into your body",
+        "example": "I drink a glass of water with lunch.",
+        "transcription": "/drɪŋk/",
+        "emoji": "🥤",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:bend:verb",
-        "word": "bend",
+        "id": "en:dream:verb",
+        "word": "dream",
         "level": "A2",
-        "definition": "To shape or force something straight into a curve or angle.",
-        "example": "Bend your knees when lifting heavy boxes.",
-        "emoji": "🧘",
+        "definition": "To experience pictures or ideas in your mind while sleeping.",
+        "example": "I dreamed about a holiday last night.",
+        "transcription": "/driːm/",
+        "emoji": "💭",
         "slot_level": "A2",
         "review": false
       },
@@ -470,24 +473,24 @@
     },
     "2027-10-10": {
       "A1": {
-        "id": "en:hang:verb",
-        "word": "hang",
+        "id": "en:cost:verb",
+        "word": "cost",
         "level": "A1",
-        "definition": "to attach something from above",
-        "example": "Hang your coat on the hook.",
-        "transcription": "/hæŋ/",
-        "emoji": "🖼️",
+        "definition": "to require payment of price",
+        "example": "The coat costs twenty pounds.",
+        "transcription": "/kɒst/",
+        "emoji": "🏷️",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:spread:verb",
-        "word": "spread",
+        "id": "en:bind:verb",
+        "word": "bind",
         "level": "A2",
-        "definition": "to cover a larger area or reach more people",
-        "example": "News about the event began to spread quickly.",
-        "transcription": "/spred/",
-        "emoji": "🌊",
+        "definition": "To tie or fasten tightly with a string, rope, or band.",
+        "example": "Bind the old newspapers together with twine.",
+        "transcription": "/baɪnd/",
+        "emoji": "🪢",
         "slot_level": "A2",
         "review": false
       },
@@ -512,24 +515,27 @@
     },
     "2027-10-11": {
       "A1": {
-        "id": "en:sweep:verb",
-        "word": "sweep",
+        "id": "en:sleep:verb",
+        "word": "sleep",
         "level": "A1",
-        "definition": "to clean floor using a broom",
-        "example": "Sweep the kitchen floor today.",
-        "transcription": "/swiːp/",
-        "emoji": "🧹",
+        "definition": "to rest your body and mind with your eyes closed at night",
+        "example": "Sleep eight hours every night.",
+        "transcription": "/sliːp/",
+        "emoji": "😴",
+        "antonyms": [
+          "wake up"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:quit:verb",
-        "word": "quit",
+        "id": "en:freeze:verb",
+        "word": "freeze",
         "level": "A2",
-        "definition": "To leave a job or stop doing activity.",
-        "example": "She quit her job to travel world.",
-        "transcription": "/kwɪt/",
-        "emoji": "🚪",
+        "definition": "To become or cause to become hard because of extreme cold.",
+        "example": "The lake has frozen over.",
+        "transcription": "/friːz/",
+        "emoji": "❄️",
         "slot_level": "A2",
         "review": false
       },
@@ -554,30 +560,27 @@
     },
     "2027-10-12": {
       "A1": {
-        "id": "en:forgive:verb",
-        "word": "forgive",
+        "id": "en:stand:verb",
+        "word": "stand",
         "level": "A1",
-        "definition": "to stop feeling angry at someone",
-        "example": "Forgive your friend for the mistake.",
-        "transcription": "/fəˈɡɪv/",
-        "emoji": "🤝",
+        "definition": "to be upright on feet",
+        "example": "Please stand near the window.",
+        "transcription": "/stænd/",
+        "emoji": "🧍",
         "antonyms": [
-          "blame"
+          "sit"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:swell:verb",
-        "word": "swell",
+        "id": "en:steal:verb",
+        "word": "steal",
         "level": "A2",
-        "definition": "Become larger or rounder in size.",
-        "example": "His ankle started to swell after the twist.",
-        "transcription": "/swel/",
-        "emoji": "🟣",
-        "antonyms": [
-          "shrink"
-        ],
+        "definition": "To take something that belongs to someone else secretly.",
+        "example": "Do not steal things from other people.",
+        "transcription": "/stiːl/",
+        "emoji": "🥷",
         "slot_level": "A2",
         "review": false
       },
@@ -602,30 +605,30 @@
     },
     "2027-10-13": {
       "A1": {
-        "id": "en:hide:verb",
-        "word": "hide",
+        "id": "en:leave:verb",
+        "word": "leave",
         "level": "A1",
-        "definition": "to put something out of sight",
-        "example": "Cats hide under the bed when scared.",
-        "transcription": "/haɪd/",
-        "emoji": "🫣",
+        "definition": "to go away from place",
+        "example": "We leave the house at eight.",
+        "transcription": "/liːv/",
+        "emoji": "🛫",
         "antonyms": [
-          "show",
-          "reveal"
+          "arrive",
+          "stay"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:withdraw:verb",
-        "word": "withdraw",
+        "id": "en:seek:verb",
+        "word": "seek",
         "level": "A2",
-        "definition": "To take money out of a bank account.",
-        "example": "I withdraw cash every Monday for the week.",
-        "transcription": "/wɪðˈdrɔː/",
-        "emoji": "🏧",
+        "definition": "To try to find or get something.",
+        "example": "They are playing hide and seek.",
+        "transcription": "/sik/",
+        "emoji": "🔍",
         "antonyms": [
-          "deposit"
+          "hide"
         ],
         "slot_level": "A2",
         "review": false
@@ -652,31 +655,24 @@
     },
     "2027-10-14": {
       "A1": {
-        "id": "en:break:verb",
-        "word": "break",
+        "id": "en:hang:verb",
+        "word": "hang",
         "level": "A1",
-        "definition": "to separate into pieces by force",
-        "example": "Do not break the glass cup.",
-        "transcription": "/breɪk/",
-        "emoji": "🔨",
-        "antonyms": [
-          "fix",
-          "repair"
-        ],
+        "definition": "to attach something from above",
+        "example": "Hang your coat on the hook.",
+        "transcription": "/hæŋ/",
+        "emoji": "🖼️",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:become:verb",
-        "word": "become",
+        "id": "en:ring-phone:verb",
+        "word": "ring",
         "level": "A2",
-        "definition": "To start to be something.",
-        "example": "She became a manager after just two years in the role.",
-        "transcription": "/bɪˈkəm/",
-        "emoji": "✨",
-        "antonyms": [
-          "remain"
-        ],
+        "definition": "to make a phone call or make a phone sound",
+        "example": "I will ring you tonight.",
+        "transcription": "/rɪŋ/",
+        "emoji": "📞",
         "slot_level": "A2",
         "review": false
       },
@@ -702,23 +698,27 @@
     },
     "2027-10-15": {
       "A1": {
-        "id": "en:fit:verb",
-        "word": "fit",
+        "id": "en:feel:verb",
+        "word": "feel",
         "level": "A1",
-        "definition": "to be the correct shape and size for someone",
-        "example": "These shoes fit my feet perfectly.",
-        "transcription": "/fɪt/",
-        "emoji": "👕",
+        "definition": "To experience an emotion, physical sensation, or state.",
+        "example": "I feel very happy whenever my friends visit me.",
+        "transcription": "/fiːl/",
+        "emoji": "😊",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:set-place:verb",
-        "word": "set",
+        "id": "en:fight:verb",
+        "word": "fight",
         "level": "A2",
-        "definition": "to put something in a particular place",
-        "example": "She set the plates on the table.",
-        "emoji": "🍽️",
+        "definition": "To argue or quarrel angrily with someone.",
+        "example": "Brothers sometimes fight over toys.",
+        "transcription": "/faɪt/",
+        "emoji": "🥊",
+        "antonyms": [
+          "make peace"
+        ],
         "slot_level": "A2",
         "review": false
       },
@@ -744,26 +744,26 @@
     },
     "2027-10-16": {
       "A1": {
-        "id": "en:hear:verb",
-        "word": "hear",
+        "id": "en:sweep:verb",
+        "word": "sweep",
         "level": "A1",
-        "definition": "to perceive sound with ears",
-        "example": "I hear a bird singing.",
-        "transcription": "/hɪə/",
-        "emoji": "👂",
+        "definition": "to clean floor using a broom",
+        "example": "Sweep the kitchen floor today.",
+        "transcription": "/swiːp/",
+        "emoji": "🧹",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:prove:verb",
-        "word": "prove",
+        "id": "en:oversleep:verb",
+        "word": "oversleep",
         "level": "A2",
-        "definition": "to show that something is true using evidence",
-        "example": "You must prove your identity when opening a bank account.",
-        "transcription": "/pruːv/",
-        "emoji": "✔️",
+        "definition": "To sleep longer than you intended to.",
+        "example": "If you oversleep, you will miss your train.",
+        "transcription": "/ˌəʊ.vəˈsliːp/",
+        "emoji": "😴",
         "antonyms": [
-          "disprove"
+          "wake up early"
         ],
         "slot_level": "A2",
         "review": false
@@ -790,26 +790,27 @@
     },
     "2027-10-17": {
       "A1": {
-        "id": "en:send:verb",
-        "word": "send",
+        "id": "en:forgive:verb",
+        "word": "forgive",
         "level": "A1",
-        "definition": "to cause to go dispatch",
-        "example": "Send an email to the teacher now.",
-        "emoji": "📤",
+        "definition": "to stop feeling angry at someone",
+        "example": "Forgive your friend for the mistake.",
+        "transcription": "/fəˈɡɪv/",
+        "emoji": "🤝",
         "antonyms": [
-          "receive"
+          "blame"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:hurt:verb",
-        "word": "hurt",
+        "id": "en:breed:verb",
+        "word": "breed",
         "level": "A2",
-        "definition": "To cause physical pain or injury to someone.",
-        "example": "Be careful not to hurt yourself with that sharp tool.",
-        "transcription": "/hɜːt/",
-        "emoji": "🩹",
+        "definition": "To keep animals or plants to produce young ones.",
+        "example": "They breed dogs on their family farm.",
+        "transcription": "/briːd/",
+        "emoji": "🐕",
         "slot_level": "A2",
         "review": false
       },
@@ -850,26 +851,31 @@
     },
     "2027-10-18": {
       "A1": {
-        "id": "en:mean:verb",
-        "word": "mean",
+        "id": "en:hide:verb",
+        "word": "hide",
         "level": "A1",
-        "definition": "To have a particular meaning or to be a sign of something.",
-        "example": "Red lights mean you must stop.",
-        "transcription": "/miːn/",
-        "emoji": "💡",
+        "definition": "to put something out of sight",
+        "example": "Cats hide under the bed when scared.",
+        "transcription": "/haɪd/",
+        "emoji": "🫣",
+        "antonyms": [
+          "show",
+          "reveal"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:lie:verb",
-        "word": "lie",
+        "id": "en:forbid:verb",
+        "word": "forbid",
         "level": "A2",
-        "definition": "to be flat on a bed or the ground",
-        "example": "I like to lie on the beach.",
-        "transcription": "/laɪ/",
-        "emoji": "🛌",
+        "definition": "Order someone not to do something; prohibit.",
+        "example": "Park rules forbid swimming in the pond.",
+        "transcription": "/fəˈbɪd/",
+        "emoji": "🚫",
         "antonyms": [
-          "stand"
+          "allow",
+          "permit"
         ],
         "slot_level": "A2",
         "review": false
@@ -895,27 +901,28 @@
     },
     "2027-10-19": {
       "A1": {
-        "id": "en:speak:verb",
-        "word": "speak",
+        "id": "en:break:verb",
+        "word": "break",
         "level": "A1",
-        "definition": "to express words out loud",
-        "example": "Speak clearly during the reading test.",
-        "transcription": "/spiːk/",
-        "emoji": "🗣️",
+        "definition": "to separate into pieces by force",
+        "example": "Do not break the glass cup.",
+        "transcription": "/breɪk/",
+        "emoji": "🔨",
         "antonyms": [
-          "listen"
+          "fix",
+          "repair"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:overtake:verb",
-        "word": "overtake",
+        "id": "en:blow:verb",
+        "word": "blow",
         "level": "A2",
-        "definition": "To come from behind another vehicle and go past it.",
-        "example": "It's dangerous to overtake on a corner.",
-        "transcription": "/ˌoʊvərˈteɪk/",
-        "emoji": "🏎️",
+        "definition": "To move creating an air current (of wind).",
+        "example": "Strong wind blew autumn leaves across the lawn.",
+        "transcription": "/bləʊ/",
+        "emoji": "💨",
         "slot_level": "A2",
         "review": false
       },
@@ -940,27 +947,24 @@
     },
     "2027-10-20": {
       "A1": {
-        "id": "en:win:verb",
-        "word": "win",
+        "id": "en:fit:verb",
+        "word": "fit",
         "level": "A1",
-        "definition": "to achieve victory in a game, match, or race",
-        "example": "Our team hopes to win.",
-        "transcription": "/wɪn/",
-        "emoji": "🏆",
-        "antonyms": [
-          "lose"
-        ],
+        "definition": "to be the correct shape and size for someone",
+        "example": "These shoes fit my feet perfectly.",
+        "transcription": "/fɪt/",
+        "emoji": "👕",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:feel:verb",
-        "word": "feel",
+        "id": "en:bleed:verb",
+        "word": "bleed",
         "level": "A2",
-        "definition": "To experience an emotion, physical sensation, or state.",
-        "example": "I feel very happy whenever my friends visit me.",
-        "transcription": "/fiːl/",
-        "emoji": "😊",
+        "definition": "Lose blood as a result of an injury or illness.",
+        "example": "Clean the cut carefully if it begins to bleed.",
+        "transcription": "/bliːd/",
+        "emoji": "🩸",
         "slot_level": "A2",
         "review": false
       },
@@ -986,24 +990,23 @@
     },
     "2027-10-21": {
       "A1": {
-        "id": "en:think:verb",
-        "word": "think",
+        "id": "en:hear:verb",
+        "word": "hear",
         "level": "A1",
-        "definition": "to use mind to consider",
-        "example": "I think this book is good.",
-        "transcription": "/θɪŋk/",
-        "emoji": "💭",
+        "definition": "to perceive sound with ears",
+        "example": "I hear a bird singing.",
+        "transcription": "/hɪə/",
+        "emoji": "👂",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:dream:verb",
-        "word": "dream",
+        "id": "en:bet:verb",
+        "word": "bet",
         "level": "A2",
-        "definition": "To experience pictures or ideas in your mind while sleeping.",
-        "example": "I dreamed about a holiday last night.",
-        "transcription": "/driːm/",
-        "emoji": "💭",
+        "definition": "to risk money on the result of a game or race",
+        "example": "I bet five dollars on the horse race.",
+        "emoji": "🎲",
         "slot_level": "A2",
         "review": false
       },
@@ -1037,27 +1040,25 @@
     },
     "2027-10-22": {
       "A1": {
-        "id": "en:forget:verb",
-        "word": "forget",
+        "id": "en:send:verb",
+        "word": "send",
         "level": "A1",
-        "definition": "to fail to remember thing",
-        "example": "Do not forget your key.",
-        "transcription": "/fəˈɡet/",
-        "emoji": "🤷",
+        "definition": "to cause to go dispatch",
+        "example": "Send an email to the teacher now.",
+        "emoji": "📤",
         "antonyms": [
-          "remember"
+          "receive"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:bind:verb",
-        "word": "bind",
+        "id": "en:bend:verb",
+        "word": "bend",
         "level": "A2",
-        "definition": "To tie or fasten tightly with a string, rope, or band.",
-        "example": "Bind the old newspapers together with twine.",
-        "transcription": "/baɪnd/",
-        "emoji": "🪢",
+        "definition": "To shape or force something straight into a curve or angle.",
+        "example": "Bend your knees when lifting heavy boxes.",
+        "emoji": "🧘",
         "slot_level": "A2",
         "review": false
       },
@@ -1094,24 +1095,24 @@
     },
     "2027-10-23": {
       "A1": {
-        "id": "en:choose:verb",
-        "word": "choose",
+        "id": "en:mean:verb",
+        "word": "mean",
         "level": "A1",
-        "definition": "to select from options",
-        "example": "Choose a good red apple.",
-        "transcription": "/tʃuːz/",
-        "emoji": "👉",
+        "definition": "To have a particular meaning or to be a sign of something.",
+        "example": "Red lights mean you must stop.",
+        "transcription": "/miːn/",
+        "emoji": "💡",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:freeze:verb",
-        "word": "freeze",
+        "id": "en:spread:verb",
+        "word": "spread",
         "level": "A2",
-        "definition": "To become or cause to become hard because of extreme cold.",
-        "example": "The lake has frozen over.",
-        "transcription": "/friːz/",
-        "emoji": "❄️",
+        "definition": "to cover a larger area or reach more people",
+        "example": "News about the event began to spread quickly.",
+        "transcription": "/spred/",
+        "emoji": "🌊",
         "slot_level": "A2",
         "review": false
       },
@@ -1146,24 +1147,27 @@
     },
     "2027-10-24": {
       "A1": {
-        "id": "en:dive:verb",
-        "word": "dive",
+        "id": "en:speak:verb",
+        "word": "speak",
         "level": "A1",
-        "definition": "to jump head first into water",
-        "example": "He dived into the swimming pool.",
-        "transcription": "/daɪv/",
-        "emoji": "🤿",
+        "definition": "to express words out loud",
+        "example": "Speak clearly during the reading test.",
+        "transcription": "/spiːk/",
+        "emoji": "🗣️",
+        "antonyms": [
+          "listen"
+        ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:steal:verb",
-        "word": "steal",
+        "id": "en:quit:verb",
+        "word": "quit",
         "level": "A2",
-        "definition": "To take something that belongs to someone else secretly.",
-        "example": "Do not steal things from other people.",
-        "transcription": "/stiːl/",
-        "emoji": "🥷",
+        "definition": "To leave a job or stop doing activity.",
+        "example": "She quit her job to travel world.",
+        "transcription": "/kwɪt/",
+        "emoji": "🚪",
         "slot_level": "A2",
         "review": false
       },
@@ -1210,29 +1214,29 @@
     },
     "2027-10-25": {
       "A1": {
-        "id": "en:come:verb",
-        "word": "come",
+        "id": "en:win:verb",
+        "word": "win",
         "level": "A1",
-        "definition": "to move towards speaker",
-        "example": "Come to the board please.",
-        "transcription": "/kʌm/",
-        "emoji": "🚶➡️",
+        "definition": "to achieve victory in a game, match, or race",
+        "example": "Our team hopes to win.",
+        "transcription": "/wɪn/",
+        "emoji": "🏆",
         "antonyms": [
-          "go"
+          "lose"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:seek:verb",
-        "word": "seek",
+        "id": "en:swell:verb",
+        "word": "swell",
         "level": "A2",
-        "definition": "To try to find or get something.",
-        "example": "They are playing hide and seek.",
-        "transcription": "/sik/",
-        "emoji": "🔍",
+        "definition": "Become larger or rounder in size.",
+        "example": "His ankle started to swell after the twist.",
+        "transcription": "/swel/",
+        "emoji": "🟣",
         "antonyms": [
-          "hide"
+          "shrink"
         ],
         "slot_level": "A2",
         "review": false
@@ -1259,24 +1263,27 @@
     },
     "2027-10-26": {
       "A1": {
-        "id": "en:meet:verb",
-        "word": "meet",
+        "id": "en:think:verb",
+        "word": "think",
         "level": "A1",
-        "definition": "to come together with person",
-        "example": "Let us meet at the school gate.",
-        "transcription": "/miːt/",
-        "emoji": "🤝",
+        "definition": "to use mind to consider",
+        "example": "I think this book is good.",
+        "transcription": "/θɪŋk/",
+        "emoji": "💭",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:ring-phone:verb",
-        "word": "ring",
+        "id": "en:withdraw:verb",
+        "word": "withdraw",
         "level": "A2",
-        "definition": "to make a phone call or make a phone sound",
-        "example": "I will ring you tonight.",
-        "transcription": "/rɪŋ/",
-        "emoji": "📞",
+        "definition": "To take money out of a bank account.",
+        "example": "I withdraw cash every Monday for the week.",
+        "transcription": "/wɪðˈdrɔː/",
+        "emoji": "🏧",
+        "antonyms": [
+          "deposit"
+        ],
         "slot_level": "A2",
         "review": false
       },
@@ -1301,29 +1308,29 @@
     },
     "2027-10-27": {
       "A1": {
-        "id": "en:learn:verb",
-        "word": "learn",
+        "id": "en:forget:verb",
+        "word": "forget",
         "level": "A1",
-        "definition": "to gain knowledge skill study",
-        "example": "We learn new words in class.",
-        "transcription": "/lɜːn/",
-        "emoji": "🧠",
+        "definition": "to fail to remember thing",
+        "example": "Do not forget your key.",
+        "transcription": "/fəˈɡet/",
+        "emoji": "🤷",
         "antonyms": [
-          "teach"
+          "remember"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:fight:verb",
-        "word": "fight",
+        "id": "en:become:verb",
+        "word": "become",
         "level": "A2",
-        "definition": "To argue or quarrel angrily with someone.",
-        "example": "Brothers sometimes fight over toys.",
-        "transcription": "/faɪt/",
-        "emoji": "🥊",
+        "definition": "To start to be something.",
+        "example": "She became a manager after just two years in the role.",
+        "transcription": "/bɪˈkəm/",
+        "emoji": "✨",
         "antonyms": [
-          "make peace"
+          "remain"
         ],
         "slot_level": "A2",
         "review": false
@@ -1350,30 +1357,23 @@
     },
     "2027-10-28": {
       "A1": {
-        "id": "en:get:verb",
-        "word": "get",
+        "id": "en:choose:verb",
+        "word": "choose",
         "level": "A1",
-        "definition": "to receive or obtain something",
-        "example": "I get a gift today.",
-        "transcription": "/ɡet/",
-        "emoji": "🤲",
-        "antonyms": [
-          "give"
-        ],
+        "definition": "to select from options",
+        "example": "Choose a good red apple.",
+        "transcription": "/tʃuːz/",
+        "emoji": "👉",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:oversleep:verb",
-        "word": "oversleep",
+        "id": "en:set-place:verb",
+        "word": "set",
         "level": "A2",
-        "definition": "To sleep longer than you intended to.",
-        "example": "If you oversleep, you will miss your train.",
-        "transcription": "/ˌəʊ.vəˈsliːp/",
-        "emoji": "😴",
-        "antonyms": [
-          "wake up early"
-        ],
+        "definition": "to put something in a particular place",
+        "example": "She set the plates on the table.",
+        "emoji": "🍽️",
         "slot_level": "A2",
         "review": false
       },
@@ -1400,27 +1400,27 @@
     },
     "2027-10-29": {
       "A1": {
-        "id": "en:lose:verb",
-        "word": "lose",
+        "id": "en:dive:verb",
+        "word": "dive",
         "level": "A1",
-        "definition": "to fail to win a game, match, or race",
-        "example": "Do not lose the soccer game.",
-        "transcription": "/luːz/",
-        "emoji": "💔",
-        "antonyms": [
-          "win"
-        ],
+        "definition": "to jump head first into water",
+        "example": "He dived into the swimming pool.",
+        "transcription": "/daɪv/",
+        "emoji": "🤿",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:breed:verb",
-        "word": "breed",
+        "id": "en:prove:verb",
+        "word": "prove",
         "level": "A2",
-        "definition": "To keep animals or plants to produce young ones.",
-        "example": "They breed dogs on their family farm.",
-        "transcription": "/briːd/",
-        "emoji": "🐕",
+        "definition": "to show that something is true using evidence",
+        "example": "You must prove your identity when opening a bank account.",
+        "transcription": "/pruːv/",
+        "emoji": "✔️",
+        "antonyms": [
+          "disprove"
+        ],
         "slot_level": "A2",
         "review": false
       },
@@ -1445,31 +1445,27 @@
     },
     "2027-10-30": {
       "A1": {
-        "id": "en:teach:verb",
-        "word": "teach",
+        "id": "en:come:verb",
+        "word": "come",
         "level": "A1",
-        "definition": "to give instruction to students",
-        "example": "Our teacher teaches math well.",
-        "transcription": "/tiːtʃ/",
-        "emoji": "👩‍🏫",
+        "definition": "to move towards speaker",
+        "example": "Come to the board please.",
+        "transcription": "/kʌm/",
+        "emoji": "🚶➡️",
         "antonyms": [
-          "learn"
+          "go"
         ],
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:forbid:verb",
-        "word": "forbid",
+        "id": "en:hurt:verb",
+        "word": "hurt",
         "level": "A2",
-        "definition": "Order someone not to do something; prohibit.",
-        "example": "Park rules forbid swimming in the pond.",
-        "transcription": "/fəˈbɪd/",
-        "emoji": "🚫",
-        "antonyms": [
-          "allow",
-          "permit"
-        ],
+        "definition": "To cause physical pain or injury to someone.",
+        "example": "Be careful not to hurt yourself with that sharp tool.",
+        "transcription": "/hɜːt/",
+        "emoji": "🩹",
         "slot_level": "A2",
         "review": false
       },
@@ -1501,28 +1497,27 @@
     },
     "2027-10-31": {
       "A1": {
-        "id": "en:go:verb",
-        "word": "go",
+        "id": "en:meet:verb",
+        "word": "meet",
         "level": "A1",
-        "definition": "to move away from speaker",
-        "example": "Go to your seat now.",
-        "transcription": "/ɡəʊ/",
-        "emoji": "🚶➡️",
-        "antonyms": [
-          "come",
-          "stop"
-        ],
+        "definition": "to come together with person",
+        "example": "Let us meet at the school gate.",
+        "transcription": "/miːt/",
+        "emoji": "🤝",
         "slot_level": "A1",
         "review": false
       },
       "A2": {
-        "id": "en:blow:verb",
-        "word": "blow",
+        "id": "en:lie:verb",
+        "word": "lie",
         "level": "A2",
-        "definition": "To move creating an air current (of wind).",
-        "example": "Strong wind blew autumn leaves across the lawn.",
-        "transcription": "/bləʊ/",
-        "emoji": "💨",
+        "definition": "to be flat on a bed or the ground",
+        "example": "I like to lie on the beach.",
+        "transcription": "/laɪ/",
+        "emoji": "🛌",
+        "antonyms": [
+          "stand"
+        ],
         "slot_level": "A2",
         "review": false
       },
