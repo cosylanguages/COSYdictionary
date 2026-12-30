@@ -4,7 +4,7 @@
   "lang": "en",
   "facet": "word.number",
   "level": "A1",
-  "count": 925,
+  "count": 927,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2115,6 +2115,54 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:beard:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "beard",
+        "emoji": "🧔",
+        "transcription": "/bɪrd/",
+        "definition": "Hair on the chin and cheeks."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« beard » has a singular and a plural: « beards ». Example: My father has a beard.",
+      "source": {
+        "entry": "en:beard:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=beard"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -13048,8 +13096,8 @@
         "entry": "vocabulary/en/index.html?word=feeling"
       },
       "tags": [
-        "emotions",
-        "positive_feelings"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -16693,8 +16741,8 @@
         "entry": "vocabulary/en/index.html?word=haircut"
       },
       "tags": [
-        "body",
-        "fitness_hygiene"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -21489,8 +21537,8 @@
         "entry": "vocabulary/en/index.html?word=love"
       },
       "tags": [
-        "emotions",
-        "positive_feelings"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -23838,8 +23886,8 @@
         "entry": "vocabulary/en/index.html?word=mood"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -24176,6 +24224,54 @@
       "tags": [
         "animals",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "en:moustache:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "en",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "moustache",
+        "emoji": "🥸",
+        "transcription": "/məˈstɑːʃ/",
+        "definition": "Hair above the top lip."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« moustache » has a singular and a plural: « moustaches ». Example: He has a black moustache.",
+      "source": {
+        "entry": "en:moustache:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/en/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/en/index.html?word=moustache"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -34725,7 +34821,7 @@
         "entry": "vocabulary/en/index.html?word=smile"
       },
       "tags": [
-        "descriptors",
+        "people",
         "physical_appearance"
       ]
     },

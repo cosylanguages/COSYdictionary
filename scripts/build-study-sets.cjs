@@ -335,7 +335,9 @@ function main() {
       const personal = buildList(lang, PERSONAL, 'personal', 'Personal information');
       if (personal) data.categories.push(personal);
       [buildGroup(lang, 'family', 'Family', [['immediate', 'family-immediate', 'Immediate family'], ['extended', 'family-extended', 'Extended family']]),
-        buildGroup(lang, 'people', 'People', [['people', 'people-general', 'People']])]
+        buildGroup(lang, 'people', 'People', [['people', 'people-general', 'People']]),
+        buildGroup(lang, 'people-traits', 'People', [['appearance', 'people-appearance', 'Appearance'],
+          ['character', 'people-character', 'Character'], ['feelings', 'people-feelings', 'Feelings & Emotions']])]
         .filter(Boolean).forEach((category) => data.categories.push(category));
       files.set(path.join(OUT_DIR, `${lang}.json`), `${JSON.stringify(data, null, 2)}\n`);
       entry.languages[lang] = {

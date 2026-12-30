@@ -38,8 +38,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1514 |
-| A2 | 1485 |
+| A1 | 1515 |
+| A2 | 1484 |
 | B1 | 1038 |
 | B2 | 960 |
 | C1 | 650 |

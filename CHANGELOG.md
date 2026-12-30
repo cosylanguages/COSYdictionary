@@ -6,6 +6,7 @@ All notable changes to this project will be documented in this file.
 
 - French themes use one label each (English keys are now rejected by validation); Mesures, Corps and Loisirs merged into Nombres & Mesures, Santé & Corps and Sports & Loisirs; five repeated A1 entries removed.
 - Study Sets: one theme list without repeated names; the separate A1 topic menu is gone.
+- People (en): added A1 Appearance, Character and Feelings & Emotions decks and sub-themes; beard, blond, curly, slim and moustache moved to A1.
 
 - Added the People theme (translated in 14 languages); A1 People deck words are now people / general in every language, with People as a second tag on family words.
 
