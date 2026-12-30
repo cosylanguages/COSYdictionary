@@ -19,8 +19,8 @@
         ]
       }
     },
-    "theme": "family",
-    "sub_theme": "immediate_family",
+    "theme": "people",
+    "sub_theme": "general",
     "updated": "2026-12-28",
     "article": "το",
     "gender": "neuter",
@@ -55,8 +55,8 @@
         ]
       }
     },
-    "theme": "family",
-    "sub_theme": "immediate_family",
+    "theme": "people",
+    "sub_theme": "general",
     "updated": "2026-12-28",
     "article": "το",
     "gender": "neuter",
@@ -519,7 +519,10 @@
     "no_antonym": true,
     "sub_theme": "immediate_family",
     "pos": "noun",
-    "sense_group": "el:άνδρας:noun"
+    "sense_group": "el:άνδρας:noun",
+    "secondary_themes": [
+      "people"
+    ]
   },
   {
     "id": "el:gynaika:noun",
@@ -557,6 +560,9 @@
     ],
     "antonym_ids": [
       "el:antras:noun"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {
@@ -582,10 +588,10 @@
         ]
       }
     },
-    "theme": "family",
+    "theme": "people",
     "updated": "2026-12-28",
     "no_antonym": true,
-    "sub_theme": "relationships",
+    "sub_theme": "general",
     "collocations": [
       "καλός φίλος",
       "κολλητός φίλος",
@@ -741,9 +747,9 @@
         ]
       }
     },
-    "theme": "family",
+    "theme": "people",
     "no_antonym": true,
-    "sub_theme": "relationships",
+    "sub_theme": "general",
     "pos": "noun",
     "status": "needs_review",
     "updated": "2026-12-28",

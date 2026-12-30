@@ -495,6 +495,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Logement & Maison",
+      people: "Personnes",
       family: "Famille & Proches",
       food: "Nourriture & Boissons",
       work: "Travail & Professions",
@@ -588,6 +589,7 @@ const TAXONOMY_LOCALIZATIONS = {
     domain: "Сфера",
     themes: {
       housing: "Жилье и дом",
+      people: "Люди",
       family: "Семья и родственники",
       food: "Еда и напитки",
       work: "Работа и профессии",
@@ -927,6 +929,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Vivienda y Hogar",
+      people: "Personas",
       family: "Familia y Relaciones",
       food: "Comida y Bebida",
       work: "Trabajo y Profesiones",
@@ -1111,6 +1114,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Habitação e Casa",
+      people: "Pessoas",
       family: "Família e Relações",
       food: "Alimentação e Bebidas",
       work: "Trabalho e Profissões",
@@ -1284,6 +1288,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Wohnen & Haus",
+      people: "Menschen",
       family: "Familie & Beziehungen",
       food: "Essen & Trinken",
       work: "Arbeit & Berufe",
@@ -1462,6 +1467,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Casa e Abitazione",
+      people: "Persone",
       family: "Famiglia e Relazioni",
       food: "Cibo e Bevande",
       work: "Lavoro e Professioni",
@@ -1590,6 +1596,7 @@ const TAXONOMY_LOCALIZATIONS = {
     transliteration: "Տառադարձություն",
     themes: {
       housing: "Բնակարան և Տուն",
+      people: "Մարդիկ",
       family: "Ընտանիք և Ազգականներ",
       food: "Սնունդ և Ըմպելիքներ",
       work: "Աշխատանք և Մասնագիտություններ",
@@ -1895,6 +1902,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "საცხოვრებელი და სახლი",
+      people: "ადამიანები",
       family: "ოჯახი და ურთიერთობები",
       food: "საკვები და სასმელი",
       work: "სამუშაო და პროფესიები",
@@ -2013,6 +2021,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Lojeiz & Ti",
+      people: "Tud",
       family: "Lec h-familh & Darempredoù",
       food: "Bouvroù & Evalnoù",
       work: "Lec h-labour & Micherioù",
@@ -2197,6 +2206,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Σπίτι & Κατοικία",
+      people: "Άνθρωποι",
       family: "Οικογένεια & Σχέσεις",
       food: "Φαγητό & Ποτά",
       work: "Εργασία & Επαγγέλματα",
@@ -2291,6 +2301,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Торлаҡ һәм өй",
+      people: "Кешеләр",
       family: "Ғаилә һәм ҙур туғандар",
       food: "Ашамлыҡтар һәм эсемлектәр",
       work: "Эш һәм һөнәрҙәр",
@@ -2366,6 +2377,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Çึрт-çĕр тата кил",
+      people: "Ҫынсем",
       family: "Çемье тата тăвансем",
       food: "Çисен-ĕçесси",
       work: "Ĕç тата профессисем",
@@ -2442,6 +2454,7 @@ const TAXONOMY_LOCALIZATIONS = {
     },
     themes: {
       housing: "Торак һәм өй",
+      people: "Кешеләр",
       family: "Гаилә һәм туганнар",
       food: "Ит-сүт һәм ашамлыклар",
       work: "Эш һәм һөнәрләр",

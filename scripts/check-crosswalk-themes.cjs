@@ -66,6 +66,7 @@ const EXPECT = {
   navigation: /direction|location|way/i,
   numbers: /number|numeral/i,
   objects: /object|product|noun/i,
+  people: /appearance|personality|feeling|friends|acquaintance/i,
   personality: /personality|character/i,
   philosophy: /moral|ethic|value|fairness|right and wrong/i,
   politics: /politic|election|institution|international|debate/i,
