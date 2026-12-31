@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1471,
+  "count": 1485,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -610,10 +610,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Amare o apprezzare molto qualcuno o qualcosa."
+        "text": "Amare tantissimo."
       },
       "answer": "adorare",
-      "explain": "« adorare » means: Amare o apprezzare molto qualcuno o qualcosa. Example: Adoro viaggiare in estate.",
+      "explain": "« adorare » means: Amare tantissimo. Example: Puoi adorare questo libro.",
       "source": {
         "entry": "it:adorare:verb",
         "repo": "COSYdictionary",
@@ -718,10 +718,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Che sente il bisogno di mangiare cibo."
+        "text": "Che vuole mangiare."
       },
       "answer": "affamato",
-      "explain": "« affamato » means: Che sente il bisogno di mangiare cibo. Example: Dopo la corsa nei prati sono molto affamato.",
+      "explain": "« affamato » means: Che vuole mangiare. Example: Sono affamato dopo lo sport.",
       "source": {
         "entry": "it:affamato:adjective",
         "repo": "COSYdictionary",
@@ -731,8 +731,8 @@
         "entry": "vocabulary/it/index.html?word=affamato"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -1771,10 +1771,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Forte sentimento di affetto profondo verso qualcuno."
+        "text": "Quello che provi per una persona molto cara."
       },
       "answer": "amore",
-      "explain": "« amore » means: Forte sentimento di affetto profondo verso qualcuno. Example: L'amore per la famiglia è il valore più importante.",
+      "explain": "« amore » means: Quello che provi per una persona molto cara. Example: In questa famiglia c’è tanto amore.",
       "source": {
         "entry": "it:amore:noun",
         "repo": "COSYdictionary",
@@ -1784,8 +1784,8 @@
         "entry": "vocabulary/it/index.html?word=amore"
       },
       "tags": [
-        "general",
-        "common_things"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -2029,6 +2029,33 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:annoiato:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Che non sa cosa fare e il tempo non passa."
+      },
+      "answer": "annoiato",
+      "explain": "« annoiato » means: Che non sa cosa fare e il tempo non passa. Example: Sono annoiato a casa.",
+      "source": {
+        "entry": "it:annoiato:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=annoiato"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -2519,6 +2546,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:arrabbiato:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Molto irritato con qualcuno."
+      },
+      "answer": "arrabbiato",
+      "explain": "« arrabbiato » means: Molto irritato con qualcuno. Example: È arrabbiato con me.",
+      "source": {
+        "entry": "it:arrabbiato:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=arrabbiato"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:arrampicarsi:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -2824,10 +2878,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Che sente un forte bisogno di bere acqua."
+        "text": "Che vuole bere."
       },
       "answer": "assetato",
-      "explain": "« assetato » means: Che sente un forte bisogno di bere acqua. Example: Dopo la partita di calcio ero assetato.",
+      "explain": "« assetato » means: Che vuole bere. Example: Fa caldo e sono assetato.",
       "source": {
         "entry": "it:assetato:adjective",
         "repo": "COSYdictionary",
@@ -2837,8 +2891,35 @@
         "entry": "vocabulary/it/index.html?word=assetato"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:assonnato:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Che vuole dormire."
+      },
+      "answer": "assonnato",
+      "explain": "« assonnato » means: Che vuole dormire. Example: Il bambino è assonnato.",
+      "source": {
+        "entry": "it:assonnato:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=assonnato"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -5377,6 +5458,33 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:calmo:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Senza agitazione."
+      },
+      "answer": "calmo",
+      "explain": "« calmo » means: Senza agitazione. Example: Resta calmo prima dell’esame.",
+      "source": {
+        "entry": "it:calmo:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=calmo"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -8644,6 +8752,33 @@
       "tags": [
         "work",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:confuso:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Che non capisce bene."
+      },
+      "answer": "confuso",
+      "explain": "« confuso » means: Che non capisce bene. Example: Sono confuso con l’esercizio.",
+      "source": {
+        "entry": "it:confuso:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=confuso"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -12193,10 +12328,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Sentire entusiasmo e impazienza."
+        "text": "Molto contento prima di un evento."
       },
       "answer": "emozionato",
-      "explain": "« emozionato » means: Sentire entusiasmo e impazienza. Example: È emozionata per il suo nuovo lavoro.",
+      "explain": "« emozionato » means: Molto contento prima di un evento. Example: È emozionato per il viaggio.",
       "source": {
         "entry": "it:emozionato:adjective",
         "repo": "COSYdictionary",
@@ -12206,8 +12341,8 @@
         "entry": "vocabulary/it/index.html?word=emozionato"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -13192,10 +13327,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Che prova una viva gioia e contentezza."
+        "text": "Che si sente molto bene e contento."
       },
       "answer": "felice",
-      "explain": "« felice » means: Che prova una viva gioia e contentezza. Example: Sono felice di rivedere la mia famiglia.",
+      "explain": "« felice » means: Che si sente molto bene e contento. Example: Oggi sono felice.",
       "source": {
         "entry": "it:felice:adjective",
         "repo": "COSYdictionary",
@@ -13205,8 +13340,8 @@
         "entry": "vocabulary/it/index.html?word=felice"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -20987,6 +21122,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:nervoso:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Agitato prima di una cosa importante."
+      },
+      "answer": "nervoso",
+      "explain": "« nervoso » means: Agitato prima di una cosa importante. Example: È nervoso prima del colloquio.",
+      "source": {
+        "entry": "it:nervoso:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=nervoso"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:nessun-problema:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -22900,6 +23062,33 @@
       "tags": [
         "health",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:orgoglioso:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Contento di una cosa fatta bene."
+      },
+      "answer": "orgoglioso",
+      "explain": "« orgoglioso » means: Contento di una cosa fatta bene. Example: Mio padre è orgoglioso di me.",
+      "source": {
+        "entry": "it:orgoglioso:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=orgoglioso"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -25396,10 +25585,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Versare lacrime per dolore o tristezza."
+        "text": "Avere le lacrime agli occhi."
       },
       "answer": "piangere",
-      "explain": "« piangere » means: Versare lacrime per dolore o tristezza. Example: Il bambino piange perché ha perso il giocattolo.",
+      "explain": "« piangere » means: Avere le lacrime agli occhi. Example: Il bambino sta per piangere.",
       "source": {
         "entry": "it:piangere:verb",
         "repo": "COSYdictionary",
@@ -26896,6 +27085,60 @@
       "tags": [
         "actions",
         "daily_routines"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:preoccuparsi:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Pensare con ansia a un problema."
+      },
+      "answer": "preoccuparsi",
+      "explain": "« preoccuparsi » means: Pensare con ansia a un problema. Example: Non c’è motivo di preoccuparsi.",
+      "source": {
+        "entry": "it:preoccuparsi:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=preoccuparsi"
+      },
+      "tags": [
+        "actions",
+        "daily_routines"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:preoccupato:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Che pensa molto a un problema."
+      },
+      "answer": "preoccupato",
+      "explain": "« preoccupato » means: Che pensa molto a un problema. Example: È preoccupato per suo fratello.",
+      "source": {
+        "entry": "it:preoccupato:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=preoccupato"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -29095,10 +29338,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Esprimere allegria o divertimento con il volto e la voce."
+        "text": "Fare un suono allegro per una cosa buffa."
       },
       "answer": "ridere",
-      "explain": "« ridere » means: Esprimere allegria o divertimento con il volto e la voce. Example: Rido di cuore per una battuta spiritosa.",
+      "explain": "« ridere » means: Fare un suono allegro per una cosa buffa. Example: Questo film mi fa ridere.",
       "source": {
         "entry": "it:ridere:verb",
         "repo": "COSYdictionary",
@@ -29203,10 +29446,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Calmo; non preoccupato o stressato."
+        "text": "Senza stress, dopo il riposo."
       },
       "answer": "rilassato",
-      "explain": "« rilassato » means: Calmo; non preoccupato o stressato. Example: Mi sento rilassato nel fine settimana.",
+      "explain": "« rilassato » means: Senza stress, dopo il riposo. Example: La sera sono rilassato.",
       "source": {
         "entry": "it:rilassato:adjective",
         "repo": "COSYdictionary",
@@ -29216,8 +29459,8 @@
         "entry": "vocabulary/it/index.html?word=rilassato"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -31193,6 +31436,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:sentimento:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Quello che provi nel cuore."
+      },
+      "answer": "sentimento",
+      "explain": "« sentimento » means: Quello che provi nel cuore. Example: La gioia è un bel sentimento.",
+      "source": {
+        "entry": "it:sentimento:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sentimento"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:sentire:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -31201,10 +31471,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Percepire un suono con l'udito o una sensazione."
+        "text": "Avvertire qualcosa nel corpo o nel cuore."
       },
       "answer": "sentire",
-      "explain": "« sentire » means: Percepire un suono con l'udito o una sensazione. Example: Sento il suono della campana della chiesa.",
+      "explain": "« sentire » means: Avvertire qualcosa nel corpo o nel cuore. Example: Posso sentire il freddo.",
       "source": {
         "entry": "it:sentire:verb",
         "repo": "COSYdictionary",
@@ -32678,6 +32948,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:sorpreso:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Che non si aspettava una cosa."
+      },
+      "answer": "sorpreso",
+      "explain": "« sorpreso » means: Che non si aspettava una cosa. Example: Sono sorpreso di vederti.",
+      "source": {
+        "entry": "it:sorpreso:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sorpreso"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:sorridere:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -32921,6 +33218,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:spaventato:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Che ha paura."
+      },
+      "answer": "spaventato",
+      "explain": "« spaventato » means: Che ha paura. Example: Il cane è spaventato.",
+      "source": {
+        "entry": "it:spaventato:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=spaventato"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:spazzola:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -33025,6 +33349,33 @@
       "tags": [
         "objects",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:sperare:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Volere che succeda una cosa buona."
+      },
+      "answer": "sperare",
+      "explain": "« sperare » means: Volere che succeda una cosa buona. Example: Possiamo solo sperare nel sole.",
+      "source": {
+        "entry": "it:sperare:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sperare"
+      },
+      "tags": [
+        "actions",
+        "daily_routines"
       ]
     },
     {
@@ -36763,10 +37114,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Che prova dolore morale o malinconia."
+        "text": "Che ha voglia di piangere."
       },
       "answer": "triste",
-      "explain": "« triste » means: Che prova dolore morale o malinconia. Example: Il bambino è triste perché piove fuori.",
+      "explain": "« triste » means: Che ha voglia di piangere. Example: Lui è triste stasera.",
       "source": {
         "entry": "it:triste:adjective",
         "repo": "COSYdictionary",
@@ -36776,8 +37127,8 @@
         "entry": "vocabulary/it/index.html?word=triste"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -37426,6 +37777,33 @@
       "tags": [
         "general",
         "common_things"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:umore:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Come ti senti oggi."
+      },
+      "answer": "umore",
+      "explain": "« umore » means: Come ti senti oggi. Example: Oggi è di buon umore.",
+      "source": {
+        "entry": "it:umore:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=umore"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {

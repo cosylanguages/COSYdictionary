@@ -5,13 +5,13 @@
   "days": {
     "2028-01-01": {
       "A1": {
-        "id": "el:monos:adjective",
-        "word": "μόνος",
+        "id": "el:filikos:adjective",
+        "word": "φιλικός",
         "pos": "adjective",
-        "definition": "χωρίς τη συντροφιά άλλων",
-        "example": "Περπατάει μόνος στο πάρκο.",
-        "transcription": "mónos",
-        "emoji": "🚶"
+        "definition": "Μιλάει και χαμογελάει εύκολα στους άλλους.",
+        "example": "Ο γείτονας μου είναι φιλικός.",
+        "transcription": "filikós",
+        "emoji": "🤝"
       },
       "A2": {
         "id": "el:dasimos:adjective",
@@ -59,15 +59,15 @@
     },
     "2028-01-02": {
       "A1": {
-        "id": "el:kalos:adjective",
-        "word": "καλός",
+        "id": "el:stegnos:adjective",
+        "word": "στεγνός",
         "pos": "adjective",
-        "definition": "που έχει θετικές ιδιότητες",
-        "example": "Ο άνθρωπος αυτός είναι πολύ καλός.",
-        "transcription": "kalós",
-        "emoji": "👍",
+        "definition": "που δεν έχει καθόλου υγρασία",
+        "example": "Τα ρούχα είναι πλέον στεγνά.",
+        "transcription": "stegnós",
+        "emoji": "☀️",
         "antonyms": [
-          "κακός"
+          "βρεγμένος"
         ]
       },
       "A2": {
@@ -113,13 +113,13 @@
     },
     "2028-01-03": {
       "A1": {
-        "id": "el:filikos:adjective",
-        "word": "φιλικός",
+        "id": "el:diadiktyakos:adjective",
+        "word": "διαδικτυακός",
         "pos": "adjective",
-        "definition": "Μιλάει και χαμογελάει εύκολα στους άλλους.",
-        "example": "Ο γείτονας μου είναι φιλικός.",
-        "transcription": "filikós",
-        "emoji": "🤝"
+        "definition": "που σχετίζεται με το διαδίκτυο",
+        "example": "Κάνουμε διαδικτυακό μάθημα στο υπολογιστή.",
+        "transcription": "diadiktyakós",
+        "emoji": "🌐"
       },
       "A2": {
         "id": "el:epitychimenos:adjective",
@@ -167,16 +167,13 @@
     },
     "2028-01-04": {
       "A1": {
-        "id": "el:stegnos:adjective",
-        "word": "στεγνός",
+        "id": "el:sygchronos:adjective",
+        "word": "σύγχρονος",
         "pos": "adjective",
-        "definition": "που δεν έχει καθόλου υγρασία",
-        "example": "Τα ρούχα είναι πλέον στεγνά.",
-        "transcription": "stegnós",
-        "emoji": "☀️",
-        "antonyms": [
-          "βρεγμένος"
-        ]
+        "definition": "Που ανήκει στο σήμερα, στο τώρα.",
+        "example": "Η σύγχρονη πόλη έχει μεγάλα κτίρια.",
+        "transcription": "sýnchronos",
+        "emoji": "🏙️"
       },
       "A2": {
         "id": "el:chazos:adjective",
@@ -224,13 +221,13 @@
     },
     "2028-01-05": {
       "A1": {
-        "id": "el:diadiktyakos:adjective",
-        "word": "διαδικτυακός",
+        "id": "el:ekpliktos:adjective",
+        "word": "έκπληκτος",
         "pos": "adjective",
-        "definition": "που σχετίζεται με το διαδίκτυο",
-        "example": "Κάνουμε διαδικτυακό μάθημα στο υπολογιστή.",
-        "transcription": "diadiktyakós",
-        "emoji": "🌐"
+        "definition": "Δεν περίμενε κάτι.",
+        "example": "Είναι έκπληκτος που σε βλέπει.",
+        "transcription": "ékpliktos",
+        "emoji": "😲"
       },
       "A2": {
         "id": "el:topikos:adjective",
@@ -278,13 +275,16 @@
     },
     "2028-01-06": {
       "A1": {
-        "id": "el:sygchronos:adjective",
-        "word": "σύγχρονος",
+        "id": "el:anoichtos:adjective",
+        "word": "ανοιχτός",
         "pos": "adjective",
-        "definition": "Που ανήκει στο σήμερα, στο τώρα.",
-        "example": "Η σύγχρονη πόλη έχει μεγάλα κτίρια.",
-        "transcription": "sýnchronos",
-        "emoji": "🏙️"
+        "definition": "που δεν είναι κλειστός",
+        "example": "Η πόρτα είναι ανοιχτή.",
+        "transcription": "anoichtós",
+        "emoji": "🔓",
+        "antonyms": [
+          "κλειστός"
+        ]
       },
       "A2": {
         "id": "el:eyeliktos:adjective",
@@ -333,13 +333,16 @@
     },
     "2028-01-07": {
       "A1": {
-        "id": "el:ekpliktos:adjective",
-        "word": "έκπληκτος",
+        "id": "el:endiaferon:adjective",
+        "word": "ενδιαφέρων",
         "pos": "adjective",
-        "definition": "που νιώθει μεγάλη έκπληξη",
-        "example": "Ήταν έκπληκτος με το δώρο.",
-        "transcription": "ékpliktos",
-        "emoji": "😲"
+        "definition": "που τραβάει την προσοχή",
+        "example": "Διαβάζω ένα πολύ ενδιαφέρον βιβλίο.",
+        "transcription": "endiaféron",
+        "emoji": "💡",
+        "antonyms": [
+          "βαρετός"
+        ]
       },
       "A2": {
         "id": "el:diathesimos:adjective",
@@ -389,16 +392,13 @@
     },
     "2028-01-08": {
       "A1": {
-        "id": "el:anoichtos:adjective",
-        "word": "ανοιχτός",
+        "id": "el:dorean:adjective",
+        "word": "δωρεάν",
         "pos": "adjective",
-        "definition": "που δεν είναι κλειστός",
-        "example": "Η πόρτα είναι ανοιχτή.",
-        "transcription": "anoichtós",
-        "emoji": "🔓",
-        "antonyms": [
-          "κλειστός"
-        ]
+        "definition": "Χωρίς χρέωση· που δεν κοστίζει.",
+        "example": "Η είσοδος στο μουσείο είναι δωρεάν για όλους.",
+        "transcription": "doreán",
+        "emoji": "🎁"
       },
       "A2": {
         "id": "el:xanthos:adjective",
@@ -447,16 +447,13 @@
     },
     "2028-01-09": {
       "A1": {
-        "id": "el:endiaferon:adjective",
-        "word": "ενδιαφέρων",
+        "id": "el:dimofilis:adjective",
+        "word": "δημοφιλής",
         "pos": "adjective",
-        "definition": "που τραβάει την προσοχή",
-        "example": "Διαβάζω ένα πολύ ενδιαφέρον βιβλίο.",
-        "transcription": "endiaféron",
-        "emoji": "💡",
-        "antonyms": [
-          "βαρετός"
-        ]
+        "definition": "που αρέσει σε πολλούς ανθρώπους",
+        "example": "Είναι πολύ δημοφιλής τραγουδιστής στην Ελλάδα.",
+        "transcription": "dimofilís",
+        "emoji": "⭐"
       },
       "A2": {
         "id": "el:gennaios:adjective",
@@ -501,13 +498,16 @@
     },
     "2028-01-10": {
       "A1": {
-        "id": "el:dorean:adjective",
-        "word": "δωρεάν",
+        "id": "el:adeios:adjective",
+        "word": "άδειος",
         "pos": "adjective",
-        "definition": "Χωρίς χρέωση· που δεν κοστίζει.",
-        "example": "Η είσοδος στο μουσείο είναι δωρεάν για όλους.",
-        "transcription": "doreán",
-        "emoji": "🎁"
+        "definition": "που δεν περιέχει τίποτα",
+        "example": "Το μπουκάλι είναι άδειο.",
+        "transcription": "ádeios",
+        "emoji": "🫙",
+        "antonyms": [
+          "γεμάτος"
+        ]
       },
       "A2": {
         "id": "el:almyros:adjective",
@@ -554,13 +554,13 @@
     },
     "2028-01-11": {
       "A1": {
-        "id": "el:dimofilis:adjective",
-        "word": "δημοφιλής",
+        "id": "el:cheiroteros:adjective",
+        "word": "χειρότερος",
         "pos": "adjective",
-        "definition": "που αρέσει σε πολλούς ανθρώπους",
-        "example": "Είναι πολύ δημοφιλής τραγουδιστής στην Ελλάδα.",
-        "transcription": "dimofilís",
-        "emoji": "⭐"
+        "definition": "Πιο κακός από κάτι ή κάποιον άλλο, ο συγκριτικός βαθμός του «κακός».",
+        "example": "Ο καιρός σήμερα είναι χειρότερος από χθες.",
+        "transcription": "cheiróteros",
+        "emoji": "👎"
       },
       "A2": {
         "id": "el:ypervaros:adjective",
@@ -605,15 +605,15 @@
     },
     "2028-01-12": {
       "A1": {
-        "id": "el:adeios:adjective",
-        "word": "άδειος",
+        "id": "el:eygenikos:adjective",
+        "word": "ευγενικός",
         "pos": "adjective",
-        "definition": "που δεν περιέχει τίποτα",
-        "example": "Το μπουκάλι είναι άδειο.",
-        "transcription": "ádeios",
-        "emoji": "🫙",
+        "definition": "Φέρεται καλά και βοηθά τους άλλους.",
+        "example": "Είναι ευγενικός μαζί μου.",
+        "transcription": "eugenikós",
+        "emoji": "😊",
         "antonyms": [
-          "γεμάτος"
+          "αγενής"
         ]
       },
       "A2": {
@@ -662,13 +662,16 @@
     },
     "2028-01-13": {
       "A1": {
-        "id": "el:cheiroteros:adjective",
-        "word": "χειρότερος",
+        "id": "el:dynatos:adjective",
+        "word": "δυνατός",
         "pos": "adjective",
-        "definition": "Πιο κακός από κάτι ή κάποιον άλλο, ο συγκριτικός βαθμός του «κακός».",
-        "example": "Ο καιρός σήμερα είναι χειρότερος από χθες.",
-        "transcription": "cheiróteros",
-        "emoji": "👎"
+        "definition": "που έχει μεγάλη ισχύ",
+        "example": "Ο αθλητής είναι πολύ δυνατός.",
+        "transcription": "dynatós",
+        "emoji": "💪",
+        "antonyms": [
+          "αδύναμος"
+        ]
       },
       "A2": {
         "id": "el:ypeythynos:adjective",
@@ -714,15 +717,15 @@
     },
     "2028-01-14": {
       "A1": {
-        "id": "el:eygenikos:adjective",
-        "word": "ευγενικός",
+        "id": "el:glykos:adjective",
+        "word": "γλυκός",
         "pos": "adjective",
-        "definition": "Φέρεται καλά και βοηθά τους άλλους.",
-        "example": "Είναι ευγενικός μαζί μου.",
-        "transcription": "eugenikós",
-        "emoji": "😊",
+        "definition": "που έχει γεύση ζάχαρης",
+        "example": "Το μήλο είναι γλυκό.",
+        "transcription": "glykós",
+        "emoji": "🍯",
         "antonyms": [
-          "αγενής"
+          "πικρός"
         ]
       },
       "A2": {
@@ -767,13 +770,16 @@
     },
     "2028-01-15": {
       "A1": {
-        "id": "el:fovismenos:adjective",
-        "word": "φοβισμένος",
+        "id": "el:ypsilos:adjective",
+        "word": "υψηλός",
         "pos": "adjective",
-        "definition": "που νιώθει φόβο",
-        "example": "Το μικρό παιδί είναι φοβισμένο στο σκοτάδι.",
-        "transcription": "fovisménos",
-        "emoji": "😨"
+        "definition": "που βρίσκεται πολύ ψηλά",
+        "example": "Η θερμοκρασία είναι υψηλή σήμερα.",
+        "transcription": "ypsilós",
+        "emoji": "📈",
+        "antonyms": [
+          "χαμηλός"
+        ]
       },
       "A2": {
         "id": "el:proigoymenos:adjective",
@@ -817,16 +823,13 @@
     },
     "2028-01-16": {
       "A1": {
-        "id": "el:dynatos:adjective",
-        "word": "δυνατός",
+        "id": "el:etoimos:adjective",
+        "word": "έτοιμος",
         "pos": "adjective",
-        "definition": "που έχει μεγάλη ισχύ",
-        "example": "Ο αθλητής είναι πολύ δυνατός.",
-        "transcription": "dynatós",
-        "emoji": "💪",
-        "antonyms": [
-          "αδύναμος"
-        ]
+        "definition": "Που έχει τελειώσει ό,τι χρειάζεται και μπορεί να αρχίσει.",
+        "example": "Είμαι έτοιμος για το μάθημα.",
+        "transcription": "étoimos",
+        "emoji": "✅"
       },
       "A2": {
         "id": "el:aplos:adjective",
@@ -874,16 +877,13 @@
     },
     "2028-01-17": {
       "A1": {
-        "id": "el:glykos:adjective",
-        "word": "γλυκός",
+        "id": "el:variestimenos:adjective",
+        "word": "βαριεστημένος",
         "pos": "adjective",
-        "definition": "που έχει γεύση ζάχαρης",
-        "example": "Το μήλο είναι γλυκό.",
-        "transcription": "glykós",
-        "emoji": "🍯",
-        "antonyms": [
-          "πικρός"
-        ]
+        "definition": "Δεν ξέρει τι να κάνει.",
+        "example": "Στο σπίτι είναι βαριεστημένος.",
+        "transcription": "variestiménos",
+        "emoji": "🥱"
       },
       "A2": {
         "id": "el:monternos:adjective",
@@ -927,15 +927,15 @@
     },
     "2028-01-18": {
       "A1": {
-        "id": "el:ypsilos:adjective",
-        "word": "υψηλός",
+        "id": "el:aschimos:adjective",
+        "word": "άσχημος",
         "pos": "adjective",
-        "definition": "που βρίσκεται πολύ ψηλά",
-        "example": "Η θερμοκρασία είναι υψηλή σήμερα.",
-        "transcription": "ypsilós",
-        "emoji": "📈",
+        "definition": "που δεν είναι όμορφος",
+        "example": "Το κτίριο είναι άσχημο.",
+        "transcription": "áschimos",
+        "emoji": "👺",
         "antonyms": [
-          "χαμηλός"
+          "όμορφος"
         ]
       },
       "A2": {
@@ -986,13 +986,13 @@
     },
     "2028-01-19": {
       "A1": {
-        "id": "el:etoimos:adjective",
-        "word": "έτοιμος",
+        "id": "el:kalyteros:adjective",
+        "word": "καλύτερος",
         "pos": "adjective",
-        "definition": "Που έχει τελειώσει ό,τι χρειάζεται και μπορεί να αρχίσει.",
-        "example": "Είμαι έτοιμος για το μάθημα.",
-        "transcription": "étoimos",
-        "emoji": "✅"
+        "definition": "Πιο καλός από κάτι ή κάποιον άλλο, ο συγκριτικός βαθμός του «καλός».",
+        "example": "Αυτό το ξενοδοχείο είναι καλύτερο από το άλλο.",
+        "transcription": "kalýteros",
+        "emoji": "👍"
       },
       "A2": {
         "id": "el:diethnis:adjective",
@@ -1040,13 +1040,16 @@
     },
     "2028-01-20": {
       "A1": {
-        "id": "el:variestimenos:adjective",
-        "word": "βαριεστημένος",
+        "id": "el:kainoyrios:adjective",
+        "word": "καινούριος",
         "pos": "adjective",
-        "definition": "που νιώθει πλήξη και ανία",
-        "example": "Ο μαθητής δείχνει βαριεστημένος στο μάθημα.",
-        "transcription": "variestiménos",
-        "emoji": "🥱"
+        "definition": "που έχει φτιαχτεί ή αγοραστεί πρόσφατα",
+        "example": "Αγόρασα καινούριο αυτοκίνητο χθες.",
+        "transcription": "kainoúrios",
+        "emoji": "🆕",
+        "antonyms": [
+          "παλιός"
+        ]
       },
       "A2": {
         "id": "el:prositos:adjective",
@@ -1095,15 +1098,15 @@
     },
     "2028-01-21": {
       "A1": {
-        "id": "el:aschimos:adjective",
-        "word": "άσχημος",
+        "id": "el:lanthasmenos:adjective",
+        "word": "λανθασμένος",
         "pos": "adjective",
-        "definition": "που δεν είναι όμορφος",
-        "example": "Το κτίριο είναι άσχημο.",
-        "transcription": "áschimos",
-        "emoji": "👺",
+        "definition": "που περιέχει λάθος",
+        "example": "Αυτή η απάντηση είναι λανθασμένη.",
+        "transcription": "lanthasménos",
+        "emoji": "❌",
         "antonyms": [
-          "όμορφος"
+          "σωστός"
         ]
       },
       "A2": {
@@ -1152,13 +1155,13 @@
     },
     "2028-01-22": {
       "A1": {
-        "id": "el:kalyteros:adjective",
-        "word": "καλύτερος",
+        "id": "el:gymnasmenos:adjective",
+        "word": "γυμνασμένος",
         "pos": "adjective",
-        "definition": "Πιο καλός από κάτι ή κάποιον άλλο, ο συγκριτικός βαθμός του «καλός».",
-        "example": "Αυτό το ξενοδοχείο είναι καλύτερο από το άλλο.",
-        "transcription": "kalýteros",
-        "emoji": "👍"
+        "definition": "που έχει γυμνάσει το σώμα του",
+        "example": "Ο αθλητής είναι πολύ γυμνασμένος.",
+        "transcription": "gymnasménos",
+        "emoji": "🏋️‍♂️"
       },
       "A2": {
         "id": "el:axiopistos:adjective",
@@ -1207,15 +1210,15 @@
     },
     "2028-01-23": {
       "A1": {
-        "id": "el:kainoyrios:adjective",
-        "word": "καινούριος",
+        "id": "el:isychos:adjective",
+        "word": "ήσυχος",
         "pos": "adjective",
-        "definition": "που έχει φτιαχτεί ή αγοραστεί πρόσφατα",
-        "example": "Αγόρασα καινούριο αυτοκίνητο χθες.",
-        "transcription": "kainoúrios",
-        "emoji": "🆕",
+        "definition": "Κάνει λίγο θόρυβο και μιλάει σιγά.",
+        "example": "Είναι ήσυχος μαθητής.",
+        "transcription": "ísychos",
+        "emoji": "🤫",
         "antonyms": [
-          "παλιός"
+          "θορυβώδης"
         ]
       },
       "A2": {
@@ -1264,16 +1267,13 @@
     },
     "2028-01-24": {
       "A1": {
-        "id": "el:lanthasmenos:adjective",
-        "word": "λανθασμένος",
+        "id": "el:enthoysiasmenos:adjective",
+        "word": "ενθουσιασμένος",
         "pos": "adjective",
-        "definition": "που περιέχει λάθος",
-        "example": "Αυτή η απάντηση είναι λανθασμένη.",
-        "transcription": "lanthasménos",
-        "emoji": "❌",
-        "antonyms": [
-          "σωστός"
-        ]
+        "definition": "Χαίρεται πολύ πριν από κάτι.",
+        "example": "Είναι ενθουσιασμένος για το ταξίδι.",
+        "transcription": "enthousiasménos",
+        "emoji": "😃"
       },
       "A2": {
         "id": "el:adekaros:adjective",
@@ -1323,13 +1323,13 @@
     },
     "2028-01-25": {
       "A1": {
-        "id": "el:gymnasmenos:adjective",
-        "word": "γυμνασμένος",
+        "id": "el:gallikos:adjective",
+        "word": "γαλλικός",
         "pos": "adjective",
-        "definition": "που έχει γυμνάσει το σώμα του",
-        "example": "Ο αθλητής είναι πολύ γυμνασμένος.",
-        "transcription": "gymnasménos",
-        "emoji": "🏋️‍♂️"
+        "definition": "Που σχετίζεται με τη Γαλλία.",
+        "example": "Ο γαλλικός κινηματογράφος είναι διάσημος.",
+        "transcription": "gallikós",
+        "emoji": "🇫🇷"
       },
       "A2": {
         "id": "el:mellontikos:adjective",
@@ -1374,16 +1374,13 @@
     },
     "2028-01-26": {
       "A1": {
-        "id": "el:isychos:adjective",
-        "word": "ήσυχος",
+        "id": "el:mple:adjective",
+        "word": "μπλε",
         "pos": "adjective",
-        "definition": "Κάνει λίγο θόρυβο και μιλάει σιγά.",
-        "example": "Είναι ήσυχος μαθητής.",
-        "transcription": "ísychos",
-        "emoji": "🤫",
-        "antonyms": [
-          "θορυβώδης"
-        ]
+        "definition": "Όπως η θάλασσα.",
+        "example": "Το πουκάμισό μου είναι μπλε.",
+        "transcription": "mple",
+        "emoji": "🔵"
       },
       "A2": {
         "id": "el:koinos:adjective",
@@ -1431,13 +1428,16 @@
     },
     "2028-01-27": {
       "A1": {
-        "id": "el:enthoysiasmenos:adjective",
-        "word": "ενθουσιασμένος",
+        "id": "el:paromoios:adjective",
+        "word": "παρόμοιος",
         "pos": "adjective",
-        "definition": "που νιώθει μεγάλο ενθουσιασμό",
-        "example": "Τα παιδιά είναι ενθουσιασμένα με το ταξίδι.",
-        "transcription": "enthousiasménos",
-        "emoji": "😃"
+        "definition": "που μοιάζει πολύ με κάτι άλλο",
+        "example": "Έχουμε παρόμοια βιβλία στη βιβλιοθήκη.",
+        "transcription": "parómoios",
+        "emoji": "👯",
+        "antonyms": [
+          "διαφορετικός"
+        ]
       },
       "A2": {
         "id": "el:epaggelmatikos:adjective",
@@ -1492,13 +1492,13 @@
     },
     "2028-01-28": {
       "A1": {
-        "id": "el:gallikos:adjective",
-        "word": "γαλλικός",
+        "id": "el:metaniomenos:adjective",
+        "word": "μετανιωμένος",
         "pos": "adjective",
-        "definition": "Που σχετίζεται με τη Γαλλία.",
-        "example": "Ο γαλλικός κινηματογράφος είναι διάσημος.",
-        "transcription": "gallikós",
-        "emoji": "🇫🇷"
+        "definition": "που λυπάται για κάτι που έκανε",
+        "example": "Δείχνει μετανιωμένος για τις πράξεις του.",
+        "transcription": "metanioménos",
+        "emoji": "😔"
       },
       "A2": {
         "id": "el:ypostiriktikos:adjective",
@@ -1551,13 +1551,16 @@
     },
     "2028-01-29": {
       "A1": {
-        "id": "el:mple:adjective",
-        "word": "μπλε",
+        "id": "el:chalaros:adjective",
+        "word": "χαλαρός",
         "pos": "adjective",
-        "definition": "Όπως η θάλασσα.",
-        "example": "Το πουκάμισό μου είναι μπλε.",
-        "transcription": "mple",
-        "emoji": "🔵"
+        "definition": "Χωρίς άγχος, μετά την ξεκούραση.",
+        "example": "Το βράδυ είναι χαλαρός.",
+        "transcription": "chalarós",
+        "emoji": "😌",
+        "antonyms": [
+          "αγχωμένος"
+        ]
       },
       "A2": {
         "id": "el:typikos:adjective",
@@ -1604,16 +1607,13 @@
     },
     "2028-01-30": {
       "A1": {
-        "id": "el:paromoios:adjective",
-        "word": "παρόμοιος",
+        "id": "el:danikos:adjective",
+        "word": "δανικός",
         "pos": "adjective",
-        "definition": "που μοιάζει πολύ με κάτι άλλο",
-        "example": "Έχουμε παρόμοια βιβλία στη βιβλιοθήκη.",
-        "transcription": "parómoios",
-        "emoji": "👯",
-        "antonyms": [
-          "διαφορετικός"
-        ]
+        "definition": "Που σχετίζεται με τη Δανία.",
+        "example": "Ο δανικός σχεδιασμός είναι δημοφιλής.",
+        "transcription": "danikós",
+        "emoji": "🇩🇰"
       },
       "A2": {
         "id": "el:koinonikos:adjective",
@@ -1661,13 +1661,16 @@
     },
     "2028-01-31": {
       "A1": {
-        "id": "el:metaniomenos:adjective",
-        "word": "μετανιωμένος",
+        "id": "el:aspro:adjective",
+        "word": "άσπρος",
         "pos": "adjective",
-        "definition": "που λυπάται για κάτι που έκανε",
-        "example": "Δείχνει μετανιωμένος για τις πράξεις του.",
-        "transcription": "metanioménos",
-        "emoji": "😔"
+        "definition": "Όπως το χιόνι ή το γάλα.",
+        "example": "Ο τοίχος είναι άσπρος.",
+        "transcription": "áspros",
+        "emoji": "⚪",
+        "antonyms": [
+          "μαύρος"
+        ]
       },
       "A2": {
         "id": "el:fthinos:adjective",

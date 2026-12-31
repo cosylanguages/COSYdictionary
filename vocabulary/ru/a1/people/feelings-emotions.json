@@ -105,22 +105,22 @@
     "word": "счастливый",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "emotions",
-    "sub_theme": "general",
+    "theme": "people",
+    "sub_theme": "emotions",
     "transliteration": "schastlivyi",
     "emoji": "😊",
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Испытывающий глубокую радость и счастье."
+          "Чувствует себя очень хорошо и радостно."
         ],
         "examples": [
-          "Сегодня очень счастливый день для нас."
+          "Сегодня мой брат счастливый."
         ]
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "счастливая",
     "neuter": "счастливое",
     "plural_form": "счастливые",
@@ -145,22 +145,22 @@
     "word": "грустный",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "emotions",
-    "sub_theme": "general",
+    "theme": "people",
+    "sub_theme": "emotions",
     "transliteration": "grustnyi",
     "emoji": "😢",
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Испытывающий печаль и уныние."
+          "Хочет плакать."
         ],
         "examples": [
-          "Грустный мальчик смотрит в своё окно."
+          "Он сегодня грустный."
         ]
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "грустная",
     "neuter": "грустное",
     "plural_form": "грустные",
@@ -358,16 +358,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Спокойный; не беспокоящийся и не напряжённый."
+          "Без стресса, после отдыха."
         ],
         "examples": [
-          "Сегодня на улице стоял расслабленный прекрасный день."
+          "Вечером кот расслабленный."
         ]
       }
     },
-    "theme": "emotions",
-    "sub_theme": "general",
-    "updated": "2026-12-28",
+    "theme": "people",
+    "sub_theme": "emotions",
+    "updated": "2026-12-29",
     "emoji": "✨",
     "feminine": "расслабленная",
     "neuter": "расслабленное",
@@ -398,16 +398,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Чувствующий сильное недовольство."
+          "Очень злой на кого-то."
         ],
         "examples": [
-          "Сегодня на улице стоял сердитый прекрасный день."
+          "Почему ты такой сердитый?"
         ]
       }
     },
-    "theme": "emotions",
-    "sub_theme": "general",
-    "updated": "2026-12-28",
+    "theme": "people",
+    "sub_theme": "emotions",
+    "updated": "2026-12-29",
     "emoji": "😠",
     "no_antonym": true,
     "feminine": "сердитая",
@@ -767,17 +767,17 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Очень сильно любить кого-либо или что-либо."
+          "Очень сильно любить."
         ],
         "examples": [
-          "Я обожаю путешествовать."
+          "Дети будут обожать этот торт."
         ]
       }
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
     "concept": "feelings.emotions.adore",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "no_antonym": true,
     "no_emoji": true,
     "transitivity": "complex_transitive",
@@ -788,7 +788,10 @@
     "governs_case": "accusative",
     "aspect": "imperfective",
     "pos": "verb",
-    "sense_group": "ru:обожать:verb"
+    "sense_group": "ru:обожать:verb",
+    "secondary_themes": [
+      "people"
+    ]
   },
   {
     "id": "ru:ne-nravitsya:phrase",
@@ -831,15 +834,15 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Издавать весёлые звуки при радости."
+          "Издавать весёлые звуки, когда смешно."
         ],
         "examples": [
-          "Дети громко смеются во время игры."
+          "Мы любим смеяться."
         ]
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "related_forms": [
       "COSYtools:ru-spryazhenie:смеяться"
     ],
@@ -849,6 +852,9 @@
     "sense_group": "ru:смеяться:verb",
     "antonym_ids": [
       "ru:plakat:verb"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {
@@ -864,15 +870,15 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Проливать слёзы от боли или печали."
+          "Лить слёзы."
         ],
         "examples": [
-          "Маленький ребёнок плачет от сильной боли."
+          "Ребёнок будет плакать."
         ]
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "related_forms": [
       "COSYtools:ru-spryazhenie:плакать"
     ],
@@ -882,6 +888,9 @@
     "sense_group": "ru:плакать:verb",
     "antonym_ids": [
       "ru:smeyatsya:verb"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {

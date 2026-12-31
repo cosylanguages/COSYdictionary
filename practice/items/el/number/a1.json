@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 572,
+  "count": 574,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -394,7 +394,7 @@
       "stimulus": {
         "text": "αγάπη",
         "emoji": "❤️",
-        "definition": "θερμό συναισθηματικό δέσιμο"
+        "definition": "Αυτό που έχουμε για έναν πολύ δικό μας άνθρωπο."
       },
       "options": [
         {
@@ -415,7 +415,7 @@
         }
       ],
       "answer": "singular",
-      "explain": "« αγάπη » is uncountable, so it is used in the singular only. Example: Η αγάπη είναι πολύ σημαντική.",
+      "explain": "« αγάπη » is uncountable, so it is used in the singular only. Example: Υπάρχει πολλή αγάπη στην οικογένεια.",
       "source": {
         "entry": "el:agapi:noun",
         "repo": "COSYdictionary",
@@ -425,8 +425,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B1%CE%B3%CE%AC%CF%80%CE%B7"
       },
       "tags": [
-        "general",
-        "common_things"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -4173,6 +4173,53 @@
       "tags": [
         "travel",
         "places_destinations"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:diathesi:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "διάθεση",
+        "emoji": "🙂",
+        "definition": "Το πώς είναι κάποιος σήμερα."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« διάθεση » has a singular and a plural: « διαθέσεις ». Example: Έχει καλή διάθεση.",
+      "source": {
+        "entry": "el:diathesi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%AC%CE%B8%CE%B5%CF%83%CE%B7"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -22739,6 +22786,52 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:synaisthima:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "συναίσθημα",
+        "definition": "Αυτό που έχουμε μέσα στην καρδιά."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« συναίσθημα » has a singular and a plural: « συναισθήματα ». Example: Η χαρά είναι ωραίο συναίσθημα.",
+      "source": {
+        "entry": "el:synaisthima:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BD%CE%B1%CE%AF%CF%83%CE%B8%CE%B7%CE%BC%CE%B1"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {

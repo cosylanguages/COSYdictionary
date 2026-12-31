@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "B2",
-  "count": 242,
+  "count": 241,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2567,53 +2567,6 @@
       "tags": [
         "general",
         "miscellaneous"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:diathesi:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "B2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "διάθεση",
-        "emoji": "🙂",
-        "definition": "Η συναισθηματική κατάσταση ενός ανθρώπου."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« διάθεση » has a singular and a plural: « διαθέσεις ». Example: Η διάθεση του κοινού ήταν θετική.",
-      "source": {
-        "entry": "el:diathesi:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/b2/general.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%AC%CE%B8%CE%B5%CF%83%CE%B7"
-      },
-      "tags": [
-        "general",
-        "abstract_concepts"
       ]
     },
     {

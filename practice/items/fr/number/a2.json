@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A2",
-  "count": 770,
+  "count": 768,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -17320,54 +17320,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:humeur:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "humeur",
-        "emoji": "🎭",
-        "transcription": "/y.mœʁ/",
-        "definition": "Disposition affective d'une personne à un moment."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« humeur » has a singular and a plural: « humeurs ». Example: Il est de bonne humeur ce matin.",
-      "source": {
-        "entry": "fr:humeur:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=humeur"
-      },
-      "tags": [
-        "Émotions & Sentiments",
-        "Général"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "fr:humidite:noun#number",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -30591,53 +30543,6 @@
       },
       "tags": [
         "Santé & Corps",
-        "Général"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:sentiment:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "sentiment",
-        "transcription": "/sɑ̃.ti.mɑ̃/",
-        "definition": "Ce qu'une personne ressent dans son cœur."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« sentiment » has a singular and a plural: « sentiments ». Example: Elle a un sentiment de joie.",
-      "source": {
-        "entry": "fr:sentiment:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=sentiment"
-      },
-      "tags": [
-        "Émotions & Sentiments",
         "Général"
       ]
     },

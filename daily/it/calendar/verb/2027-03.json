@@ -5,37 +5,16 @@
   "days": {
     "2027-03-01": {
       "A1": {
-        "id": "it:lavare:verb",
-        "word": "lavare",
+        "id": "it:chiudere:verb",
+        "word": "chiudere",
         "level": "A1",
-        "definition": "Pulire con acqua e sapone.",
-        "example": "Lavo le mani accuratamente prima di mangiare.",
-        "transcription": "/laˈvaː.re/",
-        "emoji": "🧼",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:coprire:verb",
-        "word": "coprire",
-        "level": "A2",
-        "definition": "Mettere qualcosa sopra qualcos'altro.",
-        "example": "Bisogna coprire la torta con la panna.",
-        "transcription": "/koˈprire/",
-        "emoji": "🧥",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-03-02": {
-      "A1": {
-        "id": "it:consigliare:verb",
-        "word": "consigliare",
-        "level": "A1",
-        "definition": "Suggerire qualcosa come buono o adatto.",
-        "example": "Puoi consigliare un buon ristorante vicino all'ufficio?",
-        "transcription": "/kon.siʎˈʎa.re/",
-        "emoji": "👍",
+        "definition": "Rendere chiuso uno spazio o un accesso.",
+        "example": "Chiudo la porta di casa prima di uscire.",
+        "transcription": "/ˈkjuː.de.re/",
+        "emoji": "🔒",
+        "antonyms": [
+          "aprire"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -51,15 +30,15 @@
         "review": false
       }
     },
-    "2027-03-03": {
+    "2027-03-02": {
       "A1": {
-        "id": "it:fare:verb",
-        "word": "fare",
+        "id": "it:lavare:verb",
+        "word": "lavare",
         "level": "A1",
-        "definition": "Realizzare, produrre o compiere un'azione.",
-        "example": "Ogni mattina faccio colazione alle sette.",
-        "transcription": "/ˈfaː.re/",
-        "emoji": "🛠️",
+        "definition": "Pulire con acqua e sapone.",
+        "example": "Lavo le mani accuratamente prima di mangiare.",
+        "transcription": "/laˈvaː.re/",
+        "emoji": "🧼",
         "slot_level": "A1",
         "review": false
       },
@@ -75,15 +54,15 @@
         "review": false
       }
     },
-    "2027-03-04": {
+    "2027-03-03": {
       "A1": {
-        "id": "it:pagare:verb",
-        "word": "pagare",
+        "id": "it:consigliare:verb",
+        "word": "consigliare",
         "level": "A1",
-        "definition": "Dare denaro per un acquisto o un servizio.",
-        "example": "Pago la cena con la carta di credito.",
-        "transcription": "/paˈɡaː.re/",
-        "emoji": "💳",
+        "definition": "Suggerire qualcosa come buono o adatto.",
+        "example": "Puoi consigliare un buon ristorante vicino all'ufficio?",
+        "transcription": "/kon.siʎˈʎa.re/",
+        "emoji": "👍",
         "slot_level": "A1",
         "review": false
       },
@@ -102,15 +81,15 @@
         "review": false
       }
     },
-    "2027-03-05": {
+    "2027-03-04": {
       "A1": {
-        "id": "it:aiutare:verb",
-        "word": "aiutare",
+        "id": "it:fare:verb",
+        "word": "fare",
         "level": "A1",
-        "definition": "Prestare il proprio soccorso o collaborazione a qualcuno.",
-        "example": "Aiuto mio fratello piccolo a fare i compiti.",
-        "transcription": "/a.juˈtaː.re/",
-        "emoji": "🤝",
+        "definition": "Realizzare, produrre o compiere un'azione.",
+        "example": "Ogni mattina faccio colazione alle sette.",
+        "transcription": "/ˈfaː.re/",
+        "emoji": "🛠️",
         "slot_level": "A1",
         "review": false
       },
@@ -129,15 +108,15 @@
         "review": false
       }
     },
-    "2027-03-06": {
+    "2027-03-05": {
       "A1": {
-        "id": "it:cominciare:verb",
-        "word": "cominciare",
+        "id": "it:pagare:verb",
+        "word": "pagare",
         "level": "A1",
-        "definition": "Iniziare a fare qualcosa.",
-        "example": "Cominciamo la riunione alle nove.",
-        "transcription": "/ko.minˈtʃa.re/",
-        "emoji": "▶️",
+        "definition": "Dare denaro per un acquisto o un servizio.",
+        "example": "Pago la cena con la carta di credito.",
+        "transcription": "/paˈɡaː.re/",
+        "emoji": "💳",
         "slot_level": "A1",
         "review": false
       },
@@ -156,15 +135,15 @@
         "review": false
       }
     },
-    "2027-03-07": {
+    "2027-03-06": {
       "A1": {
-        "id": "it:cucinare:verb",
-        "word": "cucinare",
+        "id": "it:aiutare:verb",
+        "word": "aiutare",
         "level": "A1",
-        "definition": "Preparare il cibo cuocendolo con il calore.",
-        "example": "Mia madre cucina la cena per la famiglia.",
-        "transcription": "/ku.tʃiˈnaː.re/",
-        "emoji": "🍳",
+        "definition": "Prestare il proprio soccorso o collaborazione a qualcuno.",
+        "example": "Aiuto mio fratello piccolo a fare i compiti.",
+        "transcription": "/a.juˈtaː.re/",
+        "emoji": "🤝",
         "slot_level": "A1",
         "review": false
       },
@@ -180,39 +159,15 @@
         "review": false
       }
     },
-    "2027-03-08": {
+    "2027-03-07": {
       "A1": {
-        "id": "it:preferire:verb",
-        "word": "preferire",
+        "id": "it:cominciare:verb",
+        "word": "cominciare",
         "level": "A1",
-        "definition": "Scegliere una cosa invece di un'altra.",
-        "example": "Preferisco il tè al caffè.",
-        "transcription": "/pre.feˈri.re/",
-        "emoji": "👉",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "it:sperare:verb",
-        "word": "sperare",
-        "level": "A2",
-        "definition": "Desiderare fortemente che avvenga un evento positivo.",
-        "example": "Spero che domani sia una bella giornata soleggiata.",
-        "transcription": "/speˈraː.re/",
-        "emoji": "🤞",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-03-09": {
-      "A1": {
-        "id": "it:vedere:verb",
-        "word": "vedere",
-        "level": "A1",
-        "definition": "Percepire con gli occhi le cose circostanti.",
-        "example": "Vedo un bel fiore rosso nel giardino.",
-        "transcription": "/veˈdeː.re/",
-        "emoji": "👁️",
+        "definition": "Iniziare a fare qualcosa.",
+        "example": "Cominciamo la riunione alle nove.",
+        "transcription": "/ko.minˈtʃa.re/",
+        "emoji": "▶️",
         "slot_level": "A1",
         "review": false
       },
@@ -231,18 +186,15 @@
         "review": false
       }
     },
-    "2027-03-10": {
+    "2027-03-08": {
       "A1": {
-        "id": "it:insegnare:verb",
-        "word": "insegnare",
+        "id": "it:cucinare:verb",
+        "word": "cucinare",
         "level": "A1",
-        "definition": "Trasmettere conoscenze e nozioni a qualcuno.",
-        "example": "La professoressa insegna matematica a scuola.",
-        "transcription": "/in.seɲˈɲaː.re/",
-        "emoji": "👨‍🏫",
-        "antonyms": [
-          "imparare"
-        ],
+        "definition": "Preparare il cibo cuocendolo con il calore.",
+        "example": "Mia madre cucina la cena per la famiglia.",
+        "transcription": "/ku.tʃiˈnaː.re/",
+        "emoji": "🍳",
         "slot_level": "A1",
         "review": false
       },
@@ -258,15 +210,15 @@
         "review": false
       }
     },
-    "2027-03-11": {
+    "2027-03-09": {
       "A1": {
-        "id": "it:correre:verb",
-        "word": "correre",
+        "id": "it:preferire:verb",
+        "word": "preferire",
         "level": "A1",
-        "definition": "Muoversi a piedi a ritmo molto veloce.",
-        "example": "Mio fratello corre veloce per prendere il treno.",
-        "transcription": "/ˈkor.re.re/",
-        "emoji": "🏃",
+        "definition": "Scegliere una cosa invece di un'altra.",
+        "example": "Preferisco il tè al caffè.",
+        "transcription": "/pre.feˈri.re/",
+        "emoji": "👉",
         "slot_level": "A1",
         "review": false
       },
@@ -282,15 +234,15 @@
         "review": false
       }
     },
-    "2027-03-12": {
+    "2027-03-10": {
       "A1": {
-        "id": "it:salire:verb",
-        "word": "salire",
+        "id": "it:vedere:verb",
+        "word": "vedere",
         "level": "A1",
-        "definition": "Andare verso l'alto o su un mezzo di trasporto.",
-        "example": "Salgo sull'autobus.",
-        "transcription": "/saˈlire/",
-        "emoji": "🪜",
+        "definition": "Percepire con gli occhi le cose circostanti.",
+        "example": "Vedo un bel fiore rosso nel giardino.",
+        "transcription": "/veˈdeː.re/",
+        "emoji": "👁️",
         "slot_level": "A1",
         "review": false
       },
@@ -306,15 +258,18 @@
         "review": false
       }
     },
-    "2027-03-13": {
+    "2027-03-11": {
       "A1": {
-        "id": "it:capire:verb",
-        "word": "capire",
+        "id": "it:insegnare:verb",
+        "word": "insegnare",
         "level": "A1",
-        "definition": "Comprendere il significato di qualcosa.",
-        "example": "Ora capisco benissimo la spiegazione del professore.",
-        "transcription": "/kaˈpiː.re/",
-        "emoji": "💡",
+        "definition": "Trasmettere conoscenze e nozioni a qualcuno.",
+        "example": "La professoressa insegna matematica a scuola.",
+        "transcription": "/in.seɲˈɲaː.re/",
+        "emoji": "👨‍🏫",
+        "antonyms": [
+          "imparare"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -333,15 +288,15 @@
         "review": false
       }
     },
-    "2027-03-14": {
+    "2027-03-12": {
       "A1": {
-        "id": "it:piacere:verb",
-        "word": "piacere",
+        "id": "it:correre:verb",
+        "word": "correre",
         "level": "A1",
-        "definition": "Suscitare un'impressione gradita o gradimento.",
-        "example": "Mi piace molto mangiare la pizza napoletana.",
-        "transcription": "/pjaˈtʃeː.re/",
-        "emoji": "😊",
+        "definition": "Muoversi a piedi a ritmo molto veloce.",
+        "example": "Mio fratello corre veloce per prendere il treno.",
+        "transcription": "/ˈkor.re.re/",
+        "emoji": "🏃",
         "slot_level": "A1",
         "review": false
       },
@@ -360,18 +315,15 @@
         "review": false
       }
     },
-    "2027-03-15": {
+    "2027-03-13": {
       "A1": {
-        "id": "it:fermare:verb",
-        "word": "fermare",
+        "id": "it:salire:verb",
+        "word": "salire",
         "level": "A1",
-        "definition": "Interrompere il movimento di qualcuno o qualcosa.",
-        "example": "L'autista ferma l'autobus alla fermata in centro.",
-        "transcription": "/ferˈmaː.re/",
-        "emoji": "🛑",
-        "antonyms": [
-          "partire"
-        ],
+        "definition": "Andare verso l'alto o su un mezzo di trasporto.",
+        "example": "Salgo sull'autobus.",
+        "transcription": "/saˈlire/",
+        "emoji": "🪜",
         "slot_level": "A1",
         "review": false
       },
@@ -387,15 +339,15 @@
         "review": false
       }
     },
-    "2027-03-16": {
+    "2027-03-14": {
       "A1": {
-        "id": "it:mangiare:verb",
-        "word": "mangiare",
+        "id": "it:capire:verb",
+        "word": "capire",
         "level": "A1",
-        "definition": "Masticare e inghiottire cibo per nutrirsi.",
-        "example": "Mangiamo la pasta al pomodoro a pranzo.",
-        "transcription": "/manˈdʒaː.re/",
-        "emoji": "🍽️",
+        "definition": "Comprendere il significato di qualcosa.",
+        "example": "Ora capisco benissimo la spiegazione del professore.",
+        "transcription": "/kaˈpiː.re/",
+        "emoji": "💡",
         "slot_level": "A1",
         "review": false
       },
@@ -411,15 +363,15 @@
         "review": false
       }
     },
-    "2027-03-17": {
+    "2027-03-15": {
       "A1": {
-        "id": "it:guidare:verb",
-        "word": "guidare",
+        "id": "it:piacere:verb",
+        "word": "piacere",
         "level": "A1",
-        "definition": "Manovrare un veicolo come un'automobile o un autobus.",
-        "example": "Mio padre guida la macchina con prudenza.",
-        "transcription": "/gwiˈdaː.re/",
-        "emoji": "🚗",
+        "definition": "Suscitare un'impressione gradita o gradimento.",
+        "example": "Mi piace molto mangiare la pizza napoletana.",
+        "transcription": "/pjaˈtʃeː.re/",
+        "emoji": "😊",
         "slot_level": "A1",
         "review": false
       },
@@ -435,17 +387,17 @@
         "review": false
       }
     },
-    "2027-03-18": {
+    "2027-03-16": {
       "A1": {
-        "id": "it:venire:verb",
-        "word": "venire",
+        "id": "it:fermare:verb",
+        "word": "fermare",
         "level": "A1",
-        "definition": "Muoversi verso il luogo in cui si trova chi parla.",
-        "example": "Mio fratello viene a cena da noi stasera.",
-        "transcription": "/veˈniː.re/",
-        "emoji": "🚶‍♂️",
+        "definition": "Interrompere il movimento di qualcuno o qualcosa.",
+        "example": "L'autista ferma l'autobus alla fermata in centro.",
+        "transcription": "/ferˈmaː.re/",
+        "emoji": "🛑",
         "antonyms": [
-          "andare"
+          "partire"
         ],
         "slot_level": "A1",
         "review": false
@@ -462,15 +414,15 @@
         "review": false
       }
     },
-    "2027-03-19": {
+    "2027-03-17": {
       "A1": {
-        "id": "it:dire:verb",
-        "word": "dire",
+        "id": "it:mangiare:verb",
+        "word": "mangiare",
         "level": "A1",
-        "definition": "Esprimere con parole un pensiero o una frase.",
-        "example": "Dico sempre la verità ai miei genitori.",
-        "transcription": "/ˈdiː.re/",
-        "emoji": "🗣️",
+        "definition": "Masticare e inghiottire cibo per nutrirsi.",
+        "example": "Mangiamo la pasta al pomodoro a pranzo.",
+        "transcription": "/manˈdʒaː.re/",
+        "emoji": "🍽️",
         "slot_level": "A1",
         "review": false
       },
@@ -486,15 +438,15 @@
         "review": false
       }
     },
-    "2027-03-20": {
+    "2027-03-18": {
       "A1": {
-        "id": "it:svegliare:verb",
-        "word": "svegliare",
+        "id": "it:guidare:verb",
+        "word": "guidare",
         "level": "A1",
-        "definition": "Far uscire dal sonno.",
-        "example": "Devo svegliare mio fratello.",
-        "transcription": "/zveˈʎa.re/",
-        "emoji": "⏰",
+        "definition": "Manovrare un veicolo come un'automobile o un autobus.",
+        "example": "Mio padre guida la macchina con prudenza.",
+        "transcription": "/gwiˈdaː.re/",
+        "emoji": "🚗",
         "slot_level": "A1",
         "review": false
       },
@@ -513,15 +465,18 @@
         "review": false
       }
     },
-    "2027-03-21": {
+    "2027-03-19": {
       "A1": {
-        "id": "it:riposare:verb",
-        "word": "riposare",
+        "id": "it:venire:verb",
+        "word": "venire",
         "level": "A1",
-        "definition": "Smettere di lavorare e rilassarsi per recuperare energia.",
-        "example": "Riposa per un'ora dopo pranzo ogni giorno.",
-        "transcription": "/ri.poˈza.re/",
-        "emoji": "🛋️",
+        "definition": "Muoversi verso il luogo in cui si trova chi parla.",
+        "example": "Mio fratello viene a cena da noi stasera.",
+        "transcription": "/veˈniː.re/",
+        "emoji": "🚶‍♂️",
+        "antonyms": [
+          "andare"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -537,18 +492,15 @@
         "review": false
       }
     },
-    "2027-03-22": {
+    "2027-03-20": {
       "A1": {
-        "id": "it:imparare:verb",
-        "word": "imparare",
+        "id": "it:dire:verb",
+        "word": "dire",
         "level": "A1",
-        "definition": "Acquisire conoscenze o abilità con lo studio.",
-        "example": "Imparo la lingua italiana con grande entusiasmo.",
-        "transcription": "/im.paˈraː.re/",
-        "emoji": "🧠",
-        "antonyms": [
-          "insegnare"
-        ],
+        "definition": "Esprimere con parole un pensiero o una frase.",
+        "example": "Dico sempre la verità ai miei genitori.",
+        "transcription": "/ˈdiː.re/",
+        "emoji": "🗣️",
         "slot_level": "A1",
         "review": false
       },
@@ -564,18 +516,15 @@
         "review": false
       }
     },
-    "2027-03-23": {
+    "2027-03-21": {
       "A1": {
-        "id": "it:andare:verb",
-        "word": "andare",
+        "id": "it:svegliare:verb",
+        "word": "svegliare",
         "level": "A1",
-        "definition": "Spostarsi da un luogo a un altro.",
-        "example": "Oggi vado a scuola a piedi con i miei amici.",
-        "transcription": "/anˈdaː.re/",
-        "emoji": "🚶",
-        "antonyms": [
-          "venire"
-        ],
+        "definition": "Far uscire dal sonno.",
+        "example": "Devo svegliare mio fratello.",
+        "transcription": "/zveˈʎa.re/",
+        "emoji": "⏰",
         "slot_level": "A1",
         "review": false
       },
@@ -591,15 +540,15 @@
         "review": false
       }
     },
-    "2027-03-24": {
+    "2027-03-22": {
       "A1": {
-        "id": "it:scendere:verb",
-        "word": "scendere",
+        "id": "it:riposare:verb",
+        "word": "riposare",
         "level": "A1",
-        "definition": "Andare verso il basso o giù da un mezzo di trasporto.",
-        "example": "Scendo alla prossima fermata.",
-        "transcription": "/ˈʃendere/",
-        "emoji": "📉",
+        "definition": "Smettere di lavorare e rilassarsi per recuperare energia.",
+        "example": "Riposa per un'ora dopo pranzo ogni giorno.",
+        "transcription": "/ri.poˈza.re/",
+        "emoji": "🛋️",
         "slot_level": "A1",
         "review": false
       },
@@ -615,15 +564,18 @@
         "review": false
       }
     },
-    "2027-03-25": {
+    "2027-03-23": {
       "A1": {
-        "id": "it:raccontare:verb",
-        "word": "raccontare",
+        "id": "it:imparare:verb",
+        "word": "imparare",
         "level": "A1",
-        "definition": "Dire una storia.",
-        "example": "Mi piace raccontare una storia.",
-        "transcription": "/rak.konˈta.re/",
-        "emoji": "🗣️",
+        "definition": "Acquisire conoscenze o abilità con lo studio.",
+        "example": "Imparo la lingua italiana con grande entusiasmo.",
+        "transcription": "/im.paˈraː.re/",
+        "emoji": "🧠",
+        "antonyms": [
+          "insegnare"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -639,17 +591,17 @@
         "review": false
       }
     },
-    "2027-03-26": {
+    "2027-03-24": {
       "A1": {
-        "id": "it:vendere:verb",
-        "word": "vendere",
+        "id": "it:andare:verb",
+        "word": "andare",
         "level": "A1",
-        "definition": "Cedere qualcosa a qualcuno in cambio di denaro.",
-        "example": "Il mercante vende frutta e verdura al mercato.",
-        "transcription": "/ˈven.de.re/",
-        "emoji": "🏷️",
+        "definition": "Spostarsi da un luogo a un altro.",
+        "example": "Oggi vado a scuola a piedi con i miei amici.",
+        "transcription": "/anˈdaː.re/",
+        "emoji": "🚶",
         "antonyms": [
-          "comprare"
+          "venire"
         ],
         "slot_level": "A1",
         "review": false
@@ -666,15 +618,15 @@
         "review": false
       }
     },
-    "2027-03-27": {
+    "2027-03-25": {
       "A1": {
-        "id": "it:conoscere:verb",
-        "word": "conoscere",
+        "id": "it:scendere:verb",
+        "word": "scendere",
         "level": "A1",
-        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
-        "example": "Conosco bene Roma.",
-        "transcription": "/koˈnoʃʃere/",
-        "emoji": "🤝",
+        "definition": "Andare verso il basso o giù da un mezzo di trasporto.",
+        "example": "Scendo alla prossima fermata.",
+        "transcription": "/ˈʃendere/",
+        "emoji": "📉",
         "slot_level": "A1",
         "review": false
       },
@@ -694,15 +646,15 @@
         "review": false
       }
     },
-    "2027-03-28": {
+    "2027-03-26": {
       "A1": {
-        "id": "it:parlare:verb",
-        "word": "parlare",
+        "id": "it:raccontare:verb",
+        "word": "raccontare",
         "level": "A1",
-        "definition": "Comunicare esprimendosi a voce in una lingua.",
-        "example": "In Italia le persone parlano italiano.",
-        "transcription": "/parˈlaː.re/",
-        "emoji": "💬",
+        "definition": "Dire una storia.",
+        "example": "Mi piace raccontare una storia.",
+        "transcription": "/rak.konˈta.re/",
+        "emoji": "🗣️",
         "slot_level": "A1",
         "review": false
       },
@@ -718,15 +670,18 @@
         "review": false
       }
     },
-    "2027-03-29": {
+    "2027-03-27": {
       "A1": {
-        "id": "it:pensare:verb",
-        "word": "pensare",
+        "id": "it:vendere:verb",
+        "word": "vendere",
         "level": "A1",
-        "definition": "Usare la mente per riflettere o formulare idee.",
-        "example": "Penso che questa sia un'ottima decisione.",
-        "transcription": "/penˈsaː.re/",
-        "emoji": "🤔",
+        "definition": "Cedere qualcosa a qualcuno in cambio di denaro.",
+        "example": "Il mercante vende frutta e verdura al mercato.",
+        "transcription": "/ˈven.de.re/",
+        "emoji": "🏷️",
+        "antonyms": [
+          "comprare"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -742,15 +697,15 @@
         "review": false
       }
     },
-    "2027-03-30": {
+    "2027-03-28": {
       "A1": {
-        "id": "it:camminare:verb",
-        "word": "camminare",
+        "id": "it:conoscere:verb",
+        "word": "conoscere",
         "level": "A1",
-        "definition": "Procedere a piedi facendo un passo dopo l'altro.",
-        "example": "Cammino nel parco ogni pomeriggio per fare esercizio.",
-        "transcription": "/kam.miˈnaː.re/",
-        "emoji": "🚶",
+        "definition": "Avere familiarità con una persona, un luogo o una cosa.",
+        "example": "Conosco bene Roma.",
+        "transcription": "/koˈnoʃʃere/",
+        "emoji": "🤝",
         "slot_level": "A1",
         "review": false
       },
@@ -766,15 +721,15 @@
         "review": false
       }
     },
-    "2027-03-31": {
+    "2027-03-29": {
       "A1": {
-        "id": "it:baciare:verb",
-        "word": "baciare",
+        "id": "it:parlare:verb",
+        "word": "parlare",
         "level": "A1",
-        "definition": "Dare un bacio.",
-        "example": "Vuole baciare la nonna.",
-        "transcription": "/baˈtʃa.re/",
-        "emoji": "😘",
+        "definition": "Comunicare esprimendosi a voce in una lingua.",
+        "example": "In Italia le persone parlano italiano.",
+        "transcription": "/parˈlaː.re/",
+        "emoji": "💬",
         "slot_level": "A1",
         "review": false
       },
@@ -786,6 +741,54 @@
         "example": "Visitiamo il museo d'arte con la guida turistica.",
         "transcription": "/vi.ziˈtaː.re/",
         "emoji": "🏛️",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-03-30": {
+      "A1": {
+        "id": "it:pensare:verb",
+        "word": "pensare",
+        "level": "A1",
+        "definition": "Usare la mente per riflettere o formulare idee.",
+        "example": "Penso che questa sia un'ottima decisione.",
+        "transcription": "/penˈsaː.re/",
+        "emoji": "🤔",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:dovere:verb",
+        "word": "dovere",
+        "level": "A2",
+        "definition": "Avere l'obbligo di fare qualcosa.",
+        "example": "Devo studiare per l'esame di domani.",
+        "transcription": "/doˈvere/",
+        "emoji": "📋",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-03-31": {
+      "A1": {
+        "id": "it:camminare:verb",
+        "word": "camminare",
+        "level": "A1",
+        "definition": "Procedere a piedi facendo un passo dopo l'altro.",
+        "example": "Cammino nel parco ogni pomeriggio per fare esercizio.",
+        "transcription": "/kam.miˈnaː.re/",
+        "emoji": "🚶",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "it:uccidere:verb",
+        "word": "uccidere",
+        "level": "A2",
+        "definition": "Causare la morte di qualcuno o qualcosa.",
+        "example": "Non bisogna uccidere gli insetti senza motivo.",
+        "transcription": "/utˈtʃidere/",
+        "emoji": "⚔️",
         "slot_level": "A2",
         "review": false
       }

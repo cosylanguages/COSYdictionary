@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A1",
-  "count": 470,
+  "count": 471,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7092,6 +7092,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:gefuehl:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Gefühl",
+        "emoji": "💗",
+        "transcription": "/ɡəˈfyːl/",
+        "definition": "Das, was man im Herzen spürt."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Gefühl » has a singular and a plural: « Gefühle ». Example: Freude ist ein schönes Gefühl.",
+      "source": {
+        "entry": "de:gefuehl:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gef%C3%BChl"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:gegenwart:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -11753,7 +11801,7 @@
         "text": "Liebe",
         "emoji": "❤️",
         "transcription": "/ˈliːbə/",
-        "definition": "Das starke Gefühl für einen Menschen."
+        "definition": "Das starke Gefühl für sehr nahe Menschen."
       },
       "options": [
         {
@@ -11774,7 +11822,7 @@
         }
       ],
       "answer": "singular",
-      "explain": "« Liebe » is uncountable, so it is used in the singular only. Example: Die Liebe zwischen ihnen ist groß.",
+      "explain": "« Liebe » is uncountable, so it is used in the singular only. Example: In dieser Familie gibt es viel Liebe.",
       "source": {
         "entry": "de:liebe:noun",
         "repo": "COSYdictionary",
@@ -11784,8 +11832,8 @@
         "entry": "vocabulary/de/index.html?word=Liebe"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {

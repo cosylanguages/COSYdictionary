@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A1",
-  "count": 435,
+  "count": 436,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -6204,6 +6204,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:gefuehl:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Gefühl",
+        "emoji": "💗",
+        "transcription": "/ɡəˈfyːl/",
+        "definition": "Das, was man im Herzen spürt.",
+        "example": "Freude ist ein schönes Gefühl."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Gefühl » is neuter. Example: Freude ist ein schönes Gefühl.",
+      "source": {
+        "entry": "de:gefuehl:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gef%C3%BChl",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:gegenwart:noun#gender",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -10351,8 +10397,8 @@
         "text": "Liebe",
         "emoji": "❤️",
         "transcription": "/ˈliːbə/",
-        "definition": "Das starke Gefühl für einen Menschen.",
-        "example": "Die Liebe zwischen ihnen ist groß."
+        "definition": "Das starke Gefühl für sehr nahe Menschen.",
+        "example": "In dieser Familie gibt es viel Liebe."
       },
       "options": [
         {
@@ -10369,7 +10415,7 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« Liebe » is feminine. Example: Die Liebe zwischen ihnen ist groß.",
+      "explain": "« Liebe » is feminine. Example: In dieser Familie gibt es viel Liebe.",
       "source": {
         "entry": "de:liebe:noun",
         "repo": "COSYdictionary",
@@ -10380,8 +10426,8 @@
         "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {

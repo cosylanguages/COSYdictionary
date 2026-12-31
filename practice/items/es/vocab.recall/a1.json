@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1052,
+  "count": 1057,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -259,10 +259,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que siente aburrimiento o falta de interés."
+        "text": "Que no sabe qué hacer y el tiempo pasa lento."
       },
       "answer": "aburrido",
-      "explain": "« aburrido » means: Que siente aburrimiento o falta de interés. Example: El niño está aburrido porque no tiene nada que hacer.",
+      "explain": "« aburrido » means: Que no sabe qué hacer y el tiempo pasa lento. Example: Estoy aburrido en casa.",
       "source": {
         "entry": "es:aburrido:adjective",
         "repo": "COSYdictionary",
@@ -272,8 +272,8 @@
         "entry": "vocabulary/es/index.html?word=aburrido"
       },
       "tags": [
-        "personality",
-        "personality_traits"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -367,10 +367,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Amar o gustar extremadamente algo o alguien."
+        "text": "Querer muchísimo."
       },
       "answer": "adorar",
-      "explain": "« adorar » means: Amar o gustar extremadamente algo o alguien. Example: Adoro la música clásica.",
+      "explain": "« adorar » means: Querer muchísimo. Example: Vas a adorar este libro.",
       "source": {
         "entry": "es:adorar:verb",
         "repo": "COSYdictionary",
@@ -1015,10 +1015,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "El sentimiento de querer mucho a alguien."
+        "text": "Lo que sientes por una persona muy querida."
       },
       "answer": "amor",
-      "explain": "« amor » means: El sentimiento de querer mucho a alguien. Example: El amor de una madre es fuerte.",
+      "explain": "« amor » means: Lo que sientes por una persona muy querida. Example: En esta familia hay mucho amor.",
       "source": {
         "entry": "es:amor:noun",
         "repo": "COSYdictionary",
@@ -1028,8 +1028,8 @@
         "entry": "vocabulary/es/index.html?word=amor"
       },
       "tags": [
-        "emotions",
-        "positive_feelings"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -1582,10 +1582,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que siente miedo."
+        "text": "Que tiene miedo."
       },
       "answer": "asustado",
-      "explain": "« asustado » means: Que siente miedo. Example: El niño está asustado.",
+      "explain": "« asustado » means: Que tiene miedo. Example: El perro está asustado.",
       "source": {
         "entry": "es:asustado:adjective",
         "repo": "COSYdictionary",
@@ -1595,8 +1595,8 @@
         "entry": "vocabulary/es/index.html?word=asustado"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -5543,6 +5543,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:confundido:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Que no entiende bien."
+      },
+      "answer": "confundido",
+      "explain": "« confundido » means: Que no entiende bien. Example: Estoy confundido con el ejercicio.",
+      "source": {
+        "entry": "es:confundido:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=confundido"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:congelador:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -8629,10 +8656,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que siente entusiasmo."
+        "text": "Muy contento antes de algo."
       },
       "answer": "emocionado",
-      "explain": "« emocionado » means: Que siente entusiasmo. Example: Estoy emocionado por el viaje.",
+      "explain": "« emocionado » means: Muy contento antes de algo. Example: Está emocionado con el viaje.",
       "source": {
         "entry": "es:emocionado:adjective",
         "repo": "COSYdictionary",
@@ -8642,8 +8669,8 @@
         "entry": "vocabulary/es/index.html?word=emocionado"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -8872,10 +8899,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que siente un fuerte disgusto."
+        "text": "Muy molesto con alguien."
       },
       "answer": "enfadado",
-      "explain": "« enfadado » means: Que siente un fuerte disgusto. Example: Es un día muy enfadado.",
+      "explain": "« enfadado » means: Muy molesto con alguien. Example: Está enfadado conmigo.",
       "source": {
         "entry": "es:enfadado:adjective",
         "repo": "COSYdictionary",
@@ -8885,8 +8912,8 @@
         "entry": "vocabulary/es/index.html?word=enfadado"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -9493,10 +9520,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Desear que algo suceda."
+        "text": "Querer que pase algo bueno."
       },
       "answer": "esperar",
-      "explain": "« esperar » means: Desear que algo suceda. Example: Espero que llegues pronto.",
+      "explain": "« esperar » means: Querer que pase algo bueno. Example: Solo podemos esperar buen tiempo.",
       "source": {
         "entry": "es:esperar:verb",
         "repo": "COSYdictionary",
@@ -10357,10 +10384,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que siente placer o alegría."
+        "text": "Que se siente muy bien y contento."
       },
       "answer": "feliz",
-      "explain": "« feliz » means: Que siente placer o alegría. Example: Me siento feliz con mi vida.",
+      "explain": "« feliz » means: Que se siente muy bien y contento. Example: Hoy estoy feliz.",
       "source": {
         "entry": "es:feliz:adjective",
         "repo": "COSYdictionary",
@@ -10370,8 +10397,8 @@
         "entry": "vocabulary/es/index.html?word=feliz"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -11896,10 +11923,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que necesita comida."
+        "text": "Que quiere comer."
       },
       "answer": "hambriento",
-      "explain": "« hambriento » means: Que necesita comida. Example: Es un día muy hambriento.",
+      "explain": "« hambriento » means: Que quiere comer. Example: Estoy hambriento después del deporte.",
       "source": {
         "entry": "es:hambriento:adjective",
         "repo": "COSYdictionary",
@@ -11909,8 +11936,8 @@
         "entry": "vocabulary/es/index.html?word=hambriento"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -12451,6 +12478,33 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:humor:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Cómo te sientes hoy."
+      },
+      "answer": "humor",
+      "explain": "« humor » means: Cómo te sientes hoy. Example: Hoy está de buen humor.",
+      "source": {
+        "entry": "es:humor:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=humor"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -14326,10 +14380,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Producir lágrimas porque estás triste o tienes dolor."
+        "text": "Tener lágrimas en los ojos."
       },
       "answer": "llorar",
-      "explain": "« llorar » means: Producir lágrimas porque estás triste o tienes dolor. Example: El bebé empieza a llorar.",
+      "explain": "« llorar » means: Tener lágrimas en los ojos. Example: El bebé va a llorar.",
       "source": {
         "entry": "es:llorar:verb",
         "repo": "COSYdictionary",
@@ -16540,10 +16594,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que siente ansiedad."
+        "text": "Inquieto antes de algo importante."
       },
       "answer": "nervioso",
-      "explain": "« nervioso » means: Que siente ansiedad. Example: Me siento nervioso antes del examen.",
+      "explain": "« nervioso » means: Inquieto antes de algo importante. Example: Está nervioso antes de la entrevista.",
       "source": {
         "entry": "es:nervioso:adjective",
         "repo": "COSYdictionary",
@@ -16553,8 +16607,8 @@
         "entry": "vocabulary/es/index.html?word=nervioso"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -18565,10 +18619,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que se siente complacido por un logro."
+        "text": "Contento por algo bien hecho."
       },
       "answer": "orgulloso",
-      "explain": "« orgulloso » means: Que se siente complacido por un logro. Example: Estoy orgulloso de mi hermano.",
+      "explain": "« orgulloso » means: Contento por algo bien hecho. Example: Mi padre está orgulloso de mí.",
       "source": {
         "entry": "es:orgulloso:adjective",
         "repo": "COSYdictionary",
@@ -18578,8 +18632,8 @@
         "entry": "vocabulary/es/index.html?word=orgulloso"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -21022,10 +21076,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que siente ansiedad por algo que podría pasar."
+        "text": "Que piensa mucho en un problema."
       },
       "answer": "preocupado",
-      "explain": "« preocupado » means: Que siente ansiedad por algo que podría pasar. Example: Él está preocupado por los exámenes.",
+      "explain": "« preocupado » means: Que piensa mucho en un problema. Example: Él está preocupado por su hermano.",
       "source": {
         "entry": "es:preocupado:adjective",
         "repo": "COSYdictionary",
@@ -21035,8 +21089,35 @@
         "entry": "vocabulary/es/index.html?word=preocupado"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:preocuparse:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Pensar con miedo en un problema."
+      },
+      "answer": "preocuparse",
+      "explain": "« preocuparse » means: Pensar con miedo en un problema. Example: No hay que preocuparse tanto.",
+      "source": {
+        "entry": "es:preocuparse:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=preocuparse"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -22129,10 +22210,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Manifestar alegría con movimientos de la boca y sonido."
+        "text": "Hacer un sonido alegre por algo gracioso."
       },
       "answer": "reír",
-      "explain": "« reír » means: Manifestar alegría con movimientos de la boca y sonido. Example: Reímos mucho con las comedias teatrales.",
+      "explain": "« reír » means: Hacer un sonido alegre por algo gracioso. Example: La película me hace reír.",
       "source": {
         "entry": "es:reir:verb",
         "repo": "COSYdictionary",
@@ -22156,10 +22237,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Tranquilo; no preocupado ni estresado."
+        "text": "Sin estrés, después de descansar."
       },
       "answer": "relajado",
-      "explain": "« relajado » means: Tranquilo; no preocupado ni estresado. Example: Me siento relajado después de la ducha.",
+      "explain": "« relajado » means: Sin estrés, después de descansar. Example: Por la noche estoy relajado.",
       "source": {
         "entry": "es:relajado:adjective",
         "repo": "COSYdictionary",
@@ -22169,8 +22250,8 @@
         "entry": "vocabulary/es/index.html?word=relajado"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -23047,10 +23128,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que tiene sed."
+        "text": "Que quiere beber."
       },
       "answer": "sediento",
-      "explain": "« sediento » means: Que tiene sed. Example: Después de correr, estoy sediento.",
+      "explain": "« sediento » means: Que quiere beber. Example: Hace calor y estoy sediento.",
       "source": {
         "entry": "es:sediento:adjective",
         "repo": "COSYdictionary",
@@ -23060,8 +23141,8 @@
         "entry": "vocabulary/es/index.html?word=sediento"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -23309,6 +23390,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:sentimiento:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Lo que notas en el corazón."
+      },
+      "answer": "sentimiento",
+      "explain": "« sentimiento » means: Lo que notas en el corazón. Example: La alegría es un buen sentimiento.",
+      "source": {
+        "entry": "es:sentimiento:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=sentimiento"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:sentir:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -23317,10 +23425,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Experimentar un estado físico o emocional."
+        "text": "Notar algo en el cuerpo o en el corazón."
       },
       "answer": "sentir",
-      "explain": "« sentir » means: Experimentar un estado físico o emocional. Example: Me siento muy feliz hoy.",
+      "explain": "« sentir » means: Notar algo en el cuerpo o en el corazón. Example: Puedo sentir el frío.",
       "source": {
         "entry": "es:sentir:verb",
         "repo": "COSYdictionary",
@@ -24551,6 +24659,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:somnoliento:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Que quiere dormir."
+      },
+      "answer": "somnoliento",
+      "explain": "« somnoliento » means: Que quiere dormir. Example: El niño está somnoliento.",
+      "source": {
+        "entry": "es:somnoliento:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=somnoliento"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:sonreir:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -24613,10 +24748,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que siente asombro ante algo inesperado."
+        "text": "Que no esperaba algo."
       },
       "answer": "sorprendido",
-      "explain": "« sorprendido » means: Que siente asombro ante algo inesperado. Example: Estoy sorprendido por la noticia.",
+      "explain": "« sorprendido » means: Que no esperaba algo. Example: Estoy sorprendido de verte.",
       "source": {
         "entry": "es:sorprendido:adjective",
         "repo": "COSYdictionary",
@@ -24626,8 +24761,8 @@
         "entry": "vocabulary/es/index.html?word=sorprendido"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -26530,10 +26665,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Que se siente infeliz o apenado."
+        "text": "Que tiene ganas de llorar."
       },
       "answer": "triste",
-      "explain": "« triste » means: Que se siente infeliz o apenado. Example: Me siento triste hoy.",
+      "explain": "« triste » means: Que tiene ganas de llorar. Example: Él está triste esta noche.",
       "source": {
         "entry": "es:triste:adjective",
         "repo": "COSYdictionary",
@@ -26543,8 +26678,8 @@
         "entry": "vocabulary/es/index.html?word=triste"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {

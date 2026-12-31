@@ -5,22 +5,24 @@
   "days": {
     "2027-10-01": {
       "A1": {
-        "id": "ru:ovtsa:noun",
-        "word": "овца",
-        "pos": "noun",
-        "definition": "Домашнее животное с густой кудрявой шерстью.",
-        "example": "Белая овца щиплет траву на лугу.",
-        "gender": "feminine",
-        "emoji": "🐑"
+        "id": "ru:dorogoi:adjective",
+        "word": "дорогой",
+        "pos": "adjective",
+        "definition": "Имеющий высокую цену, стоящий больших денег.",
+        "example": "Отец купил дорогой новый автомобиль в автосалоне города.",
+        "emoji": "💎",
+        "antonyms": [
+          "дешёвый"
+        ]
       },
       "A2": {
-        "id": "ru:detektiv:noun",
-        "word": "детектив",
+        "id": "ru:blin:noun",
+        "word": "блин",
         "pos": "noun",
-        "definition": "Книга или фильм о преступлении.",
-        "example": "Вечером смотрю детектив.",
+        "definition": "Тонкая лепёшка, традиционное русское блюдо.",
+        "example": "На завтрак я съел один блин с маслом.",
         "gender": "masculine",
-        "emoji": "🕵️"
+        "emoji": "🥞"
       },
       "B1": {
         "id": "ru:bednost:noun",
@@ -73,13 +75,13 @@
         "emoji": "🇬🇧"
       },
       "A2": {
-        "id": "ru:granitsa:noun",
-        "word": "граница",
+        "id": "ru:vyzov:noun",
+        "word": "вызов",
         "pos": "noun",
-        "definition": "Условная линия, разделяющая территории двух стран.",
-        "example": "Автобус успешно пересёк государственную границу между двумя странами.",
-        "gender": "feminine",
-        "emoji": "🚧"
+        "definition": "Просьба врачу приехать.",
+        "example": "Вызов скорой помощи бесплатный.",
+        "gender": "masculine",
+        "emoji": "🚑"
       },
       "B1": {
         "id": "ru:rabstvo:noun",
@@ -336,13 +338,13 @@
         ]
       },
       "A2": {
-        "id": "ru:ochki:noun",
-        "word": "очки",
+        "id": "ru:blagodarnost:noun",
+        "word": "благодарность",
         "pos": "noun",
-        "definition": "Оптический прибор со стеклами для коррекции зрения.",
-        "example": "Дедушка надевает очки перед чтением свежей газеты.",
-        "gender": "plural",
-        "emoji": "👓"
+        "definition": "Слова, которыми благодарят.",
+        "example": "Выражаю благодарность за помощь.",
+        "gender": "feminine",
+        "emoji": "🙏"
       },
       "B1": {
         "id": "ru:polet:noun",
@@ -542,13 +544,12 @@
         "emoji": "📚"
       },
       "A2": {
-        "id": "ru:blin:noun",
-        "word": "блин",
-        "pos": "noun",
-        "definition": "Тонкая лепёшка, традиционное русское блюдо.",
-        "example": "На завтрак я съел один блин с маслом.",
-        "gender": "masculine",
-        "emoji": "🥞"
+        "id": "ru:stressovyi:adjective",
+        "word": "стрессовый",
+        "pos": "adjective",
+        "definition": "Связанный со стрессом.",
+        "example": "Стрессовый период закончился.",
+        "emoji": "😫"
       },
       "B1": {
         "id": "ru:povedeniye:noun",
@@ -607,13 +608,12 @@
         "emoji": "🗓️"
       },
       "A2": {
-        "id": "ru:mladenets:noun",
-        "word": "младенец",
-        "pos": "noun",
-        "definition": "Совсем маленький ребёнок, грудной ребёнок.",
-        "example": "Маленький младенец тихо спит в кроватке.",
-        "gender": "masculine",
-        "emoji": "👶"
+        "id": "ru:neispravnyy:adjective",
+        "word": "неисправный",
+        "pos": "adjective",
+        "definition": "Который не работает.",
+        "example": "Неисправный прибор можно вернуть.",
+        "emoji": "🔧"
       },
       "B1": {
         "id": "ru:pamyat:noun",
@@ -822,13 +822,13 @@
         ]
       },
       "A2": {
-        "id": "ru:povyshenie:noun",
-        "word": "повышение",
+        "id": "ru:postupleniye:noun",
+        "word": "поступление",
         "pos": "noun",
-        "definition": "Переход на более высокую и лучше оплачиваемую должность в той же компании.",
-        "example": "В прошлом месяце он получил повышение.",
+        "definition": "Приём в учебное заведение.",
+        "example": "Поступление в университет в июле.",
         "gender": "neuter",
-        "emoji": "📈"
+        "emoji": "🎓"
       },
       "B1": {
         "id": "ru:parametr:noun",
@@ -958,15 +958,13 @@
         "emoji": "👔"
       },
       "A2": {
-        "id": "ru:pryamo:adverb",
-        "word": "прямо",
-        "pos": "adverb",
-        "definition": "В ровном направлении без поворотов в стороны.",
-        "example": "Идите прямо по этой широкой улице до центрального парка.",
-        "emoji": "⬆️",
-        "antonyms": [
-          "назад"
-        ]
+        "id": "ru:zapis:noun",
+        "word": "запись",
+        "pos": "noun",
+        "definition": "Договорённость о времени приёма.",
+        "example": "У меня запись к врачу на вторник.",
+        "gender": "feminine",
+        "emoji": "📝"
       },
       "B1": {
         "id": "ru:udivlenie:noun",
@@ -1182,13 +1180,13 @@
         "emoji": "👮"
       },
       "A2": {
-        "id": "ru:pretenziya:noun",
-        "word": "претензия",
+        "id": "ru:assortiment:noun",
+        "word": "ассортимент",
         "pos": "noun",
-        "definition": "Официальная жалоба на качество товара или услуги.",
-        "example": "Магазин принял претензию.",
-        "gender": "feminine",
-        "emoji": "📢"
+        "definition": "Все виды товаров в магазине.",
+        "example": "В магазине большой ассортимент.",
+        "gender": "masculine",
+        "emoji": "🛒"
       },
       "B1": {
         "id": "ru:vospriyatiye:noun",
@@ -1243,13 +1241,13 @@
         "emoji": "🇺🇸"
       },
       "A2": {
-        "id": "ru:postupleniye:noun",
-        "word": "поступление",
+        "id": "ru:napravleniye:noun",
+        "word": "направление",
         "pos": "noun",
-        "definition": "Приём в учебное заведение.",
-        "example": "Поступление в университет в июле.",
+        "definition": "Линия движения к определенному объекту или городу.",
+        "example": "Турист выбрал южное направление для своего летнего отдыха.",
         "gender": "neuter",
-        "emoji": "🎓"
+        "emoji": "🧭"
       },
       "B1": {
         "id": "ru:vyvod:noun",
@@ -1309,13 +1307,13 @@
         ]
       },
       "A2": {
-        "id": "ru:blagodarnost:noun",
-        "word": "благодарность",
+        "id": "ru:partner:noun",
+        "word": "партнёр",
         "pos": "noun",
-        "definition": "Слова, которыми благодарят.",
-        "example": "Выражаю благодарность за помощь.",
-        "gender": "feminine",
-        "emoji": "🙏"
+        "definition": "Человек или фирма, с которыми работают вместе.",
+        "example": "Наш партнёр подписал договор.",
+        "gender": "masculine",
+        "emoji": "🤝"
       },
       "B1": {
         "id": "ru:obyektivnost:noun",
@@ -1371,13 +1369,12 @@
         "emoji": "🇩🇰"
       },
       "A2": {
-        "id": "ru:borshch:noun",
-        "word": "борщ",
-        "pos": "noun",
-        "definition": "Традиционный русский суп со свеклой.",
-        "example": "Мама приготовила очень вкусный горячий борщ сегодня.",
-        "gender": "masculine",
-        "emoji": "✨"
+        "id": "ru:tipichnyi:adjective",
+        "word": "типичный",
+        "pos": "adjective",
+        "definition": "Характерный для большинства.",
+        "example": "Типичный пример показывает правило.",
+        "emoji": "🔄"
       },
       "B1": {
         "id": "ru:kaplya:noun",
@@ -1437,13 +1434,13 @@
         "emoji": "🇬🇧"
       },
       "A2": {
-        "id": "ru:vyzov:noun",
-        "word": "вызов",
+        "id": "ru:stipendiya:noun",
+        "word": "стипендия",
         "pos": "noun",
-        "definition": "Просьба врачу приехать.",
-        "example": "Вызов скорой помощи бесплатный.",
-        "gender": "masculine",
-        "emoji": "🚑"
+        "definition": "Деньги студенту за хорошую учёбу.",
+        "example": "Стипендию платят каждый месяц.",
+        "gender": "feminine",
+        "emoji": "💵"
       },
       "B1": {
         "id": "ru:znak:noun",
@@ -1502,13 +1499,13 @@
         "emoji": "🍳"
       },
       "A2": {
-        "id": "ru:zapis:noun",
-        "word": "запись",
+        "id": "ru:aktyor:noun",
+        "word": "актёр",
         "pos": "noun",
-        "definition": "Договорённость о времени приёма.",
-        "example": "У меня запись к врачу на вторник.",
-        "gender": "feminine",
-        "emoji": "📝"
+        "definition": "Исполнитель ролей в спектаклях и фильмах.",
+        "example": "Известный актёр отлично сыграл главную роль в фильме.",
+        "gender": "masculine",
+        "emoji": "🎭"
       },
       "B1": {
         "id": "ru:obnovlenie:noun",
@@ -1569,12 +1566,13 @@
         "emoji": "🇫🇷"
       },
       "A2": {
-        "id": "ru:neispravnyy:adjective",
-        "word": "неисправный",
-        "pos": "adjective",
-        "definition": "Который не работает.",
-        "example": "Неисправный прибор можно вернуть.",
-        "emoji": "🔧"
+        "id": "ru:proyekt:noun",
+        "word": "проект",
+        "pos": "noun",
+        "definition": "План и разработка создания уникального продукта.",
+        "example": "Команда инженеров завершила сложный технический проект вовремя.",
+        "gender": "masculine",
+        "emoji": "📊"
       },
       "B1": {
         "id": "ru:ucheba:noun",
@@ -1632,13 +1630,13 @@
         "emoji": "🍌"
       },
       "A2": {
-        "id": "ru:napravleniye:noun",
-        "word": "направление",
+        "id": "ru:grom:noun",
+        "word": "гром",
         "pos": "noun",
-        "definition": "Линия движения к определенному объекту или городу.",
-        "example": "Турист выбрал южное направление для своего летнего отдыха.",
-        "gender": "neuter",
-        "emoji": "🧭"
+        "definition": "Гулкий рокот в небе во время молнии.",
+        "example": "После молнии раздался грозный сильный гром в небе.",
+        "gender": "masculine",
+        "emoji": "🌩️"
       },
       "B1": {
         "id": "ru:ispolnitel:noun",
@@ -1697,13 +1695,13 @@
         "emoji": "🇩🇰"
       },
       "A2": {
-        "id": "ru:assortiment:noun",
-        "word": "ассортимент",
+        "id": "ru:ingrediyent:noun",
+        "word": "ингредиент",
         "pos": "noun",
-        "definition": "Все виды товаров в магазине.",
-        "example": "В магазине большой ассортимент.",
+        "definition": "Составная часть кулинарного блюда при готовке.",
+        "example": "Свежие овощи — это главный ингредиент нашего вкусного салата.",
         "gender": "masculine",
-        "emoji": "🛒"
+        "emoji": "🧂"
       },
       "B1": {
         "id": "ru:bezopasnost:noun",
@@ -1778,12 +1776,13 @@
         ]
       },
       "A2": {
-        "id": "ru:redkii:adjective",
-        "word": "редкий",
-        "pos": "adjective",
-        "definition": "Встречающийся нечасто.",
-        "example": "Редкий вид птиц охраняется.",
-        "emoji": "💎"
+        "id": "ru:klient:noun",
+        "word": "клиент",
+        "pos": "noun",
+        "definition": "Покупатель или заказчик услуг компании.",
+        "example": "Довольный клиент благодаря продавцу оставил хороший отзыв за работу.",
+        "gender": "masculine",
+        "emoji": "👤"
       },
       "B1": {
         "id": "ru:bioraznoobraziye:noun",
@@ -1849,12 +1848,15 @@
         ]
       },
       "A2": {
-        "id": "ru:tipichnyi:adjective",
-        "word": "типичный",
+        "id": "ru:udobnyi:adjective",
+        "word": "удобный",
         "pos": "adjective",
-        "definition": "Характерный для большинства.",
-        "example": "Типичный пример показывает правило.",
-        "emoji": "🔄"
+        "definition": "Благоприятный для использования, комфортный для человека.",
+        "example": "В нашей гостиной стоит очень удобный мягкий диван.",
+        "emoji": "🛋️",
+        "antonyms": [
+          "неудобный"
+        ]
       },
       "B1": {
         "id": "ru:melodiya:noun",
@@ -1916,13 +1918,13 @@
         "emoji": "🇯🇵"
       },
       "A2": {
-        "id": "ru:partner:noun",
-        "word": "партнёр",
+        "id": "ru:travma:noun",
+        "word": "травма",
         "pos": "noun",
-        "definition": "Человек или фирма, с которыми работают вместе.",
-        "example": "Наш партнёр подписал договор.",
-        "gender": "masculine",
-        "emoji": "🤝"
+        "definition": "Повреждение органов или тканей при падении.",
+        "example": "Спортсмен получил опасную травму ноги во время матча.",
+        "gender": "feminine",
+        "emoji": "🩹"
       },
       "B1": {
         "id": "ru:programma:noun",
@@ -1978,12 +1980,12 @@
         "emoji": "🎁"
       },
       "A2": {
-        "id": "ru:stressovyi:adjective",
-        "word": "стрессовый",
+        "id": "ru:revnivyi:adjective",
+        "word": "ревнивый",
         "pos": "adjective",
-        "definition": "Связанный со стрессом.",
-        "example": "Стрессовый период закончился.",
-        "emoji": "😫"
+        "definition": "Испытывающий сомнения в верности близкого человека.",
+        "example": "Ревнивый человек часто проявляет беспокойство без причины.",
+        "emoji": "😒"
       },
       "B1": {
         "id": "ru:prinyatie:noun",
@@ -2049,13 +2051,13 @@
         "emoji": "🇩🇪"
       },
       "A2": {
-        "id": "ru:stipendiya:noun",
-        "word": "стипендия",
+        "id": "ru:platforma:noun",
+        "word": "платформа",
         "pos": "noun",
-        "definition": "Деньги студенту за хорошую учёбу.",
-        "example": "Стипендию платят каждый месяц.",
+        "definition": "Помост вдоль железнодорожных путей для посадки.",
+        "example": "Пассажирский поезд прибывает на вторую платформу железнодорожного вокзала.",
         "gender": "feminine",
-        "emoji": "💵"
+        "emoji": "🚉"
       },
       "B1": {
         "id": "ru:issledovaniye:noun",

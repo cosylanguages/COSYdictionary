@@ -1877,16 +1877,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Desear que algo suceda."
+          "Querer que pase algo bueno."
         ],
         "examples": [
-          "Espero que llegues pronto."
+          "Solo podemos esperar buen tiempo."
         ]
       }
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "emoji": "🤞",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -1901,7 +1901,10 @@
       "COSYtools:es-regimen:esperar"
     ],
     "pos": "verb",
-    "sense_group": "es:esperar:verb"
+    "sense_group": "es:esperar:verb",
+    "secondary_themes": [
+      "people"
+    ]
   },
   {
     "id": "es:estar-de-acuerdo:verb",
@@ -2603,16 +2606,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Producir lágrimas porque estás triste o tienes dolor."
+          "Tener lágrimas en los ojos."
         ],
         "examples": [
-          "El bebé empieza a llorar."
+          "El bebé va a llorar."
         ]
       }
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "transcription": "/ʎoˈrar/",
     "emoji": "😢",
     "transitivity": "intransitive",
@@ -2620,6 +2623,9 @@
     "sense_group": "es:llorar:verb",
     "antonym_ids": [
       "es:sonreir:verb"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {
@@ -3857,16 +3863,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Experimentar un estado físico o emocional."
+          "Notar algo en el cuerpo o en el corazón."
         ],
         "examples": [
-          "Me siento muy feliz hoy."
+          "Puedo sentir el frío."
         ]
       }
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "emoji": "🌡️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -3875,7 +3881,10 @@
     ],
     "governs_case": "accusative",
     "pos": "verb",
-    "sense_group": "es:sentir:verb"
+    "sense_group": "es:sentir:verb",
+    "secondary_themes": [
+      "people"
+    ]
   },
   {
     "id": "es:significar:verb",
@@ -4707,21 +4716,24 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Manifestar alegría con movimientos de la boca y sonido."
+          "Hacer un sonido alegre por algo gracioso."
         ],
         "examples": [
-          "Reímos mucho con las comedias teatrales."
+          "La película me hace reír."
         ]
       }
     },
     "theme": "actions",
     "sub_theme": "general",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "no_emoji": true,
     "no_antonym": true,
     "transitivity": "intransitive",
     "pos": "verb",
-    "sense_group": "es:reír:verb"
+    "sense_group": "es:reír:verb",
+    "secondary_themes": [
+      "people"
+    ]
   },
   {
     "id": "es:teclear:verb",

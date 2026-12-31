@@ -1,6 +1,6 @@
 # Valency audit
 
-Generated: 2026-12-30
+Generated: 2026-12-31
 
 Entries with `valency`: **6188**
 Entries with a complement-taking transitivity but no `valency`: **849** (report-only)
@@ -38,8 +38,8 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Level | Entries with valency |
 | --- | ---: |
-| A1 | 1515 |
-| A2 | 1484 |
+| A1 | 1517 |
+| A2 | 1482 |
 | B1 | 1038 |
 | B2 | 960 |
 | C1 | 650 |
@@ -545,6 +545,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `es:difundir:verb` | C1 | `verb` | `transitive` |
 | `fr:additionner:verb` | A1 | `verb` | `transitive` |
 | `fr:soustraire:verb` | A1 | `verb` | `transitive` |
+| `fr:inquieter:verb` | A1 | `verb` | `transitive` |
 | `fr:avoir-besoin:verb` | A1 | `verb` | `prepositional` |
 | `fr:chauffer:verb` | A1 | `verb` | `transitive` |
 | `fr:embrasser:verb` | A1 | `verb` | `transitive` |
@@ -576,7 +577,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:hair:verb` | A2 | `verb` | `transitive` |
 | `fr:imaginer:verb` | A2 | `verb` | `transitive` |
 | `fr:importer:verb` | A2 | `verb` | `transitive` |
-| `fr:inquieter:verb` | A2 | `verb` | `transitive` |
 | `fr:insister:verb` | A2 | `verb` | `prepositional` |
 | `fr:juger:verb` | A2 | `verb` | `transitive` |
 | `fr:mesurer:verb` | A2 | `verb` | `transitive` |

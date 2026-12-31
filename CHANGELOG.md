@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- People: added the A1 Feelings & Emotions deck in fr, es, it, de, pt, ru, el (19 new words) with plain A1 definitions.
+
 - People: added the A1 Character deck in fr, es, it, de, pt, ru, el with plain A1 definitions.
 
 - One entry per word and meaning: 56 repeated greeting, thanks and surname entries merged across 14 languages; real differences keep separate labels.

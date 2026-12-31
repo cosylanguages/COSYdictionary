@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A2",
-  "count": 770,
+  "count": 768,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -16588,52 +16588,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:humeur:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "humeur",
-        "emoji": "🎭",
-        "transcription": "/y.mœʁ/",
-        "definition": "Disposition affective d'une personne à un moment.",
-        "example": "Il est de bonne humeur ce matin."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« humeur » is feminine (l'humeur). Example: Il est de bonne humeur ce matin.",
-      "source": {
-        "entry": "fr:humeur:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=humeur",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
-      },
-      "tags": [
-        "Émotions & Sentiments",
-        "Général"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "fr:humidite:noun#gender",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -29297,51 +29251,6 @@
       },
       "tags": [
         "Santé & Corps",
-        "Général"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:sentiment:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "sentiment",
-        "transcription": "/sɑ̃.ti.mɑ̃/",
-        "definition": "Ce qu'une personne ressent dans son cœur.",
-        "example": "Elle a un sentiment de joie."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« sentiment » is masculine (le sentiment). Example: Elle a un sentiment de joie.",
-      "source": {
-        "entry": "fr:sentiment:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=sentiment",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
-      },
-      "tags": [
-        "Émotions & Sentiments",
         "Général"
       ]
     },

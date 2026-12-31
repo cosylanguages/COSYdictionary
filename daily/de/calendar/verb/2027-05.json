@@ -5,6 +5,33 @@
   "days": {
     "2027-05-01": {
       "A1": {
+        "id": "de:gehen:verb",
+        "word": "gehen",
+        "level": "A1",
+        "definition": "Sich zu Fuß bewegen.",
+        "example": "Ich gehe jeden Tag zu Fuß zur Arbeit.",
+        "transcription": "/ˈɡeːən/",
+        "emoji": "🚶",
+        "antonyms": [
+          "kommen"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:passen:verb",
+        "word": "passen",
+        "level": "A2",
+        "definition": "Die richtige Größe oder Form für jemanden zu haben.",
+        "example": "Die Schuhe passen mir gut.",
+        "transcription": "/ˈpasn̩/",
+        "emoji": "👕",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-05-02": {
+      "A1": {
         "id": "de:trinken:verb",
         "word": "trinken",
         "level": "A1",
@@ -16,18 +43,21 @@
         "review": false
       },
       "A2": {
-        "id": "de:vorschlagen:verb",
-        "word": "vorschlagen",
+        "id": "de:verschwenden:verb",
+        "word": "verschwenden",
         "level": "A2",
-        "definition": "Eine Idee zur Wahl stellen.",
-        "example": "Ich möchte ein Treffen vorschlagen.",
-        "transcription": "/ˈfoːɐ̯ˌʃlaːɡn̩/",
-        "emoji": "💡",
+        "definition": "Geld oder Zeit unnötig verbrauchen.",
+        "example": "Wir dürfen keine Energie verschwenden.",
+        "transcription": "/fɛɐ̯ˈʃvɛndn̩/",
+        "emoji": "🗑️",
+        "antonyms": [
+          "sparen"
+        ],
         "slot_level": "A2",
         "review": false
       }
     },
-    "2027-05-02": {
+    "2027-05-03": {
       "A1": {
         "id": "de:wollen:verb",
         "word": "wollen",
@@ -40,18 +70,18 @@
         "review": false
       },
       "A2": {
-        "id": "de:mitnehmen:verb",
-        "word": "mitnehmen",
+        "id": "de:putzen:verb",
+        "word": "putzen",
         "level": "A2",
-        "definition": "Etwas mit sich nehmen.",
-        "example": "Du sollst den Regenschirm mitnehmen.",
-        "transcription": "/ˈmɪtˌneːmən/",
-        "emoji": "🎒",
+        "definition": "Etwas sauber zu machen.",
+        "example": "Ich muss die Fenster putzen.",
+        "transcription": "/ˈpʊt͡sn̩/",
+        "emoji": "🧽",
         "slot_level": "A2",
         "review": false
       }
     },
-    "2027-05-03": {
+    "2027-05-04": {
       "A1": {
         "id": "de:schliessen:verb",
         "word": "schließen",
@@ -67,201 +97,6 @@
         "review": false
       },
       "A2": {
-        "id": "de:aufraeumen:verb",
-        "word": "aufräumen",
-        "level": "A2",
-        "definition": "Ordnung zu schaffen.",
-        "example": "Ich muss das Zimmer aufräumen.",
-        "transcription": "/ˈaʊfˌʁɔɪ̯mən/",
-        "emoji": "🧹",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-05-04": {
-      "A1": {
-        "id": "de:essen:verb",
-        "word": "essen",
-        "level": "A1",
-        "definition": "Etwas in den Mund nehmen und kauen.",
-        "example": "Wir essen jeden Tag um zwölf Uhr.",
-        "transcription": "/ˈʔɛsn̩/",
-        "emoji": "🍽️",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "de:aufhoeren:verb",
-        "word": "aufhören",
-        "level": "A2",
-        "definition": "Nicht mehr weitermachen.",
-        "example": "Du sollst mit dem Lärm aufhören.",
-        "transcription": "/ˈaʊfˌhøːʁən/",
-        "emoji": "⏹️",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-05-05": {
-      "A1": {
-        "id": "de:machen:verb",
-        "word": "machen",
-        "level": "A1",
-        "definition": "Etwas tun oder bauen.",
-        "example": "Was machst du am Wochenende?",
-        "transcription": "/ˈmaxn̩/",
-        "emoji": "🏗️",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "de:anziehen:verb",
-        "word": "anziehen",
-        "level": "A2",
-        "definition": "Kleidung an den Körper legen.",
-        "example": "Du sollst die Jacke anziehen.",
-        "transcription": "/ˈanˌt͡siːən/",
-        "emoji": "👕",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-05-06": {
-      "A1": {
-        "id": "de:antworten:verb",
-        "word": "antworten",
-        "level": "A1",
-        "definition": "Auf eine Frage sagen, was man denkt.",
-        "example": "Bitte antworte auf meine Frage.",
-        "transcription": "/ˈantˌvɔʁtn̩/",
-        "emoji": "📞",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "de:ueben:verb",
-        "word": "üben",
-        "level": "A2",
-        "definition": "Etwas oft zu wiederholen, um es zu lernen.",
-        "example": "Ich muss noch Klavier üben.",
-        "transcription": "/ˈyːbn̩/",
-        "emoji": "🎯",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-05-07": {
-      "A1": {
-        "id": "de:spielen:verb",
-        "word": "spielen",
-        "level": "A1",
-        "definition": "Etwas tun, das gut tut.",
-        "example": "Die Kinder spielen im Garten.",
-        "transcription": "/ˈʃpiːlən/",
-        "emoji": "🎮",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "de:passen:verb",
-        "word": "passen",
-        "level": "A2",
-        "definition": "Die richtige Größe oder Form für jemanden zu haben.",
-        "example": "Die Schuhe passen mir gut.",
-        "transcription": "/ˈpasn̩/",
-        "emoji": "👕",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-05-08": {
-      "A1": {
-        "id": "de:lieben:verb",
-        "word": "lieben",
-        "level": "A1",
-        "definition": "Starke Zuneigung haben; sehr genießen.",
-        "example": "Ich liebe meine Familie.",
-        "transcription": "/ˈliːbn̩/",
-        "emoji": "❤️",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "de:lachen:verb",
-        "word": "lachen",
-        "level": "A2",
-        "definition": "Freude mit dem Gesicht und mit Lauten zu zeigen.",
-        "example": "Die Kinder wollen laut lachen.",
-        "transcription": "/ˈlaxn̩/",
-        "emoji": "😂",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-05-09": {
-      "A1": {
-        "id": "de:warten:verb",
-        "word": "warten",
-        "level": "A1",
-        "definition": "An einem Ort bleiben, bis etwas passiert.",
-        "example": "Ich warte auf den Bus.",
-        "transcription": "/ˈvaʁtn̩/",
-        "emoji": "⏳",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "de:verschwenden:verb",
-        "word": "verschwenden",
-        "level": "A2",
-        "definition": "Geld oder Zeit unnötig verbrauchen.",
-        "example": "Wir dürfen keine Energie verschwenden.",
-        "transcription": "/fɛɐ̯ˈʃvɛndn̩/",
-        "emoji": "🗑️",
-        "antonyms": [
-          "sparen"
-        ],
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-05-10": {
-      "A1": {
-        "id": "de:vergessen:verb",
-        "word": "vergessen",
-        "level": "A1",
-        "definition": "Sich nicht erinnern.",
-        "example": "Ich vergesse oft meinen Schlüssel.",
-        "transcription": "/fɛɐ̯ˈɡɛsn̩/",
-        "emoji": "🤔",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "de:putzen:verb",
-        "word": "putzen",
-        "level": "A2",
-        "definition": "Etwas sauber zu machen.",
-        "example": "Ich muss die Fenster putzen.",
-        "transcription": "/ˈpʊt͡sn̩/",
-        "emoji": "🧽",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-05-11": {
-      "A1": {
-        "id": "de:benutzen:verb",
-        "word": "benutzen",
-        "level": "A1",
-        "definition": "Etwas für einen Zweck einsetzen.",
-        "example": "Ich benutze den Aufzug jeden Tag.",
-        "transcription": "/bəˈnʊt͡sn̩/",
-        "emoji": "🛠️",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
         "id": "de:ausziehen:verb",
         "word": "ausziehen",
         "level": "A2",
@@ -273,15 +108,15 @@
         "review": false
       }
     },
-    "2027-05-12": {
+    "2027-05-05": {
       "A1": {
-        "id": "de:verlassen:verb",
-        "word": "verlassen",
+        "id": "de:essen:verb",
+        "word": "essen",
         "level": "A1",
-        "definition": "Sich von einem Ort entfernen.",
-        "example": "Ich verlasse das Haus um acht Uhr.",
-        "transcription": "/fɛɐ̯ˈlasn̩/",
-        "emoji": "🚪",
+        "definition": "Etwas in den Mund nehmen und kauen.",
+        "example": "Wir essen jeden Tag um zwölf Uhr.",
+        "transcription": "/ˈʔɛsn̩/",
+        "emoji": "🍽️",
         "slot_level": "A1",
         "review": false
       },
@@ -297,15 +132,15 @@
         "review": false
       }
     },
-    "2027-05-13": {
+    "2027-05-06": {
       "A1": {
-        "id": "de:danken:verb",
-        "word": "danken",
+        "id": "de:machen:verb",
+        "word": "machen",
         "level": "A1",
-        "definition": "Jemandem Dankbarkeit ausdrücken.",
-        "example": "Ich danke dir für deine Hilfe.",
-        "transcription": "/ˈdaŋkn̩/",
-        "emoji": "🙏",
+        "definition": "Etwas tun oder bauen.",
+        "example": "Was machst du am Wochenende?",
+        "transcription": "/ˈmaxn̩/",
+        "emoji": "🏗️",
         "slot_level": "A1",
         "review": false
       },
@@ -321,15 +156,15 @@
         "review": false
       }
     },
-    "2027-05-14": {
+    "2027-05-07": {
       "A1": {
-        "id": "de:hoeren:verb",
-        "word": "hören",
+        "id": "de:antworten:verb",
+        "word": "antworten",
         "level": "A1",
-        "definition": "Auf Geräusche oder Sprache achten.",
-        "example": "Ich höre gerne Musik.",
-        "transcription": "/ˈhøːʁən/",
-        "emoji": "🎧",
+        "definition": "Auf eine Frage sagen, was man denkt.",
+        "example": "Bitte antworte auf meine Frage.",
+        "transcription": "/ˈantˌvɔʁtn̩/",
+        "emoji": "📞",
         "slot_level": "A1",
         "review": false
       },
@@ -345,15 +180,15 @@
         "review": false
       }
     },
-    "2027-05-15": {
+    "2027-05-08": {
       "A1": {
-        "id": "de:finden:verb",
-        "word": "finden",
+        "id": "de:spielen:verb",
+        "word": "spielen",
         "level": "A1",
-        "definition": "Etwas entdecken oder ausfindig machen.",
-        "example": "Ich finde meinen Schlüssel nicht.",
-        "transcription": "/ˈfɪndn̩/",
-        "emoji": "🔍",
+        "definition": "Etwas tun, das gut tut.",
+        "example": "Die Kinder spielen im Garten.",
+        "transcription": "/ˈʃpiːlən/",
+        "emoji": "🎮",
         "slot_level": "A1",
         "review": false
       },
@@ -369,18 +204,15 @@
         "review": false
       }
     },
-    "2027-05-16": {
+    "2027-05-09": {
       "A1": {
-        "id": "de:stehen:verb",
-        "word": "stehen",
+        "id": "de:lieben:verb",
+        "word": "lieben",
         "level": "A1",
-        "definition": "Auf den Füßen sein.",
-        "example": "Ich stehe vor der Tür.",
-        "transcription": "/ˈʃteːən/",
-        "emoji": "🧍",
-        "antonyms": [
-          "sitzen"
-        ],
+        "definition": "Sehr gern haben.",
+        "example": "Sie lieben ihre Kinder.",
+        "transcription": "/ˈliːbn̩/",
+        "emoji": "❤️",
         "slot_level": "A1",
         "review": false
       },
@@ -396,15 +228,15 @@
         "review": false
       }
     },
-    "2027-05-17": {
+    "2027-05-10": {
       "A1": {
-        "id": "de:erinnern:verb",
-        "word": "erinnern",
+        "id": "de:warten:verb",
+        "word": "warten",
         "level": "A1",
-        "definition": "Eine Erinnerung an etwas haben; nicht vergessen.",
-        "example": "Ich erinnere mich an meinen ersten Schultag.",
-        "transcription": "/ɛɐ̯ˈʔɪnɐn/",
-        "emoji": "🧠",
+        "definition": "An einem Ort bleiben, bis etwas passiert.",
+        "example": "Ich warte auf den Bus.",
+        "transcription": "/ˈvaʁtn̩/",
+        "emoji": "⏳",
         "slot_level": "A1",
         "review": false
       },
@@ -420,15 +252,15 @@
         "review": false
       }
     },
-    "2027-05-18": {
+    "2027-05-11": {
       "A1": {
-        "id": "de:wissen:verb",
-        "word": "wissen",
+        "id": "de:vergessen:verb",
+        "word": "vergessen",
         "level": "A1",
-        "definition": "Etwas im Kopf haben.",
-        "example": "Ich weiß nicht, wo er wohnt.",
-        "transcription": "/ˈvɪsn̩/",
-        "emoji": "🧠",
+        "definition": "Sich nicht erinnern.",
+        "example": "Ich vergesse oft meinen Schlüssel.",
+        "transcription": "/fɛɐ̯ˈɡɛsn̩/",
+        "emoji": "🤔",
         "slot_level": "A1",
         "review": false
       },
@@ -444,15 +276,15 @@
         "review": false
       }
     },
-    "2027-05-19": {
+    "2027-05-12": {
       "A1": {
-        "id": "de:fahren:verb",
-        "word": "fahren",
+        "id": "de:benutzen:verb",
+        "word": "benutzen",
         "level": "A1",
-        "definition": "Sich mit einem Auto bewegen.",
-        "example": "Wir fahren am Wochenende ans Meer.",
-        "transcription": "/ˈfaːʁən/",
-        "emoji": "🚗",
+        "definition": "Etwas für einen Zweck einsetzen.",
+        "example": "Ich benutze den Aufzug jeden Tag.",
+        "transcription": "/bəˈnʊt͡sn̩/",
+        "emoji": "🛠️",
         "slot_level": "A1",
         "review": false
       },
@@ -468,15 +300,15 @@
         "review": false
       }
     },
-    "2027-05-20": {
+    "2027-05-13": {
       "A1": {
-        "id": "de:erzaehlen:verb",
-        "word": "erzählen",
+        "id": "de:verlassen:verb",
+        "word": "verlassen",
         "level": "A1",
-        "definition": "Jemandem Informationen oder Anweisungen geben.",
-        "example": "Oma erzählt uns eine Geschichte.",
-        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
-        "emoji": "🗣️",
+        "definition": "Sich von einem Ort entfernen.",
+        "example": "Ich verlasse das Haus um acht Uhr.",
+        "transcription": "/fɛɐ̯ˈlasn̩/",
+        "emoji": "🚪",
         "slot_level": "A1",
         "review": false
       },
@@ -492,18 +324,15 @@
         "review": false
       }
     },
-    "2027-05-21": {
+    "2027-05-14": {
       "A1": {
-        "id": "de:schlafen:verb",
-        "word": "schlafen",
+        "id": "de:danken:verb",
+        "word": "danken",
         "level": "A1",
-        "definition": "Mit geschlossenen Augen in einem natürlichen Zustand der Bewusstlosigkeit ruhen.",
-        "example": "Ich schlafe jede Nacht acht Stunden.",
-        "transcription": "/ˈʃlaːfn̩/",
-        "emoji": "😴",
-        "antonyms": [
-          "aufwachen"
-        ],
+        "definition": "Jemandem Dankbarkeit ausdrücken.",
+        "example": "Ich danke dir für deine Hilfe.",
+        "transcription": "/ˈdaŋkn̩/",
+        "emoji": "🙏",
         "slot_level": "A1",
         "review": false
       },
@@ -519,15 +348,15 @@
         "review": false
       }
     },
-    "2027-05-22": {
+    "2027-05-15": {
       "A1": {
-        "id": "de:erklaeren:verb",
-        "word": "erklären",
+        "id": "de:hoeren:verb",
+        "word": "hören",
         "level": "A1",
-        "definition": "Etwas klar machen.",
-        "example": "Kannst du mir das bitte erklären?",
-        "transcription": "/ɛɐ̯ˈklɛːʁən/",
-        "emoji": "💡",
+        "definition": "Auf Geräusche oder Sprache achten.",
+        "example": "Ich höre gerne Musik.",
+        "transcription": "/ˈhøːʁən/",
+        "emoji": "🎧",
         "slot_level": "A1",
         "review": false
       },
@@ -543,15 +372,15 @@
         "review": false
       }
     },
-    "2027-05-23": {
+    "2027-05-16": {
       "A1": {
-        "id": "de:waschen:verb",
-        "word": "waschen",
+        "id": "de:finden:verb",
+        "word": "finden",
         "level": "A1",
-        "definition": "Etwas mit Wasser reinigen.",
-        "example": "Ich wasche meine Kleidung am Wochenende.",
-        "transcription": "/ˈvaʃn̩/",
-        "emoji": "🧼",
+        "definition": "Etwas entdecken oder ausfindig machen.",
+        "example": "Ich finde meinen Schlüssel nicht.",
+        "transcription": "/ˈfɪndn̩/",
+        "emoji": "🔍",
         "slot_level": "A1",
         "review": false
       },
@@ -567,17 +396,17 @@
         "review": false
       }
     },
-    "2027-05-24": {
+    "2027-05-17": {
       "A1": {
-        "id": "de:weinen:verb",
-        "word": "weinen",
+        "id": "de:stehen:verb",
+        "word": "stehen",
         "level": "A1",
-        "definition": "Tränen vergießen, weil man traurig ist oder Schmerzen hat.",
-        "example": "Das Baby weint laut.",
-        "transcription": "/ˈvaɪ̯nən/",
-        "emoji": "😢",
+        "definition": "Auf den Füßen sein.",
+        "example": "Ich stehe vor der Tür.",
+        "transcription": "/ˈʃteːən/",
+        "emoji": "🧍",
         "antonyms": [
-          "lächeln"
+          "sitzen"
         ],
         "slot_level": "A1",
         "review": false
@@ -594,15 +423,15 @@
         "review": false
       }
     },
-    "2027-05-25": {
+    "2027-05-18": {
       "A1": {
-        "id": "de:sagen:verb",
-        "word": "sagen",
+        "id": "de:erinnern:verb",
+        "word": "erinnern",
         "level": "A1",
-        "definition": "Etwas in Worten ausdrücken.",
-        "example": "Was möchtest du sagen?",
-        "transcription": "/ˈzaːɡn̩/",
-        "emoji": "🗨️",
+        "definition": "Eine Erinnerung an etwas haben; nicht vergessen.",
+        "example": "Ich erinnere mich an meinen ersten Schultag.",
+        "transcription": "/ɛɐ̯ˈʔɪnɐn/",
+        "emoji": "🧠",
         "slot_level": "A1",
         "review": false
       },
@@ -618,15 +447,15 @@
         "review": false
       }
     },
-    "2027-05-26": {
+    "2027-05-19": {
       "A1": {
-        "id": "de:bedeuten:verb",
-        "word": "bedeuten",
+        "id": "de:wissen:verb",
+        "word": "wissen",
         "level": "A1",
-        "definition": "Einen Sinn haben.",
-        "example": "Was bedeutet dieses Wort?",
-        "transcription": "/bəˈdɔɪ̯tn̩/",
-        "emoji": "❔",
+        "definition": "Etwas im Kopf haben.",
+        "example": "Ich weiß nicht, wo er wohnt.",
+        "transcription": "/ˈvɪsn̩/",
+        "emoji": "🧠",
         "slot_level": "A1",
         "review": false
       },
@@ -642,15 +471,15 @@
         "review": false
       }
     },
-    "2027-05-27": {
+    "2027-05-20": {
       "A1": {
-        "id": "de:entscheiden:verb",
-        "word": "entscheiden",
+        "id": "de:fahren:verb",
+        "word": "fahren",
         "level": "A1",
-        "definition": "Eine Wahl treffen.",
-        "example": "Wir müssen uns heute entscheiden.",
-        "transcription": "/ɛntˈʃaɪ̯dn̩/",
-        "emoji": "⚖️",
+        "definition": "Sich mit einem Auto bewegen.",
+        "example": "Wir fahren am Wochenende ans Meer.",
+        "transcription": "/ˈfaːʁən/",
+        "emoji": "🚗",
         "slot_level": "A1",
         "review": false
       },
@@ -666,42 +495,15 @@
         "review": false
       }
     },
-    "2027-05-28": {
+    "2027-05-21": {
       "A1": {
-        "id": "de:versuchen:verb",
-        "word": "versuchen",
+        "id": "de:erzaehlen:verb",
+        "word": "erzählen",
         "level": "A1",
-        "definition": "Sich bemühen, etwas zu schaffen; etwas testen.",
-        "example": "Ich versuche es noch einmal.",
-        "transcription": "/fɛɐ̯ˈzuːxn̩/",
-        "emoji": "🎯",
-        "slot_level": "A1",
-        "review": false
-      },
-      "A2": {
-        "id": "de:lachen:verb",
-        "word": "lachen",
-        "level": "A2",
-        "definition": "Freude mit dem Gesicht und mit Lauten zu zeigen.",
-        "example": "Die Kinder wollen laut lachen.",
-        "transcription": "/ˈlaxn̩/",
-        "emoji": "😂",
-        "slot_level": "A2",
-        "review": false
-      }
-    },
-    "2027-05-29": {
-      "A1": {
-        "id": "de:leben:verb",
-        "word": "leben",
-        "level": "A1",
-        "definition": "Sein Zuhause an einem Ort haben; nicht tot sein.",
-        "example": "Meine Großeltern leben auf dem Land.",
-        "transcription": "/ˈleːbn̩/",
-        "emoji": "🏠",
-        "antonyms": [
-          "sterben"
-        ],
+        "definition": "Jemandem Informationen oder Anweisungen geben.",
+        "example": "Oma erzählt uns eine Geschichte.",
+        "transcription": "/ɛɐ̯ˈt͡sɛːlən/",
+        "emoji": "🗣️",
         "slot_level": "A1",
         "review": false
       },
@@ -720,15 +522,18 @@
         "review": false
       }
     },
-    "2027-05-30": {
+    "2027-05-22": {
       "A1": {
-        "id": "de:sprechen:verb",
-        "word": "sprechen",
+        "id": "de:schlafen:verb",
+        "word": "schlafen",
         "level": "A1",
-        "definition": "Worte sagen; mündlich kommunizieren.",
-        "example": "Sprechen Sie bitte langsam.",
-        "transcription": "/ˈʃpʁɛçn̩/",
-        "emoji": "🗣️",
+        "definition": "Mit geschlossenen Augen in einem natürlichen Zustand der Bewusstlosigkeit ruhen.",
+        "example": "Ich schlafe jede Nacht acht Stunden.",
+        "transcription": "/ˈʃlaːfn̩/",
+        "emoji": "😴",
+        "antonyms": [
+          "aufwachen"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -744,15 +549,15 @@
         "review": false
       }
     },
-    "2027-05-31": {
+    "2027-05-23": {
       "A1": {
-        "id": "de:stellen:verb",
-        "word": "stellen",
+        "id": "de:erklaeren:verb",
+        "word": "erklären",
         "level": "A1",
-        "definition": "Etwas in eine Position bringen.",
-        "example": "Wir stellen das Buch auf den Tisch.",
-        "transcription": "/ˈʃtɛlən/",
-        "emoji": "📥",
+        "definition": "Etwas klar machen.",
+        "example": "Kannst du mir das bitte erklären?",
+        "transcription": "/ɛɐ̯ˈklɛːʁən/",
+        "emoji": "💡",
         "slot_level": "A1",
         "review": false
       },
@@ -764,6 +569,204 @@
         "example": "Bitte die Schuhe ausziehen!",
         "transcription": "/ˈaʊsˌt͡siːən/",
         "emoji": "👟",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-05-24": {
+      "A1": {
+        "id": "de:waschen:verb",
+        "word": "waschen",
+        "level": "A1",
+        "definition": "Etwas mit Wasser reinigen.",
+        "example": "Ich wasche meine Kleidung am Wochenende.",
+        "transcription": "/ˈvaʃn̩/",
+        "emoji": "🧼",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:einsteigen:verb",
+        "word": "einsteigen",
+        "level": "A2",
+        "definition": "In ein Verkehrsmittel zu gehen.",
+        "example": "Bitte schnell einsteigen!",
+        "transcription": "/ˈaɪnˌʃtaɪ̯ɡn̩/",
+        "emoji": "🚌",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-05-25": {
+      "A1": {
+        "id": "de:weinen:verb",
+        "word": "weinen",
+        "level": "A1",
+        "definition": "Tränen in den Augen haben.",
+        "example": "Das Baby wird weinen.",
+        "transcription": "/ˈvaɪ̯nən/",
+        "emoji": "😢",
+        "antonyms": [
+          "lächeln"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:suchen:verb",
+        "word": "suchen",
+        "level": "A2",
+        "definition": "Nach etwas zu schauen, das man verloren hat.",
+        "example": "Ich muss meinen Schlüssel suchen.",
+        "transcription": "/ˈzuːxn̩/",
+        "emoji": "🔎",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-05-26": {
+      "A1": {
+        "id": "de:sagen:verb",
+        "word": "sagen",
+        "level": "A1",
+        "definition": "Etwas in Worten ausdrücken.",
+        "example": "Was möchtest du sagen?",
+        "transcription": "/ˈzaːɡn̩/",
+        "emoji": "🗨️",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:wechseln:verb",
+        "word": "wechseln",
+        "level": "A2",
+        "definition": "Etwas gegen ein anderes tauschen.",
+        "example": "Ich möchte die Schuhe wechseln.",
+        "transcription": "/ˈvɛksl̩n/",
+        "emoji": "🔄",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-05-27": {
+      "A1": {
+        "id": "de:bedeuten:verb",
+        "word": "bedeuten",
+        "level": "A1",
+        "definition": "Einen Sinn haben.",
+        "example": "Was bedeutet dieses Wort?",
+        "transcription": "/bəˈdɔɪ̯tn̩/",
+        "emoji": "❔",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:anfangen:verb",
+        "word": "anfangen",
+        "level": "A2",
+        "definition": "Mit etwas beginnen.",
+        "example": "Wir wollen pünktlich anfangen.",
+        "transcription": "/ˈanˌfaŋn̩/",
+        "emoji": "▶️",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-05-28": {
+      "A1": {
+        "id": "de:entscheiden:verb",
+        "word": "entscheiden",
+        "level": "A1",
+        "definition": "Eine Wahl treffen.",
+        "example": "Wir müssen uns heute entscheiden.",
+        "transcription": "/ɛntˈʃaɪ̯dn̩/",
+        "emoji": "⚖️",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:mitkommen:verb",
+        "word": "mitkommen",
+        "level": "A2",
+        "definition": "Mit anderen zusammen zu gehen.",
+        "example": "Kannst du heute mitkommen?",
+        "transcription": "/ˈmɪtˌkɔmən/",
+        "emoji": "🚶",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-05-29": {
+      "A1": {
+        "id": "de:versuchen:verb",
+        "word": "versuchen",
+        "level": "A1",
+        "definition": "Sich bemühen, etwas zu schaffen; etwas testen.",
+        "example": "Ich versuche es noch einmal.",
+        "transcription": "/fɛɐ̯ˈzuːxn̩/",
+        "emoji": "🎯",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:backen:verb",
+        "word": "backen",
+        "level": "A2",
+        "definition": "Einen Kuchen im Ofen zu machen.",
+        "example": "Ich will einen Kuchen backen.",
+        "transcription": "/ˈbakn̩/",
+        "emoji": "🎂",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-05-30": {
+      "A1": {
+        "id": "de:leben:verb",
+        "word": "leben",
+        "level": "A1",
+        "definition": "Sein Zuhause an einem Ort haben; nicht tot sein.",
+        "example": "Meine Großeltern leben auf dem Land.",
+        "transcription": "/ˈleːbn̩/",
+        "emoji": "🏠",
+        "antonyms": [
+          "sterben"
+        ],
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:aussteigen:verb",
+        "word": "aussteigen",
+        "level": "A2",
+        "definition": "Ein Verkehrsmittel zu verlassen.",
+        "example": "Wir wollen am Bahnhof aussteigen.",
+        "transcription": "/ˈaʊsˌʃtaɪ̯ɡn̩/",
+        "emoji": "🚪",
+        "slot_level": "A2",
+        "review": false
+      }
+    },
+    "2027-05-31": {
+      "A1": {
+        "id": "de:sprechen:verb",
+        "word": "sprechen",
+        "level": "A1",
+        "definition": "Worte sagen; mündlich kommunizieren.",
+        "example": "Sprechen Sie bitte langsam.",
+        "transcription": "/ˈʃpʁɛçn̩/",
+        "emoji": "🗣️",
+        "slot_level": "A1",
+        "review": false
+      },
+      "A2": {
+        "id": "de:umsteigen:verb",
+        "word": "umsteigen",
+        "level": "A2",
+        "definition": "In ein anderes Verkehrsmittel zu wechseln.",
+        "example": "Du musst am Hauptbahnhof umsteigen.",
+        "transcription": "/ˈʊmˌʃtaɪ̯ɡn̩/",
+        "emoji": "🔀",
         "slot_level": "A2",
         "review": false
       }

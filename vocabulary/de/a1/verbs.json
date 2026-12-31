@@ -268,16 +268,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Starke Zuneigung haben; sehr genießen."
+          "Sehr gern haben."
         ],
         "examples": [
-          "Ich liebe meine Familie."
+          "Sie lieben ihre Kinder."
         ]
       }
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "emoji": "❤️",
     "no_antonym": true,
     "transitivity": "transitive",
@@ -286,7 +286,10 @@
     ],
     "governs_case": "accusative",
     "pos": "verb",
-    "sense_group": "de:lieben:verb"
+    "sense_group": "de:lieben:verb",
+    "secondary_themes": [
+      "people"
+    ]
   },
   {
     "id": "de:hassen:verb",
@@ -1031,16 +1034,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Etwas im Körper oder im Herz spüren."
+          "Etwas im Körper oder im Herzen merken."
         ],
         "examples": [
-          "Ich fühle mich heute sehr wohl."
+          "Ich kann die Kälte fühlen."
         ]
       }
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "emoji": "🌡️",
     "no_antonym": true,
     "transitivity": "ambitransitive",
@@ -1049,7 +1052,10 @@
     ],
     "governs_case": "accusative",
     "pos": "verb",
-    "sense_group": "de:fühlen:verb"
+    "sense_group": "de:fühlen:verb",
+    "secondary_themes": [
+      "people"
+    ]
   },
   {
     "id": "de:geben:verb",
@@ -2675,16 +2681,16 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Sich wünschen, dass etwas passiert."
+          "Sich wünschen, dass etwas Gutes passiert."
         ],
         "examples": [
-          "Ich hoffe auf gutes Wetter."
+          "Wir hoffen auf Sonne."
         ]
       }
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "emoji": "🤞",
     "no_antonym": true,
     "transitivity": "prepositional",
@@ -2694,7 +2700,10 @@
     ],
     "governs_case": "accusative",
     "pos": "verb",
-    "sense_group": "de:hoffen:verb"
+    "sense_group": "de:hoffen:verb",
+    "secondary_themes": [
+      "people"
+    ]
   },
   {
     "id": "de:erinnern:verb",
@@ -3743,22 +3752,25 @@
     "cefr_views": {
       "A1": {
         "definitions": [
-          "Tränen vergießen, weil man traurig ist oder Schmerzen hat."
+          "Tränen in den Augen haben."
         ],
         "examples": [
-          "Das Baby weint laut."
+          "Das Baby wird weinen."
         ]
       }
     },
     "theme": "actions",
     "sub_theme": "daily_routines",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "emoji": "😢",
     "transitivity": "intransitive",
     "pos": "verb",
     "sense_group": "de:weinen:verb",
     "antonym_ids": [
       "de:laecheln:verb"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {

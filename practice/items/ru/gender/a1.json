@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "A1",
-  "count": 521,
+  "count": 522,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -8037,8 +8037,8 @@
       "stimulus": {
         "text": "любовь",
         "emoji": "❤️",
-        "definition": "Глубокое чувство сердечной привязанности.",
-        "example": "Материнская любовь — это самое главное чувство."
+        "definition": "То, что испытывают к очень дорогому человеку.",
+        "example": "В этой семье есть любовь."
       },
       "options": [
         {
@@ -8055,7 +8055,7 @@
         }
       ],
       "answer": "feminine",
-      "explain": "« любовь » is feminine. Example: Материнская любовь — это самое главное чувство.",
+      "explain": "« любовь » is feminine. Example: В этой семье есть любовь.",
       "source": {
         "entry": "ru:lyubov:noun",
         "repo": "COSYdictionary",
@@ -8066,8 +8066,8 @@
         "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
       },
       "tags": [
-        "general",
-        "common_things"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -9949,6 +9949,51 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:nastroeniye:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "настроение",
+        "emoji": "🎭",
+        "definition": "То, как человек себя ощущает сегодня.",
+        "example": "У неё хорошее настроение."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« настроение » is neuter. Example: У неё хорошее настроение.",
+      "source": {
+        "entry": "ru:nastroeniye:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {

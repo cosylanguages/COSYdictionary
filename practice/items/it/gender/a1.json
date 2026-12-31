@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A1",
-  "count": 676,
+  "count": 677,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1029,8 +1029,8 @@
         "text": "amore",
         "emoji": "❤️",
         "transcription": "/aˈmoː.re/",
-        "definition": "Forte sentimento di affetto profondo verso qualcuno.",
-        "example": "L'amore per la famiglia è il valore più importante."
+        "definition": "Quello che provi per una persona molto cara.",
+        "example": "In questa famiglia c’è tanto amore."
       },
       "options": [
         {
@@ -1047,7 +1047,7 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« amore » is masculine (l'amore). Example: L'amore per la famiglia è il valore più importante.",
+      "explain": "« amore » is masculine (l'amore). Example: In questa famiglia c’è tanto amore.",
       "source": {
         "entry": "it:amore:noun",
         "repo": "COSYdictionary",
@@ -1058,8 +1058,8 @@
         "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
       },
       "tags": [
-        "general",
-        "common_things"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -29412,6 +29412,52 @@
       "tags": [
         "work",
         "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:umore:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "umore",
+        "emoji": "🎭",
+        "transcription": "/uˈmoː.re/",
+        "definition": "Come ti senti oggi.",
+        "example": "Oggi è di buon umore."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« umore » is masculine (l'umore). Example: Oggi è di buon umore.",
+      "source": {
+        "entry": "it:umore:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=umore",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {

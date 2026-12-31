@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A2",
-  "count": 733,
+  "count": 732,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -28444,52 +28444,6 @@
       },
       "tags": [
         "technology",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:synaisthima:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "συναίσθημα",
-        "definition": "αυτό που νιώθει κάποιος"
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« συναίσθημα » has a singular and a plural: « συναισθήματα ». Example: Το συναίσθημα της χαράς είναι δυνατό.",
-      "source": {
-        "entry": "el:synaisthima:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BD%CE%B1%CE%AF%CF%83%CE%B8%CE%B7%CE%BC%CE%B1"
-      },
-      "tags": [
-        "emotions",
         "general"
       ]
     },

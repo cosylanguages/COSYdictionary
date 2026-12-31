@@ -16,15 +16,15 @@
         "emoji": "🧀"
       },
       "A2": {
-        "id": "fr:recu:noun",
-        "word": "reçu",
+        "id": "fr:douleur:noun",
+        "word": "douleur",
         "pos": "noun",
-        "definition": "Papier prouvant un paiement effectué.",
-        "example": "Le caissier me donne mon reçu de caisse.",
-        "transcription": "/ʁə.sy/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🧾"
+        "definition": "Sensation physique pénible ressentie dans le corps.",
+        "example": "Le médicament a calmé ma douleur au dos.",
+        "transcription": "/du.lœʁ/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🤕"
       },
       "B1": {
         "id": "fr:motif:noun",
@@ -81,13 +81,15 @@
         "emoji": "🏃"
       },
       "A2": {
-        "id": "fr:donc:adverb",
-        "word": "donc",
-        "pos": "adverb",
-        "definition": "Mot qui montre un résultat.",
-        "example": "Il pleut, donc je prends mon parapluie.",
-        "transcription": "/dɔ̃k/",
-        "emoji": "➡️"
+        "id": "fr:coup:noun",
+        "word": "coup",
+        "pos": "noun",
+        "definition": "Une action rapide de la main.",
+        "example": "Il a donné un coup sur la table pour attirer l'attention.",
+        "transcription": "/ku/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "👊"
       },
       "B1": {
         "id": "fr:seche:adjective",
@@ -146,15 +148,15 @@
         ]
       },
       "A2": {
-        "id": "fr:regime:noun",
-        "word": "régime",
+        "id": "fr:medicament:noun",
+        "word": "médicament",
         "pos": "noun",
-        "definition": "Alimentation équilibrée choisie pour sa santé.",
-        "example": "Mon médecin m'a recommandé un régime sans sel.",
-        "transcription": "/ʁe.ʒim/",
+        "definition": "Un produit pour guérir.",
+        "example": "Prenez ce médicament trois fois par jour.",
+        "transcription": "/me.di.ka.mɑ̃/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🥗"
+        "emoji": "💊"
       },
       "B1": {
         "id": "fr:pompe:noun",
@@ -211,15 +213,15 @@
         "emoji": "🚓"
       },
       "A2": {
-        "id": "fr:frontiere:noun",
-        "word": "frontière",
+        "id": "fr:climat:noun",
+        "word": "climat",
         "pos": "noun",
-        "definition": "Ligne séparant deux pays voisins.",
-        "example": "Nous avons traversé la frontière suisse ce matin.",
-        "transcription": "/fʁɔ̃.tjɛʁ/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🚧"
+        "definition": "Ensemble des conditions météo d'une région.",
+        "example": "Cette région possède un climat très doux.",
+        "transcription": "/kli.ma/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🌐"
       },
       "B1": {
         "id": "fr:artistique:adjective",
@@ -273,13 +275,16 @@
         "emoji": "🌍"
       },
       "A2": {
-        "id": "fr:malsain:adjective",
-        "word": "malsain",
+        "id": "fr:elegant:adjective",
+        "word": "élégant",
         "pos": "adjective",
-        "definition": "Pas bon pour la santé.",
-        "example": "Rester assis à un bureau toute la journée est malsain.",
-        "transcription": "/mal.sɛ̃/",
-        "emoji": "🍔"
+        "definition": "Qui a du goût dans ses vêtements.",
+        "example": "Cet homme porte un costume très élégant.",
+        "transcription": "/e.le.ɡɑ̃/",
+        "emoji": "✨",
+        "antonyms": [
+          "inélégant"
+        ]
       },
       "B1": {
         "id": "fr:symetrie:noun",
@@ -336,15 +341,13 @@
         "emoji": "🥻"
       },
       "A2": {
-        "id": "fr:chariot:noun",
-        "word": "chariot",
-        "pos": "noun",
-        "definition": "Grand panier à roues pour faire les courses.",
-        "example": "Je mets mes fruits frais dans le chariot.",
-        "transcription": "/ʃa.ʁjo/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🛒"
+        "id": "fr:spectaculaire:adjective",
+        "word": "spectaculaire",
+        "pos": "adjective",
+        "definition": "Qui est très beau.",
+        "example": "La fête est spectaculaire.",
+        "transcription": "/spɛktakylɛʁ/",
+        "emoji": "🎆"
       },
       "B1": {
         "id": "fr:frein:noun",
@@ -402,17 +405,15 @@
         "emoji": "🗓️"
       },
       "A2": {
-        "id": "fr:retard:noun",
-        "word": "retard",
-        "pos": "noun",
-        "definition": "Fait d'arriver après l'heure prévue.",
-        "example": "Le train a dix minutes de retard ce matin.",
-        "transcription": "/ʁə.taʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "⏰",
+        "id": "fr:courant:adjective",
+        "word": "courant",
+        "pos": "adjective",
+        "definition": "Qui se produit fréquemment.",
+        "example": "C'est un mot très courant dans la langue.",
+        "transcription": "/ku.ʁɑ̃/",
+        "emoji": "🔄",
         "antonyms": [
-          "avance"
+          "rare"
         ]
       },
       "B1": {
@@ -473,16 +474,15 @@
         "emoji": "🪞"
       },
       "A2": {
-        "id": "fr:ennuye:adjective",
-        "word": "ennuyé",
-        "pos": "adjective",
-        "definition": "Qui éprouve un sentiment de lassitude.",
-        "example": "L'élève ennuyé regarde par la fenêtre.",
-        "transcription": "/ɑ̃.nɥi.je/",
-        "emoji": "🥱",
-        "antonyms": [
-          "intéressé"
-        ]
+        "id": "fr:passeport:noun",
+        "word": "passeport",
+        "pos": "noun",
+        "definition": "Document officiel d'identité pour voyager à l'étranger.",
+        "example": "Présentez votre passeport au contrôle de la douane.",
+        "transcription": "/pas.pɔʁ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🛂"
       },
       "B1": {
         "id": "fr:coureur:noun",
@@ -538,15 +538,15 @@
         ]
       },
       "A2": {
-        "id": "fr:coup:noun",
-        "word": "coup",
+        "id": "fr:tribunal:noun",
+        "word": "tribunal",
         "pos": "noun",
-        "definition": "Une action rapide de la main.",
-        "example": "Il a donné un coup sur la table pour attirer l'attention.",
-        "transcription": "/ku/",
+        "definition": "Lieu où la justice est rendue.",
+        "example": "L'avocat présente sa défense au tribunal.",
+        "transcription": "/tʁi.by.nal/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "👊"
+        "emoji": "⚖️"
       },
       "B1": {
         "id": "fr:declin:noun",
@@ -610,15 +610,15 @@
         ]
       },
       "A2": {
-        "id": "fr:medicament:noun",
-        "word": "médicament",
+        "id": "fr:facture:noun",
+        "word": "facture",
         "pos": "noun",
-        "definition": "Un produit pour guérir.",
-        "example": "Prenez ce médicament trois fois par jour.",
-        "transcription": "/me.di.ka.mɑ̃/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "💊"
+        "definition": "Un document qui indique combien d'argent vous devez payer.",
+        "example": "Je paie ma facture d'électricité chaque mois.",
+        "transcription": "/faktyʁ/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🧾"
       },
       "B1": {
         "id": "fr:chercheur:noun",
@@ -683,15 +683,16 @@
         "emoji": "🏢"
       },
       "A2": {
-        "id": "fr:climat:noun",
-        "word": "climat",
-        "pos": "noun",
-        "definition": "Ensemble des conditions météo d'une région.",
-        "example": "Cette région possède un climat très doux.",
-        "transcription": "/kli.ma/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🌐"
+        "id": "fr:joli:adjective",
+        "word": "joli",
+        "pos": "adjective",
+        "definition": "Qui est agréable à regarder.",
+        "example": "Elle porte une jolie robe d'été.",
+        "transcription": "/ʒɔ.li/",
+        "emoji": "🌸",
+        "antonyms": [
+          "laid"
+        ]
       },
       "B1": {
         "id": "fr:region:noun",
@@ -755,16 +756,15 @@
         "emoji": "🗓️"
       },
       "A2": {
-        "id": "fr:elegant:adjective",
-        "word": "élégant",
-        "pos": "adjective",
-        "definition": "Qui a du goût dans ses vêtements.",
-        "example": "Cet homme porte un costume très élégant.",
-        "transcription": "/e.le.ɡɑ̃/",
-        "emoji": "✨",
-        "antonyms": [
-          "inélégant"
-        ]
+        "id": "fr:application:noun",
+        "word": "application",
+        "pos": "noun",
+        "definition": "Programme informatique pour smartphone.",
+        "example": "J'ai téléchargé une application utile.",
+        "transcription": "/a.pli.ka.sjɔ̃/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "📲"
       },
       "B1": {
         "id": "fr:verification:noun",
@@ -825,13 +825,15 @@
         "emoji": "🚇"
       },
       "A2": {
-        "id": "fr:spectaculaire:adjective",
-        "word": "spectaculaire",
-        "pos": "adjective",
-        "definition": "Qui est très beau.",
-        "example": "La fête est spectaculaire.",
-        "transcription": "/spɛktakylɛʁ/",
-        "emoji": "🎆"
+        "id": "fr:artiste:noun",
+        "word": "artiste",
+        "pos": "noun",
+        "definition": "Une personne qui crée des peintures ou des dessins.",
+        "example": "L'artiste peint un beau tableau.",
+        "transcription": "/aʁtist/",
+        "article": "l'",
+        "gender": "masculine",
+        "emoji": "🎨"
       },
       "B1": {
         "id": "fr:parametre:noun",
@@ -890,16 +892,15 @@
         ]
       },
       "A2": {
-        "id": "fr:courant:adjective",
-        "word": "courant",
-        "pos": "adjective",
-        "definition": "Qui se produit fréquemment.",
-        "example": "C'est un mot très courant dans la langue.",
-        "transcription": "/ku.ʁɑ̃/",
-        "emoji": "🔄",
-        "antonyms": [
-          "rare"
-        ]
+        "id": "fr:vol:noun",
+        "word": "vol",
+        "pos": "noun",
+        "definition": "Trajet effectué par un avion.",
+        "example": "Notre vol pour Rome décolle dans deux heures.",
+        "transcription": "/vɔl/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "✈️"
       },
       "B1": {
         "id": "fr:vide:noun",
@@ -966,15 +967,13 @@
         "emoji": "🥚"
       },
       "A2": {
-        "id": "fr:passeport:noun",
-        "word": "passeport",
-        "pos": "noun",
-        "definition": "Document officiel d'identité pour voyager à l'étranger.",
-        "example": "Présentez votre passeport au contrôle de la douane.",
-        "transcription": "/pas.pɔʁ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🛂"
+        "id": "fr:futur:adjective",
+        "word": "futur",
+        "pos": "adjective",
+        "definition": "Pas encore produit ; relatif à un moment ultérieur.",
+        "example": "Quels sont vos futurs projets pour votre carrière ?",
+        "transcription": "/fy.tyʁ/",
+        "emoji": "🔮"
       },
       "B1": {
         "id": "fr:etude:noun",
@@ -1036,15 +1035,16 @@
         "emoji": "🍗"
       },
       "A2": {
-        "id": "fr:tribunal:noun",
-        "word": "tribunal",
-        "pos": "noun",
-        "definition": "Lieu où la justice est rendue.",
-        "example": "L'avocat présente sa défense au tribunal.",
-        "transcription": "/tʁi.by.nal/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "⚖️"
+        "id": "fr:excite:adjective",
+        "word": "excité",
+        "pos": "adjective",
+        "definition": "Qui ressent un grand enthousiasme.",
+        "example": "Les enfants sont très excités avant la fête.",
+        "transcription": "/ɛk.si.te/",
+        "emoji": "🤩",
+        "antonyms": [
+          "calme"
+        ]
       },
       "B1": {
         "id": "fr:exterieur:adjective",
@@ -1101,15 +1101,16 @@
         "emoji": "🚶"
       },
       "A2": {
-        "id": "fr:facture:noun",
-        "word": "facture",
-        "pos": "noun",
-        "definition": "Un document qui indique combien d'argent vous devez payer.",
-        "example": "Je paie ma facture d'électricité chaque mois.",
-        "transcription": "/faktyʁ/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🧾"
+        "id": "fr:silencieux:adjective",
+        "word": "silencieux",
+        "pos": "adjective",
+        "definition": "Qui ne fait aucun bruit.",
+        "example": "La bibliothèque est un lieu très silencieux.",
+        "transcription": "/si.lɑ̃.sjø/",
+        "emoji": "🤫",
+        "antonyms": [
+          "bruyant"
+        ]
       },
       "B1": {
         "id": "fr:dilemme:noun",
@@ -1168,16 +1169,12 @@
         "emoji": "🇸🇪"
       },
       "A2": {
-        "id": "fr:effraye:adjective",
-        "word": "effrayé",
+        "id": "fr:regulier:adjective",
+        "word": "régulier",
         "pos": "adjective",
-        "definition": "Qui éprouve de la peur.",
-        "example": "Le petit enfant est effrayé par le grand chien.",
-        "transcription": "/e.fʁɛ.je/",
-        "emoji": "😨",
-        "antonyms": [
-          "rassuré"
-        ]
+        "definition": "Se produisant à des moments ou intervalles fixes.",
+        "example": "Son rythme de sommeil est régulier.",
+        "emoji": "🔁"
       },
       "B1": {
         "id": "fr:echange:noun",
@@ -1237,15 +1234,15 @@
         "emoji": "🐭"
       },
       "A2": {
-        "id": "fr:application:noun",
-        "word": "application",
+        "id": "fr:communaute:noun",
+        "word": "communauté",
         "pos": "noun",
-        "definition": "Programme informatique pour smartphone.",
-        "example": "J'ai téléchargé une application utile.",
-        "transcription": "/a.pli.ka.sjɔ̃/",
-        "article": "l'",
+        "definition": "Un groupe de personnes qui vivent dans la même zone ou partagent des intérêts.",
+        "example": "Elle est active dans sa communauté locale.",
+        "transcription": "/kɔmynote/",
+        "article": "la",
         "gender": "feminine",
-        "emoji": "📲"
+        "emoji": "👥"
       },
       "B1": {
         "id": "fr:savoir-faire:noun",
@@ -1308,15 +1305,15 @@
         "emoji": "🗓️"
       },
       "A2": {
-        "id": "fr:artiste:noun",
-        "word": "artiste",
+        "id": "fr:internet:noun",
+        "word": "internet",
         "pos": "noun",
-        "definition": "Une personne qui crée des peintures ou des dessins.",
-        "example": "L'artiste peint un beau tableau.",
-        "transcription": "/aʁtist/",
+        "definition": "Un grand réseau d'ordinateurs.",
+        "example": "Je cherche l'information sur internet.",
+        "transcription": "/ɛ̃.tɛʁ.nɛt/",
         "article": "l'",
         "gender": "masculine",
-        "emoji": "🎨"
+        "emoji": "🌐"
       },
       "B1": {
         "id": "fr:sermon:noun",
@@ -1373,15 +1370,13 @@
         "emoji": "🛣️"
       },
       "A2": {
-        "id": "fr:vol:noun",
-        "word": "vol",
-        "pos": "noun",
-        "definition": "Trajet effectué par un avion.",
-        "example": "Notre vol pour Rome décolle dans deux heures.",
-        "transcription": "/vɔl/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "✈️"
+        "id": "fr:blond:adjective",
+        "word": "blond",
+        "pos": "adjective",
+        "definition": "Qui a des cheveux d'un jaune pâle.",
+        "example": "Elle a de longs cheveux blonds et des yeux bleus.",
+        "transcription": "/blɔ̃/",
+        "emoji": "👱"
       },
       "B1": {
         "id": "fr:mission:noun",
@@ -1438,16 +1433,15 @@
         "emoji": "🚉"
       },
       "A2": {
-        "id": "fr:nerveux:adjective",
-        "word": "nerveux",
-        "pos": "adjective",
-        "definition": "Qui est agité ou tendu.",
-        "example": "Il est un peu nerveux avant son examen oral.",
-        "transcription": "/nɛʁ.vø/",
-        "emoji": "😬",
-        "antonyms": [
-          "calme"
-        ]
+        "id": "fr:moustache:noun",
+        "word": "moustache",
+        "pos": "noun",
+        "definition": "Poils poussant au-dessus de la lèvre supérieure.",
+        "example": "Il a une moustache noire très élégante.",
+        "transcription": "/mus.taʃ/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "👨"
       },
       "B1": {
         "id": "fr:trace:noun",
@@ -1504,16 +1498,13 @@
         "emoji": "🧻"
       },
       "A2": {
-        "id": "fr:excite:adjective",
-        "word": "excité",
-        "pos": "adjective",
-        "definition": "Qui ressent un grand enthousiasme.",
-        "example": "Les enfants sont très excités avant la fête.",
-        "transcription": "/ɛk.si.te/",
-        "emoji": "🤩",
-        "antonyms": [
-          "calme"
-        ]
+        "id": "fr:ensuite:adverb",
+        "word": "ensuite",
+        "pos": "adverb",
+        "definition": "Puis, après cela dans un ordre.",
+        "example": "Ensuite, nous avons visité le musée d'art.",
+        "transcription": "/ɑ̃.sɥit/",
+        "emoji": "⏩"
       },
       "B1": {
         "id": "fr:crise:noun",
@@ -1581,16 +1572,13 @@
         "emoji": "⏱️"
       },
       "A2": {
-        "id": "fr:silencieux:adjective",
-        "word": "silencieux",
+        "id": "fr:pret:adjective",
+        "word": "prêt",
         "pos": "adjective",
-        "definition": "Qui ne fait aucun bruit.",
-        "example": "La bibliothèque est un lieu très silencieux.",
-        "transcription": "/si.lɑ̃.sjø/",
-        "emoji": "🤫",
-        "antonyms": [
-          "bruyant"
-        ]
+        "definition": "Qui est entièrement préparé.",
+        "example": "Êtes-vous prêt pour le grand départ ?",
+        "transcription": "/pʁɛ/",
+        "emoji": "✅"
       },
       "B1": {
         "id": "fr:constitution:noun",
@@ -1648,12 +1636,13 @@
         "emoji": "🧂"
       },
       "A2": {
-        "id": "fr:regulier:adjective",
-        "word": "régulier",
+        "id": "fr:sociable:adjective",
+        "word": "sociable",
         "pos": "adjective",
-        "definition": "Se produisant à des moments ou intervalles fixes.",
-        "example": "Son rythme de sommeil est régulier.",
-        "emoji": "🔁"
+        "definition": "Aimant passer du temps avec d'autres personnes.",
+        "example": "Elle est très sociable et connaît tout le monde.",
+        "transcription": "/sɔ.sjabl/",
+        "emoji": "🗣️"
       },
       "B1": {
         "id": "fr:spacieux:adjective",
@@ -1708,15 +1697,15 @@
         "emoji": "🇳🇴"
       },
       "A2": {
-        "id": "fr:communaute:noun",
-        "word": "communauté",
+        "id": "fr:message:noun",
+        "word": "message",
         "pos": "noun",
-        "definition": "Un groupe de personnes qui vivent dans la même zone ou partagent des intérêts.",
-        "example": "Elle est active dans sa communauté locale.",
-        "transcription": "/kɔmynote/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "👥"
+        "definition": "Un mot que l'on envoie.",
+        "example": "J'ai reçu un message de mon collègue.",
+        "transcription": "/mɛ.saʒ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "💬"
       },
       "B1": {
         "id": "fr:comptable:noun",
@@ -1772,15 +1761,15 @@
         "emoji": "🐟"
       },
       "A2": {
-        "id": "fr:internet:noun",
-        "word": "internet",
+        "id": "fr:cote:noun",
+        "word": "côte",
         "pos": "noun",
-        "definition": "Un grand réseau d'ordinateurs.",
-        "example": "Je cherche l'information sur internet.",
-        "transcription": "/ɛ̃.tɛʁ.nɛt/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "🌐"
+        "definition": "Bord de terre qui longe la mer.",
+        "example": "Nous marchons le long de la côte méditerranéenne.",
+        "transcription": "/kot/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🏖️"
       },
       "B1": {
         "id": "fr:pacifique:adjective",
@@ -1836,13 +1825,13 @@
         ]
       },
       "A2": {
-        "id": "fr:blond:adjective",
-        "word": "blond",
+        "id": "fr:responsable:adjective",
+        "word": "responsable",
         "pos": "adjective",
-        "definition": "Qui a des cheveux d'un jaune pâle.",
-        "example": "Elle a de longs cheveux blonds et des yeux bleus.",
-        "transcription": "/blɔ̃/",
-        "emoji": "👱"
+        "definition": "Ayant le devoir de s'occuper de quelque chose ; fiable.",
+        "example": "Il est responsable de l'ensemble du budget marketing.",
+        "transcription": "/ʁɛs.pɔ̃.sabl/",
+        "emoji": "🛡️"
       },
       "B1": {
         "id": "fr:empreinte:noun",
@@ -1888,26 +1877,26 @@
     },
     "2027-10-29": {
       "A1": {
-        "id": "fr:coiffeur:noun",
-        "word": "coiffeur",
+        "id": "fr:mot:noun",
+        "word": "mot",
         "pos": "noun",
-        "definition": "Personne qui coupe les cheveux.",
-        "example": "Je vais chez le coiffeur pour me faire couper les cheveux.",
-        "transcription": "/kwa.fœʁ/",
+        "definition": "Unité de la langue parlée ou écrite.",
+        "example": "J'apprends cinq nouveaux mots aujourd'hui.",
+        "transcription": "/mo/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "💇"
+        "emoji": "💬"
       },
       "A2": {
-        "id": "fr:moustache:noun",
-        "word": "moustache",
+        "id": "fr:plombier:noun",
+        "word": "plombier",
         "pos": "noun",
-        "definition": "Poils poussant au-dessus de la lèvre supérieure.",
-        "example": "Il a une moustache noire très élégante.",
-        "transcription": "/mus.taʃ/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "👨"
+        "definition": "Artisan chargé de monter et réparer les canalisations d'eau et sanitaires.",
+        "example": "Nous avons appelé un plombier pour réparer rapidement la fuite d'eau.",
+        "transcription": "/plɔ̃.bje/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🪠"
       },
       "B1": {
         "id": "fr:dimension:noun",
@@ -1967,13 +1956,15 @@
         "emoji": "🛤️"
       },
       "A2": {
-        "id": "fr:ensuite:adverb",
-        "word": "ensuite",
-        "pos": "adverb",
-        "definition": "Puis, après cela dans un ordre.",
-        "example": "Ensuite, nous avons visité le musée d'art.",
-        "transcription": "/ɑ̃.sɥit/",
-        "emoji": "⏩"
+        "id": "fr:energie:noun",
+        "word": "énergie",
+        "pos": "noun",
+        "definition": "Force servant à produire de la chaleur et électricité.",
+        "example": "Le soleil fournit une énergie propre.",
+        "transcription": "/e.nɛʁ.ʒi/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "⚡"
       },
       "B1": {
         "id": "fr:distrait:adjective",
@@ -2033,13 +2024,13 @@
         "emoji": "🍽️"
       },
       "A2": {
-        "id": "fr:pret:adjective",
-        "word": "prêt",
+        "id": "fr:typique:adjective",
+        "word": "typique",
         "pos": "adjective",
-        "definition": "Qui est entièrement préparé.",
-        "example": "Êtes-vous prêt pour le grand départ ?",
-        "transcription": "/pʁɛ/",
-        "emoji": "✅"
+        "definition": "Ayant les qualités habituelles d'un type de personne ou de chose.",
+        "example": "C'est un problème typique dans les grandes organisations.",
+        "transcription": "/ti.pik/",
+        "emoji": "🔄"
       },
       "B1": {
         "id": "fr:evasion:noun",

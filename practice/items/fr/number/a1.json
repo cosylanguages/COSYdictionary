@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A1",
-  "count": 877,
+  "count": 879,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -923,7 +923,7 @@
         "text": "amour",
         "emoji": "❤️",
         "transcription": "/a.muʁ/",
-        "definition": "Un sentiment fort pour quelqu’un."
+        "definition": "Ce qu’on ressent pour une personne très chère."
       },
       "options": [
         {
@@ -944,7 +944,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« amour » has a singular and a plural: « amours ». Example: L'amour de la famille est précieux.",
+      "explain": "« amour » has a singular and a plural: « amours ». Example: Il y a beaucoup d’amour dans cette famille.",
       "source": {
         "entry": "fr:amour:noun",
         "repo": "COSYdictionary",
@@ -954,8 +954,8 @@
         "entry": "vocabulary/fr/index.html?word=amour"
       },
       "tags": [
-        "Vocabulaire général",
-        "Objets courants"
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -18167,6 +18167,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:humeur:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "humeur",
+        "emoji": "🎭",
+        "transcription": "/y.mœʁ/",
+        "definition": "La façon dont on se sent aujourd’hui."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« humeur » has a singular and a plural: « humeurs ». Example: Elle est de bonne humeur.",
+      "source": {
+        "entry": "fr:humeur:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=humeur"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:idee:noun#number",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -35145,6 +35193,53 @@
       "tags": [
         "Temps & Calendrier",
         "Jours, mois et saisons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:sentiment:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sentiment",
+        "transcription": "/sɑ̃.ti.mɑ̃/",
+        "definition": "Ce que l’on ressent dans le cœur."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sentiment » has a singular and a plural: « sentiments ». Example: La joie est un sentiment agréable.",
+      "source": {
+        "entry": "fr:sentiment:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=sentiment"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
       ]
     },
     {

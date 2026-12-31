@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A2",
-  "count": 1016,
+  "count": 1015,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -13942,54 +13942,6 @@
       "tags": [
         "housing",
         "appliances"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:gefuehl:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "Gefühl",
-        "emoji": "💗",
-        "transcription": "/ɡəˈfyːl/",
-        "definition": "Ein innerer Zustand wie Freude oder Angst."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« Gefühl » has a singular and a plural: « Gefühle ». Example: Das Gefühl ist schwer zu beschreiben.",
-      "source": {
-        "entry": "de:gefuehl:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Gef%C3%BChl"
-      },
-      "tags": [
-        "emotions",
-        "general"
       ]
     },
     {

@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.indefinite",
   "level": "A2",
-  "count": 704,
+  "count": 702,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -13130,46 +13130,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:humeur:noun#article:indefinite",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.article.indefinite",
-      "format": "choice",
-      "prompt": "Choose the indefinite article.",
-      "stimulus": {
-        "text": "___ humeur",
-        "emoji": "🎭",
-        "transcription": "/y.mœʁ/",
-        "definition": "Disposition affective d'une personne à un moment."
-      },
-      "options": [
-        {
-          "value": "un",
-          "label": "un"
-        },
-        {
-          "value": "une",
-          "label": "une"
-        }
-      ],
-      "answer": "une",
-      "explain": "« humeur » is feminine, so « une humeur ». Example: Il est de bonne humeur ce matin.",
-      "source": {
-        "entry": "fr:humeur:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=humeur"
-      },
-      "tags": [
-        "Émotions & Sentiments",
-        "Général"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "fr:hymne:noun#article:indefinite",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -23246,45 +23206,6 @@
       },
       "tags": [
         "Santé & Corps",
-        "Général"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:sentiment:noun#article:indefinite",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.article.indefinite",
-      "format": "choice",
-      "prompt": "Choose the indefinite article.",
-      "stimulus": {
-        "text": "___ sentiment",
-        "transcription": "/sɑ̃.ti.mɑ̃/",
-        "definition": "Ce qu'une personne ressent dans son cœur."
-      },
-      "options": [
-        {
-          "value": "un",
-          "label": "un"
-        },
-        {
-          "value": "une",
-          "label": "une"
-        }
-      ],
-      "answer": "un",
-      "explain": "« sentiment » is masculine, so « un sentiment ». Example: Elle a un sentiment de joie.",
-      "source": {
-        "entry": "fr:sentiment:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=sentiment"
-      },
-      "tags": [
-        "Émotions & Sentiments",
         "Général"
       ]
     },

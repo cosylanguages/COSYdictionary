@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 681,
+  "count": 682,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1073,7 +1073,7 @@
         "text": "amore",
         "emoji": "❤️",
         "transcription": "/aˈmoː.re/",
-        "definition": "Forte sentimento di affetto profondo verso qualcuno."
+        "definition": "Quello che provi per una persona molto cara."
       },
       "options": [
         {
@@ -1094,7 +1094,7 @@
         }
       ],
       "answer": "both",
-      "explain": "« amore » has a singular and a plural: « amori ». Example: L'amore per la famiglia è il valore più importante.",
+      "explain": "« amore » has a singular and a plural: « amori ». Example: In questa famiglia c’è tanto amore.",
       "source": {
         "entry": "it:amore:noun",
         "repo": "COSYdictionary",
@@ -1104,8 +1104,8 @@
         "entry": "vocabulary/it/index.html?word=amore"
       },
       "tags": [
-        "general",
-        "common_things"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -30929,6 +30929,54 @@
       "tags": [
         "work",
         "professions_jobs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:umore:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "umore",
+        "emoji": "🎭",
+        "transcription": "/uˈmoː.re/",
+        "definition": "Come ti senti oggi."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« umore » has a singular and a plural: « umori ». Example: Oggi è di buon umore.",
+      "source": {
+        "entry": "it:umore:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=umore"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {

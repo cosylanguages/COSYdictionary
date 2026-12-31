@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.definite",
   "level": "A1",
-  "count": 702,
+  "count": 703,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -22666,6 +22666,45 @@
       "tags": [
         "Temps & Calendrier",
         "Jours, mois et saisons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:sentiment:noun#article:definite",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.definite",
+      "format": "choice",
+      "prompt": "Choose the definite article.",
+      "stimulus": {
+        "text": "___ sentiment",
+        "transcription": "/sɑ̃.ti.mɑ̃/",
+        "definition": "Ce que l’on ressent dans le cœur."
+      },
+      "options": [
+        {
+          "value": "le",
+          "label": "le"
+        },
+        {
+          "value": "la",
+          "label": "la"
+        }
+      ],
+      "answer": "le",
+      "explain": "« sentiment » is masculine, so « le sentiment ». Example: La joie est un sentiment agréable.",
+      "source": {
+        "entry": "fr:sentiment:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=sentiment"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
       ]
     },
     {

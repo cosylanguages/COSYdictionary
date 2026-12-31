@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A2",
-  "count": 1002,
+  "count": 1001,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -13126,52 +13126,6 @@
       "tags": [
         "housing",
         "appliances"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:gefuehl:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "Gefühl",
-        "emoji": "💗",
-        "transcription": "/ɡəˈfyːl/",
-        "definition": "Ein innerer Zustand wie Freude oder Angst.",
-        "example": "Das Gefühl ist schwer zu beschreiben."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "neuter",
-          "label": "Neuter"
-        }
-      ],
-      "answer": "neuter",
-      "explain": "« Gefühl » is neuter. Example: Das Gefühl ist schwer zu beschreiben.",
-      "source": {
-        "entry": "de:gefuehl:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=Gef%C3%BChl",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
-      },
-      "tags": [
-        "emotions",
-        "general"
       ]
     },
     {

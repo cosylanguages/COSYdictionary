@@ -38,17 +38,16 @@
         "emoji": "👥"
       },
       "B2": {
-        "id": "el:exaerismos:noun",
-        "word": "εξαερισμός",
+        "id": "el:synechisi:noun",
+        "word": "συνέχιση",
         "pos": "noun",
-        "definition": "Κυκλοφορία του αέρα σε κλειστό χώρο.",
-        "example": "Ο εξαερισμός του υπογείου είναι ανεπαρκής.",
-        "transcription": "exaerismós",
-        "article": "ο",
-        "gender": "masculine",
+        "definition": "Η εξακολούθηση μιας δραστηριότητας.",
+        "example": "Αποφασίστηκε η συνέχιση των συνομιλιών.",
+        "transcription": "synechisi",
+        "article": "η",
+        "gender": "feminine",
         "derivatives": [
-          "εξαερίζω (verb)",
-          "εξαεριστικός (adjective)"
+          "συνεχίζω (verb)"
         ]
       },
       "C1": {
@@ -123,16 +122,17 @@
         ]
       },
       "B2": {
-        "id": "el:synechisi:noun",
-        "word": "συνέχιση",
+        "id": "el:oikeiotita:noun",
+        "word": "οικειότητα",
         "pos": "noun",
-        "definition": "Η εξακολούθηση μιας δραστηριότητας.",
-        "example": "Αποφασίστηκε η συνέχιση των συνομιλιών.",
-        "transcription": "synechisi",
+        "definition": "Η βαθιά συναισθηματική σύνδεση και αμοιβαία εμπιστοσύνη.",
+        "example": "Η αληθινή οικειότητα χτίζεται με τον χρόνο και την αμοιβαία κατανόηση.",
+        "transcription": "oikeiótita",
         "article": "η",
         "gender": "feminine",
         "derivatives": [
-          "συνεχίζω (verb)"
+          "οικείος (adjective)",
+          "οικεία (adverb)"
         ]
       },
       "C1": {
@@ -193,17 +193,16 @@
         "emoji": "🍢"
       },
       "B2": {
-        "id": "el:oikeiotita:noun",
-        "word": "οικειότητα",
+        "id": "el:apokryptografisi:noun",
+        "word": "αποκρυπτογράφηση",
         "pos": "noun",
-        "definition": "Η βαθιά συναισθηματική σύνδεση και αμοιβαία εμπιστοσύνη.",
-        "example": "Η αληθινή οικειότητα χτίζεται με τον χρόνο και την αμοιβαία κατανόηση.",
-        "transcription": "oikeiótita",
+        "definition": "Διαδικασία αποκατάστασης κρυπτογραφημένου κειμένου.",
+        "example": "Η αποκρυπτογράφηση του μηνύματος ήταν δύσκολη.",
+        "transcription": "apokryptográfisi",
         "article": "η",
         "gender": "feminine",
-        "derivatives": [
-          "οικείος (adjective)",
-          "οικεία (adverb)"
+        "antonyms": [
+          "κρυπτογράφηση"
         ]
       },
       "C1": {
@@ -267,16 +266,18 @@
         "emoji": "🏦"
       },
       "B2": {
-        "id": "el:apokryptografisi:noun",
-        "word": "αποκρυπτογράφηση",
+        "id": "el:ofelos:noun",
+        "word": "όφελος",
         "pos": "noun",
-        "definition": "Διαδικασία αποκατάστασης κρυπτογραφημένου κειμένου.",
-        "example": "Η αποκρυπτογράφηση του μηνύματος ήταν δύσκολη.",
-        "transcription": "apokryptográfisi",
-        "article": "η",
-        "gender": "feminine",
-        "antonyms": [
-          "κρυπτογράφηση"
+        "definition": "Το θετικό αποτέλεσμα μιας πράξης.",
+        "example": "Το όφελος της άσκησης είναι μεγάλο.",
+        "transcription": "ófelos",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "➕",
+        "derivatives": [
+          "ωφελώ (verb)",
+          "ωφέλιμος (adjective)"
         ]
       },
       "C1": {
@@ -336,18 +337,18 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "el:ofelos:noun",
-        "word": "όφελος",
+        "id": "el:paragontas:noun",
+        "word": "παράγοντας",
         "pos": "noun",
-        "definition": "Το θετικό αποτέλεσμα μιας πράξης.",
-        "example": "Το όφελος της άσκησης είναι μεγάλο.",
-        "transcription": "ófelos",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "➕",
+        "definition": "Ένα στοιχείο που επηρεάζει ένα αποτέλεσμα.",
+        "example": "Ο καιρός είναι σημαντικός παράγοντας για το ταξίδι.",
+        "transcription": "parágontas",
+        "article": "ο",
+        "gender": "masculine",
+        "emoji": "🔧",
         "derivatives": [
-          "ωφελώ (verb)",
-          "ωφέλιμος (adjective)"
+          "παράγω (verb)",
+          "παραγωγή (noun)"
         ]
       },
       "C1": {
@@ -382,15 +383,15 @@
     },
     "2027-10-06": {
       "A1": {
-        "id": "el:chobi:noun",
-        "word": "χόμπι",
+        "id": "el:kommotis:noun",
+        "word": "κομμωτής",
         "pos": "noun",
-        "definition": "Κάτι που κάνουμε για ευχαρίστηση.",
-        "example": "Το χόμπι μου είναι η φωτογραφία.",
-        "transcription": "chómpi",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "🎨"
+        "definition": "επαγγελματίας που κουρεύει, χτενίζει και περιποιείται τα μαλλιά",
+        "example": "Ο κομμωτής έκοψε τα μαλλιά μου όμορφα και προσεκτικά στο κομμωτήριο.",
+        "transcription": "kommotís",
+        "article": "ο",
+        "gender": "masculine",
+        "emoji": "💇"
       },
       "A2": {
         "id": "el:afixi:noun",
@@ -414,18 +415,16 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "el:paragontas:noun",
-        "word": "παράγοντας",
+        "id": "el:paralogismos:noun",
+        "word": "παραλογισμός",
         "pos": "noun",
-        "definition": "Ένα στοιχείο που επηρεάζει ένα αποτέλεσμα.",
-        "example": "Ο καιρός είναι σημαντικός παράγοντας για το ταξίδι.",
-        "transcription": "parágontas",
+        "definition": "Συλλογισμός που δεν ακολουθεί τη λογική.",
+        "example": "Ο παραλογισμός της πρότασης ήταν φανερός.",
+        "transcription": "paralogismós",
         "article": "ο",
         "gender": "masculine",
-        "emoji": "🔧",
-        "derivatives": [
-          "παράγω (verb)",
-          "παραγωγή (noun)"
+        "antonyms": [
+          "λογική"
         ]
       },
       "C1": {
@@ -493,16 +492,19 @@
         "emoji": "🗳️"
       },
       "B2": {
-        "id": "el:paralogismos:noun",
-        "word": "παραλογισμός",
+        "id": "el:analysi:noun",
+        "word": "ανάλυση",
         "pos": "noun",
-        "definition": "Συλλογισμός που δεν ακολουθεί τη λογική.",
-        "example": "Ο παραλογισμός της πρότασης ήταν φανερός.",
-        "transcription": "paralogismós",
-        "article": "ο",
-        "gender": "masculine",
-        "antonyms": [
-          "λογική"
+        "definition": "Η εξέταση ενός θέματος σε βάθος.",
+        "example": "Η ανάλυση των δεδομένων έδωσε απαντήσεις.",
+        "transcription": "análysi",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "🔍",
+        "derivatives": [
+          "αναλύω (verb)",
+          "αναλυτικός (adjective)",
+          "αναλυτής (noun)"
         ]
       },
       "C1": {
@@ -565,19 +567,16 @@
         "emoji": "⚠️"
       },
       "B2": {
-        "id": "el:analysi:noun",
-        "word": "ανάλυση",
+        "id": "el:epiteugma:noun",
+        "word": "επίτευγμα",
         "pos": "noun",
-        "definition": "Η εξέταση ενός θέματος σε βάθος.",
-        "example": "Η ανάλυση των δεδομένων έδωσε απαντήσεις.",
-        "transcription": "análysi",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🔍",
+        "definition": "Κάτι δύσκολο που πετυχαίνει κάποιος.",
+        "example": "Η νίκη ήταν μεγάλο επίτευγμα.",
+        "transcription": "epíteugma",
+        "gender": "neuter",
+        "emoji": "🏆",
         "derivatives": [
-          "αναλύω (verb)",
-          "αναλυτικός (adjective)",
-          "αναλυτής (noun)"
+          "επιτυγχάνω (verb)"
         ]
       },
       "C1": {
@@ -610,15 +609,15 @@
     },
     "2027-10-09": {
       "A1": {
-        "id": "el:xenodocheio:noun",
-        "word": "ξενοδοχείο",
+        "id": "el:chobi:noun",
+        "word": "χόμπι",
         "pos": "noun",
-        "definition": "κατάλυμα διαμονής ταξιδιωτών",
-        "example": "Το ξενοδοχείο είναι κοντά στη θάλασσα.",
-        "transcription": "xenodocheío",
+        "definition": "Κάτι που κάνουμε για ευχαρίστηση.",
+        "example": "Το χόμπι μου είναι η φωτογραφία.",
+        "transcription": "chómpi",
         "article": "το",
         "gender": "neuter",
-        "emoji": "🏨"
+        "emoji": "🎨"
       },
       "A2": {
         "id": "el:mathima:noun",
@@ -642,16 +641,16 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "el:epiteugma:noun",
-        "word": "επίτευγμα",
+        "id": "el:anadiorganosi:noun",
+        "word": "αναδιοργάνωση",
         "pos": "noun",
-        "definition": "Κάτι δύσκολο που πετυχαίνει κάποιος.",
-        "example": "Η νίκη ήταν μεγάλο επίτευγμα.",
-        "transcription": "epíteugma",
-        "gender": "neuter",
-        "emoji": "🏆",
+        "definition": "Η εκ νέου οργάνωση μιας δομής.",
+        "example": "Αποφασίστηκε η αναδιοργάνωση των υπηρεσιών.",
+        "transcription": "anadiorganosi",
+        "article": "η",
+        "gender": "feminine",
         "derivatives": [
-          "επιτυγχάνω (verb)"
+          "αναδιοργανώνω (verb)"
         ]
       },
       "C1": {
@@ -684,15 +683,15 @@
     },
     "2027-10-10": {
       "A1": {
-        "id": "el:ekklisia:noun",
-        "word": "εκκλησία",
+        "id": "el:xenodocheio:noun",
+        "word": "ξενοδοχείο",
         "pos": "noun",
-        "definition": "ναός θρησκευτικής λατρείας",
-        "example": "Η εκκλησία είναι στο κέντρο του χωριού.",
-        "transcription": "ekklisía",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "⛪"
+        "definition": "κατάλυμα διαμονής ταξιδιωτών",
+        "example": "Το ξενοδοχείο είναι κοντά στη θάλασσα.",
+        "transcription": "xenodocheío",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "🏨"
       },
       "A2": {
         "id": "el:kryoma:noun",
@@ -716,16 +715,18 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "el:anadiorganosi:noun",
-        "word": "αναδιοργάνωση",
+        "id": "el:theoria:noun",
+        "word": "θεωρία",
         "pos": "noun",
-        "definition": "Η εκ νέου οργάνωση μιας δομής.",
-        "example": "Αποφασίστηκε η αναδιοργάνωση των υπηρεσιών.",
-        "transcription": "anadiorganosi",
+        "definition": "Ένα σύνολο ιδεών που εξηγεί ένα φαινόμενο.",
+        "example": "Η θεωρία της εξέλιξης είναι γνωστή.",
+        "transcription": "theoría",
         "article": "η",
         "gender": "feminine",
+        "emoji": "💡",
         "derivatives": [
-          "αναδιοργανώνω (verb)"
+          "θεωρώ (verb)",
+          "θεωρητικός (adjective)"
         ]
       },
       "C1": {
@@ -752,15 +753,15 @@
     },
     "2027-10-11": {
       "A1": {
-        "id": "el:fthinoporo:noun",
-        "word": "φθινόπωρο",
+        "id": "el:ekklisia:noun",
+        "word": "εκκλησία",
         "pos": "noun",
-        "definition": "η εποχή μετά το καλοκαίρι και πριν τον χειμώνα",
-        "example": "Το φθινόπωρο πέφτουν τα φύλλα.",
-        "transcription": "fthinóporo",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "🍂"
+        "definition": "ναός θρησκευτικής λατρείας",
+        "example": "Η εκκλησία είναι στο κέντρο του χωριού.",
+        "transcription": "ekklisía",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "⛪"
       },
       "A2": {
         "id": "el:panikos:noun",
@@ -784,18 +785,26 @@
         "gender": "neuter"
       },
       "B2": {
-        "id": "el:theoria:noun",
-        "word": "θεωρία",
+        "id": "el:logiki:noun",
+        "word": "λογική",
         "pos": "noun",
-        "definition": "Ένα σύνολο ιδεών που εξηγεί ένα φαινόμενο.",
-        "example": "Η θεωρία της εξέλιξης είναι γνωστή.",
-        "transcription": "theoría",
+        "definition": "η επιστήμη και η μελέτη των κανόνων του ορθού συλλογισμού",
+        "example": "Η τυπική λογική μας βοηθά να εντοπίζουμε τα σφάλματα σε ένα επιχειρηματολόγημα.",
+        "transcription": "logikí",
         "article": "η",
         "gender": "feminine",
-        "emoji": "💡",
+        "emoji": "🧠",
+        "antonyms": [
+          "παραλογισμός"
+        ],
+        "synonyms": [
+          "ορθολογισμός",
+          "συλλογισμός"
+        ],
         "derivatives": [
-          "θεωρώ (verb)",
-          "θεωρητικός (adjective)"
+          "λογικός (adjective)",
+          "λογικά (adverb)",
+          "λόγος (noun)"
         ]
       },
       "C1": {
@@ -825,15 +834,15 @@
     },
     "2027-10-12": {
       "A1": {
-        "id": "el:timi:noun",
-        "word": "τιμή",
+        "id": "el:fthinoporo:noun",
+        "word": "φθινόπωρο",
         "pos": "noun",
-        "definition": "χρηματικό ποσό για ένα προϊόν",
-        "example": "Η τιμή είναι πολύ χαμηλή.",
-        "transcription": "timí",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🏷️"
+        "definition": "η εποχή μετά το καλοκαίρι και πριν τον χειμώνα",
+        "example": "Το φθινόπωρο πέφτουν τα φύλλα.",
+        "transcription": "fthinóporo",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "🍂"
       },
       "A2": {
         "id": "el:omichli:noun",
@@ -858,26 +867,18 @@
         "emoji": "🎯"
       },
       "B2": {
-        "id": "el:logiki:noun",
-        "word": "λογική",
+        "id": "el:vouli:noun",
+        "word": "βουλή",
         "pos": "noun",
-        "definition": "η επιστήμη και η μελέτη των κανόνων του ορθού συλλογισμού",
-        "example": "Η τυπική λογική μας βοηθά να εντοπίζουμε τα σφάλματα σε ένα επιχειρηματολόγημα.",
-        "transcription": "logikí",
+        "definition": "Το σώμα που ψηφίζει τους νόμους.",
+        "example": "Η βουλή ψήφισε τον νέο νόμο.",
+        "transcription": "voulí",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🧠",
-        "antonyms": [
-          "παραλογισμός"
-        ],
-        "synonyms": [
-          "ορθολογισμός",
-          "συλλογισμός"
-        ],
+        "emoji": "🏛️",
         "derivatives": [
-          "λογικός (adjective)",
-          "λογικά (adverb)",
-          "λόγος (noun)"
+          "βουλευτής (noun)",
+          "βουλευτικός (adjective)"
         ]
       },
       "C1": {
@@ -904,15 +905,15 @@
     },
     "2027-10-13": {
       "A1": {
-        "id": "el:ergasia:noun",
-        "word": "εργασία",
+        "id": "el:timi:noun",
+        "word": "τιμή",
         "pos": "noun",
-        "definition": "επαγγελματική απασχόληση",
-        "example": "Η εργασία μου είναι ενδιαφέρουσα.",
-        "transcription": "ergasía",
+        "definition": "χρηματικό ποσό για ένα προϊόν",
+        "example": "Η τιμή είναι πολύ χαμηλή.",
+        "transcription": "timí",
         "article": "η",
         "gender": "feminine",
-        "emoji": "💼"
+        "emoji": "🏷️"
       },
       "A2": {
         "id": "el:aidia:noun",
@@ -942,18 +943,16 @@
         ]
       },
       "B2": {
-        "id": "el:vouli:noun",
-        "word": "βουλή",
+        "id": "el:aposyndesi:noun",
+        "word": "αποσύνδεση",
         "pos": "noun",
-        "definition": "Το σώμα που ψηφίζει τους νόμους.",
-        "example": "Η βουλή ψήφισε τον νέο νόμο.",
-        "transcription": "voulí",
+        "definition": "Η διακοπή της ζεύξης από κάποιο δίκτυο.",
+        "example": "Έγινε αποσύνδεση από το σύστημα.",
+        "transcription": "aposyndesi",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🏛️",
         "derivatives": [
-          "βουλευτής (noun)",
-          "βουλευτικός (adjective)"
+          "αποσυνδέω (verb)"
         ]
       },
       "C1": {
@@ -988,15 +987,15 @@
     },
     "2027-10-14": {
       "A1": {
-        "id": "el:plastiko:noun",
-        "word": "πλαστικό",
+        "id": "el:ergasia:noun",
+        "word": "εργασία",
         "pos": "noun",
-        "definition": "τεχνητό ελαφρύ υλικό",
-        "example": "Το μπουκάλι είναι από πλαστικό.",
-        "transcription": "plastikó",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "🥤"
+        "definition": "επαγγελματική απασχόληση",
+        "example": "Η εργασία μου είναι ενδιαφέρουσα.",
+        "transcription": "ergasía",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "💼"
       },
       "A2": {
         "id": "el:sentoni:noun",
@@ -1025,16 +1024,18 @@
         ]
       },
       "B2": {
-        "id": "el:aposyndesi:noun",
-        "word": "αποσύνδεση",
+        "id": "el:diapragmatefsi:noun",
+        "word": "διαπραγμάτευση",
         "pos": "noun",
-        "definition": "Η διακοπή της ζεύξης από κάποιο δίκτυο.",
-        "example": "Έγινε αποσύνδεση από το σύστημα.",
-        "transcription": "aposyndesi",
+        "definition": "Η συζήτηση για να συμφωνήσουν δύο πλευρές.",
+        "example": "Η διαπραγμάτευση κράτησε πολλές ώρες.",
+        "transcription": "diapragmáteusi",
         "article": "η",
         "gender": "feminine",
+        "emoji": "🤝",
         "derivatives": [
-          "αποσυνδέω (verb)"
+          "διαπραγματεύομαι (verb)",
+          "διαπραγματευτής (noun)"
         ]
       },
       "C1": {
@@ -1061,15 +1062,15 @@
     },
     "2027-10-15": {
       "A1": {
-        "id": "el:kefali:noun",
-        "word": "κεφάλι",
+        "id": "el:plastiko:noun",
+        "word": "πλαστικό",
         "pos": "noun",
-        "definition": "το πάνω μέρος του ανθρώπινου σώματος",
-        "example": "Πονάει το κεφάλι μου.",
-        "transcription": "kefáli",
+        "definition": "τεχνητό ελαφρύ υλικό",
+        "example": "Το μπουκάλι είναι από πλαστικό.",
+        "transcription": "plastikó",
         "article": "το",
         "gender": "neuter",
-        "emoji": "🗣️"
+        "emoji": "🥤"
       },
       "A2": {
         "id": "el:teloneio:noun",
@@ -1093,18 +1094,18 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "el:diapragmatefsi:noun",
-        "word": "διαπραγμάτευση",
+        "id": "el:psifoforia:noun",
+        "word": "ψηφοφορία",
         "pos": "noun",
-        "definition": "Η συζήτηση για να συμφωνήσουν δύο πλευρές.",
-        "example": "Η διαπραγμάτευση κράτησε πολλές ώρες.",
-        "transcription": "diapragmáteusi",
+        "definition": "Η διαδικασία με την οποία οι άνθρωποι ψηφίζουν.",
+        "example": "Η ψηφοφορία θα γίνει την Κυριακή.",
+        "transcription": "psifoforía",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🤝",
+        "emoji": "🗳️",
         "derivatives": [
-          "διαπραγματεύομαι (verb)",
-          "διαπραγματευτής (noun)"
+          "ψηφίζω (verb)",
+          "ψήφος (noun)"
         ]
       },
       "C1": {
@@ -1137,15 +1138,15 @@
     },
     "2027-10-16": {
       "A1": {
-        "id": "el:taftotita:noun",
-        "word": "ταυτότητα",
+        "id": "el:kefali:noun",
+        "word": "κεφάλι",
         "pos": "noun",
-        "definition": "Ποιος είναι κάποιος, το όνομά του και η χώρα του.",
-        "example": "Δείξε μου την ταυτότητά σου.",
-        "transcription": "tautótita",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🪪"
+        "definition": "το πάνω μέρος του ανθρώπινου σώματος",
+        "example": "Πονάει το κεφάλι μου.",
+        "transcription": "kefáli",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "🗣️"
       },
       "A2": {
         "id": "el:architektonas:noun",
@@ -1169,18 +1170,18 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "el:psifoforia:noun",
-        "word": "ψηφοφορία",
+        "id": "el:apascholisi:noun",
+        "word": "απασχόληση",
         "pos": "noun",
-        "definition": "Η διαδικασία με την οποία οι άνθρωποι ψηφίζουν.",
-        "example": "Η ψηφοφορία θα γίνει την Κυριακή.",
-        "transcription": "psifoforía",
+        "definition": "Η εργασία που έχει κάποιος.",
+        "example": "Η απασχόληση των νέων αυξήθηκε.",
+        "transcription": "apaschólisi",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🗳️",
+        "emoji": "💼",
         "derivatives": [
-          "ψηφίζω (verb)",
-          "ψήφος (noun)"
+          "απασχολώ (verb)",
+          "απασχολημένος (adjective)"
         ]
       },
       "C1": {
@@ -1210,15 +1211,15 @@
     },
     "2027-10-17": {
       "A1": {
-        "id": "el:laimos:noun",
-        "word": "λαιμός",
+        "id": "el:taftotita:noun",
+        "word": "ταυτότητα",
         "pos": "noun",
-        "definition": "το μέρος ανάμεσα στο κεφάλι και τον κορμό",
-        "example": "Φοράει κασκόλ στον λαιμό.",
-        "transcription": "laimós",
-        "article": "ο",
-        "gender": "masculine",
-        "emoji": "🧣"
+        "definition": "Ποιος είναι κάποιος, το όνομά του και η χώρα του.",
+        "example": "Δείξε μου την ταυτότητά σου.",
+        "transcription": "tautótita",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "🪪"
       },
       "A2": {
         "id": "el:ktiniatros:noun",
@@ -1246,18 +1247,16 @@
         ]
       },
       "B2": {
-        "id": "el:apascholisi:noun",
-        "word": "απασχόληση",
+        "id": "el:anairesi:noun",
+        "word": "αναίρεση",
         "pos": "noun",
-        "definition": "Η εργασία που έχει κάποιος.",
-        "example": "Η απασχόληση των νέων αυξήθηκε.",
-        "transcription": "apaschólisi",
+        "definition": "Η ακύρωση ή ανάκληση ισχυρισμού ή απόφασης.",
+        "example": "Προχώρησε στην αναίρεση της προηγούμενης κατάθεσης.",
+        "transcription": "anairesi",
         "article": "η",
         "gender": "feminine",
-        "emoji": "💼",
         "derivatives": [
-          "απασχολώ (verb)",
-          "απασχολημένος (adjective)"
+          "αναιρώ (verb)"
         ]
       },
       "C1": {
@@ -1284,15 +1283,15 @@
     },
     "2027-10-18": {
       "A1": {
-        "id": "el:tainia:noun",
-        "word": "ταινία",
+        "id": "el:laimos:noun",
+        "word": "λαιμός",
         "pos": "noun",
-        "definition": "κινηματογραφικό έργο",
-        "example": "Βλέπουμε μια ωραία ταινία.",
-        "transcription": "tainía",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🎬"
+        "definition": "το μέρος ανάμεσα στο κεφάλι και τον κορμό",
+        "example": "Φοράει κασκόλ στον λαιμό.",
+        "transcription": "laimós",
+        "article": "ο",
+        "gender": "masculine",
+        "emoji": "🧣"
       },
       "A2": {
         "id": "el:daskala:noun",
@@ -1316,16 +1315,18 @@
         "gender": "neuter"
       },
       "B2": {
-        "id": "el:anairesi:noun",
-        "word": "αναίρεση",
+        "id": "el:dimoskopisi:noun",
+        "word": "δημοσκόπηση",
         "pos": "noun",
-        "definition": "Η ακύρωση ή ανάκληση ισχυρισμού ή απόφασης.",
-        "example": "Προχώρησε στην αναίρεση της προηγούμενης κατάθεσης.",
-        "transcription": "anairesi",
+        "definition": "Μια έρευνα για τις απόψεις των πολιτών.",
+        "example": "Η δημοσκόπηση δείχνει μικρή διαφορά.",
+        "transcription": "dimoskópisi",
         "article": "η",
         "gender": "feminine",
+        "emoji": "📊",
         "derivatives": [
-          "αναιρώ (verb)"
+          "δημοσκόπος (noun)",
+          "δημοσκοπικός (adjective)"
         ]
       },
       "C1": {
@@ -1355,15 +1356,15 @@
     },
     "2027-10-19": {
       "A1": {
-        "id": "el:dentro:noun",
-        "word": "δέντρο",
+        "id": "el:tainia:noun",
+        "word": "ταινία",
         "pos": "noun",
-        "definition": "ψηλό φυτό με ξύλινο κορμό",
-        "example": "Το πουλί βρίσκεται στο δέντρο.",
-        "transcription": "déntro",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "🌳"
+        "definition": "κινηματογραφικό έργο",
+        "example": "Βλέπουμε μια ωραία ταινία.",
+        "transcription": "tainía",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "🎬"
       },
       "A2": {
         "id": "el:kataigida:noun",
@@ -1388,18 +1389,18 @@
         "emoji": "🔋"
       },
       "B2": {
-        "id": "el:dimoskopisi:noun",
-        "word": "δημοσκόπηση",
+        "id": "el:synainesi:noun",
+        "word": "συναίνεση",
         "pos": "noun",
-        "definition": "Μια έρευνα για τις απόψεις των πολιτών.",
-        "example": "Η δημοσκόπηση δείχνει μικρή διαφορά.",
-        "transcription": "dimoskópisi",
+        "definition": "Γενική συμφωνία μεταξύ μιας ομάδας ανθρώπων.",
+        "example": "Υπάρχει μια αυξανόμενη συναίνεση για τη δράση για το κλίμα.",
+        "transcription": "synaínesi",
         "article": "η",
         "gender": "feminine",
-        "emoji": "📊",
+        "emoji": "🤝",
         "derivatives": [
-          "δημοσκόπος (noun)",
-          "δημοσκοπικός (adjective)"
+          "συναινώ (verb)",
+          "συναινετικός (adjective)"
         ]
       },
       "C1": {
@@ -1426,15 +1427,15 @@
     },
     "2027-10-20": {
       "A1": {
-        "id": "el:myti:noun",
-        "word": "μύτη",
+        "id": "el:dentro:noun",
+        "word": "δέντρο",
         "pos": "noun",
-        "definition": "όργανο της όσφρησης",
-        "example": "Μυρίζω το λουλούδι με τη μύτη.",
-        "transcription": "mýti",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "👃"
+        "definition": "ψηλό φυτό με ξύλινο κορμό",
+        "example": "Το πουλί βρίσκεται στο δέντρο.",
+        "transcription": "déntro",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "🌳"
       },
       "A2": {
         "id": "el:dialeimma:noun",
@@ -1459,18 +1460,18 @@
         "emoji": "🕵️"
       },
       "B2": {
-        "id": "el:synainesi:noun",
-        "word": "συναίνεση",
+        "id": "el:diagnosi:noun",
+        "word": "διάγνωση",
         "pos": "noun",
-        "definition": "Γενική συμφωνία μεταξύ μιας ομάδας ανθρώπων.",
-        "example": "Υπάρχει μια αυξανόμενη συναίνεση για τη δράση για το κλίμα.",
-        "transcription": "synaínesi",
+        "definition": "Η αναγνώριση μιας ασθένειας από τον γιατρό.",
+        "example": "Η διάγνωση έγινε μετά τις εξετάσεις.",
+        "transcription": "diágnosi",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🤝",
+        "emoji": "🩺",
         "derivatives": [
-          "συναινώ (verb)",
-          "συναινετικός (adjective)"
+          "διαγιγνώσκω (verb)",
+          "διαγνωστικός (adjective)"
         ]
       },
       "C1": {
@@ -1500,15 +1501,15 @@
     },
     "2027-10-21": {
       "A1": {
-        "id": "el:thalassa:noun",
-        "word": "θάλασσα",
+        "id": "el:myti:noun",
+        "word": "μύτη",
         "pos": "noun",
-        "definition": "μεγάλη έκταση αλμυρού νερού",
-        "example": "Η ελληνική θάλασσα είναι πεντακάθαρη.",
-        "transcription": "thálassa",
+        "definition": "όργανο της όσφρησης",
+        "example": "Μυρίζω το λουλούδι με τη μύτη.",
+        "transcription": "mýti",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🌊"
+        "emoji": "👃"
       },
       "A2": {
         "id": "el:epicheirisi:noun",
@@ -1533,18 +1534,16 @@
         "emoji": "🗣️"
       },
       "B2": {
-        "id": "el:diagnosi:noun",
-        "word": "διάγνωση",
+        "id": "el:apoprosanatolismos:noun",
+        "word": "αποπροσανατολισμός",
         "pos": "noun",
-        "definition": "Η αναγνώριση μιας ασθένειας από τον γιατρό.",
-        "example": "Η διάγνωση έγινε μετά τις εξετάσεις.",
-        "transcription": "diágnosi",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🩺",
+        "definition": "Η εκτροπή της προσοχής από το ουσιώδες.",
+        "example": "Επιδιώκουν τον αποπροσανατολισμό της κοινής γνώμης.",
+        "transcription": "apoprosanatolismos",
+        "article": "ο",
+        "gender": "masculine",
         "derivatives": [
-          "διαγιγνώσκω (verb)",
-          "διαγνωστικός (adjective)"
+          "αποπροσανατολίζω (verb)"
         ]
       },
       "C1": {
@@ -1571,15 +1570,15 @@
     },
     "2027-10-22": {
       "A1": {
-        "id": "el:yparxi:noun",
-        "word": "ύπαρξη",
+        "id": "el:thalassa:noun",
+        "word": "θάλασσα",
         "pos": "noun",
-        "definition": "Το ότι κάτι είναι αληθινό και πραγματικό.",
-        "example": "Η ύπαρξη νερού είναι απαραίτητη.",
-        "transcription": "ýparxi",
+        "definition": "μεγάλη έκταση αλμυρού νερού",
+        "example": "Η ελληνική θάλασσα είναι πεντακάθαρη.",
+        "transcription": "thálassa",
         "article": "η",
         "gender": "feminine",
-        "emoji": "✨"
+        "emoji": "🌊"
       },
       "A2": {
         "id": "el:kota:noun",
@@ -1603,16 +1602,16 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "el:apoprosanatolismos:noun",
-        "word": "αποπροσανατολισμός",
+        "id": "el:diakopi:noun",
+        "word": "διακοπή",
         "pos": "noun",
-        "definition": "Η εκτροπή της προσοχής από το ουσιώδες.",
-        "example": "Επιδιώκουν τον αποπροσανατολισμό της κοινής γνώμης.",
-        "transcription": "apoprosanatolismos",
-        "article": "ο",
-        "gender": "masculine",
+        "definition": "Η παύση λειτουργίας ή ροής.",
+        "example": "Ανακοινώθηκε διακοπή της ηλεκτροδότησης.",
+        "transcription": "diakopi",
+        "article": "η",
+        "gender": "feminine",
         "derivatives": [
-          "αποπροσανατολίζω (verb)"
+          "διακόπτω (verb)"
         ]
       },
       "C1": {
@@ -1642,15 +1641,15 @@
     },
     "2027-10-23": {
       "A1": {
-        "id": "el:schedio:noun",
-        "word": "σχέδιο",
+        "id": "el:yparxi:noun",
+        "word": "ύπαρξη",
         "pos": "noun",
-        "definition": "Αυτό που θέλουμε να κάνουμε και πώς.",
-        "example": "Έχω σχέδιο για το Σαββατοκύριακο.",
-        "transcription": "schédio",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "📐"
+        "definition": "Το ότι κάτι είναι αληθινό και πραγματικό.",
+        "example": "Η ύπαρξη νερού είναι απαραίτητη.",
+        "transcription": "ýparxi",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "✨"
       },
       "A2": {
         "id": "el:aposkeyes:noun",
@@ -1674,16 +1673,17 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "el:diakopi:noun",
-        "word": "διακοπή",
+        "id": "el:amerolipsia:noun",
+        "word": "αμεροληψία",
         "pos": "noun",
-        "definition": "Η παύση λειτουργίας ή ροής.",
-        "example": "Ανακοινώθηκε διακοπή της ηλεκτροδότησης.",
-        "transcription": "diakopi",
+        "definition": "Η έλλειψη προκατάληψης στην κρίση.",
+        "example": "Η αμεροληψία των μέσων είναι σημαντική.",
+        "transcription": "amerolipsía",
         "article": "η",
         "gender": "feminine",
+        "emoji": "⚖️",
         "derivatives": [
-          "διακόπτω (verb)"
+          "αμερόληπτος (adjective)"
         ]
       },
       "C1": {
@@ -1716,15 +1716,15 @@
     },
     "2027-10-24": {
       "A1": {
-        "id": "el:anthropos:noun",
-        "word": "άνθρωπος",
+        "id": "el:schedio:noun",
+        "word": "σχέδιο",
         "pos": "noun",
-        "definition": "Ένα πρόσωπο, γυναίκα ή άντρας.",
-        "example": "Ο άνθρωπος αυτός είναι ο δάσκαλός μου.",
-        "transcription": "ánthropos",
-        "article": "ο",
-        "gender": "masculine",
-        "emoji": "🧑"
+        "definition": "Αυτό που θέλουμε να κάνουμε και πώς.",
+        "example": "Έχω σχέδιο για το Σαββατοκύριακο.",
+        "transcription": "schédio",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "📐"
       },
       "A2": {
         "id": "el:symvolaio:noun",
@@ -1749,18 +1749,14 @@
         "emoji": "💭"
       },
       "B2": {
-        "id": "el:amerolipsia:noun",
-        "word": "αμεροληψία",
+        "id": "el:riad:noun",
+        "word": "ριάδ",
         "pos": "noun",
-        "definition": "Η έλλειψη προκατάληψης στην κρίση.",
-        "example": "Η αμεροληψία των μέσων είναι σημαντική.",
-        "transcription": "amerolipsía",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "⚖️",
-        "derivatives": [
-          "αμερόληπτος (adjective)"
-        ]
+        "definition": "Παραδοσιακό μαροκινό σπίτι με εσωτερική αυλή.",
+        "example": "Το ριάδ αναπαλαιώθηκε με σεβασμό στην παράδοση.",
+        "transcription": "riád",
+        "article": "το",
+        "gender": "neuter"
       },
       "C1": {
         "id": "el:katalytis:noun",
@@ -1792,15 +1788,15 @@
     },
     "2027-10-25": {
       "A1": {
-        "id": "el:donti:noun",
-        "word": "δόντι",
+        "id": "el:anthropos:noun",
+        "word": "άνθρωπος",
         "pos": "noun",
-        "definition": "σκληρό στοιχείο του στόματος για μασώ",
-        "example": "Πλένω τα δόντια μου κάθε πρωί.",
-        "transcription": "dónti",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "🦷"
+        "definition": "Ένα πρόσωπο, γυναίκα ή άντρας.",
+        "example": "Ο άνθρωπος αυτός είναι ο δάσκαλός μου.",
+        "transcription": "ánthropos",
+        "article": "ο",
+        "gender": "masculine",
+        "emoji": "🧑"
       },
       "A2": {
         "id": "el:daneio:noun",
@@ -1828,14 +1824,19 @@
         ]
       },
       "B2": {
-        "id": "el:riad:noun",
-        "word": "ριάδ",
+        "id": "el:katigoroumenos:noun",
+        "word": "κατηγορούμενος",
         "pos": "noun",
-        "definition": "Παραδοσιακό μαροκινό σπίτι με εσωτερική αυλή.",
-        "example": "Το ριάδ αναπαλαιώθηκε με σεβασμό στην παράδοση.",
-        "transcription": "riád",
-        "article": "το",
-        "gender": "neuter"
+        "definition": "Το πρόσωπο που κατηγορείται σε δίκη.",
+        "example": "Ο κατηγορούμενος παρουσιάστηκε στο δικαστήριο.",
+        "transcription": "katigoroúmenos",
+        "article": "ο",
+        "gender": "masculine",
+        "emoji": "👤",
+        "derivatives": [
+          "κατηγορώ (verb)",
+          "κατηγορία (noun)"
+        ]
       },
       "C1": {
         "id": "el:anatarachi:noun",
@@ -1861,15 +1862,15 @@
     },
     "2027-10-26": {
       "A1": {
-        "id": "el:dasos:noun",
-        "word": "δάσος",
+        "id": "el:donti:noun",
+        "word": "δόντι",
         "pos": "noun",
-        "definition": "μεγάλη έκταση γεμάτη δέντρα",
-        "example": "Περπατάμε στο πράσινο δάσος.",
-        "transcription": "dásos",
+        "definition": "σκληρό στοιχείο του στόματος για μασώ",
+        "example": "Πλένω τα δόντια μου κάθε πρωί.",
+        "transcription": "dónti",
         "article": "το",
         "gender": "neuter",
-        "emoji": "🌲"
+        "emoji": "🦷"
       },
       "A2": {
         "id": "el:akti:noun",
@@ -1898,18 +1899,17 @@
         ]
       },
       "B2": {
-        "id": "el:katigoroumenos:noun",
-        "word": "κατηγορούμενος",
+        "id": "el:melagcholia:noun",
+        "word": "μελαγχολία",
         "pos": "noun",
-        "definition": "Το πρόσωπο που κατηγορείται σε δίκη.",
-        "example": "Ο κατηγορούμενος παρουσιάστηκε στο δικαστήριο.",
-        "transcription": "katigoroúmenos",
-        "article": "ο",
-        "gender": "masculine",
-        "emoji": "👤",
+        "definition": "κατάσταση θλίψης και στενοχώριας.",
+        "example": "Το φθινόπωρο φέρνει πάντα μια γλυκιά μελαγχολία.",
+        "transcription": "melancholía",
+        "article": "η",
+        "gender": "feminine",
         "derivatives": [
-          "κατηγορώ (verb)",
-          "κατηγορία (noun)"
+          "μελαγχολικός (adjective)",
+          "μελαγχολώ (verb)"
         ]
       },
       "C1": {
@@ -1939,15 +1939,15 @@
     },
     "2027-10-27": {
       "A1": {
-        "id": "el:gi:noun",
-        "word": "γη",
+        "id": "el:dasos:noun",
+        "word": "δάσος",
         "pos": "noun",
-        "definition": "ο πλανήτης στον οποίο ζούμε",
-        "example": "Η γη γυρίζει γύρω από τον ήλιο.",
-        "transcription": "gi",
-        "article": "η",
-        "gender": "feminine",
-        "emoji": "🌍"
+        "definition": "μεγάλη έκταση γεμάτη δέντρα",
+        "example": "Περπατάμε στο πράσινο δάσος.",
+        "transcription": "dásos",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "🌲"
       },
       "A2": {
         "id": "el:chreosi:noun",
@@ -1971,17 +1971,17 @@
         "gender": "feminine"
       },
       "B2": {
-        "id": "el:melagcholia:noun",
-        "word": "μελαγχολία",
+        "id": "el:pachysarkia:noun",
+        "word": "παχυσαρκία",
         "pos": "noun",
-        "definition": "κατάσταση θλίψης και στενοχώριας.",
-        "example": "Το φθινόπωρο φέρνει πάντα μια γλυκιά μελαγχολία.",
-        "transcription": "melancholía",
+        "definition": "Η κατάσταση του να είναι κανείς υπερβολικά υπέρβαρος σε βαθμό που βλάπτει την υγεία.",
+        "example": "Τα ποσοστά παχυσαρκίας έχουν αυξηθεί απότομα τις τελευταίες δεκαετίες.",
+        "transcription": "pachysarkía",
         "article": "η",
         "gender": "feminine",
+        "emoji": "⚖️⬆️",
         "derivatives": [
-          "μελαγχολικός (adjective)",
-          "μελαγχολώ (verb)"
+          "παχύσαρκος (adjective)"
         ]
       },
       "C1": {
@@ -2008,15 +2008,15 @@
     },
     "2027-10-28": {
       "A1": {
-        "id": "el:prosopo:noun",
-        "word": "πρόσωπο",
+        "id": "el:gi:noun",
+        "word": "γη",
         "pos": "noun",
-        "definition": "το μπροστινό μέρος του κεφαλιού",
-        "example": "Πλένω το πρόσωπό μου το πρωί.",
-        "transcription": "prósopo",
-        "article": "το",
-        "gender": "neuter",
-        "emoji": "👤"
+        "definition": "ο πλανήτης στον οποίο ζούμε",
+        "example": "Η γη γυρίζει γύρω από τον ήλιο.",
+        "transcription": "gi",
+        "article": "η",
+        "gender": "feminine",
+        "emoji": "🌍"
       },
       "A2": {
         "id": "el:platos:noun",
@@ -2041,17 +2041,18 @@
         "emoji": "🔬"
       },
       "B2": {
-        "id": "el:pachysarkia:noun",
-        "word": "παχυσαρκία",
+        "id": "el:archi:noun",
+        "word": "αρχή",
         "pos": "noun",
-        "definition": "Η κατάσταση του να είναι κανείς υπερβολικά υπέρβαρος σε βαθμό που βλάπτει την υγεία.",
-        "example": "Τα ποσοστά παχυσαρκίας έχουν αυξηθεί απότομα τις τελευταίες δεκαετίες.",
-        "transcription": "pachysarkía",
+        "definition": "Ο βασικός κανόνας ή η αφετηρία.",
+        "example": "Η αρχή της ισότητας είναι θεμελιώδης.",
+        "transcription": "archí",
         "article": "η",
         "gender": "feminine",
-        "emoji": "⚖️⬆️",
+        "emoji": "📌",
         "derivatives": [
-          "παχύσαρκος (adjective)"
+          "αρχικός (adjective)",
+          "αρχίζω (verb)"
         ]
       },
       "C1": {
@@ -2086,15 +2087,15 @@
     },
     "2027-10-29": {
       "A1": {
-        "id": "el:dachtylo:noun",
-        "word": "δάχτυλο",
+        "id": "el:prosopo:noun",
+        "word": "πρόσωπο",
         "pos": "noun",
-        "definition": "άκρο του χεριού ή του ποδιού",
-        "example": "Έχει πέντε δάχτυλα σε κάθε χέρι.",
-        "transcription": "dáchtylo",
+        "definition": "το μπροστινό μέρος του κεφαλιού",
+        "example": "Πλένω το πρόσωπό μου το πρωί.",
+        "transcription": "prósopo",
         "article": "το",
         "gender": "neuter",
-        "emoji": "👆"
+        "emoji": "👤"
       },
       "A2": {
         "id": "el:efimerida:noun",
@@ -2124,18 +2125,18 @@
         ]
       },
       "B2": {
-        "id": "el:archi:noun",
-        "word": "αρχή",
+        "id": "el:proklisi:noun",
+        "word": "πρόκληση",
         "pos": "noun",
-        "definition": "Ο βασικός κανόνας ή η αφετηρία.",
-        "example": "Η αρχή της ισότητας είναι θεμελιώδης.",
-        "transcription": "archí",
+        "definition": "Μια δύσκολη κατάσταση που απαιτεί προσπάθεια.",
+        "example": "Η κλιματική αλλαγή είναι μεγάλη πρόκληση.",
+        "transcription": "próklisi",
         "article": "η",
         "gender": "feminine",
-        "emoji": "📌",
+        "emoji": "🎯",
         "derivatives": [
-          "αρχικός (adjective)",
-          "αρχίζω (verb)"
+          "προκαλώ (verb)",
+          "προκλητικός (adjective)"
         ]
       },
       "C1": {
@@ -2163,15 +2164,15 @@
     },
     "2027-10-30": {
       "A1": {
-        "id": "el:voyno:noun",
-        "word": "βουνό",
+        "id": "el:dachtylo:noun",
+        "word": "δάχτυλο",
         "pos": "noun",
-        "definition": "πολύ υψηλή ορεινή έκταση",
-        "example": "Το βουνό έχει χιόνι στην κορυφή.",
-        "transcription": "vounó",
+        "definition": "άκρο του χεριού ή του ποδιού",
+        "example": "Έχει πέντε δάχτυλα σε κάθε χέρι.",
+        "transcription": "dáchtylo",
         "article": "το",
         "gender": "neuter",
-        "emoji": "⛰️"
+        "emoji": "👆"
       },
       "A2": {
         "id": "el:syzitisi:noun",
@@ -2196,18 +2197,16 @@
         "emoji": "♻️"
       },
       "B2": {
-        "id": "el:proklisi:noun",
-        "word": "πρόκληση",
+        "id": "el:asyneidisia:noun",
+        "word": "ασυνειδησία",
         "pos": "noun",
-        "definition": "Μια δύσκολη κατάσταση που απαιτεί προσπάθεια.",
-        "example": "Η κλιματική αλλαγή είναι μεγάλη πρόκληση.",
-        "transcription": "próklisi",
+        "definition": "Κατάσταση κατά την οποία κάποιος δεν έχει συναίσθηση.",
+        "example": "Η ασυνειδησία διήρκεσε λίγα λεπτά.",
+        "transcription": "asyneidisía",
         "article": "η",
         "gender": "feminine",
-        "emoji": "🎯",
-        "derivatives": [
-          "προκαλώ (verb)",
-          "προκλητικός (adjective)"
+        "antonyms": [
+          "συνείδηση"
         ]
       },
       "C1": {
@@ -2240,15 +2239,15 @@
     },
     "2027-10-31": {
       "A1": {
-        "id": "el:politismos:noun",
-        "word": "πολιτισμός",
+        "id": "el:voyno:noun",
+        "word": "βουνό",
         "pos": "noun",
-        "definition": "Η τέχνη, η γλώσσα και οι συνήθειες ενός λαού.",
-        "example": "Ο ελληνικός πολιτισμός είναι παλιός.",
-        "transcription": "politismós",
-        "article": "ο",
-        "gender": "masculine",
-        "emoji": "🏛️"
+        "definition": "πολύ υψηλή ορεινή έκταση",
+        "example": "Το βουνό έχει χιόνι στην κορυφή.",
+        "transcription": "vounó",
+        "article": "το",
+        "gender": "neuter",
+        "emoji": "⛰️"
       },
       "A2": {
         "id": "el:pagonia:noun",
@@ -2275,16 +2274,18 @@
         ]
       },
       "B2": {
-        "id": "el:asyneidisia:noun",
-        "word": "ασυνειδησία",
+        "id": "el:antagonismos:noun",
+        "word": "ανταγωνισμός",
         "pos": "noun",
-        "definition": "Κατάσταση κατά την οποία κάποιος δεν έχει συναίσθηση.",
-        "example": "Η ασυνειδησία διήρκεσε λίγα λεπτά.",
-        "transcription": "asyneidisía",
-        "article": "η",
-        "gender": "feminine",
-        "antonyms": [
-          "συνείδηση"
+        "definition": "Η προσπάθεια δύο ή περισσότερων ανθρώπων ή εταιρειών να πετύχουν το ίδιο.",
+        "example": "Ο ανταγωνισμός στην αγορά είναι έντονος.",
+        "transcription": "antagonismós",
+        "article": "ο",
+        "gender": "masculine",
+        "emoji": "🥊",
+        "derivatives": [
+          "ανταγωνίζομαι (verb)",
+          "ανταγωνιστικός (adjective)"
         ]
       },
       "C1": {

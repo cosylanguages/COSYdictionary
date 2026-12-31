@@ -915,20 +915,20 @@
     },
     "2027-01-23": {
       "A1": {
-        "id": "el:elpizo:verb",
-        "word": "ελπίζω",
+        "id": "el:kano:verb",
+        "word": "κάνω",
         "level": "A1",
-        "definition": "προσδοκώ κάτι καλό στο μέλλον",
-        "example": "Ελπίζω σε μια καλύτερη ζωή.",
-        "transcription": "elpízo",
-        "emoji": "🤞",
-        "preposition": "σε",
+        "definition": "πράττω ή κατασκευάζω κάτι",
+        "example": "Κάνω τα μαθήματά μου.",
+        "transcription": "káno",
+        "emoji": "🛠️",
+        "preposition": "none",
         "prepositions": [
-          "σε"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "ελπίζω + σε + αιτιατική",
-        "common_mistake": "❌ Ελπίζω για μια καλύτερη ζωή. ➜ ✅ Ελπίζω σε μια καλύτερη ζωή.",
+        "pattern": "κάνω + αιτιατική",
+        "common_mistake": "❌ Κάνω για τα μαθήματά μου. ➜ ✅ Κάνω τα μαθήματά μου.",
         "slot_level": "A1",
         "review": false
       },
@@ -955,20 +955,23 @@
     },
     "2027-01-24": {
       "A1": {
-        "id": "el:kano:verb",
-        "word": "κάνω",
+        "id": "el:dino:verb",
+        "word": "δίνω",
         "level": "A1",
-        "definition": "πράττω ή κατασκευάζω κάτι",
-        "example": "Κάνω τα μαθήματά μου.",
-        "transcription": "káno",
-        "emoji": "🛠️",
-        "preposition": "none",
+        "definition": "προσφέρω κάτι σε κάποιον",
+        "example": "Δίνω το βιβλίο στον μαθητή.",
+        "transcription": "díno",
+        "emoji": "🎁",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "κάνω + αιτιατική",
-        "common_mistake": "❌ Κάνω για τα μαθήματά μου. ➜ ✅ Κάνω τα μαθήματά μου.",
+        "pattern": "δίνω + αιτιατική + [σε + αιτιατική]",
+        "common_mistake": "❌ Δίνω το βιβλίο για τον μαθητή. ➜ ✅ Δίνω το βιβλίο στον μαθητή.",
+        "antonyms": [
+          "παίρνω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -995,23 +998,20 @@
     },
     "2027-01-25": {
       "A1": {
-        "id": "el:dino:verb",
-        "word": "δίνω",
+        "id": "el:leo:verb",
+        "word": "λέω",
         "level": "A1",
-        "definition": "προσφέρω κάτι σε κάποιον",
-        "example": "Δίνω το βιβλίο στον μαθητή.",
-        "transcription": "díno",
-        "emoji": "🎁",
+        "definition": "εκφράζω με λέξεις",
+        "example": "Λέω την αλήθεια στον φίλο μου.",
+        "transcription": "léo",
+        "emoji": "🗣️",
         "preposition": "σε",
         "prepositions": [
           "σε"
         ],
         "case": "accusative",
-        "pattern": "δίνω + αιτιατική + [σε + αιτιατική]",
-        "common_mistake": "❌ Δίνω το βιβλίο για τον μαθητή. ➜ ✅ Δίνω το βιβλίο στον μαθητή.",
-        "antonyms": [
-          "παίρνω"
-        ],
+        "pattern": "λέω + αιτιατική (πράγμα) + σε / αδύνατος τύπος (πρόσωπο)",
+        "common_mistake": "❌ Λέω για αυτόν την αλήθεια. ➔ ✅ Του λέω την αλήθεια.",
         "slot_level": "A1",
         "review": false
       },
@@ -1038,20 +1038,20 @@
     },
     "2027-01-26": {
       "A1": {
-        "id": "el:leo:verb",
-        "word": "λέω",
+        "id": "el:diavazo:verb",
+        "word": "διαβάζω",
         "level": "A1",
-        "definition": "εκφράζω με λέξεις",
-        "example": "Λέω την αλήθεια στον φίλο μου.",
-        "transcription": "léo",
-        "emoji": "🗣️",
-        "preposition": "σε",
+        "definition": "κατανοώ γραπτό κείμενο",
+        "example": "Διαβάζω ένα ενδιαφέρον βιβλίο.",
+        "transcription": "diavázo",
+        "emoji": "📖",
+        "preposition": "none",
         "prepositions": [
-          "σε"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "λέω + αιτιατική (πράγμα) + σε / αδύνατος τύπος (πρόσωπο)",
-        "common_mistake": "❌ Λέω για αυτόν την αλήθεια. ➔ ✅ Του λέω την αλήθεια.",
+        "pattern": "διαβάζω + αιτιατική",
+        "common_mistake": "❌ Διαβάζω για το βιβλίο. ➜ ✅ Διαβάζω το βιβλίο.",
         "slot_level": "A1",
         "review": false
       },
@@ -1078,20 +1078,23 @@
     },
     "2027-01-27": {
       "A1": {
-        "id": "el:diavazo:verb",
-        "word": "διαβάζω",
+        "id": "el:pigaino:verb",
+        "word": "πηγαίνω",
         "level": "A1",
-        "definition": "κατανοώ γραπτό κείμενο",
-        "example": "Διαβάζω ένα ενδιαφέρον βιβλίο.",
-        "transcription": "diavázo",
-        "emoji": "📖",
-        "preposition": "none",
+        "definition": "μεταβαίνω σε έναν τόπο",
+        "example": "Πηγαίνω στο σχολείο κάθε πρωί.",
+        "transcription": "pigaíno",
+        "emoji": "🚶",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "διαβάζω + αιτιατική",
-        "common_mistake": "❌ Διαβάζω για το βιβλίο. ➜ ✅ Διαβάζω το βιβλίο.",
+        "pattern": "πηγαίνω + σε + αιτιατική",
+        "common_mistake": "❌ Πηγαίνω προς το σχολείο (unless emphasizing direction towards). ➜ ✅ Πηγαίνω στο σχολείο.",
+        "antonyms": [
+          "έρχομαι"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1118,23 +1121,20 @@
     },
     "2027-01-28": {
       "A1": {
-        "id": "el:pigaino:verb",
-        "word": "πηγαίνω",
+        "id": "el:thelo:verb",
+        "word": "θέλω",
         "level": "A1",
-        "definition": "μεταβαίνω σε έναν τόπο",
-        "example": "Πηγαίνω στο σχολείο κάθε πρωί.",
-        "transcription": "pigaíno",
-        "emoji": "🚶",
-        "preposition": "σε",
+        "definition": "έχω την επιθυμία για κάτι",
+        "example": "Θέλω έναν ζεστό καφέ.",
+        "transcription": "thélo",
+        "emoji": "💭",
+        "preposition": "none",
         "prepositions": [
-          "σε"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "πηγαίνω + σε + αιτιατική",
-        "common_mistake": "❌ Πηγαίνω προς το σχολείο (unless emphasizing direction towards). ➜ ✅ Πηγαίνω στο σχολείο.",
-        "antonyms": [
-          "έρχομαι"
-        ],
+        "pattern": "θέλω + αιτιατική",
+        "common_mistake": "❌ Θέλω για ένα νερό. ➜ ✅ Θέλω ένα νερό.",
         "slot_level": "A1",
         "review": false
       },
@@ -1161,20 +1161,23 @@
     },
     "2027-01-29": {
       "A1": {
-        "id": "el:thelo:verb",
-        "word": "θέλω",
+        "id": "el:pethaino:verb",
+        "word": "πεθαίνω",
         "level": "A1",
-        "definition": "έχω την επιθυμία για κάτι",
-        "example": "Θέλω έναν ζεστό καφέ.",
-        "transcription": "thélo",
-        "emoji": "💭",
-        "preposition": "none",
+        "definition": "χάνω τη ζωή μου",
+        "example": "Πέθανε από γηρατειά.",
+        "transcription": "pethaíno",
+        "emoji": "🥀",
+        "preposition": "από",
         "prepositions": [
-          "none"
+          "από"
         ],
         "case": "accusative",
-        "pattern": "θέλω + αιτιατική",
-        "common_mistake": "❌ Θέλω για ένα νερό. ➜ ✅ Θέλω ένα νερό.",
+        "pattern": "πεθαίνω + από + αιτιατική",
+        "common_mistake": "❌ Πεθαίνω από της ζέστης. ➜ ✅ Πεθαίνω από τη ζέστη.",
+        "antonyms": [
+          "ζω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -1201,23 +1204,20 @@
     },
     "2027-01-30": {
       "A1": {
-        "id": "el:pethaino:verb",
-        "word": "πεθαίνω",
+        "id": "el:episkeyazo:verb",
+        "word": "επισκευάζω",
         "level": "A1",
-        "definition": "χάνω τη ζωή μου",
-        "example": "Πέθανε από γηρατειά.",
-        "transcription": "pethaíno",
-        "emoji": "🥀",
-        "preposition": "από",
+        "definition": "διορθώνω κάτι που είναι χαλασμένο",
+        "example": "Επισκευάζω το ποδήλατο.",
+        "transcription": "episkeuázo",
+        "emoji": "🛠️",
+        "preposition": "none",
         "prepositions": [
-          "από"
+          "none"
         ],
         "case": "accusative",
-        "pattern": "πεθαίνω + από + αιτιατική",
-        "common_mistake": "❌ Πεθαίνω από της ζέστης. ➜ ✅ Πεθαίνω από τη ζέστη.",
-        "antonyms": [
-          "ζω"
-        ],
+        "pattern": "επισκευάζω + αιτιατική",
+        "common_mistake": "❌ Επισκευάζω για το ποδήλατο. ➜ ✅ Επισκευάζω το ποδήλατο.",
         "slot_level": "A1",
         "review": false
       },
@@ -1244,20 +1244,20 @@
     },
     "2027-01-31": {
       "A1": {
-        "id": "el:episkeyazo:verb",
-        "word": "επισκευάζω",
+        "id": "el:meno:verb",
+        "word": "μένω",
         "level": "A1",
-        "definition": "διορθώνω κάτι που είναι χαλασμένο",
-        "example": "Επισκευάζω το ποδήλατο.",
-        "transcription": "episkeuázo",
-        "emoji": "🛠️",
-        "preposition": "none",
+        "definition": "κατοικώ κάπου ή παραμένω σε ένα μέρος",
+        "example": "Μένω σε ένα όμορφο σπίτι στην Αθήνα.",
+        "transcription": "méno",
+        "emoji": "🏠",
+        "preposition": "σε",
         "prepositions": [
-          "none"
+          "σε"
         ],
         "case": "accusative",
-        "pattern": "επισκευάζω + αιτιατική",
-        "common_mistake": "❌ Επισκευάζω για το ποδήλατο. ➜ ✅ Επισκευάζω το ποδήλατο.",
+        "pattern": "μένω + σε + αιτιατική",
+        "common_mistake": "❌ Μένω σε την Αθήνα. ➜ ✅ Μένω στην Αθήνα.",
         "slot_level": "A1",
         "review": false
       },

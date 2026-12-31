@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A1",
-  "count": 870,
+  "count": 872,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -840,8 +840,8 @@
         "text": "amour",
         "emoji": "❤️",
         "transcription": "/a.muʁ/",
-        "definition": "Un sentiment fort pour quelqu’un.",
-        "example": "L'amour de la famille est précieux."
+        "definition": "Ce qu’on ressent pour une personne très chère.",
+        "example": "Il y a beaucoup d’amour dans cette famille."
       },
       "options": [
         {
@@ -858,7 +858,7 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« amour » is masculine (l'amour). Example: L'amour de la famille est précieux.",
+      "explain": "« amour » is masculine (l'amour). Example: Il y a beaucoup d’amour dans cette famille.",
       "source": {
         "entry": "fr:amour:noun",
         "repo": "COSYdictionary",
@@ -869,8 +869,8 @@
         "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
       },
       "tags": [
-        "Vocabulaire général",
-        "Objets courants"
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -17223,6 +17223,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:humeur:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "humeur",
+        "emoji": "🎭",
+        "transcription": "/y.mœʁ/",
+        "definition": "La façon dont on se sent aujourd’hui.",
+        "example": "Elle est de bonne humeur."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« humeur » is feminine (l'humeur). Example: Elle est de bonne humeur.",
+      "source": {
+        "entry": "fr:humeur:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=humeur",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:idee:noun#gender",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -33352,6 +33398,51 @@
       "tags": [
         "Temps & Calendrier",
         "Jours, mois et saisons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:sentiment:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "sentiment",
+        "transcription": "/sɑ̃.ti.mɑ̃/",
+        "definition": "Ce que l’on ressent dans le cœur.",
+        "example": "La joie est un sentiment agréable."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« sentiment » is masculine (le sentiment). Example: La joie est un sentiment agréable.",
+      "source": {
+        "entry": "fr:sentiment:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=sentiment",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
       ]
     },
     {

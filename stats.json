@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "counting_rule": "One entry is one object in a JSON array under vocabulary/<lang>/<level>/, excluding index.json, flat-index.json, search-index.json, themes-index.json and *-tracks.json.",
-  "data_updated": "2026-12-29",
+  "data_updated": "2026-12-31",
   "totals": {
     "languages": 14,
-    "entries": 58880,
+    "entries": 58899,
     "data_files": 1985,
     "levels": 6,
     "themes": 49,
@@ -13,25 +13,25 @@
     "functional_phrase_languages": 5
   },
   "by_level": {
-    "A1": 17493,
-    "A2": 16646,
-    "B1": 8360,
-    "B2": 8354,
+    "A1": 17556,
+    "A2": 16606,
+    "B1": 8359,
+    "B2": 8351,
     "C1": 5421,
     "C2": 2606
   },
   "by_form": [
     {
       "name": "noun",
-      "entries": 28688
+      "entries": 28695
     },
     {
       "name": "verb",
-      "entries": 8793
+      "entries": 8795
     },
     {
       "name": "adjective",
-      "entries": 8702
+      "entries": 8712
     },
     {
       "name": "idiom",
@@ -110,7 +110,7 @@
     "sense_label": 2.7,
     "countability": 48.6,
     "concept": 4.4,
-    "secondary_themes": 0.8
+    "secondary_themes": 0.9
   },
   "languages": [
     {
@@ -232,10 +232,10 @@
     },
     {
       "code": "de",
-      "entries": 3403,
+      "entries": 3405,
       "by_level": {
-        "A1": 1201,
-        "A2": 1360,
+        "A1": 1205,
+        "A2": 1358,
         "B1": 409,
         "B2": 355,
         "C1": 75,
@@ -255,7 +255,7 @@
         "unresolved_antonyms": 0.1,
         "related_forms": 0.2,
         "derivatives": 0.1,
-        "plural_form": 45.5,
+        "plural_form": 45.4,
         "gender": 51.9,
         "feminine": 0,
         "feminine_plural": 0,
@@ -263,20 +263,20 @@
         "neuter": 0,
         "neuter_plural": 0,
         "sense_label": 2,
-        "countability": 53,
+        "countability": 52.9,
         "concept": 3.7,
-        "secondary_themes": 0.2
+        "secondary_themes": 0.4
       },
       "updated": "2026-12-29"
     },
     {
       "code": "el",
-      "entries": 3815,
+      "entries": 3816,
       "by_level": {
-        "A1": 1369,
-        "A2": 1359,
+        "A1": 1375,
+        "A2": 1355,
         "B1": 321,
-        "B2": 336,
+        "B2": 335,
         "C1": 301,
         "C2": 129
       },
@@ -304,7 +304,7 @@
         "sense_label": 1.6,
         "countability": 53.6,
         "concept": 11.6,
-        "secondary_themes": 0.4
+        "secondary_themes": 0.6
       },
       "updated": "2026-12-29"
     },
@@ -349,9 +349,9 @@
     },
     {
       "code": "es",
-      "entries": 2941,
+      "entries": 2946,
       "by_level": {
-        "A1": 1098,
+        "A1": 1103,
         "A2": 1212,
         "B1": 195,
         "B2": 367,
@@ -363,7 +363,7 @@
         "examples": 100,
         "transcription": 100,
         "transliteration": 0,
-        "emoji": 71.7,
+        "emoji": 71.6,
         "audio": 0,
         "image": 0,
         "synonym_ids": 0.4,
@@ -372,7 +372,7 @@
         "unresolved_antonyms": 0,
         "related_forms": 2.6,
         "derivatives": 0.5,
-        "plural_form": 48.5,
+        "plural_form": 48.4,
         "gender": 56.7,
         "feminine": 1.3,
         "feminine_plural": 1.1,
@@ -380,20 +380,20 @@
         "neuter": 0,
         "neuter_plural": 0,
         "sense_label": 2.2,
-        "countability": 57,
+        "countability": 56.9,
         "concept": 4.5,
-        "secondary_themes": 0.2
+        "secondary_themes": 0.4
       },
       "updated": "2026-12-29"
     },
     {
       "code": "fr",
-      "entries": 7916,
+      "entries": 7917,
       "by_level": {
-        "A1": 1997,
-        "A2": 1488,
+        "A1": 2011,
+        "A2": 1477,
         "B1": 1449,
-        "B2": 1317,
+        "B2": 1315,
         "C1": 1027,
         "C2": 638
       },
@@ -419,9 +419,9 @@
         "neuter": 0,
         "neuter_plural": 0,
         "sense_label": 1.8,
-        "countability": 38.5,
+        "countability": 38.4,
         "concept": 0,
-        "secondary_themes": 0.1
+        "secondary_themes": 0.2
       },
       "updated": "2026-12-29"
     },
@@ -466,11 +466,11 @@
     },
     {
       "code": "it",
-      "entries": 4854,
+      "entries": 4856,
       "by_level": {
-        "A1": 1503,
-        "A2": 952,
-        "B1": 1026,
+        "A1": 1517,
+        "A2": 941,
+        "B1": 1025,
         "B2": 595,
         "C1": 595,
         "C2": 183
@@ -480,7 +480,7 @@
         "examples": 100,
         "transcription": 91.6,
         "transliteration": 0,
-        "emoji": 65.6,
+        "emoji": 65.5,
         "audio": 0,
         "image": 1,
         "synonym_ids": 4.7,
@@ -499,9 +499,9 @@
         "sense_label": 1.9,
         "countability": 40.7,
         "concept": 8.6,
-        "secondary_themes": 1.1
+        "secondary_themes": 1.2
       },
-      "updated": "2026-12-29"
+      "updated": "2026-12-31"
     },
     {
       "code": "ka",
@@ -544,10 +544,10 @@
     },
     {
       "code": "pt",
-      "entries": 2791,
+      "entries": 2796,
       "by_level": {
-        "A1": 1098,
-        "A2": 1216,
+        "A1": 1104,
+        "A2": 1215,
         "B1": 92,
         "B2": 340,
         "C1": 42,
@@ -558,7 +558,7 @@
         "examples": 100,
         "transcription": 100,
         "transliteration": 0,
-        "emoji": 53.7,
+        "emoji": 53.6,
         "audio": 0,
         "image": 0,
         "synonym_ids": 0.6,
@@ -567,26 +567,26 @@
         "unresolved_antonyms": 0,
         "related_forms": 0,
         "derivatives": 1.1,
-        "plural_form": 50.2,
-        "gender": 55.8,
+        "plural_form": 50.1,
+        "gender": 55.7,
         "feminine": 0.2,
         "feminine_plural": 0,
         "masculine_plural": 0,
         "neuter": 0,
         "neuter_plural": 0,
         "sense_label": 1.8,
-        "countability": 56.2,
+        "countability": 56.1,
         "concept": 4.5,
-        "secondary_themes": 0.2
+        "secondary_themes": 0.4
       },
       "updated": "2026-12-29"
     },
     {
       "code": "ru",
-      "entries": 4072,
+      "entries": 4075,
       "by_level": {
-        "A1": 1305,
-        "A2": 1271,
+        "A1": 1319,
+        "A2": 1260,
         "B1": 416,
         "B2": 445,
         "C1": 492,
@@ -597,7 +597,7 @@
         "examples": 100,
         "transcription": 0.1,
         "transliteration": 99.9,
-        "emoji": 59.3,
+        "emoji": 59.2,
         "audio": 0,
         "image": 1.2,
         "synonym_ids": 0.4,
@@ -607,16 +607,16 @@
         "related_forms": 12,
         "derivatives": 10.4,
         "plural_form": 37.4,
-        "gender": 40.4,
+        "gender": 40.3,
         "feminine": 8,
         "feminine_plural": 0,
         "masculine_plural": 0,
         "neuter": 8,
         "neuter_plural": 0,
         "sense_label": 1.3,
-        "countability": 40.7,
+        "countability": 40.6,
         "concept": 11,
-        "secondary_themes": 0.2
+        "secondary_themes": 0.3
       },
       "updated": "2026-12-29"
     },
@@ -663,7 +663,7 @@
   "themes": [
     {
       "theme": "communication",
-      "entries": 6487,
+      "entries": 6486,
       "languages": 14
     },
     {
@@ -673,12 +673,12 @@
     },
     {
       "theme": "general",
-      "entries": 5039,
+      "entries": 5034,
       "languages": 14
     },
     {
       "theme": "descriptors",
-      "entries": 4815,
+      "entries": 4781,
       "languages": 14
     },
     {
@@ -717,13 +717,13 @@
       "languages": 14
     },
     {
-      "theme": "emotions",
-      "entries": 1508,
+      "theme": "education",
+      "entries": 1446,
       "languages": 14
     },
     {
-      "theme": "education",
-      "entries": 1446,
+      "theme": "emotions",
+      "entries": 1440,
       "languages": 14
     },
     {
@@ -768,7 +768,7 @@
     },
     {
       "theme": "personality",
-      "entries": 671,
+      "entries": 667,
       "languages": 12
     },
     {
@@ -847,6 +847,11 @@
       "languages": 9
     },
     {
+      "theme": "people",
+      "entries": 371,
+      "languages": 14
+    },
+    {
       "theme": "activities",
       "entries": 322,
       "languages": 11
@@ -870,11 +875,6 @@
       "theme": "measurement",
       "entries": 266,
       "languages": 10
-    },
-    {
-      "theme": "people",
-      "entries": 240,
-      "languages": 14
     },
     {
       "theme": "crime",

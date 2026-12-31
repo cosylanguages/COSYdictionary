@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.indefinite",
   "level": "A1",
-  "count": 741,
+  "count": 743,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -612,7 +612,7 @@
         "text": "___ amour",
         "emoji": "❤️",
         "transcription": "/a.muʁ/",
-        "definition": "Un sentiment fort pour quelqu’un."
+        "definition": "Ce qu’on ressent pour une personne très chère."
       },
       "options": [
         {
@@ -625,7 +625,7 @@
         }
       ],
       "answer": "un",
-      "explain": "« amour » is masculine, so « un amour ». Example: L'amour de la famille est précieux.",
+      "explain": "« amour » is masculine, so « un amour ». Example: Il y a beaucoup d’amour dans cette famille.",
       "source": {
         "entry": "fr:amour:noun",
         "repo": "COSYdictionary",
@@ -635,8 +635,8 @@
         "entry": "vocabulary/fr/index.html?word=amour"
       },
       "tags": [
-        "Vocabulaire général",
-        "Objets courants"
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -13060,6 +13060,46 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:humeur:noun#article:indefinite",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ humeur",
+        "emoji": "🎭",
+        "transcription": "/y.mœʁ/",
+        "definition": "La façon dont on se sent aujourd’hui."
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« humeur » is feminine, so « une humeur ». Example: Elle est de bonne humeur.",
+      "source": {
+        "entry": "fr:humeur:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=humeur"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:idee:noun#article:indefinite",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -24812,6 +24852,45 @@
       "tags": [
         "Temps & Calendrier",
         "Jours, mois et saisons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:sentiment:noun#article:indefinite",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ sentiment",
+        "transcription": "/sɑ̃.ti.mɑ̃/",
+        "definition": "Ce que l’on ressent dans le cœur."
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "un",
+      "explain": "« sentiment » is masculine, so « un sentiment ». Example: La joie est un sentiment agréable.",
+      "source": {
+        "entry": "fr:sentiment:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=sentiment"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
       ]
     },
     {

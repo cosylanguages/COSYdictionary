@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1280,
+  "count": 1285,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -475,10 +475,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "θερμό συναισθηματικό δέσιμο"
+        "text": "Αυτό που έχουμε για έναν πολύ δικό μας άνθρωπο."
       },
       "answer": "αγάπη",
-      "explain": "« αγάπη » means: θερμό συναισθηματικό δέσιμο Example: Η αγάπη είναι πολύ σημαντική.",
+      "explain": "« αγάπη » means: Αυτό που έχουμε για έναν πολύ δικό μας άνθρωπο. Example: Υπάρχει πολλή αγάπη στην οικογένεια.",
       "source": {
         "entry": "el:agapi:noun",
         "repo": "COSYdictionary",
@@ -488,8 +488,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B1%CE%B3%CE%AC%CF%80%CE%B7"
       },
       "tags": [
-        "general",
-        "common_things"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -1609,10 +1609,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που δεν είναι ήρεμος και σκέφτεται με αγωνία"
+        "text": "Σκέφτεται πολύ ένα πρόβλημα."
       },
       "answer": "ανήσυχος",
-      "explain": "« ανήσυχος » means: που δεν είναι ήρεμος και σκέφτεται με αγωνία Example: Η μητέρα είναι ανήσυχη για το παιδί.",
+      "explain": "« ανήσυχος » means: Σκέφτεται πολύ ένα πρόβλημα. Example: Είναι ανήσυχος για τον αδελφό του.",
       "source": {
         "entry": "el:anisychos:adjective",
         "repo": "COSYdictionary",
@@ -1622,8 +1622,35 @@
         "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%AE%CF%83%CF%85%CF%87%CE%BF%CF%82"
       },
       "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:anisyxo:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Σκέφτομαι με φόβο ένα πρόβλημα."
+      },
+      "answer": "ανησυχώ",
+      "explain": "« ανησυχώ » means: Σκέφτομαι με φόβο ένα πρόβλημα. Example: Συχνά ανησυχώ.",
+      "source": {
+        "entry": "el:anisyxo:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B1%CE%BD%CE%B7%CF%83%CF%85%CF%87%CF%8E"
+      },
+      "tags": [
         "emotions",
-        "general"
+        "negative_feelings"
       ]
     },
     {
@@ -3661,10 +3688,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που είναι ξεκούραστος και ήρεμος"
+        "text": "Χωρίς άγχος, μετά την ξεκούραση."
       },
       "answer": "χαλαρός",
-      "explain": "« χαλαρός » means: που είναι ξεκούραστος και ήρεμος Example: Νιώθω χαλαρός μετά τις διακοπές.",
+      "explain": "« χαλαρός » means: Χωρίς άγχος, μετά την ξεκούραση. Example: Το βράδυ είναι χαλαρός.",
       "source": {
         "entry": "el:chalaros:adjective",
         "repo": "COSYdictionary",
@@ -3674,8 +3701,8 @@
         "entry": "vocabulary/el/index.html?word=%CF%87%CE%B1%CE%BB%CE%B1%CF%81%CF%8C%CF%82"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -3823,10 +3850,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που γελάει και είναι καλά"
+        "text": "Νιώθει πολύ καλά και χαίρεται."
       },
       "answer": "χαρούμενος",
-      "explain": "« χαρούμενος » means: που γελάει και είναι καλά Example: Είμαι πολύ χαρούμενος σήμερα.",
+      "explain": "« χαρούμενος » means: Νιώθει πολύ καλά και χαίρεται. Example: Ο Νίκος είναι χαρούμενος.",
       "source": {
         "entry": "el:charoymenos:adjective",
         "repo": "COSYdictionary",
@@ -3836,8 +3863,8 @@
         "entry": "vocabulary/el/index.html?word=%CF%87%CE%B1%CF%81%CE%BF%CF%8D%CE%BC%CE%B5%CE%BD%CE%BF%CF%82"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -6002,6 +6029,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:diathesi:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Το πώς είναι κάποιος σήμερα."
+      },
+      "answer": "διάθεση",
+      "explain": "« διάθεση » means: Το πώς είναι κάποιος σήμερα. Example: Έχει καλή διάθεση.",
+      "source": {
+        "entry": "el:diathesi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CE%AC%CE%B8%CE%B5%CF%83%CE%B7"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:diavase-to-keimeno:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -6523,10 +6577,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που θέλει να πιει νερό"
+        "text": "Θέλει να πιει."
       },
       "answer": "διψασμένος",
-      "explain": "« διψασμένος » means: που θέλει να πιει νερό Example: Είμαι διψασμένος μετά το τρέξιμο.",
+      "explain": "« διψασμένος » means: Θέλει να πιει. Example: Κάνει ζέστη και είναι διψασμένος.",
       "source": {
         "entry": "el:dipsasmenos:adjective",
         "repo": "COSYdictionary",
@@ -6536,8 +6590,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B4%CE%B9%CF%88%CE%B1%CF%83%CE%BC%CE%AD%CE%BD%CE%BF%CF%82"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -7900,10 +7954,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που νιώθει μεγάλη έκπληξη"
+        "text": "Δεν περίμενε κάτι."
       },
       "answer": "έκπληκτος",
-      "explain": "« έκπληκτος » means: που νιώθει μεγάλη έκπληξη Example: Ήταν έκπληκτος με το δώρο.",
+      "explain": "« έκπληκτος » means: Δεν περίμενε κάτι. Example: Είναι έκπληκτος που σε βλέπει.",
       "source": {
         "entry": "el:ekpliktos:adjective",
         "repo": "COSYdictionary",
@@ -7913,8 +7967,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%AD%CE%BA%CF%80%CE%BB%CE%B7%CE%BA%CF%84%CE%BF%CF%82"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -8224,10 +8278,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "προσδοκώ κάτι καλό στο μέλλον"
+        "text": "Θέλω να γίνει κάτι καλό."
       },
       "answer": "ελπίζω",
-      "explain": "« ελπίζω » means: προσδοκώ κάτι καλό στο μέλλον Example: Ελπίζω να κάνει καλό καιρό αύριο.",
+      "explain": "« ελπίζω » means: Θέλω να γίνει κάτι καλό. Example: Ακόμα ελπίζω.",
       "source": {
         "entry": "el:elpizo:verb",
         "repo": "COSYdictionary",
@@ -8980,10 +9034,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που νιώθει μεγάλο ενθουσιασμό"
+        "text": "Χαίρεται πολύ πριν από κάτι."
       },
       "answer": "ενθουσιασμένος",
-      "explain": "« ενθουσιασμένος » means: που νιώθει μεγάλο ενθουσιασμό Example: Τα παιδιά είναι ενθουσιασμένα με το ταξίδι.",
+      "explain": "« ενθουσιασμένος » means: Χαίρεται πολύ πριν από κάτι. Example: Είναι ενθουσιασμένος για το ταξίδι.",
       "source": {
         "entry": "el:enthoysiasmenos:adjective",
         "repo": "COSYdictionary",
@@ -8993,8 +9047,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B5%CE%BD%CE%B8%CE%BF%CF%85%CF%83%CE%B9%CE%B1%CF%83%CE%BC%CE%AD%CE%BD%CE%BF%CF%82"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -11348,33 +11402,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "el:fovismenos:adjective#vocab:recall",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A1",
-      "facet": "word.vocab.recall",
-      "format": "type",
-      "prompt": "Type the word that means this.",
-      "stimulus": {
-        "text": "που νιώθει φόβο"
-      },
-      "answer": "φοβισμένος",
-      "explain": "« φοβισμένος » means: που νιώθει φόβο Example: Το μικρό παιδί είναι φοβισμένο στο σκοτάδι.",
-      "source": {
-        "entry": "el:fovismenos:adjective",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a1/people/feelings-emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CF%86%CE%BF%CE%B2%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%BF%CF%82"
-      },
-      "tags": [
-        "emotions",
-        "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "el:foyrnos-mikrokymaton:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -11923,10 +11950,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "εκφράζω χαρά με ήχους"
+        "text": "Κάνω χαρούμενο ήχο με κάτι αστείο."
       },
       "answer": "γελάω",
-      "explain": "« γελάω » means: εκφράζω χαρά με ήχους Example: Γελάμε με το αστείο.",
+      "explain": "« γελάω » means: Κάνω χαρούμενο ήχο με κάτι αστείο. Example: Πάντα γελάω με τον Γιώργο.",
       "source": {
         "entry": "el:gelao:verb",
         "repo": "COSYdictionary",
@@ -13720,6 +13747,33 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:iremos:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Χωρίς άγχος."
+      },
+      "answer": "ήρεμος",
+      "explain": "« ήρεμος » means: Χωρίς άγχος. Example: Είναι ήρεμος πριν το τεστ.",
+      "source": {
+        "entry": "el:iremos:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%AE%CF%81%CE%B5%CE%BC%CE%BF%CF%82"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -15946,10 +16000,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "βγάζω δάκρυα από λύπη"
+        "text": "Βγάζω δάκρυα."
       },
       "answer": "κλαίω",
-      "explain": "« κλαίω » means: βγάζω δάκρυα από λύπη Example: Το μωρό κλαίει γιατί πεινάει.",
+      "explain": "« κλαίω » means: Βγάζω δάκρυα. Example: Δεν θέλω να κλαίω.",
       "source": {
         "entry": "el:klaio:verb",
         "repo": "COSYdictionary",
@@ -17458,10 +17512,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Αγαπώ πολύ έντονα κάποιον ή κάτι."
+        "text": "Αγαπώ πάρα πολύ."
       },
       "answer": "λατρεύω",
-      "explain": "« λατρεύω » means: Αγαπώ πολύ έντονα κάποιον ή κάτι. Example: Λατρεύω τα ταξίδια.",
+      "explain": "« λατρεύω » means: Αγαπώ πάρα πολύ. Example: Λατρεύω τη μαμά μου.",
       "source": {
         "entry": "el:latreyo:verb",
         "repo": "COSYdictionary",
@@ -17917,10 +17971,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που νιώθει λύπη"
+        "text": "Θέλει να κλάψει."
       },
       "answer": "λυπημένος",
-      "explain": "« λυπημένος » means: που νιώθει λύπη Example: Ο παιδί είναι λυπημένο σήμερα.",
+      "explain": "« λυπημένος » means: Θέλει να κλάψει. Example: Σήμερα είναι λυπημένος.",
       "source": {
         "entry": "el:lypimenos:adjective",
         "repo": "COSYdictionary",
@@ -17930,8 +17984,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%BB%CF%85%CF%80%CE%B7%CE%BC%CE%AD%CE%BD%CE%BF%CF%82"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -20285,6 +20339,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:mperdemenos:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Δεν καταλαβαίνει καλά."
+      },
+      "answer": "μπερδεμένος",
+      "explain": "« μπερδεμένος » means: Δεν καταλαβαίνει καλά. Example: Ο μαθητής είναι μπερδεμένος.",
+      "source": {
+        "entry": "el:mperdemenos:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BC%CF%80%CE%B5%CF%81%CE%B4%CE%B5%CE%BC%CE%AD%CE%BD%CE%BF%CF%82"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:mpira:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -20752,10 +20833,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που αναστατώνεται εύκολα"
+        "text": "Ανήσυχος πριν από κάτι σημαντικό."
       },
       "answer": "νευρικός",
-      "explain": "« νευρικός » means: που αναστατώνεται εύκολα Example: Είναι νευρικός όταν μιλάει σε κόσμο.",
+      "explain": "« νευρικός » means: Ανήσυχος πριν από κάτι σημαντικό. Example: Είναι νευρικός πριν την εξέταση.",
       "source": {
         "entry": "el:neyrikos:adjective",
         "repo": "COSYdictionary",
@@ -20765,8 +20846,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%BD%CE%B5%CF%85%CF%81%CE%B9%CE%BA%CF%8C%CF%82"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -20806,10 +20887,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "αισθάνομαι ένα συναισθημα"
+        "text": "Καταλαβαίνω κάτι με το σώμα ή την καρδιά."
       },
       "answer": "νιώθω",
-      "explain": "« νιώθω » means: αισθάνομαι ένα συναισθημα Example: Νιώθω πολύ χαρούμενος σήμερα.",
+      "explain": "« νιώθω » means: Καταλαβαίνω κάτι με το σώμα ή την καρδιά. Example: Το πρωί νιώθω το κρύο.",
       "source": {
         "entry": "el:niotho:verb",
         "repo": "COSYdictionary",
@@ -21226,6 +21307,33 @@
       "tags": [
         "time",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:nystagmenos:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Θέλει να κοιμηθεί."
+      },
+      "answer": "νυσταγμένος",
+      "explain": "« νυσταγμένος » means: Θέλει να κοιμηθεί. Example: Ο μικρός είναι νυσταγμένος.",
+      "source": {
+        "entry": "el:nystagmenos:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CE%BD%CF%85%CF%83%CF%84%CE%B1%CE%B3%CE%BC%CE%AD%CE%BD%CE%BF%CF%82"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -23695,10 +23803,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που θέλει να φάει"
+        "text": "Θέλει να φάει."
       },
       "answer": "πεινασμένος",
-      "explain": "« πεινασμένος » means: που θέλει να φάει Example: Ο σκύλος είναι πεινασμένος.",
+      "explain": "« πεινασμένος » means: Θέλει να φάει. Example: Είναι πεινασμένος μετά το σπορ.",
       "source": {
         "entry": "el:peinasmenos:adjective",
         "repo": "COSYdictionary",
@@ -23708,8 +23816,8 @@
         "entry": "vocabulary/el/index.html?word=%CF%80%CE%B5%CE%B9%CE%BD%CE%B1%CF%83%CE%BC%CE%AD%CE%BD%CE%BF%CF%82"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -24154,10 +24262,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που νιώθει υπερηφάνεια"
+        "text": "Χαίρεται για κάτι που έγινε καλά."
       },
       "answer": "περήφανος",
-      "explain": "« περήφανος » means: που νιώθει υπερηφάνεια Example: Οι γονείς είναι περήφανοι για το παιδί.",
+      "explain": "« περήφανος » means: Χαίρεται για κάτι που έγινε καλά. Example: Ο πατέρας μου είναι περήφανος.",
       "source": {
         "entry": "el:perifanos:adjective",
         "repo": "COSYdictionary",
@@ -24167,8 +24275,8 @@
         "entry": "vocabulary/el/index.html?word=%CF%80%CE%B5%CF%81%CE%AE%CF%86%CE%B1%CE%BD%CE%BF%CF%82"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -30032,6 +30140,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:synaisthima:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Αυτό που έχουμε μέσα στην καρδιά."
+      },
+      "answer": "συναίσθημα",
+      "explain": "« συναίσθημα » means: Αυτό που έχουμε μέσα στην καρδιά. Example: Η χαρά είναι ωραίο συναίσθημα.",
+      "source": {
+        "entry": "el:synaisthima:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CF%85%CE%BD%CE%B1%CE%AF%CF%83%CE%B8%CE%B7%CE%BC%CE%B1"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:synanto:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -31390,10 +31525,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που νιώθει θυμό"
+        "text": "Πολύ νευριασμένος με κάποιον."
       },
       "answer": "θυμωμένος",
-      "explain": "« θυμωμένος » means: που νιώθει θυμό Example: Ο άνδρας είναι θυμωμένος με το λάθος.",
+      "explain": "« θυμωμένος » means: Πολύ νευριασμένος με κάποιον. Example: Είναι θυμωμένος μαζί μου.",
       "source": {
         "entry": "el:thymomenos:adjective",
         "repo": "COSYdictionary",
@@ -31403,8 +31538,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B8%CF%85%CE%BC%CF%89%CE%BC%CE%AD%CE%BD%CE%BF%CF%82"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -32821,10 +32956,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "που νιώθει πλήξη και ανία"
+        "text": "Δεν ξέρει τι να κάνει."
       },
       "answer": "βαριεστημένος",
-      "explain": "« βαριεστημένος » means: που νιώθει πλήξη και ανία Example: Ο μαθητής δείχνει βαριεστημένος στο μάθημα.",
+      "explain": "« βαριεστημένος » means: Δεν ξέρει τι να κάνει. Example: Στο σπίτι είναι βαριεστημένος.",
       "source": {
         "entry": "el:variestimenos:adjective",
         "repo": "COSYdictionary",
@@ -32834,8 +32969,8 @@
         "entry": "vocabulary/el/index.html?word=%CE%B2%CE%B1%CF%81%CE%B9%CE%B5%CF%83%CF%84%CE%B7%CE%BC%CE%AD%CE%BD%CE%BF%CF%82"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {

@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A2",
-  "count": 456,
+  "count": 455,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -19968,52 +19968,6 @@
       "tags": [
         "weather",
         "precipitation_sky"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "it:umore:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "it",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "umore",
-        "emoji": "🎭",
-        "transcription": "/uˈmoː.re/",
-        "definition": "Stato d'animo abituale o temporaneo di una persona.",
-        "example": "Oggi la mia amica è di buon umore e sorride a tutti."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "common",
-          "label": "Common"
-        }
-      ],
-      "answer": "masculine",
-      "explain": "« umore » is masculine (l'umore). Example: Oggi la mia amica è di buon umore e sorride a tutti.",
-      "source": {
-        "entry": "it:umore:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/it/a2/emotions.json"
-      },
-      "links": {
-        "entry": "vocabulary/it/index.html?word=umore",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
-      },
-      "tags": [
-        "emotions",
-        "positive_feelings"
       ]
     },
     {

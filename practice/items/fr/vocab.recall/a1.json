@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1917,
+  "count": 1930,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -934,10 +934,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Aimer très fort quelque chose."
+        "text": "Aimer énormément."
       },
       "answer": "adorer",
-      "explain": "« adorer » means: Aimer très fort quelque chose. Example: Elle adore manger du chocolat chaud.",
+      "explain": "« adorer » means: Aimer énormément. Example: Je vais adorer ce livre.",
       "source": {
         "entry": "fr:adorer:verb",
         "repo": "COSYdictionary",
@@ -1123,10 +1123,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Qui ressent une vive faim."
+        "text": "Qui veut manger."
       },
       "answer": "affamé",
-      "explain": "« affamé » means: Qui ressent une vive faim. Example: L'enfant affamé mange sa soupe vite.",
+      "explain": "« affamé » means: Qui veut manger. Example: Je suis affamé après le sport.",
       "source": {
         "entry": "fr:affame:adjective",
         "repo": "COSYdictionary",
@@ -1136,8 +1136,8 @@
         "entry": "vocabulary/fr/index.html?word=affam%C3%A9"
       },
       "tags": [
-        "Descriptions & Adjectifs",
-        "Général"
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -2014,10 +2014,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Un sentiment fort pour quelqu’un."
+        "text": "Ce qu’on ressent pour une personne très chère."
       },
       "answer": "amour",
-      "explain": "« amour » means: Un sentiment fort pour quelqu’un. Example: L'amour de la famille est précieux.",
+      "explain": "« amour » means: Ce qu’on ressent pour une personne très chère. Example: Il y a beaucoup d’amour dans cette famille.",
       "source": {
         "entry": "fr:amour:noun",
         "repo": "COSYdictionary",
@@ -2027,8 +2027,8 @@
         "entry": "vocabulary/fr/index.html?word=amour"
       },
       "tags": [
-        "Vocabulaire général",
-        "Objets courants"
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -3229,10 +3229,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Qui ressent le besoin d'eau."
+        "text": "Qui veut boire."
       },
       "answer": "assoiffé",
-      "explain": "« assoiffé » means: Qui ressent le besoin d'eau. Example: Après le sport, il est très assoiffé.",
+      "explain": "« assoiffé » means: Qui veut boire. Example: Il fait chaud et je suis assoiffé.",
       "source": {
         "entry": "fr:assoiffe:adjective",
         "repo": "COSYdictionary",
@@ -3242,8 +3242,8 @@
         "entry": "vocabulary/fr/index.html?word=assoiff%C3%A9"
       },
       "tags": [
-        "Descriptions & Adjectifs",
-        "Général"
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -11888,6 +11888,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:confus:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Qui ne comprend pas bien."
+      },
+      "answer": "confus",
+      "explain": "« confus » means: Qui ne comprend pas bien. Example: Je suis confus avec cet exercice.",
+      "source": {
+        "entry": "fr:confus:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=confus"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:conge-paye:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -14515,10 +14542,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Qui est calme et sans peur."
+        "text": "Calme et sans stress après le travail."
       },
       "answer": "détendu",
-      "explain": "« détendu » means: Qui est calme et sans peur. Example: Je me sens détendu le week-end.",
+      "explain": "« détendu » means: Calme et sans stress après le travail. Example: Le soir, je suis détendu.",
       "source": {
         "entry": "fr:detendu:adjective",
         "repo": "COSYdictionary",
@@ -14528,8 +14555,8 @@
         "entry": "vocabulary/fr/index.html?word=d%C3%A9tendu"
       },
       "tags": [
-        "Émotions & Sentiments",
-        "Général"
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -16937,6 +16964,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:en-colere:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Très fâché contre quelqu’un."
+      },
+      "answer": "en colère",
+      "explain": "« en colère » means: Très fâché contre quelqu’un. Example: Il est en colère contre moi.",
+      "source": {
+        "entry": "fr:en-colere:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=en%20col%C3%A8re"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:en-cours:phrase#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -17747,6 +17801,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:ennuye:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Qui ne sait pas quoi faire et trouve le temps long."
+      },
+      "answer": "ennuyé",
+      "explain": "« ennuyé » means: Qui ne sait pas quoi faire et trouve le temps long. Example: Je suis ennuyé à la maison.",
+      "source": {
+        "entry": "fr:ennuye:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=ennuy%C3%A9"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:enorme:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -17905,6 +17986,33 @@
       "tags": [
         "Santé & Corps",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:enthousiaste:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Très content avant un événement."
+      },
+      "answer": "enthousiaste",
+      "explain": "« enthousiaste » means: Très content avant un événement. Example: Il est enthousiaste pour le voyage.",
+      "source": {
+        "entry": "fr:enthousiaste:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=enthousiaste"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -18445,6 +18553,33 @@
       "tags": [
         "Achats & Commerces",
         "Monnaie et devises"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:esperer:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Vouloir qu’une bonne chose arrive."
+      },
+      "answer": "espérer",
+      "explain": "« espérer » means: Vouloir qu’une bonne chose arrive. Example: On peut espérer du soleil demain.",
+      "source": {
+        "entry": "fr:esperer:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=esp%C3%A9rer"
+      },
+      "tags": [
+        "Logement & Maison",
+        "Pièces et espaces"
       ]
     },
     {
@@ -20578,6 +20713,33 @@
       "tags": [
         "Temps & Calendrier",
         "Jours, mois et saisons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:fier:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Content de ce qu’on a fait."
+      },
+      "answer": "fier",
+      "explain": "« fier » means: Content de ce qu’on a fait. Example: Mon père est fier de moi.",
+      "source": {
+        "entry": "fr:fier:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=fier"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -22993,10 +23155,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Qui est très content."
+        "text": "Qui se sent très bien et content."
       },
       "answer": "heureux",
-      "explain": "« heureux » means: Qui est très content. Example: Je suis très heureux de te voir aujourd'hui.",
+      "explain": "« heureux » means: Qui se sent très bien et content. Example: Je suis heureux aujourd’hui.",
       "source": {
         "entry": "fr:heureux:adjective",
         "repo": "COSYdictionary",
@@ -23006,8 +23168,8 @@
         "entry": "vocabulary/fr/index.html?word=heureux"
       },
       "tags": [
-        "Émotions & Sentiments",
-        "Général"
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -23413,6 +23575,33 @@
       "tags": [
         "Nombres & Mesures",
         "Nombres ordinaux"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:humeur:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "La façon dont on se sent aujourd’hui."
+      },
+      "answer": "humeur",
+      "explain": "« humeur » means: La façon dont on se sent aujourd’hui. Example: Elle est de bonne humeur.",
+      "source": {
+        "entry": "fr:humeur:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=humeur"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -23926,6 +24115,60 @@
       "tags": [
         "Travail & Professions",
         "Professions et métiers"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:inquiet:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Qui pense à un problème possible."
+      },
+      "answer": "inquiet",
+      "explain": "« inquiet » means: Qui pense à un problème possible. Example: Mon père est inquiet pour mon frère.",
+      "source": {
+        "entry": "fr:inquiet:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=inquiet"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:inquieter:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Donner du souci à quelqu’un."
+      },
+      "answer": "inquiéter",
+      "explain": "« inquiéter » means: Donner du souci à quelqu’un. Example: Je ne veux pas inquiéter ma mère.",
+      "source": {
+        "entry": "fr:inquieter:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=inqui%C3%A9ter"
+      },
+      "tags": [
+        "Actions & Verbes",
+        "Général"
       ]
     },
     {
@@ -30464,6 +30707,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:nerveux:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Inquiet et pas calme avant quelque chose."
+      },
+      "answer": "nerveux",
+      "explain": "« nerveux » means: Inquiet et pas calme avant quelque chose. Example: Il est nerveux avant l’entretien.",
+      "source": {
+        "entry": "fr:nerveux:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=nerveux"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:nettoyage:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -35548,10 +35818,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Avoir de l'eau aux yeux."
+        "text": "Avoir des larmes dans les yeux."
       },
       "answer": "pleurer",
-      "explain": "« pleurer » means: Avoir de l'eau aux yeux. Example: Le bébé pleure quand il a faim.",
+      "explain": "« pleurer » means: Avoir des larmes dans les yeux. Example: Le bébé va pleurer.",
       "source": {
         "entry": "fr:pleurer:verb",
         "repo": "COSYdictionary",
@@ -40273,10 +40543,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Montrer sa joie avec la bouche et des sons."
+        "text": "Faire un bruit joyeux quand une chose est drôle."
       },
       "answer": "rire",
-      "explain": "« rire » means: Montrer sa joie avec la bouche et des sons. Example: Les enfants rient beaucoup en jouant.",
+      "explain": "« rire » means: Faire un bruit joyeux quand une chose est drôle. Example: Ce film me fait rire.",
       "source": {
         "entry": "fr:rire:verb",
         "repo": "COSYdictionary",
@@ -42668,6 +42938,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:sentiment:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ce que l’on ressent dans le cœur."
+      },
+      "answer": "sentiment",
+      "explain": "« sentiment » means: Ce que l’on ressent dans le cœur. Example: La joie est un sentiment agréable.",
+      "source": {
+        "entry": "fr:sentiment:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=sentiment"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:sentir:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -42676,10 +42973,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Remarquer ou reconnaître quelque chose avec le nez."
+        "text": "Avoir une impression dans son corps ou son cœur."
       },
       "answer": "sentir",
-      "explain": "« sentir » means: Remarquer ou reconnaître quelque chose avec le nez. Example: Je sens l'odeur du café.",
+      "explain": "« sentir » means: Avoir une impression dans son corps ou son cœur. Example: On peut sentir le froid.",
       "source": {
         "entry": "fr:sentir:verb",
         "repo": "COSYdictionary",
@@ -44450,6 +44747,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:somnolent:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Qui veut dormir."
+      },
+      "answer": "somnolent",
+      "explain": "« somnolent » means: Qui veut dormir. Example: L’enfant est somnolent.",
+      "source": {
+        "entry": "fr:somnolent:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=somnolent"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:son:determiner#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -45364,6 +45688,33 @@
       "tags": [
         "Activités",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:surpris:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Étonné par une chose nouvelle."
+      },
+      "answer": "surpris",
+      "explain": "« surpris » means: Étonné par une chose nouvelle. Example: Je suis surpris de te voir.",
+      "source": {
+        "entry": "fr:surpris:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=surpris"
+      },
+      "tags": [
+        "Les gens",
+        "Émotions"
       ]
     },
     {
@@ -48616,10 +48967,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Qui n'est pas content."
+        "text": "Qui a envie de pleurer."
       },
       "answer": "triste",
-      "explain": "« triste » means: Qui n'est pas content. Example: L'enfant est triste parce qu'il a perdu son jouet.",
+      "explain": "« triste » means: Qui a envie de pleurer. Example: Il est triste ce soir.",
       "source": {
         "entry": "fr:triste:adjective",
         "repo": "COSYdictionary",
@@ -48629,8 +48980,8 @@
         "entry": "vocabulary/fr/index.html?word=triste"
       },
       "tags": [
-        "Émotions & Sentiments",
-        "Général"
+        "Les gens",
+        "Émotions"
       ]
     },
     {

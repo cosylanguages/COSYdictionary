@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1183,
+  "count": 1186,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -652,33 +652,6 @@
       "tags": [
         "actions",
         "daily_routines"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "de:aengstlich:adjective#vocab:recall",
-      "owner": "COSYdictionary",
-      "lang": "de",
-      "level": "A1",
-      "facet": "word.vocab.recall",
-      "format": "type",
-      "prompt": "Type the word that means this.",
-      "stimulus": {
-        "text": "Angst empfindend."
-      },
-      "answer": "ängstlich",
-      "explain": "« ängstlich » means: Angst empfindend. Example: Der Hund ist ängstlich.",
-      "source": {
-        "entry": "de:aengstlich:adjective",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/de/a1/people/character.json"
-      },
-      "links": {
-        "entry": "vocabulary/de/index.html?word=%C3%A4ngstlich"
-      },
-      "tags": [
-        "descriptors",
-        "general"
       ]
     },
     {
@@ -1582,10 +1555,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Enthusiasmus empfindend."
+        "text": "Freut sich sehr vor einem Ereignis."
       },
       "answer": "aufgeregt",
-      "explain": "« aufgeregt » means: Enthusiasmus empfindend. Example: Sie ist aufgeregt wegen ihrer neuen Arbeit.",
+      "explain": "« aufgeregt » means: Freut sich sehr vor einem Ereignis. Example: Sie ist aufgeregt vor der Reise.",
       "source": {
         "entry": "de:aufgeregt:adjective",
         "repo": "COSYdictionary",
@@ -1595,8 +1568,8 @@
         "entry": "vocabulary/de/index.html?word=aufgeregt"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -3202,10 +3175,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Angst empfindend über etwas, das passieren könnte."
+        "text": "Denkt viel an ein Problem."
       },
       "answer": "besorgt",
-      "explain": "« besorgt » means: Angst empfindend über etwas, das passieren könnte. Example: Sie ist besorgt über die Prüfung.",
+      "explain": "« besorgt » means: Denkt viel an ein Problem. Example: Sie ist besorgt um ihren Bruder.",
       "source": {
         "entry": "de:besorgt:adjective",
         "repo": "COSYdictionary",
@@ -3215,8 +3188,8 @@
         "entry": "vocabulary/de/index.html?word=besorgt"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -6037,10 +6010,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Dass man etwas trinken möchte."
+        "text": "Möchte trinken."
       },
       "answer": "durstig",
-      "explain": "« durstig » means: Dass man etwas trinken möchte. Example: Ich bin durstig.",
+      "explain": "« durstig » means: Möchte trinken. Example: Es ist heiß und ich bin durstig.",
       "source": {
         "entry": "de:durstig:adjective",
         "repo": "COSYdictionary",
@@ -6050,8 +6023,8 @@
         "entry": "vocabulary/de/index.html?word=durstig"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -7549,10 +7522,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ruhig; nicht besorgt."
+        "text": "Ohne Stress, nach einer Pause."
       },
       "answer": "entspannt",
-      "explain": "« entspannt » means: Ruhig; nicht besorgt. Example: Am Wochenende fühle ich mich entspannt.",
+      "explain": "« entspannt » means: Ohne Stress, nach einer Pause. Example: Am Abend bin ich entspannt.",
       "source": {
         "entry": "de:entspannt:adjective",
         "repo": "COSYdictionary",
@@ -7562,8 +7535,8 @@
         "entry": "vocabulary/de/index.html?word=entspannt"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -9709,10 +9682,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Etwas im Körper oder im Herz spüren."
+        "text": "Etwas im Körper oder im Herzen merken."
       },
       "answer": "fühlen",
-      "explain": "« fühlen » means: Etwas im Körper oder im Herz spüren. Example: Ich fühle mich heute sehr wohl.",
+      "explain": "« fühlen » means: Etwas im Körper oder im Herzen merken. Example: Ich kann die Kälte fühlen.",
       "source": {
         "entry": "de:fuehlen:verb",
         "repo": "COSYdictionary",
@@ -10484,6 +10457,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:gefuehl:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Das, was man im Herzen spürt."
+      },
+      "answer": "Gefühl",
+      "explain": "« Gefühl » means: Das, was man im Herzen spürt. Example: Freude ist ein schönes Gefühl.",
+      "source": {
+        "entry": "de:gefuehl:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gef%C3%BChl"
+      },
+      "tags": [
+        "people",
+        "emotions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:gegen:preposition#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -10600,10 +10600,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Müde vom Warten."
+        "text": "Weiß nicht, was man tun kann."
       },
       "answer": "gelangweilt",
-      "explain": "« gelangweilt » means: Müde vom Warten. Example: Er ist gelangweilt.",
+      "explain": "« gelangweilt » means: Weiß nicht, was man tun kann. Example: Zu Hause bin ich gelangweilt.",
       "source": {
         "entry": "de:gelangweilt:adjective",
         "repo": "COSYdictionary",
@@ -10613,8 +10613,8 @@
         "entry": "vocabulary/de/index.html?word=gelangweilt"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -11248,10 +11248,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Vergnügen oder Freude empfindend."
+        "text": "Fühlt sich sehr gut und zufrieden."
       },
       "answer": "glücklich",
-      "explain": "« glücklich » means: Vergnügen oder Freude empfindend. Example: Ich bin heute glücklich.",
+      "explain": "« glücklich » means: Fühlt sich sehr gut und zufrieden. Example: Heute bin ich glücklich.",
       "source": {
         "entry": "de:gluecklich:adjective",
         "repo": "COSYdictionary",
@@ -11261,8 +11261,8 @@
         "entry": "vocabulary/de/index.html?word=gl%C3%BCcklich"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -12679,10 +12679,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Sich wünschen, dass etwas passiert."
+        "text": "Sich wünschen, dass etwas Gutes passiert."
       },
       "answer": "hoffen",
-      "explain": "« hoffen » means: Sich wünschen, dass etwas passiert. Example: Ich hoffe auf gutes Wetter.",
+      "explain": "« hoffen » means: Sich wünschen, dass etwas Gutes passiert. Example: Wir hoffen auf Sonne.",
       "source": {
         "entry": "de:hoffen:verb",
         "repo": "COSYdictionary",
@@ -12895,10 +12895,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Essen brauchend."
+        "text": "Möchte essen."
       },
       "answer": "hungrig",
-      "explain": "« hungrig » means: Essen brauchend. Example: Ich bin hungrig.",
+      "explain": "« hungrig » means: Möchte essen. Example: Nach dem Sport bin ich hungrig.",
       "source": {
         "entry": "de:hungrig:adjective",
         "repo": "COSYdictionary",
@@ -12908,8 +12908,8 @@
         "entry": "vocabulary/de/index.html?word=hungrig"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -16019,6 +16019,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:lachen:verb#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Laut froh sein, wenn etwas komisch ist."
+      },
+      "answer": "lachen",
+      "explain": "« lachen » means: Laut froh sein, wenn etwas komisch ist. Example: Wir lachen viel.",
+      "source": {
+        "entry": "de:lachen:verb",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=lachen"
+      },
+      "tags": [
+        "actions",
+        "social_interaction"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:laecheln:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -16204,6 +16231,33 @@
       "tags": [
         "actions",
         "daily_routines"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:laune:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "So, wie man sich heute fühlt."
+      },
+      "answer": "Laune",
+      "explain": "« Laune » means: So, wie man sich heute fühlt. Example: Er hat heute gute Laune.",
+      "source": {
+        "entry": "de:laune:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Laune"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -16648,10 +16702,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Das starke Gefühl für einen Menschen."
+        "text": "Das starke Gefühl für sehr nahe Menschen."
       },
       "answer": "Liebe",
-      "explain": "« Liebe » means: Das starke Gefühl für einen Menschen. Example: Die Liebe zwischen ihnen ist groß.",
+      "explain": "« Liebe » means: Das starke Gefühl für sehr nahe Menschen. Example: In dieser Familie gibt es viel Liebe.",
       "source": {
         "entry": "de:liebe:noun",
         "repo": "COSYdictionary",
@@ -16661,8 +16715,8 @@
         "entry": "vocabulary/de/index.html?word=Liebe"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -16675,10 +16729,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Starke Zuneigung haben; sehr genießen."
+        "text": "Sehr gern haben."
       },
       "answer": "lieben",
-      "explain": "« lieben » means: Starke Zuneigung haben; sehr genießen. Example: Ich liebe meine Familie.",
+      "explain": "« lieben » means: Sehr gern haben. Example: Sie lieben ihre Kinder.",
       "source": {
         "entry": "de:lieben:verb",
         "repo": "COSYdictionary",
@@ -18079,10 +18133,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Ruhe oder Schlaf brauchend."
+        "text": "Möchte schlafen."
       },
       "answer": "müde",
-      "explain": "« müde » means: Ruhe oder Schlaf brauchend. Example: Ich bin nach der Arbeit sehr müde.",
+      "explain": "« müde » means: Möchte schlafen. Example: Das Kind ist müde.",
       "source": {
         "entry": "de:muede:adjective",
         "repo": "COSYdictionary",
@@ -18092,8 +18146,8 @@
         "entry": "vocabulary/de/index.html?word=m%C3%BCde"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -18646,10 +18700,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Sich ängstlich fühlend."
+        "text": "Unruhig vor etwas Wichtigem."
       },
       "answer": "nervös",
-      "explain": "« nervös » means: Sich ängstlich fühlend. Example: Er war vor dem Interview nervös.",
+      "explain": "« nervös » means: Unruhig vor etwas Wichtigem. Example: Er ist nervös vor dem Gespräch.",
       "source": {
         "entry": "de:nervoes:adjective",
         "repo": "COSYdictionary",
@@ -18659,8 +18713,8 @@
         "entry": "vocabulary/de/index.html?word=nerv%C3%B6s"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -25153,10 +25207,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Sicherstellen, dass etwas vorhanden ist oder gut funktioniert."
+        "text": "Mit Angst an ein Problem denken."
       },
       "answer": "sorgen",
-      "explain": "« sorgen » means: Sicherstellen, dass etwas vorhanden ist oder gut funktioniert. Example: Eltern sorgen für das Wohl ihrer Kinder.",
+      "explain": "« sorgen » means: Mit Angst an ein Problem denken. Example: Viele Eltern sorgen sich.",
       "source": {
         "entry": "de:sorgen:verb",
         "repo": "COSYdictionary",
@@ -25774,10 +25828,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Sich über eine Leistung freuend."
+        "text": "Zufrieden mit etwas, das gut gelungen ist."
       },
       "answer": "stolz",
-      "explain": "« stolz » means: Sich über eine Leistung freuend. Example: Er war stolz auf seine Beförderung.",
+      "explain": "« stolz » means: Zufrieden mit etwas, das gut gelungen ist. Example: Mein Vater ist stolz auf mich.",
       "source": {
         "entry": "de:stolz:adjective",
         "repo": "COSYdictionary",
@@ -25787,8 +25841,8 @@
         "entry": "vocabulary/de/index.html?word=stolz"
       },
       "tags": [
-        "personality",
-        "personality_traits"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -26908,10 +26962,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Sich unglücklich fühlend."
+        "text": "Möchte am liebsten weinen."
       },
       "answer": "traurig",
-      "explain": "« traurig » means: Sich unglücklich fühlend. Example: Er war traurig, die Firma zu verlassen.",
+      "explain": "« traurig » means: Möchte am liebsten weinen. Example: Er ist heute traurig.",
       "source": {
         "entry": "de:traurig:adjective",
         "repo": "COSYdictionary",
@@ -26921,8 +26975,8 @@
         "entry": "vocabulary/de/index.html?word=traurig"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -27313,10 +27367,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Schock über etwas Unerwartetes."
+        "text": "Hat etwas nicht erwartet."
       },
       "answer": "überrascht",
-      "explain": "« überrascht » means: Schock über etwas Unerwartetes. Example: Er war überrascht.",
+      "explain": "« überrascht » means: Hat etwas nicht erwartet. Example: Ich bin überrascht, dich zu sehen.",
       "source": {
         "entry": "de:ueberrascht:adjective",
         "repo": "COSYdictionary",
@@ -27326,8 +27380,8 @@
         "entry": "vocabulary/de/index.html?word=%C3%BCberrascht"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -28354,6 +28408,33 @@
       "tags": [
         "family",
         "extended_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:verwirrt:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Versteht etwas nicht gut."
+      },
+      "answer": "verwirrt",
+      "explain": "« verwirrt » means: Versteht etwas nicht gut. Example: Ich bin verwirrt von der Übung.",
+      "source": {
+        "entry": "de:verwirrt:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=verwirrt"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -29581,10 +29662,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Tränen vergießen, weil man traurig ist oder Schmerzen hat."
+        "text": "Tränen in den Augen haben."
       },
       "answer": "weinen",
-      "explain": "« weinen » means: Tränen vergießen, weil man traurig ist oder Schmerzen hat. Example: Das Baby weint laut.",
+      "explain": "« weinen » means: Tränen in den Augen haben. Example: Das Baby wird weinen.",
       "source": {
         "entry": "de:weinen:verb",
         "repo": "COSYdictionary",
@@ -30580,10 +30661,10 @@
       "format": "type",
       "prompt": "Type the word that means this.",
       "stimulus": {
-        "text": "Starken Unmut empfindend."
+        "text": "Sehr böse auf jemanden."
       },
       "answer": "wütend",
-      "explain": "« wütend » means: Starken Unmut empfindend. Example: Sie war wütend über die Entscheidung.",
+      "explain": "« wütend » means: Sehr böse auf jemanden. Example: Er ist wütend auf mich.",
       "source": {
         "entry": "de:wuetend:adjective",
         "repo": "COSYdictionary",
@@ -30593,8 +30674,8 @@
         "entry": "vocabulary/de/index.html?word=w%C3%BCtend"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {

@@ -5,13 +5,16 @@
   "days": {
     "2027-05-01": {
       "A1": {
-        "id": "el:eidikos:adjective",
-        "word": "ειδικός",
+        "id": "el:kleistos:adjective",
+        "word": "κλειστός",
         "pos": "adjective",
-        "definition": "που έχει εξειδικευμένες γνώσεις ή χρήση",
-        "example": "Χρειάζεται ειδικός εξοπλισμός για το άθλημα.",
-        "transcription": "eidikós",
-        "emoji": "🎯"
+        "definition": "που δεν είναι ανοιχτός",
+        "example": "Το κατάστημα είναι κλειστό.",
+        "transcription": "kleistós",
+        "emoji": "🔒",
+        "antonyms": [
+          "ανοιχτός"
+        ]
       },
       "A2": {
         "id": "el:trechon:adjective",
@@ -63,15 +66,15 @@
     },
     "2027-05-02": {
       "A1": {
-        "id": "el:kleistos:adjective",
-        "word": "κλειστός",
+        "id": "el:kryos:adjective",
+        "word": "κρύος",
         "pos": "adjective",
-        "definition": "που δεν είναι ανοιχτός",
-        "example": "Το κατάστημα είναι κλειστό.",
-        "transcription": "kleistós",
-        "emoji": "🔒",
+        "definition": "που έχει χαμηλή θερμοκρασία",
+        "example": "Το νερό είναι κρύο.",
+        "transcription": "krýos",
+        "emoji": "🥶",
         "antonyms": [
-          "ανοιχτός"
+          "ζεστός"
         ]
       },
       "A2": {
@@ -124,15 +127,15 @@
     },
     "2027-05-03": {
       "A1": {
-        "id": "el:kryos:adjective",
-        "word": "κρύος",
+        "id": "el:neos-young:adjective",
+        "word": "νέος",
         "pos": "adjective",
-        "definition": "που έχει χαμηλή θερμοκρασία",
-        "example": "Το νερό είναι κρύο.",
-        "transcription": "krýos",
-        "emoji": "🥶",
+        "definition": "μικρός στην ηλικία",
+        "example": "Ο καθηγητής είναι πολύ νέος.",
+        "transcription": "néos",
+        "emoji": "🧑",
         "antonyms": [
-          "ζεστός"
+          "γέρος"
         ]
       },
       "A2": {
@@ -186,16 +189,13 @@
     },
     "2027-05-04": {
       "A1": {
-        "id": "el:neos-young:adjective",
-        "word": "νέος",
+        "id": "el:yperochos:adjective",
+        "word": "υπέροχος",
         "pos": "adjective",
-        "definition": "μικρός στην ηλικία",
-        "example": "Ο καθηγητής είναι πολύ νέος.",
-        "transcription": "néos",
-        "emoji": "🧑",
-        "antonyms": [
-          "γέρος"
-        ]
+        "definition": "εξαιρετικά όμορφος και ευχάριστος",
+        "example": "Περάσαμε μια υπέροχη μέρα μαζί.",
+        "transcription": "ypérochos",
+        "emoji": "🌈"
       },
       "A2": {
         "id": "el:epitychimenos:adjective",
@@ -243,13 +243,13 @@
     },
     "2027-05-05": {
       "A1": {
-        "id": "el:yperochos:adjective",
-        "word": "υπέροχος",
+        "id": "el:simantikos:adjective",
+        "word": "σημαντικός",
         "pos": "adjective",
-        "definition": "εξαιρετικά όμορφος και ευχάριστος",
-        "example": "Περάσαμε μια υπέροχη μέρα μαζί.",
-        "transcription": "ypérochos",
-        "emoji": "🌈"
+        "definition": "που έχει μεγάλη αξία",
+        "example": "Είναι σημαντική απόφαση.",
+        "transcription": "simantikós",
+        "emoji": "⭐"
       },
       "A2": {
         "id": "el:chazos:adjective",
@@ -297,13 +297,13 @@
     },
     "2027-05-06": {
       "A1": {
-        "id": "el:simantikos:adjective",
-        "word": "σημαντικός",
+        "id": "el:mov:adjective",
+        "word": "μωβ",
         "pos": "adjective",
-        "definition": "που έχει μεγάλη αξία",
-        "example": "Είναι σημαντική απόφαση.",
-        "transcription": "simantikós",
-        "emoji": "⭐"
+        "definition": "Ανάμεσα στο κόκκινο και το μπλε.",
+        "example": "Έχω ένα μωβ φουλάρι.",
+        "transcription": "mov",
+        "emoji": "🟣"
       },
       "A2": {
         "id": "el:topikos:adjective",
@@ -351,13 +351,13 @@
     },
     "2027-05-07": {
       "A1": {
-        "id": "el:mov:adjective",
-        "word": "μωβ",
+        "id": "el:ispanikos:adjective",
+        "word": "ισπανικός",
         "pos": "adjective",
-        "definition": "Ανάμεσα στο κόκκινο και το μπλε.",
-        "example": "Έχω ένα μωβ φουλάρι.",
-        "transcription": "mov",
-        "emoji": "🟣"
+        "definition": "Που σχετίζεται με την Ισπανία.",
+        "example": "Ο ισπανικός χορός είναι ζωντανός.",
+        "transcription": "ispanikós",
+        "emoji": "🇪🇸"
       },
       "A2": {
         "id": "el:eyeliktos:adjective",
@@ -406,13 +406,16 @@
     },
     "2027-05-08": {
       "A1": {
-        "id": "el:ispanikos:adjective",
-        "word": "ισπανικός",
+        "id": "el:dystychismenos:adjective",
+        "word": "δυστυχισμένος",
         "pos": "adjective",
-        "definition": "Που σχετίζεται με την Ισπανία.",
-        "example": "Ο ισπανικός χορός είναι ζωντανός.",
-        "transcription": "ispanikós",
-        "emoji": "🇪🇸"
+        "definition": "που νιώθει μεγάλη λύπη",
+        "example": "Δεν θέλω να βλέπω κανέναν δυστυχισμένο.",
+        "transcription": "dystychisménos",
+        "emoji": "😢",
+        "antonyms": [
+          "χαρούμενος"
+        ]
       },
       "A2": {
         "id": "el:diathesimos:adjective",
@@ -459,15 +462,15 @@
     },
     "2027-05-09": {
       "A1": {
-        "id": "el:dystychismenos:adjective",
-        "word": "δυστυχισμένος",
+        "id": "el:megalos:adjective",
+        "word": "μεγάλος",
         "pos": "adjective",
-        "definition": "που νιώθει μεγάλη λύπη",
-        "example": "Δεν θέλω να βλέπω κανέναν δυστυχισμένο.",
-        "transcription": "dystychisménos",
-        "emoji": "😢",
+        "definition": "που καταλαμβάνει πολύ χώρο",
+        "example": "Αυτό το σπίτι είναι πολύ μεγάλο.",
+        "transcription": "megálos",
+        "emoji": "🐘",
         "antonyms": [
-          "χαρούμενος"
+          "μικρός"
         ]
       },
       "A2": {
@@ -513,16 +516,13 @@
     },
     "2027-05-10": {
       "A1": {
-        "id": "el:megalos:adjective",
-        "word": "μεγάλος",
+        "id": "el:dipsasmenos:adjective",
+        "word": "διψασμένος",
         "pos": "adjective",
-        "definition": "που καταλαμβάνει πολύ χώρο",
-        "example": "Αυτό το σπίτι είναι πολύ μεγάλο.",
-        "transcription": "megálos",
-        "emoji": "🐘",
-        "antonyms": [
-          "μικρός"
-        ]
+        "definition": "Θέλει να πιει.",
+        "example": "Κάνει ζέστη και είναι διψασμένος.",
+        "transcription": "dipsasménos",
+        "emoji": "🥛"
       },
       "A2": {
         "id": "el:gennaios:adjective",
@@ -570,13 +570,16 @@
     },
     "2027-05-11": {
       "A1": {
-        "id": "el:dipsasmenos:adjective",
-        "word": "διψασμένος",
+        "id": "el:chrisimos:adjective",
+        "word": "χρήσιμος",
         "pos": "adjective",
-        "definition": "που θέλει να πιει νερό",
-        "example": "Είμαι διψασμένος μετά το τρέξιμο.",
-        "transcription": "dipsasménos",
-        "emoji": "🥛"
+        "definition": "που προσφέρει εξυπηρέτηση ή βοήθεια",
+        "example": "Αυτός ο οδηγός είναι πολύ χρήσιμος.",
+        "transcription": "chrísimos",
+        "emoji": "🛠️",
+        "antonyms": [
+          "άχρηστος"
+        ]
       },
       "A2": {
         "id": "el:almyros:adjective",
@@ -624,16 +627,13 @@
     },
     "2027-05-12": {
       "A1": {
-        "id": "el:chrisimos:adjective",
-        "word": "χρήσιμος",
+        "id": "el:apogoiteymenos:adjective",
+        "word": "απογοητευμένος",
         "pos": "adjective",
-        "definition": "που προσφέρει εξυπηρέτηση ή βοήθεια",
-        "example": "Αυτός ο οδηγός είναι πολύ χρήσιμος.",
-        "transcription": "chrísimos",
-        "emoji": "🛠️",
-        "antonyms": [
-          "άχρηστος"
-        ]
+        "definition": "που έχασε τις ελπίδες του",
+        "example": "Ήταν απογοητευμένος από το αποτέλεσμα.",
+        "transcription": "apogoiteuménos",
+        "emoji": "😞"
       },
       "A2": {
         "id": "el:ypervaros:adjective",
@@ -681,13 +681,16 @@
     },
     "2027-05-13": {
       "A1": {
-        "id": "el:apogoiteymenos:adjective",
-        "word": "απογοητευμένος",
+        "id": "el:varetos:adjective",
+        "word": "βαρετός",
         "pos": "adjective",
-        "definition": "που έχασε τις ελπίδες του",
-        "example": "Ήταν απογοητευμένος από το αποτέλεσμα.",
-        "transcription": "apogoiteuménos",
-        "emoji": "😞"
+        "definition": "που δεν έχει ενδιαφέρον",
+        "example": "Αυτό το βιβλίο είναι πολύ βαρετό.",
+        "transcription": "varetós",
+        "emoji": "🥱",
+        "antonyms": [
+          "ενδιαφέρων"
+        ]
       },
       "A2": {
         "id": "el:leptos:adjective",
@@ -738,16 +741,13 @@
     },
     "2027-05-14": {
       "A1": {
-        "id": "el:varetos:adjective",
-        "word": "βαρετός",
+        "id": "el:gktri:adjective",
+        "word": "γκρι",
         "pos": "adjective",
-        "definition": "που δεν έχει ενδιαφέρον",
-        "example": "Αυτό το βιβλίο είναι πολύ βαρετό.",
-        "transcription": "varetós",
-        "emoji": "🥱",
-        "antonyms": [
-          "ενδιαφέρων"
-        ]
+        "definition": "Ανάμεσα στο μαύρο και το άσπρο.",
+        "example": "Σήμερα ο ουρανός είναι γκρι.",
+        "transcription": "gkri",
+        "emoji": "🩶"
       },
       "A2": {
         "id": "el:ypeythynos:adjective",
@@ -791,13 +791,16 @@
     },
     "2027-05-15": {
       "A1": {
-        "id": "el:gktri:adjective",
-        "word": "γκρι",
+        "id": "el:vrocheros:adjective",
+        "word": "βροχερός",
         "pos": "adjective",
-        "definition": "Ανάμεσα στο μαύρο και το άσπρο.",
-        "example": "Σήμερα ο ουρανός είναι γκρι.",
-        "transcription": "gkri",
-        "emoji": "🩶"
+        "definition": "που έχει πολλή βροχή",
+        "example": "Ο καιρός είναι βροχερός σήμερα το πρωί.",
+        "transcription": "vrocherós",
+        "emoji": "🌧️",
+        "antonyms": [
+          "ηλιόλουστος"
+        ]
       },
       "A2": {
         "id": "el:diaskedastikos:adjective",
@@ -845,15 +848,15 @@
     },
     "2027-05-16": {
       "A1": {
-        "id": "el:vrocheros:adjective",
-        "word": "βροχερός",
+        "id": "el:achristos:adjective",
+        "word": "άχρηστος",
         "pos": "adjective",
-        "definition": "που έχει πολλή βροχή",
-        "example": "Ο καιρός είναι βροχερός σήμερα το πρωί.",
-        "transcription": "vrocherós",
-        "emoji": "🌧️",
+        "definition": "που δεν έχει καμία χρησιμότητα",
+        "example": "Αυτό το παλιό πράγμα είναι άχρηστο.",
+        "transcription": "áchristos",
+        "emoji": "🗑️",
         "antonyms": [
-          "ηλιόλουστος"
+          "χρήσιμος"
         ]
       },
       "A2": {
@@ -903,16 +906,13 @@
     },
     "2027-05-17": {
       "A1": {
-        "id": "el:achristos:adjective",
-        "word": "άχρηστος",
+        "id": "el:kanadikos:adjective",
+        "word": "καναδικός",
         "pos": "adjective",
-        "definition": "που δεν έχει καμία χρησιμότητα",
-        "example": "Αυτό το παλιό πράγμα είναι άχρηστο.",
-        "transcription": "áchristos",
-        "emoji": "🗑️",
-        "antonyms": [
-          "χρήσιμος"
-        ]
+        "definition": "Που σχετίζεται με τον Καναδά.",
+        "example": "Ο καναδικός χειμώνας είναι κρύος.",
+        "transcription": "kanadikós",
+        "emoji": "🇨🇦"
       },
       "A2": {
         "id": "el:aplos:adjective",
@@ -959,13 +959,16 @@
     },
     "2027-05-18": {
       "A1": {
-        "id": "el:kanadikos:adjective",
-        "word": "καναδικός",
+        "id": "el:elafrys:adjective",
+        "word": "ελαφρύς",
         "pos": "adjective",
-        "definition": "Που σχετίζεται με τον Καναδά.",
-        "example": "Ο καναδικός χειμώνας είναι κρύος.",
-        "transcription": "kanadikós",
-        "emoji": "🇨🇦"
+        "definition": "που έχει μικρό βάρος",
+        "example": "Το πακέτο είναι ελαφρύ.",
+        "transcription": "elafrýs",
+        "emoji": "🪶",
+        "antonyms": [
+          "βαρύς"
+        ]
       },
       "A2": {
         "id": "el:monternos:adjective",
@@ -1008,15 +1011,15 @@
     },
     "2027-05-19": {
       "A1": {
-        "id": "el:elafrys:adjective",
-        "word": "ελαφρύς",
+        "id": "el:katharos:adjective",
+        "word": "καθαρός",
         "pos": "adjective",
-        "definition": "που έχει μικρό βάρος",
-        "example": "Το πακέτο είναι ελαφρύ.",
-        "transcription": "elafrýs",
-        "emoji": "🪶",
+        "definition": "που δεν έχει βρωμιά",
+        "example": "Το δωμάτιο είναι καθαρό.",
+        "transcription": "katharós",
+        "emoji": "✨",
         "antonyms": [
-          "βαρύς"
+          "βρώμικος"
         ]
       },
       "A2": {
@@ -1065,15 +1068,15 @@
     },
     "2027-05-20": {
       "A1": {
-        "id": "el:katharos:adjective",
-        "word": "καθαρός",
+        "id": "el:lypimenos:adjective",
+        "word": "λυπημένος",
         "pos": "adjective",
-        "definition": "που δεν έχει βρωμιά",
-        "example": "Το δωμάτιο είναι καθαρό.",
-        "transcription": "katharós",
-        "emoji": "✨",
+        "definition": "Θέλει να κλάψει.",
+        "example": "Σήμερα είναι λυπημένος.",
+        "transcription": "lypiménos",
+        "emoji": "😢",
         "antonyms": [
-          "βρώμικος"
+          "χαρούμενος"
         ]
       },
       "A2": {
@@ -1129,15 +1132,15 @@
     },
     "2027-05-21": {
       "A1": {
-        "id": "el:lypimenos:adjective",
-        "word": "λυπημένος",
+        "id": "el:zestos:adjective",
+        "word": "ζεστός",
         "pos": "adjective",
-        "definition": "που νιώθει λύπη",
-        "example": "Ο παιδί είναι λυπημένο σήμερα.",
-        "transcription": "lypiménos",
-        "emoji": "😢",
+        "definition": "που έχει υψηλή θερμοκρασία",
+        "example": "Ο καφές είναι πολύ ζεστός.",
+        "transcription": "zestós",
+        "emoji": "🔥",
         "antonyms": [
-          "χαρούμενος"
+          "κρύος"
         ]
       },
       "A2": {
@@ -1185,15 +1188,15 @@
     },
     "2027-05-22": {
       "A1": {
-        "id": "el:zestos:adjective",
-        "word": "ζεστός",
+        "id": "el:ygiis:adjective",
+        "word": "υγιής",
         "pos": "adjective",
-        "definition": "που έχει υψηλή θερμοκρασία",
-        "example": "Ο καφές είναι πολύ ζεστός.",
-        "transcription": "zestós",
-        "emoji": "🔥",
+        "definition": "που έχει καλή σωματική υγεία",
+        "example": "Τρώει φρούτα για να είναι υγιής.",
+        "transcription": "ygiís",
+        "emoji": "💪",
         "antonyms": [
-          "κρύος"
+          "άρρωστος"
         ]
       },
       "A2": {
@@ -1241,15 +1244,15 @@
     },
     "2027-05-23": {
       "A1": {
-        "id": "el:ygiis:adjective",
-        "word": "υγιής",
+        "id": "el:ftinos:adjective",
+        "word": "φτηνός",
         "pos": "adjective",
-        "definition": "που έχει καλή σωματική υγεία",
-        "example": "Τρώει φρούτα για να είναι υγιής.",
-        "transcription": "ygiís",
-        "emoji": "💪",
+        "definition": "που έχει χαμηλή τιμή",
+        "example": "Αυτό το βιβλίο είναι πολύ φτηνό.",
+        "transcription": "ftinós",
+        "emoji": "🏷️",
         "antonyms": [
-          "άρρωστος"
+          "ακριβός"
         ]
       },
       "A2": {
@@ -1299,15 +1302,15 @@
     },
     "2027-05-24": {
       "A1": {
-        "id": "el:ftinos:adjective",
-        "word": "φτηνός",
+        "id": "el:thoryvodis:adjective",
+        "word": "θορυβώδης",
         "pos": "adjective",
-        "definition": "που έχει χαμηλή τιμή",
-        "example": "Αυτό το βιβλίο είναι πολύ φτηνό.",
-        "transcription": "ftinós",
-        "emoji": "🏷️",
+        "definition": "που κάνει πολύ θόρυβο",
+        "example": "Η πόλη είναι πολύ θορυβώδης το πρωί.",
+        "transcription": "thoryvódis",
+        "emoji": "🔊",
         "antonyms": [
-          "ακριβός"
+          "ήσυχος"
         ]
       },
       "A2": {
@@ -1355,16 +1358,13 @@
     },
     "2027-05-25": {
       "A1": {
-        "id": "el:thoryvodis:adjective",
-        "word": "θορυβώδης",
+        "id": "el:ntropalos:adjective",
+        "word": "ντροπαλός",
         "pos": "adjective",
-        "definition": "που κάνει πολύ θόρυβο",
-        "example": "Η πόλη είναι πολύ θορυβώδης το πρωί.",
-        "transcription": "thoryvódis",
-        "emoji": "🔊",
-        "antonyms": [
-          "ήσυχος"
-        ]
+        "definition": "Φοβάται λίγο να μιλήσει με άλλους.",
+        "example": "Ο Παύλος είναι ντροπαλός.",
+        "transcription": "ntropalós",
+        "emoji": "😳"
       },
       "A2": {
         "id": "el:adekaros:adjective",
@@ -1412,13 +1412,16 @@
     },
     "2027-05-26": {
       "A1": {
-        "id": "el:ntropalos:adjective",
-        "word": "ντροπαλός",
+        "id": "el:palios:adjective",
+        "word": "παλιός",
         "pos": "adjective",
-        "definition": "Φοβάται λίγο να μιλήσει με άλλους.",
-        "example": "Ο Παύλος είναι ντροπαλός.",
-        "transcription": "ntropalós",
-        "emoji": "😳"
+        "definition": "που υπάρχει από πολύ καιρό",
+        "example": "Το σπίτι είναι παλιό.",
+        "transcription": "paliós",
+        "emoji": "🏛️",
+        "antonyms": [
+          "νέος"
+        ]
       },
       "A2": {
         "id": "el:mellontikos:adjective",
@@ -1466,15 +1469,15 @@
     },
     "2027-05-27": {
       "A1": {
-        "id": "el:palios:adjective",
-        "word": "παλιός",
+        "id": "el:epikindynos:adjective",
+        "word": "επικίνδυνος",
         "pos": "adjective",
-        "definition": "που υπάρχει από πολύ καιρό",
-        "example": "Το σπίτι είναι παλιό.",
-        "transcription": "paliós",
-        "emoji": "🏛️",
+        "definition": "που μπορεί να προκαλέσει βλάβη",
+        "example": "Είναι επικίνδυνο να τρέχεις στη βροχή.",
+        "transcription": "epikíndynos",
+        "emoji": "⚠️",
         "antonyms": [
-          "νέος"
+          "ασφαλής"
         ]
       },
       "A2": {
@@ -1519,16 +1522,13 @@
     },
     "2027-05-28": {
       "A1": {
-        "id": "el:epikindynos:adjective",
-        "word": "επικίνδυνος",
+        "id": "el:asteios:adjective",
+        "word": "αστείος",
         "pos": "adjective",
-        "definition": "που μπορεί να προκαλέσει βλάβη",
-        "example": "Είναι επικίνδυνο να τρέχεις στη βροχή.",
-        "transcription": "epikíndynos",
-        "emoji": "⚠️",
-        "antonyms": [
-          "ασφαλής"
-        ]
+        "definition": "Κάνει τους άλλους να γελούν.",
+        "example": "Ο αδελφός σου είναι αστείος.",
+        "transcription": "asteíos",
+        "emoji": "😄"
       },
       "A2": {
         "id": "el:epaggelmatikos:adjective",
@@ -1576,13 +1576,13 @@
     },
     "2027-05-29": {
       "A1": {
-        "id": "el:asteios:adjective",
-        "word": "αστείος",
+        "id": "el:kitrino:adjective",
+        "word": "κίτρινος",
         "pos": "adjective",
-        "definition": "Κάνει τους άλλους να γελούν.",
-        "example": "Ο αδελφός σου είναι αστείος.",
-        "transcription": "asteíos",
-        "emoji": "😄"
+        "definition": "Όπως η μπανάνα ή ο ήλιος.",
+        "example": "Ο φάκελος είναι κίτρινος.",
+        "transcription": "kítrinos",
+        "emoji": "🟡"
       },
       "A2": {
         "id": "el:ypostiriktikos:adjective",
@@ -1628,13 +1628,13 @@
     },
     "2027-05-30": {
       "A1": {
-        "id": "el:kitrino:adjective",
-        "word": "κίτρινος",
+        "id": "el:tromeros:adjective",
+        "word": "τρομερός",
         "pos": "adjective",
-        "definition": "Όπως η μπανάνα ή ο ήλιος.",
-        "example": "Ο φάκελος είναι κίτρινος.",
-        "transcription": "kítrinos",
-        "emoji": "🟡"
+        "definition": "πολύ μεγάλος, εντυπωσιακός ή φοβερός",
+        "example": "Έκανε τρομερή ζέστη το μεσημέρι.",
+        "transcription": "tromerós",
+        "emoji": "💥"
       },
       "A2": {
         "id": "el:typikos:adjective",
@@ -1679,13 +1679,16 @@
     },
     "2027-05-31": {
       "A1": {
-        "id": "el:tromeros:adjective",
-        "word": "τρομερός",
+        "id": "el:asfalis:adjective",
+        "word": "ασφαλής",
         "pos": "adjective",
-        "definition": "πολύ μεγάλος, εντυπωσιακός ή φοβερός",
-        "example": "Έκανε τρομερή ζέστη το μεσημέρι.",
-        "transcription": "tromerós",
-        "emoji": "💥"
+        "definition": "που προστατεύεται από κινδύνους",
+        "example": "Το σπίτι μας είναι ασφαλές μέρος.",
+        "transcription": "asfalís",
+        "emoji": "🛡️",
+        "antonyms": [
+          "επικίνδυνος"
+        ]
       },
       "A2": {
         "id": "el:koinonikos:adjective",

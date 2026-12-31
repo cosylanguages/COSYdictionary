@@ -5,15 +5,15 @@
   "days": {
     "2028-01-01": {
       "A1": {
-        "id": "el:poulao:verb",
-        "word": "πουλάω",
+        "id": "el:vazo:verb",
+        "word": "βάζω",
         "level": "A1",
-        "definition": "δίνω κάτι έναντι χρημάτων",
-        "example": "Ο έμπορος πουλάει φρούτα.",
-        "transcription": "pouláo",
-        "emoji": "🏷️",
+        "definition": "τοποθετώ κάτι σε ένα μέρος",
+        "example": "Βάζω το βιβλίο πάνω στο τραπέζι.",
+        "transcription": "vázo",
+        "emoji": "📥",
         "antonyms": [
-          "αγοράζω"
+          "βγάζω"
         ],
         "slot_level": "A1",
         "review": false
@@ -32,13 +32,13 @@
     },
     "2028-01-02": {
       "A1": {
-        "id": "el:magireyo:verb",
-        "word": "μαγειρεύω",
+        "id": "el:odigo:verb",
+        "word": "οδηγώ",
         "level": "A1",
-        "definition": "ετοιμάζω φαγητό",
-        "example": "Μαγειρεύω νόστιμη σούπα το βράδυ.",
-        "transcription": "mageireúo",
-        "emoji": "🍳",
+        "definition": "κατευθύνω ένα όχημα",
+        "example": "Οδηγώ το αυτοκίνητο προσεκτικά.",
+        "transcription": "odigó",
+        "emoji": "🚗",
         "slot_level": "A1",
         "review": false
       },
@@ -56,13 +56,13 @@
     },
     "2028-01-03": {
       "A1": {
-        "id": "el:zo:verb",
-        "word": "ζω",
+        "id": "el:agapao:verb",
+        "word": "αγαπάω",
         "level": "A1",
-        "definition": "βρίσκομαι στη ζωή, κατοικώ",
-        "example": "Ζω σε μια μεγάλη πόλη.",
-        "transcription": "zo",
-        "emoji": "🏠",
+        "definition": "νιώθω έντονο συναίσθημα στοργής για κάποιον",
+        "example": "Αγαπάω πολύ την οικογένειά μου.",
+        "transcription": "agapáo",
+        "emoji": "❤️",
         "slot_level": "A1",
         "review": false
       },
@@ -80,13 +80,16 @@
     },
     "2028-01-04": {
       "A1": {
-        "id": "el:plyrono:verb",
-        "word": "πληρώνω",
+        "id": "el:teleiono:verb",
+        "word": "τελειώνω",
         "level": "A1",
-        "definition": "δίνω χρήματα για αγαθό",
-        "example": "Πληρώνω το λογαριασμό στο εστιατόριο.",
-        "transcription": "pliróno",
-        "emoji": "💳",
+        "definition": "ολοκληρώνω μια δραστηριότητα",
+        "example": "Τελειώνω τη δουλειά στις πέντε.",
+        "transcription": "teleióno",
+        "emoji": "🏁",
+        "antonyms": [
+          "αρχίζω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -104,16 +107,13 @@
     },
     "2028-01-05": {
       "A1": {
-        "id": "el:vazo:verb",
-        "word": "βάζω",
+        "id": "el:katharizo:verb",
+        "word": "καθαρίζω",
         "level": "A1",
-        "definition": "τοποθετώ κάτι σε ένα μέρος",
-        "example": "Βάζω το βιβλίο πάνω στο τραπέζι.",
-        "transcription": "vázo",
-        "emoji": "📥",
-        "antonyms": [
-          "βγάζω"
-        ],
+        "definition": "αφαιρώ τη βρωμιά",
+        "example": "Καθαρίζω το δωμάτιό μου.",
+        "transcription": "katharízo",
+        "emoji": "🧹",
         "slot_level": "A1",
         "review": false
       },
@@ -131,13 +131,16 @@
     },
     "2028-01-06": {
       "A1": {
-        "id": "el:odigo:verb",
-        "word": "οδηγώ",
+        "id": "el:mathaino:verb",
+        "word": "μαθαίνω",
         "level": "A1",
-        "definition": "κατευθύνω ένα όχημα",
-        "example": "Οδηγώ το αυτοκίνητο προσεκτικά.",
-        "transcription": "odigó",
-        "emoji": "🚗",
+        "definition": "αποκτώ γνώσεις",
+        "example": "Μαθαίνω ελληνικά κάθε μέρα.",
+        "transcription": "mathaíno",
+        "emoji": "📚",
+        "antonyms": [
+          "διδάσκω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -155,13 +158,16 @@
     },
     "2028-01-07": {
       "A1": {
-        "id": "el:elpizo:verb",
-        "word": "ελπίζω",
+        "id": "el:pairno:verb",
+        "word": "παίρνω",
         "level": "A1",
-        "definition": "προσδοκώ κάτι καλό στο μέλλον",
-        "example": "Ελπίζω να κάνει καλό καιρό αύριο.",
-        "transcription": "elpízo",
-        "emoji": "🤞",
+        "definition": "λαμβάνω κάτι στα χέρια μου",
+        "example": "Παίρνω το βιβλίο από το τραπέζι.",
+        "transcription": "paírno",
+        "emoji": "🤲",
+        "antonyms": [
+          "δίνω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -179,13 +185,13 @@
     },
     "2028-01-08": {
       "A1": {
-        "id": "el:agapao:verb",
-        "word": "αγαπάω",
+        "id": "el:areso:verb",
+        "word": "αρέσω",
         "level": "A1",
-        "definition": "νιώθω έντονο συναίσθημα στοργής για κάποιον",
-        "example": "Αγαπάω πολύ την οικογένειά μου.",
-        "transcription": "agapáo",
-        "emoji": "❤️",
+        "definition": "Προκαλώ ευχάριστο συναισθήμα σε κάποιον.",
+        "example": "Μου αρέσει πολύ η μουσική.",
+        "transcription": "aréso",
+        "emoji": "👍",
         "slot_level": "A1",
         "review": false
       },
@@ -203,15 +209,15 @@
     },
     "2028-01-09": {
       "A1": {
-        "id": "el:teleiono:verb",
-        "word": "τελειώνω",
+        "id": "el:agorazo:verb",
+        "word": "αγοράζω",
         "level": "A1",
-        "definition": "ολοκληρώνω μια δραστηριότητα",
-        "example": "Τελειώνω τη δουλειά στις πέντε.",
-        "transcription": "teleióno",
-        "emoji": "🏁",
+        "definition": "αποκτώ κάτι πληρώνοντας",
+        "example": "Αγοράζω φρέσκο ψωμί.",
+        "transcription": "agorázo",
+        "emoji": "🛒",
         "antonyms": [
-          "αρχίζω"
+          "πουλάω"
         ],
         "slot_level": "A1",
         "review": false
@@ -230,13 +236,13 @@
     },
     "2028-01-10": {
       "A1": {
-        "id": "el:katharizo:verb",
-        "word": "καθαρίζω",
+        "id": "el:prospatho:verb",
+        "word": "προσπαθώ",
         "level": "A1",
-        "definition": "αφαιρώ τη βρωμιά",
-        "example": "Καθαρίζω το δωμάτιό μου.",
-        "transcription": "katharízo",
-        "emoji": "🧹",
+        "definition": "καταβάλλω κόπο για να πετύχω κάτι",
+        "example": "Προσπαθώ να καταλάβω το μάθημα.",
+        "transcription": "prospathó",
+        "emoji": "🎯",
         "slot_level": "A1",
         "review": false
       },
@@ -254,15 +260,15 @@
     },
     "2028-01-11": {
       "A1": {
-        "id": "el:mathaino:verb",
-        "word": "μαθαίνω",
+        "id": "el:dino:verb",
+        "word": "δίνω",
         "level": "A1",
-        "definition": "αποκτώ γνώσεις",
-        "example": "Μαθαίνω ελληνικά κάθε μέρα.",
-        "transcription": "mathaíno",
-        "emoji": "📚",
+        "definition": "προσφέρω κάτι σε κάποιον",
+        "example": "Δίνω ένα δώρο στον φίλο μου.",
+        "transcription": "díno",
+        "emoji": "🎁",
         "antonyms": [
-          "διδάσκω"
+          "παίρνω"
         ],
         "slot_level": "A1",
         "review": false
@@ -281,16 +287,13 @@
     },
     "2028-01-12": {
       "A1": {
-        "id": "el:pairno:verb",
-        "word": "παίρνω",
+        "id": "el:pleno:verb",
+        "word": "πλένω",
         "level": "A1",
-        "definition": "λαμβάνω κάτι στα χέρια μου",
-        "example": "Παίρνω το βιβλίο από το τραπέζι.",
-        "transcription": "paírno",
-        "emoji": "🤲",
-        "antonyms": [
-          "δίνω"
-        ],
+        "definition": "καθαρίζω με νερό και σαπούνι",
+        "example": "Πλένω τα χέρια μου πριν το φαγητό.",
+        "transcription": "pléno",
+        "emoji": "🧼",
         "slot_level": "A1",
         "review": false
       },
@@ -308,13 +311,13 @@
     },
     "2028-01-13": {
       "A1": {
-        "id": "el:areso:verb",
-        "word": "αρέσω",
+        "id": "el:taxideyo:verb",
+        "word": "ταξιδεύω",
         "level": "A1",
-        "definition": "Προκαλώ ευχάριστο συναισθήμα σε κάποιον.",
-        "example": "Μου αρέσει πολύ η μουσική.",
-        "transcription": "aréso",
-        "emoji": "👍",
+        "definition": "μεταβαίνω σε μακρινούς τόπους",
+        "example": "Ταξιδεύω στην Ελλάδα κάθε καλοκαίρι.",
+        "transcription": "taxideúo",
+        "emoji": "✈️",
         "slot_level": "A1",
         "review": false
       },
@@ -332,15 +335,15 @@
     },
     "2028-01-14": {
       "A1": {
-        "id": "el:agorazo:verb",
-        "word": "αγοράζω",
+        "id": "el:stamatao:verb",
+        "word": "σταματάω",
         "level": "A1",
-        "definition": "αποκτώ κάτι πληρώνοντας",
-        "example": "Αγοράζω φρέσκο ψωμί.",
-        "transcription": "agorázo",
-        "emoji": "🛒",
+        "definition": "παύω να κινούμαι",
+        "example": "Το αυτοκίνητο σταματάει στο κόκκινο.",
+        "transcription": "stamatáo",
+        "emoji": "🛑",
         "antonyms": [
-          "πουλάω"
+          "αρχίζω"
         ],
         "slot_level": "A1",
         "review": false
@@ -359,13 +362,16 @@
     },
     "2028-01-15": {
       "A1": {
-        "id": "el:prospatho:verb",
-        "word": "προσπαθώ",
+        "id": "el:kleino:verb",
+        "word": "κλείνω",
         "level": "A1",
-        "definition": "καταβάλλω κόπο για να πετύχω κάτι",
-        "example": "Προσπαθώ να καταλάβω το μάθημα.",
-        "transcription": "prospathó",
-        "emoji": "🎯",
+        "definition": "εμποδίζω την πρόσβαση σε κάτι",
+        "example": "Κλείνω το παράθυρο λόγω κρύου.",
+        "transcription": "kleíno",
+        "emoji": "🔒",
+        "antonyms": [
+          "ανοίγω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -383,16 +389,13 @@
     },
     "2028-01-16": {
       "A1": {
-        "id": "el:dino:verb",
-        "word": "δίνω",
+        "id": "el:doyleyo:verb",
+        "word": "δουλεύω",
         "level": "A1",
-        "definition": "προσφέρω κάτι σε κάποιον",
-        "example": "Δίνω ένα δώρο στον φίλο μου.",
-        "transcription": "díno",
-        "emoji": "🎁",
-        "antonyms": [
-          "παίρνω"
-        ],
+        "definition": "εργάζομαι επαγγελματικά",
+        "example": "Δουλεύω σε ένα γραφείο.",
+        "transcription": "douleúo",
+        "emoji": "💼",
         "slot_level": "A1",
         "review": false
       },
@@ -410,13 +413,16 @@
     },
     "2028-01-17": {
       "A1": {
-        "id": "el:pleno:verb",
-        "word": "πλένω",
+        "id": "el:apantao:verb",
+        "word": "απαντάω",
         "level": "A1",
-        "definition": "καθαρίζω με νερό και σαπούνι",
-        "example": "Πλένω τα χέρια μου πριν το φαγητό.",
-        "transcription": "pléno",
-        "emoji": "🧼",
+        "definition": "λέω κάτι ως αντίδραση σε ερώτηση",
+        "example": "Απαντάω αμέσως στην ερώτηση.",
+        "transcription": "apantáo",
+        "emoji": "💬",
+        "antonyms": [
+          "ρωτάω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -434,13 +440,16 @@
     },
     "2028-01-18": {
       "A1": {
-        "id": "el:taxideyo:verb",
-        "word": "ταξιδεύω",
+        "id": "el:xechnao:verb",
+        "word": "ξεχνάω",
         "level": "A1",
-        "definition": "μεταβαίνω σε μακρινούς τόπους",
-        "example": "Ταξιδεύω στην Ελλάδα κάθε καλοκαίρι.",
-        "transcription": "taxideúo",
-        "emoji": "✈️",
+        "definition": "χάνω από τη μνήμη μου",
+        "example": "Ξέχασα τα γυαλιά μου στο σπίτι.",
+        "transcription": "xechnáo",
+        "emoji": "💭",
+        "antonyms": [
+          "θυμάμαι"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -461,16 +470,13 @@
     },
     "2028-01-19": {
       "A1": {
-        "id": "el:stamatao:verb",
-        "word": "σταματάω",
+        "id": "el:symfono:verb",
+        "word": "συμφωνώ",
         "level": "A1",
-        "definition": "παύω να κινούμαι",
-        "example": "Το αυτοκίνητο σταματάει στο κόκκινο.",
-        "transcription": "stamatáo",
-        "emoji": "🛑",
-        "antonyms": [
-          "αρχίζω"
-        ],
+        "definition": "έχω την ίδια γνώμη με κάποιον",
+        "example": "Συμφωνώ απόλυτα με την πρότασή σου.",
+        "transcription": "symfonó",
+        "emoji": "🤝",
         "slot_level": "A1",
         "review": false
       },
@@ -488,16 +494,13 @@
     },
     "2028-01-20": {
       "A1": {
-        "id": "el:kleino:verb",
-        "word": "κλείνω",
+        "id": "el:diavazo:verb",
+        "word": "διαβάζω",
         "level": "A1",
-        "definition": "εμποδίζω την πρόσβαση σε κάτι",
-        "example": "Κλείνω το παράθυρο λόγω κρύου.",
-        "transcription": "kleíno",
-        "emoji": "🔒",
-        "antonyms": [
-          "ανοίγω"
-        ],
+        "definition": "κατανοώ γραπτό κείμενο",
+        "example": "Διαβάζω ένα βιβλίο το βράδυ.",
+        "transcription": "diavázo",
+        "emoji": "📖",
         "slot_level": "A1",
         "review": false
       },
@@ -515,13 +518,13 @@
     },
     "2028-01-21": {
       "A1": {
-        "id": "el:doyleyo:verb",
-        "word": "δουλεύω",
+        "id": "el:koitazo:verb",
+        "word": "κοιτάζω",
         "level": "A1",
-        "definition": "εργάζομαι επαγγελματικά",
-        "example": "Δουλεύω σε ένα γραφείο.",
-        "transcription": "douleúo",
-        "emoji": "💼",
+        "definition": "στρέφω το βλέμμα σε κάτι",
+        "example": "Κοιτάζω την όμορφη θέα.",
+        "transcription": "koitázo",
+        "emoji": "👀",
         "slot_level": "A1",
         "review": false
       },
@@ -539,16 +542,13 @@
     },
     "2028-01-22": {
       "A1": {
-        "id": "el:apantao:verb",
-        "word": "απαντάω",
+        "id": "el:pefto:verb",
+        "word": "πέφτω",
         "level": "A1",
-        "definition": "λέω κάτι ως αντίδραση σε ερώτηση",
-        "example": "Απαντάω αμέσως στην ερώτηση.",
-        "transcription": "apantáo",
-        "emoji": "💬",
-        "antonyms": [
-          "ρωτάω"
-        ],
+        "definition": "κινούμαι προς τα κάτω λόγω βαρύτητας",
+        "example": "Τα φύλλα πέφτουν από το δέντρο.",
+        "transcription": "péfto",
+        "emoji": "🍂",
         "slot_level": "A1",
         "review": false
       },
@@ -566,16 +566,13 @@
     },
     "2028-01-23": {
       "A1": {
-        "id": "el:xechnao:verb",
-        "word": "ξεχνάω",
+        "id": "el:apofasizo:verb",
+        "word": "αποφασίζω",
         "level": "A1",
-        "definition": "χάνω από τη μνήμη μου",
-        "example": "Ξέχασα τα γυαλιά μου στο σπίτι.",
-        "transcription": "xechnáo",
-        "emoji": "💭",
-        "antonyms": [
-          "θυμάμαι"
-        ],
+        "definition": "παίρνω μια απόφαση για κάτι",
+        "example": "Αποφασίζω να μάθω μια νέα γλώσσα.",
+        "transcription": "apofasízo",
+        "emoji": "🤔",
         "slot_level": "A1",
         "review": false
       },
@@ -593,13 +590,13 @@
     },
     "2028-01-24": {
       "A1": {
-        "id": "el:symfono:verb",
-        "word": "συμφωνώ",
+        "id": "el:grafo:verb",
+        "word": "γράφω",
         "level": "A1",
-        "definition": "έχω την ίδια γνώμη με κάποιον",
-        "example": "Συμφωνώ απόλυτα με την πρότασή σου.",
-        "transcription": "symfonó",
-        "emoji": "🤝",
+        "definition": "σχηματίζω γράμματα στο χαρτί",
+        "example": "Γράφω ένα γράμμα στον φίλο μου.",
+        "transcription": "gráfo",
+        "emoji": "✍️",
         "slot_level": "A1",
         "review": false
       },
@@ -617,13 +614,16 @@
     },
     "2028-01-25": {
       "A1": {
-        "id": "el:diavazo:verb",
-        "word": "διαβάζω",
+        "id": "el:anoigo:verb",
+        "word": "ανοίγω",
         "level": "A1",
-        "definition": "κατανοώ γραπτό κείμενο",
-        "example": "Διαβάζω ένα βιβλίο το βράδυ.",
-        "transcription": "diavázo",
-        "emoji": "📖",
+        "definition": "κάνω κάτι προσβάσιμο",
+        "example": "Ανοίγω την πόρτα του σπιτιού.",
+        "transcription": "anoígo",
+        "emoji": "🔓",
+        "antonyms": [
+          "κλείνω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -641,13 +641,13 @@
     },
     "2028-01-26": {
       "A1": {
-        "id": "el:koitazo:verb",
-        "word": "κοιτάζω",
+        "id": "el:katalavaino:verb",
+        "word": "καταλαβαίνω",
         "level": "A1",
-        "definition": "στρέφω το βλέμμα σε κάτι",
-        "example": "Κοιτάζω την όμορφη θέα.",
-        "transcription": "koitázo",
-        "emoji": "👀",
+        "definition": "νοώ το νόημα μιας έννοιας",
+        "example": "Καταλαβαίνω πολύ καλά το μάθημα.",
+        "transcription": "katalavaíno",
+        "emoji": "💡",
         "slot_level": "A1",
         "review": false
       },
@@ -665,13 +665,16 @@
     },
     "2028-01-27": {
       "A1": {
-        "id": "el:pefto:verb",
-        "word": "πέφτω",
+        "id": "el:synechizo:verb",
+        "word": "συνεχίζω",
         "level": "A1",
-        "definition": "κινούμαι προς τα κάτω λόγω βαρύτητας",
-        "example": "Τα φύλλα πέφτουν από το δέντρο.",
-        "transcription": "péfto",
-        "emoji": "🍂",
+        "definition": "δεν σταματώ μια δραστηριότητα",
+        "example": "Συνεχίζω το διάβασμα μέχρι το βράδυ.",
+        "transcription": "synechízo",
+        "emoji": "▶️",
+        "antonyms": [
+          "σταματάω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -689,13 +692,13 @@
     },
     "2028-01-28": {
       "A1": {
-        "id": "el:apofasizo:verb",
-        "word": "αποφασίζω",
+        "id": "el:chreiazomai:verb",
+        "word": "χρειάζομαι",
         "level": "A1",
-        "definition": "παίρνω μια απόφαση για κάτι",
-        "example": "Αποφασίζω να μάθω μια νέα γλώσσα.",
-        "transcription": "apofasízo",
-        "emoji": "🤔",
+        "definition": "έχω ανάγκη από κάτι",
+        "example": "Χρειάζομαι βοήθεια με τις ασκήσεις.",
+        "transcription": "chreiázomai",
+        "emoji": "🤲",
         "slot_level": "A1",
         "review": false
       },
@@ -713,13 +716,16 @@
     },
     "2028-01-29": {
       "A1": {
-        "id": "el:grafo:verb",
-        "word": "γράφω",
+        "id": "el:kerdizo:verb",
+        "word": "κερδίζω",
         "level": "A1",
-        "definition": "σχηματίζω γράμματα στο χαρτί",
-        "example": "Γράφω ένα γράμμα στον φίλο μου.",
-        "transcription": "gráfo",
-        "emoji": "✍️",
+        "definition": "βγαίνω πρώτος ή αποκτώ όφελος",
+        "example": "Η ομάδα μας κερδίζει τον αγώνα.",
+        "transcription": "kerdízo",
+        "emoji": "🏆",
+        "antonyms": [
+          "χάνω"
+        ],
         "slot_level": "A1",
         "review": false
       },
@@ -737,16 +743,13 @@
     },
     "2028-01-30": {
       "A1": {
-        "id": "el:anoigo:verb",
-        "word": "ανοίγω",
+        "id": "el:perimeno:verb",
+        "word": "περιμένω",
         "level": "A1",
-        "definition": "κάνω κάτι προσβάσιμο",
-        "example": "Ανοίγω την πόρτα του σπιτιού.",
-        "transcription": "anoígo",
-        "emoji": "🔓",
-        "antonyms": [
-          "κλείνω"
-        ],
+        "definition": "μένω σε έναν τόπο προσδοκώντας κάτι",
+        "example": "Περιμένω το λεωφορείο στη στάση.",
+        "transcription": "periméno",
+        "emoji": "⏳",
         "slot_level": "A1",
         "review": false
       },
@@ -764,13 +767,13 @@
     },
     "2028-01-31": {
       "A1": {
-        "id": "el:katalavaino:verb",
-        "word": "καταλαβαίνω",
+        "id": "el:troo:verb",
+        "word": "τρώω",
         "level": "A1",
-        "definition": "νοώ το νόημα μιας έννοιας",
-        "example": "Καταλαβαίνω πολύ καλά το μάθημα.",
-        "transcription": "katalavaíno",
-        "emoji": "💡",
+        "definition": "καταναλώνω τροφή",
+        "example": "Τρώω μήλο για δεκατιανό.",
+        "transcription": "tróo",
+        "emoji": "🍽️",
         "slot_level": "A1",
         "review": false
       },
