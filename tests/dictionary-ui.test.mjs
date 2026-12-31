@@ -1372,3 +1372,56 @@ test('dictionary pages keep sibling-site tools out of the footer and entry detai
     await close();
   }
 });
+
+test('search finds a word from its forms and from plain-keyboard spellings', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+
+  // language, what the learner types, the entry that must be suggested first
+  const cases = [
+    ['en', 'go', 'en:go:verb'],
+    ['en', 'went', 'en:go:verb'],
+    ['en', 'children', 'en:child:noun'],
+    ['fr', 'chevaux', 'fr:cheval:noun'],
+    ['fr', 'suis', 'fr:etre:verb'],
+    ['fr', 'oeuf', 'fr:oeuf:noun'],
+    ['de', 'strasse', 'de:strasse:noun'],
+    ['de', 'der Hund', 'de:hund:noun']
+  ];
+
+  try {
+    const page = await (await browser.newContext()).newPage();
+    let open = '';
+    for (const [language, query, expected] of cases) {
+      if (language !== open) {
+        await page.goto(`${base}vocabulary/${language}/`, { waitUntil: 'networkidle' });
+        await page.waitForSelector('.cosy-dict-search-input', { timeout: 20000 });
+        open = language;
+      }
+      await page.fill('.cosy-dict-search-input', query);
+      const first = page.locator('.cosy-dict-autocomplete-item').first();
+      await first.waitFor({ timeout: 10000 });
+      assert.equal(await first.getAttribute('data-entry-id'), expected, `${language}: "${query}"`);
+    }
+  } finally {
+    await browser.close();
+    await close();
+  }
+});
+
+test('the daily card on a level page stays at that level', async () => {
+  const { base, close } = await startStaticServer(ROOT);
+  const browser = await chromium.launch({ headless: true });
+  try {
+    const page = await (await browser.newContext()).newPage();
+    for (const level of ['A1', 'B1']) {
+      await page.goto(`${base}vocabulary/en/?level=${level}`, { waitUntil: 'networkidle' });
+      const badge = page.locator('.cosy-dict-wotd-card .cosy-dict-badge-level');
+      await badge.first().waitFor({ timeout: 20000 });
+      assert.equal((await badge.first().innerText()).trim(), level);
+    }
+  } finally {
+    await browser.close();
+    await close();
+  }
+});

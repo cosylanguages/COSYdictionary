@@ -4,6 +4,16 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Data correctness: fixed malformed pronunciations in eight languages, and spelling and grammar errors in English, Russian, Italian, Greek, Spanish, German and Portuguese entries. Sources: open-dict-data/ipa-dict (MIT), CUNY-CL/WikiPron. Open items: reports/needs-review/pronunciation-and-spelling.md.
+
+- Idioms and phrases: fixed wording errors in French, Italian, Russian, Greek, German and Portuguese. Removed 5 wrong or duplicate entries (4 French, 1 Russian); their old IDs redirect to the correct entries.
+
+- Level pages show a Word and Idiom of the Day from that level. The offline controls sit at the end of the page instead of floating over entry text.
+
+- French: 44 entries corrected. 5 compound nouns gained their missing preposition or hyphen (IDs unchanged), 38 transcriptions that repeated the spelling were replaced with IPA, and the example for *raison* now matches its definition. The verb tables show *j’* before a vowel or mute h.
+
+- Search: finds a headword from its stored forms (plurals, past forms, feminine) and from the shared verb tables, accepts "oe", "ae" and "ss" for œ, æ and ß, and accepts a noun typed with its article. Results rank the exact word first; the chosen regional variety now only breaks ties.
+
 - People: added the A1 Feelings & Emotions deck in fr, es, it, de, pt, ru, el (19 new words) with plain A1 definitions.
 
 - People: added the A1 Character deck in fr, es, it, de, pt, ru, el with plain A1 definitions.

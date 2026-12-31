@@ -2856,7 +2856,72 @@ function normalizeText(text) {
   return String(text)
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
-    .toLowerCase();
+    .toLowerCase()
+    // Spellings a learner types when the keyboard lacks the letter.
+    .replace(/ß/g, 'ss')
+    .replace(/œ/g, 'oe')
+    .replace(/æ/g, 'ae')
+    .replace(/’/g, "'");
+}
+
+// Entry fields that hold another written form of the headword.
+const FORM_FIELDS = [
+  'plural_form', 'comparative', 'superlative', 'past_tense', 'past_participle',
+  'present_participle', 'present_forms', 'feminine', 'feminine_plural', 'masculine_plural'
+];
+
+// "vis / habite" and "есть (нулевая связка)" hold one or more plain forms.
+function splitForms(value) {
+  if (typeof value === 'string') {
+    return value
+      .replace(/\([^)]*\)/g, ' ')
+      .split(/[\/,;]/)
+      .map((part) => normalizeText(part).trim())
+      .filter(Boolean);
+  }
+  if (value && typeof value === 'object') return Object.values(value).flatMap(splitForms);
+  return [];
+}
+
+/**
+ * Maps a normalized infinitive to its conjugated forms, from the shared verb
+ * tables. A missing or unreadable file only means fewer forms are searchable.
+ */
+async function loadVerbForms(lang, baseUrl) {
+  const normalizedBaseUrl = (baseUrl || DEFAULT_BASE_URL).replace(/\/?$/, '/');
+  const formsByInfinitive = new Map();
+  try {
+    const res = await fetch(`${normalizedBaseUrl}shared/top10-verbs.json`);
+    if (!res.ok) return formsByInfinitive;
+    for (const verb of await res.json()) {
+      const data = verb && verb.languages && verb.languages[lang];
+      if (!data || !data.infinitive) continue;
+      const infinitives = splitForms(data.infinitive);
+      const add = (value) => {
+        if (value && typeof value === 'object') {
+          Object.values(value).forEach(add);
+          return;
+        }
+        const forms = splitForms(value);
+        // "ser / estar" lists "soy / estoy" in the same order.
+        const paired = forms.length === infinitives.length;
+        forms.forEach((form, i) => {
+          for (const infinitive of paired ? [infinitives[i]] : infinitives) {
+            if (!formsByInfinitive.has(infinitive)) formsByInfinitive.set(infinitive, new Set());
+            formsByInfinitive.get(infinitive).add(form);
+          }
+        });
+      };
+      // Each tense sits beside "infinitive" and "notes", as a table of persons.
+      for (const [key, value] of Object.entries(data)) {
+        if (key === 'infinitive' || key === 'notes') continue;
+        add(value && typeof value === 'object' && value.table ? value.table : value);
+      }
+    }
+  } catch (err) {
+    console.warn(`[COSYdictionary UI] Verb forms unavailable for '${lang}':`, err);
+  }
+  return formsByInfinitive;
 }
 
 // An entry belongs to the CEFR levels that have a view in cefr_views.
@@ -3183,6 +3248,46 @@ export async function initDictionaryUI(container, options = {}) {
     const siblings = variantSiblings.get(entry.id) || [];
     return siblings.find((s) => Array.isArray(s.region) && s.region.includes(preferredVariety)) || entry;
   }
+
+  // Conjugated verb forms arrive in the background so they never delay the page.
+  let verbForms = new Map();
+  const searchKeys = new WeakMap();
+
+  function keysFor(entry) {
+    let keys = searchKeys.get(entry);
+    if (!keys) {
+      const word = normalizeText(entry.word || '');
+      const forms = new Set(FORM_FIELDS.flatMap((field) => splitForms(entry[field])));
+      if (entry.form === 'verb') {
+        for (const form of verbForms.get(word) || []) forms.add(form);
+      }
+      const names = [word, normalizeText(displayWord(entry))];
+      // "der Hund" and "l'eau" should find the noun they belong to.
+      if (entry.article) {
+        const article = normalizeText(entry.article);
+        names.push(`${article}${article.endsWith("'") ? '' : ' '}${word}`);
+      }
+      keys = { names, forms };
+      searchKeys.set(entry, keys);
+    }
+    return keys;
+  }
+
+  // Lower is better; null means the headword and its forms do not match.
+  function matchScore(entry, query) {
+    const { names, forms } = keysFor(entry);
+    if (names.includes(query)) return 0;
+    if (forms.has(query)) return 1;
+    if (names.some((name) => name.startsWith(query))) return 2;
+    if (names.some((name) => name.includes(` ${query}`))) return 3;
+    if (names.some((name) => name.includes(query))) return 4;
+    return null;
+  }
+
+  const levelRank = (entry) => {
+    const index = ALL_CEFR_LEVELS.indexOf(entry.level);
+    return index === -1 ? ALL_CEFR_LEVELS.length : index;
+  };
 
   // OpenMoji graphics are used when the map has a record; otherwise the native
   // Unicode glyph is shown. Composite strings are split into grapheme clusters.
@@ -3520,11 +3625,14 @@ export async function initDictionaryUI(container, options = {}) {
       .map((e) => entryForVariety(e))
       .filter((e) => {
         if (!e || !e.word || seen.has(e.id)) return false;
-        if (!normalizeText(e.word).includes(norm) && !normalizeText(displayWord(e)).includes(norm)) return false;
         seen.add(e.id);
         return true;
       })
-      .slice(0, 6);
+      .map((entry) => ({ entry, score: matchScore(entry, norm) }))
+      .filter((item) => item.score !== null)
+      .sort((a, b) => a.score - b.score || levelRank(a.entry) - levelRank(b.entry))
+      .slice(0, 6)
+      .map((item) => item.entry);
 
     if (matches.length === 0) {
       hideAutocomplete();
@@ -3760,6 +3868,12 @@ export async function initDictionaryUI(container, options = {}) {
     syncUrl();
   }
 
+  loadVerbForms(lang, baseUrl).then((forms) => {
+    verbForms = forms;
+    for (const entry of entries) searchKeys.delete(entry);
+    if (activeState.mode === 'search') renderApp();
+  });
+
   window.addEventListener('popstate', () => {
     const nextState = readUrlState();
     Object.assign(activeState, {
@@ -3791,7 +3905,14 @@ export async function initDictionaryUI(container, options = {}) {
   });
 
   function renderDailyCard() {
-    if (!wotdLightweight) return;
+    // On a level page both daily cards stay at that level.
+    const dailyLevel = activeState.mode === 'level' ? activeState.value : null;
+    const atLevel = (list) => {
+      const matching = dailyLevel ? list.filter((entry) => entry && entry.level === dailyLevel) : list;
+      return matching.length ? matching : list;
+    };
+    const dailyWord = dailyLevel ? entryForVariety(getWordOfTheDay(atLevel(entries))) : wotdLightweight;
+    if (!dailyWord) return;
 
     const wotdSection = document.createElement('section');
     wotdSection.className = 'cosy-dict-wotd';
@@ -3819,7 +3940,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       `;
     }
 
-    let wordHtml = dailyCardHtml(wotdLightweight);
+    let wordHtml = dailyCardHtml(dailyWord);
     let idiomHtml = null;
     let currentView = 'word';
     let idiomRequested = false;
@@ -3841,9 +3962,11 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
     const badge = wotdSection.querySelector('#cosy-daily-badge');
     const toggle = wotdSection.querySelector('.cosy-dict-idiom-toggle');
     const toggleLabel = wotdSection.querySelector('.cosy-dict-idiom-toggle-label');
-    const allIdioms = getIdiomCandidates(entries);
+    const levelIdioms = getIdiomCandidates(atLevel(entries));
+    // A level with no idiom or phrase falls back to the whole language.
+    const allIdioms = levelIdioms.length ? levelIdioms : getIdiomCandidates(entries);
     const idiomCandidates = allIdioms.length > 1
-      ? allIdioms.filter((entry) => entry && entry.id !== wotdLightweight.id)
+      ? allIdioms.filter((entry) => entry && entry.id !== dailyWord.id)
       : allIdioms;
 
     function pulseCard() {
@@ -3908,7 +4031,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
     }
 
     // Enrich the lightweight Word of the Day with its full entry.
-    resolveVocab(wotdLightweight.id, { baseUrl })
+    resolveVocab(dailyWord.id, { baseUrl })
       .then((fullWotd) => {
         if (!fullWotd) return;
         resolvedFullEntries.set(fullWotd.id, fullWotd);
@@ -4272,7 +4395,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       titleText = `${i18n.searchResultsFor} "${escapeHtml(activeState.searchQuery)}"${activeState.searchDefinitions ? (i18n.searchDefinitionsSuffix || ' (definitions & related words included)') : ''}`;
       filtered = entries.filter((e) => {
         if (!normQuery) return false;
-        if (normalizeText(e.word).includes(normQuery) || normalizeText(displayWord(e)).includes(normQuery)) return true;
+        if (matchScore(e, normQuery) !== null) return true;
         if (Array.isArray(e.derivatives) && e.derivatives.some((d) => d && normalizeText(d.term).includes(normQuery))) return true;
         if (e.tags && Array.isArray(e.tags)) {
           if (e.tags.some((t) => normalizeText(t).includes(normQuery))) return true;
@@ -4336,28 +4459,13 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       filtered = filtered.filter((e) => e && e.sub_theme === activeState.filterSubTheme);
     }
 
-    // Put exact and prefix matches first. The index is sorted by ID, which is
-    // stable but not useful when a short query matches a longer compound.
+    // Rank by how well the word matches: the headword itself, then a known form
+    // of it, then longer words. The learner's variety and the lower level only
+    // break ties, so a regional tag never lifts "dressing gown" above "go".
     if (activeState.mode === 'search') {
       const normQuery = normalizeText(activeState.searchQuery);
-      const score = (entry) => {
-        if (!entry) return 3;
-        const word = normalizeText(entry.word || '');
-        const display = normalizeText(displayWord(entry));
-        if (word === normQuery || display === normQuery) return 0;
-        if (word.startsWith(normQuery) || display.startsWith(normQuery)) return 1;
-        return 2;
-      };
-      filtered = filtered
-        .map((entry, index) => ({ entry, index, score: score(entry) }))
-        .sort((a, b) => a.score - b.score || a.index - b.index)
-        .map((item) => item.entry);
-    }
-
-    // Pin the learner's regional form to the top of a search result set.
-    if (activeState.mode === 'search' && preferredVariety) {
-      const rank = (e) => {
-        if (!e) return 2;
+      const regionRank = (e) => {
+        if (!preferredVariety) return 2;
         if (Array.isArray(e.region) && e.region.includes(preferredVariety)) return 0;
         if (Array.isArray(e.regional_equivalents)) {
           const sibling = e.regional_equivalents
@@ -4368,9 +4476,13 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
         return 2;
       };
       filtered = filtered
-        .map((e, index) => ({ e, index, rank: rank(e) }))
-        .sort((a, b) => a.rank - b.rank || a.index - b.index)
-        .map((item) => item.e);
+        .filter(Boolean)
+        .map((entry) => ({ entry, score: matchScore(entry, normQuery) ?? 5 }))
+        .sort((a, b) =>
+          a.score - b.score
+          || regionRank(a.entry) - regionRank(b.entry)
+          || levelRank(a.entry) - levelRank(b.entry))
+        .map((item) => item.entry);
     }
 
     // Show the learner's preferred variety in place of the main form where a

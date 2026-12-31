@@ -4,16 +4,14 @@
   controls read as part of the same interface as the dictionary.
 */
 
+/* In the page flow, after the footer: a pinned bar covered entry text. */
 .cosy-pwa-bar {
-  position: fixed;
-  left: 1rem;
-  bottom: 1rem;
-  z-index: 80;
   display: flex;
   flex-wrap: wrap;
-  justify-content: flex-start;
+  justify-content: center;
   gap: 0.45rem;
-  max-width: min(28rem, calc(100vw - 8rem));
+  margin: 1rem auto;
+  padding: 0 1rem;
   font-family: var(--cosy-font-sans, 'Commissioner', system-ui, sans-serif);
   font-size: 0.82rem;
 }
@@ -65,7 +63,7 @@
 .cosy-pwa-ios-hint {
   position: fixed;
   right: 1rem;
-  bottom: 4.5rem;
+  bottom: 1rem;
   z-index: 81;
   max-width: min(24rem, calc(100vw - 2rem));
   border: 1px solid var(--cosy-color-border, rgba(74, 107, 80, 0.12));
@@ -85,16 +83,14 @@
 
 @media (max-width: 640px) {
   .cosy-pwa-bar {
-    left: 0.75rem;
-    right: 4.25rem;
-    bottom: 0.75rem;
-    max-width: none;
+    /* Keeps clear of the floating button in the bottom-right corner. */
+    padding: 0 4.25rem 0 0.75rem;
   }
 
   .cosy-pwa-ios-hint {
     left: 0.75rem;
     right: 0.75rem;
-    bottom: 4.25rem;
+    bottom: 0.75rem;
     max-width: none;
   }
 }

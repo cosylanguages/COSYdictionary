@@ -106,7 +106,7 @@ For policies, sources, domain rules, allowed forms, counting rules, and parity t
 - Current Latin batches: English `c2/law.json` has 20 legal terms plus 5 maxims; French, Spanish, Italian, Portuguese and German `c2/law.json` each have 5 common phrases plus 3 maxims; Greek and Russian `c2/law.json` each have 3 maxims. The English terms use `legal-english` or `court_procedures`; the others use `legal_system`. Pronunciation-only `status: needs_review` is used across these batches.
 
 ## Regional varieties
-- `shared/regional-forms.json` holds the teaching default and the selectable varieties for each language. The dictionary header persists the learner's choice in `localStorage`; search pins that variety's form to the top of the results.
+- `shared/regional-forms.json` holds the teaching default and the selectable varieties for each language. The dictionary header persists the learner's choice in `localStorage`; search puts that variety's form first among results that match the query equally well.
 - Entries carry `region` (variety codes), `variant_type`, `regional_equivalents` (reciprocal IDs) and `regional_notes` (keyed by the other variety). The validator rejects dangling or self links and warns on non-reciprocal links.
 - A `regional_notes` entry without a sibling form is shown in the expanded card as "Regional usage". Use this for a verified regional word that is colloquial, a brand, or not yet a dictionary entry; never invent a headword just to make a pair.
 - Current coverage, the candidate backlog and the sources are in `reports/regional-varieties-coverage.md`. After adding a pair, rebuild indexes and daily calendars (`npm run build:daily` refreshes every existing month), then run `npm run validate` and all tests.

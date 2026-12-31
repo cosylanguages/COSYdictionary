@@ -38,6 +38,7 @@ const SHARED_SHELL = [
   'shared/vendor/tokens.css',
   'shared/regional-forms.json',
   'shared/cosytools-catalog.json',
+  'shared/top10-verbs.json',
   'shared/id-aliases.json',
   'shared/emoji/openmoji/map.json',
   'images/cosylanguages-192.png'

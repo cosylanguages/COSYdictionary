@@ -301,6 +301,13 @@
     let currentPart = 0;
 
 
+    // French "je" becomes "j’" before a vowel or mute h. "vis / habite" needs both.
+    function displayPronoun(lang, pronoun, form) {
+      if (lang !== 'fr' || pronoun !== 'je') return pronoun;
+      const shown = String(form).split('/').map(part => /^[aàâeéèêiîoôuûh]/i.test(part.trim()) ? 'j’' : 'je');
+      return [...new Set(shown)].join(' / ');
+    }
+
     function currentUI() {
       return UI[document.getElementById('lang-select').value] || UI.en;
     }
@@ -375,7 +382,7 @@
         const langInfo = v.languages[lang] || { infinitive: '', notes: '', conjugation: {} };
         const conjRows = Object.entries(langInfo.conjugation || {}).map(([pronoun, form]) => `
           <tr>
-            <td class="pronoun-col">${escapeHtml(pronoun)}</td>
+            <td class="pronoun-col">${escapeHtml(displayPronoun(lang, pronoun, form))}</td>
             <td class="verb-col">${escapeHtml(form)}</td>
           </tr>
         `).join('');
