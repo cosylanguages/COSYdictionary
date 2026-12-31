@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Russian: replaced 34 placeholder examples in A2 expressions with real sentences.
+
 - Data correctness: fixed malformed pronunciations in eight languages, and spelling and grammar errors in English, Russian, Italian, Greek, Spanish, German and Portuguese entries. Sources: open-dict-data/ipa-dict (MIT), CUNY-CL/WikiPron. Open items: reports/needs-review/pronunciation-and-spelling.md.
 
 - Idioms and phrases: fixed wording errors in French, Italian, Russian, Greek, German and Portuguese. Removed 5 wrong or duplicate entries (4 French, 1 Russian); their old IDs redirect to the correct entries.

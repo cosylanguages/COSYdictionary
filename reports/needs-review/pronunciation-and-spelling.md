@@ -31,12 +31,6 @@
 
 These were left unchanged. They need a native speaker or a dictionary source.
 
-### Russian: placeholder examples
-
-34 entries have an example that only says "we often use this phrase" ("Мы регулярно говорим устойчивую фразу …"). It does not show how the expression is used. Each needs a real example:
-
-рукой подать, золотые руки, кверху ногами, под боком, пальчики оближешь, время летит, считать воронов, по душам, засучив рукава, спустя рукава, ходить пешком, взять слово, дать слово, держать слово, нарушить слово, одним словом, короче говоря, честно говоря, как правило, в основном, тем временем, по плечу, по душе, по вкусу, по привычке, по ошибке, по очереди, к счастью, к сожалению, к удивлению, через день, целый день, с нуля, лить слёзы.
-
 ### French: expressions that may not exist or mean something else
 
 - tirer les grégoriennes
