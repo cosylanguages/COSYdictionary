@@ -33,7 +33,12 @@ These were left unchanged. They need a native speaker or a dictionary source.
 
 ### French: C2 idioms
 
-Several C2 entries in vocabulary/fr/c2/communication.json turned out to be wrong or unattested. The whole level should be checked against a dictionary.
+All C2 idioms were read; doubtful ones were searched. Still unconfirmed:
+
+- chercher des puces: no French source found in the search; the usual expressions are "chercher des poux" and "chercher la petite bête"
+- poser un œil averti: looks like an ordinary word combination, not a set expression
+
+A2 to C1 French idioms have not had this check.
 
 ### Other languages
 

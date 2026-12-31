@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- French: checked all C2 idioms; corrected 7 and merged 6 repeated entries (aliases added).
+
 - French: corrected 4 idiom entries against dictionaries and removed 1 duplicate and 4 expressions not found in any source searched (aliases added).
 
 - Russian: replaced 34 placeholder examples in A2 expressions with real sentences.
