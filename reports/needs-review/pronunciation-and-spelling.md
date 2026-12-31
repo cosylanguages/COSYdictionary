@@ -31,17 +31,9 @@
 
 These were left unchanged. They need a native speaker or a dictionary source.
 
-### French: expressions that may not exist or mean something else
+### French: C2 idioms
 
-- tirer les grégoriennes
-- se mettre sur son trentain (usual form: se mettre sur son trente-et-un)
-- courir le ris et le danger
-- battre la comédie
-- mettre la main au panier: the usual meaning is groping someone. Check the definition and whether the entry belongs in a learner dictionary.
-- s'accorder avec le violon
-- mordre à la grappe
-- manger des briques
-- rôder autour du pot, rôder autour du pot de miel (spelling fixed; the usual idiom is "tourner autour du pot", which is already listed)
+Several C2 entries in vocabulary/fr/c2/communication.json turned out to be wrong or unattested. The whole level should be checked against a dictionary.
 
 ### Other languages
 

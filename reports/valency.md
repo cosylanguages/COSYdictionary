@@ -3,7 +3,7 @@
 Generated: 2026-12-31
 
 Entries with `valency`: **6187**
-Entries with a complement-taking transitivity but no `valency`: **849** (report-only)
+Entries with a complement-taking transitivity but no `valency`: **850** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -652,5 +652,5 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:s-opposer:verb` | B1 | `verb` | `prepositional` |
 | `fr:se-fier:verb` | B1 | `verb` | `prepositional` |
 | `fr:se-joindre:verb` | B1 | `verb` | `prepositional` |
-| … | | | 349 more |
+| … | | | 350 more |
 
