@@ -19,6 +19,7 @@ All notable changes to this project will be documented in this file.
 - French: 44 entries corrected. 5 compound nouns gained their missing preposition or hyphen (IDs unchanged), 38 transcriptions that repeated the spelling were replaced with IPA, and the example for *raison* now matches its definition. The verb tables show *j’* before a vowel or mute h.
 
 - Search: finds a headword from its stored forms (plurals, past forms, feminine) and from the shared verb tables, accepts "oe", "ae" and "ss" for œ, æ and ß, and accepts a noun typed with its article. Results rank the exact word first; the chosen regional variety now only breaks ties.
+- People: added the A1 Appearance deck in fr, es, it, de, pt, ru, el (40 new words, 54 moved to A1); rewrote unnatural Russian feelings examples.
 
 - People: added the A1 Feelings & Emotions deck in fr, es, it, de, pt, ru, el (19 new words) with plain A1 definitions.
 

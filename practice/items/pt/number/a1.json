@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.number",
   "level": "A1",
-  "count": 479,
+  "count": 485,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2331,8 +2331,8 @@
         "entry": "vocabulary/pt/index.html?word=barba"
       },
       "tags": [
-        "health",
-        "general"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -2568,8 +2568,8 @@
         "entry": "vocabulary/pt/index.html?word=bigode"
       },
       "tags": [
-        "health",
-        "general"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -6333,6 +6333,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:costas:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "costas",
+        "emoji": "🧍",
+        "transcription": "/ˈkɔʃtɐʃ/",
+        "definition": "A parte de trás do corpo entre os ombros e a cintura."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« costas » is plural only (pluralia tantum). Example: Doem-me as costas depois de trabalhar.",
+      "source": {
+        "entry": "pt:costas:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=costas"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:cozinha:noun#number",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -6708,6 +6756,54 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:dedo:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "dedo",
+        "emoji": "☝️",
+        "transcription": "/ˈdedu/",
+        "definition": "A parte da mão com unha."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« dedo » has a singular and a plural: « dedos ». Example: O dedo está cortado.",
+      "source": {
+        "entry": "pt:dedo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=dedo"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -8090,6 +8186,54 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:estomago:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "estômago",
+        "emoji": "🫃",
+        "transcription": "/ɨʃˈtomɐɡu/",
+        "definition": "O órgão que recebe a comida."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« estômago » has a singular and a plural: « estômagos ». Example: O estômago dói.",
+      "source": {
+        "entry": "pt:estomago:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=est%C3%B4mago"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -11087,6 +11231,54 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:joelho:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "joelho",
+        "emoji": "🦵",
+        "transcription": "/ʒuˈeʎu/",
+        "definition": "A parte entre a perna e a coxa."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« joelho » has a singular and a plural: « joelhos ». Example: O joelho dói.",
+      "source": {
+        "entry": "pt:joelho:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=joelho"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -14945,6 +15137,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "pt:ombro:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ombro",
+        "emoji": "💪",
+        "transcription": "/ˈõbɾu/",
+        "definition": "A parte do corpo entre o pescoço e o braço."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ombro » has a singular and a plural: « ombros ». Example: Levo a mala ao ombro.",
+      "source": {
+        "entry": "pt:ombro:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=ombro"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "pt:onibus:noun#number",
       "owner": "COSYdictionary",
       "lang": "pt",
@@ -16373,6 +16613,54 @@
       "tags": [
         "animals",
         "farm_animals"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:pescoco:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "pescoço",
+        "emoji": "🧣",
+        "transcription": "/pɨʃˈkosu/",
+        "definition": "A parte do corpo entre a cabeça e os ombros."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« pescoço » has a singular and a plural: « pescoços ». Example: Dói-me o pescoço.",
+      "source": {
+        "entry": "pt:pescoco:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=pesco%C3%A7o"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {

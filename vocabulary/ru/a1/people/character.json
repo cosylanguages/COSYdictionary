@@ -180,7 +180,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "старая",
     "neuter": "старое",
     "plural_form": "старые",
@@ -199,6 +199,9 @@
     "antonym_ids": [
       "ru:novyi:adjective",
       "ru:molodoi:adjective"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {
@@ -221,7 +224,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "молодая",
     "neuter": "молодое",
     "plural_form": "молодые",
@@ -239,6 +242,9 @@
     "sense_group": "ru:молодой:adjective",
     "antonym_ids": [
       "ru:staryi:adjective"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {
@@ -246,8 +252,8 @@
     "word": "красивый",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "descriptors",
-    "sub_theme": "general",
+    "theme": "people",
+    "sub_theme": "physical_appearance",
     "transliteration": "krasivyi",
     "emoji": "✨",
     "cefr_views": {
@@ -269,7 +275,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "красивая",
     "neuter": "красивое",
     "morphology": {
@@ -294,8 +300,8 @@
     "word": "некрасивый",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "descriptors",
-    "sub_theme": "general",
+    "theme": "people",
+    "sub_theme": "physical_appearance",
     "transliteration": "nekrasivyi",
     "emoji": "🏚️",
     "cefr_views": {
@@ -309,7 +315,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "некрасивая",
     "neuter": "некрасивое",
     "plural_form": "некрасивые",
@@ -526,7 +532,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "сильная",
     "neuter": "сильное",
     "plural_form": "сильные",
@@ -544,6 +550,9 @@
     "sense_group": "ru:сильный:adjective",
     "antonym_ids": [
       "ru:slabyi:adjective"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {
@@ -1488,7 +1497,7 @@
           "Хочет есть."
         ],
         "examples": [
-          "После спорта брат голодный."
+          "Голодный кот просит еду."
         ]
       }
     },
@@ -1672,7 +1681,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "большая",
     "neuter": "большое",
     "plural_form": "большие",
@@ -1690,6 +1699,9 @@
     "sense_group": "ru:большой:adjective",
     "antonym_ids": [
       "ru:malenkyi:adjective"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {
@@ -1712,7 +1724,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "маленькая",
     "neuter": "маленькое",
     "plural_form": "маленькие",
@@ -1730,6 +1742,9 @@
     "sense_group": "ru:маленький:adjective",
     "antonym_ids": [
       "ru:bolshoi:adjective"
+    ],
+    "secondary_themes": [
+      "people"
     ]
   },
   {
@@ -1737,8 +1752,8 @@
     "word": "высокий",
     "level": "A1",
     "introduced_at": "A1",
-    "theme": "descriptors",
-    "sub_theme": "general",
+    "theme": "people",
+    "sub_theme": "physical_appearance",
     "transliteration": "vysokii",
     "emoji": "🦒",
     "cefr_views": {
@@ -1752,7 +1767,7 @@
       }
     },
     "language": "ru",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "feminine": "высокая",
     "neuter": "высокое",
     "plural_form": "высокие",
@@ -2105,7 +2120,7 @@
     },
     "theme": "descriptors",
     "sub_theme": "general",
-    "updated": "2026-12-28",
+    "updated": "2026-12-29",
     "emoji": "📉",
     "no_antonym": true,
     "feminine": "низкая",
@@ -2122,7 +2137,10 @@
       }
     },
     "pos": "adjective",
-    "sense_group": "ru:низкий:adjective"
+    "sense_group": "ru:низкий:adjective",
+    "secondary_themes": [
+      "people"
+    ]
   },
   {
     "id": "ru:velikolepnyy:adjective",
@@ -2433,9 +2451,9 @@
         ]
       }
     },
-    "theme": "descriptors",
-    "sub_theme": "general",
-    "updated": "2026-12-28",
+    "theme": "people",
+    "sub_theme": "physical_appearance",
+    "updated": "2026-12-29",
     "emoji": "✨",
     "no_antonym": true,
     "feminine": "симпатичная",

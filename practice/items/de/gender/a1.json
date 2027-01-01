@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A1",
-  "count": 436,
+  "count": 443,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2579,6 +2579,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:brille:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Brille",
+        "emoji": "👓",
+        "transcription": "/ˈbʁɪlə/",
+        "definition": "Ein Gestell mit Gläsern für die Augen.",
+        "example": "Die Brille liegt auf dem Tisch."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Brille » is feminine. Example: Die Brille liegt auf dem Tisch.",
+      "source": {
+        "entry": "de:brille:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Brille",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "shopping",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:broetchen:noun#gender",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -4965,6 +5011,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:finger:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Finger",
+        "emoji": "👆",
+        "transcription": "/ˈfɪŋɐ/",
+        "definition": "Ein Teil der Hand.",
+        "example": "Mein Finger ist kalt."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Finger » is masculine. Example: Mein Finger ist kalt.",
+      "source": {
+        "entry": "de:finger:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Finger",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "health",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:finne:noun#gender",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -6480,6 +6572,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:gesicht:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Gesicht",
+        "emoji": "😐",
+        "transcription": "/ɡəˈzɪçt/",
+        "definition": "Der vordere Teil des Kopfes.",
+        "example": "Mein Gesicht ist nass."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Gesicht » is neuter. Example: Mein Gesicht ist nass.",
+      "source": {
+        "entry": "de:gesicht:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Gesicht",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "health",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:gespraech:noun#gender",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -6931,6 +7069,52 @@
       },
       "links": {
         "entry": "vocabulary/de/index.html?word=Haar",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:hals:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Hals",
+        "emoji": "🧣",
+        "transcription": "/ˈhals/",
+        "definition": "Der Körperteil zwischen Kopf und Schultern.",
+        "example": "Mir tut der Hals weh."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Hals » is masculine. Example: Mir tut der Hals weh.",
+      "source": {
+        "entry": "de:hals:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Hals",
         "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
       },
       "tags": [
@@ -9647,6 +9831,52 @@
       "tags": [
         "clothing",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:knie:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Knie",
+        "emoji": "🦵",
+        "transcription": "/ˈkniː/",
+        "definition": "Das Gelenk im Bein.",
+        "example": "Mein Knie tut weh."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Knie » is neuter. Example: Mein Knie tut weh.",
+      "source": {
+        "entry": "de:knie:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Knie",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "health",
+        "body_parts"
       ]
     },
     {
@@ -14100,6 +14330,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:ruecken:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Rücken",
+        "emoji": "🧍",
+        "transcription": "/ˈʁʏkn̩/",
+        "definition": "Die hintere Seite des Körpers zwischen den Schultern und dem Gesäß.",
+        "example": "Mein Rücken tut nach der Arbeit weh."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "masculine",
+      "explain": "« Rücken » is masculine. Example: Mein Rücken tut nach der Arbeit weh.",
+      "source": {
+        "entry": "de:ruecken:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=R%C3%BCcken",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:russe:noun#gender",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -15104,6 +15380,52 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:schulter:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Schulter",
+        "emoji": "💪",
+        "transcription": "/ˈʃʊltɐ/",
+        "definition": "Der Körperteil zwischen Hals und Arm.",
+        "example": "Er trägt die Tasche auf der Schulter."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Schulter » is feminine. Example: Er trägt die Tasche auf der Schulter.",
+      "source": {
+        "entry": "de:schulter:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Schulter",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {

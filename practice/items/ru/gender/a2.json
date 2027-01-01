@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "A2",
-  "count": 488,
+  "count": 487,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1124,51 +1124,6 @@
       "tags": [
         "health",
         "illness_symptoms"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "ru:boroda:noun#gender",
-      "owner": "COSYdictionary",
-      "lang": "ru",
-      "level": "A2",
-      "facet": "word.gender",
-      "format": "classify",
-      "prompt": "Choose the gender.",
-      "stimulus": {
-        "text": "борода",
-        "emoji": "🧔",
-        "definition": "Волосяной покров на нижней части лица мужчины.",
-        "example": "У старого дедушки густая седая борода."
-      },
-      "options": [
-        {
-          "value": "masculine",
-          "label": "Masculine"
-        },
-        {
-          "value": "feminine",
-          "label": "Feminine"
-        },
-        {
-          "value": "neuter",
-          "label": "Neuter"
-        }
-      ],
-      "answer": "feminine",
-      "explain": "« борода » is feminine. Example: У старого дедушки густая седая борода.",
-      "source": {
-        "entry": "ru:boroda:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/ru/a2/objects.json"
-      },
-      "links": {
-        "entry": "vocabulary/ru/index.html?word=%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D0%B0",
-        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
-      },
-      "tags": [
-        "objects",
-        "personal_items"
       ]
     },
     {

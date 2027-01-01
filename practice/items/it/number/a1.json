@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 682,
+  "count": 686,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2403,6 +2403,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:baffi:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "baffi",
+        "emoji": "👨",
+        "transcription": "/ˈbaf.fi/",
+        "definition": "Peli cresciuti sul labbro superiore degli uomini."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« baffi » is plural only (pluralia tantum). For one item, say « un baffo ». Example: Mio nonno ha i baffi neri e folti.",
+      "source": {
+        "entry": "it:baffi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=baffi"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:bagaglio:noun#number",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -2925,6 +2973,54 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:barba:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "barba",
+        "emoji": "🧔",
+        "transcription": "/ˈbar.ba/",
+        "definition": "Insieme dei peli che crescono sulle guance e sul mento."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« barba » is uncountable, so it is used in the singular only. Example: Mio zio porta la barba folta e ben curata.",
+      "source": {
+        "entry": "it:barba:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=barba"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -18774,6 +18870,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "it:occhiali:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "occhiali",
+        "emoji": "👓",
+        "transcription": "/okˈkjaː.li/",
+        "definition": "Strumento con lenti montate per correggere la vista."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« occhiali » is plural only (pluralia tantum). For one item, say « un paio di occhiali ». Example: Metto gli occhiali da vista per leggere il libro.",
+      "source": {
+        "entry": "it:occhiali:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=occhiali"
+      },
+      "tags": [
+        "clothing",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "it:occhio:noun#number",
       "owner": "COSYdictionary",
       "lang": "it",
@@ -27148,6 +27292,54 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:sorriso:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "sorriso",
+        "emoji": "😊",
+        "transcription": "/sorˈrizo/",
+        "definition": "L’espressione del viso quando si è contenti."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« sorriso » has a singular and a plural: « sorrisi ». Example: Mi ha salutato con un sorriso.",
+      "source": {
+        "entry": "it:sorriso:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=sorriso"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
       ]
     },
     {

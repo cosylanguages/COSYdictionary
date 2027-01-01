@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A2",
-  "count": 732,
+  "count": 729,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4133,52 +4133,6 @@
       "tags": [
         "weather",
         "precipitation_sky"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:chamogelo:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "χαμόγελο",
-        "definition": "Έκφραση χαράς στο πρόσωπο που φωτίζει τη μέρα."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« χαμόγελο » has a singular and a plural: « χαμόγελα ». Example: Το χαμόγελό της ήταν η καλύτερη υπόσχεση για το μέλλον.",
-      "source": {
-        "entry": "el:chamogelo:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a2/body.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CF%87%CE%B1%CE%BC%CF%8C%CE%B3%CE%B5%CE%BB%CE%BF"
-      },
-      "tags": [
-        "body",
-        "body_parts"
       ]
     },
     {
@@ -12335,53 +12289,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "el:gyalia:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "γυαλιά",
-        "emoji": "👓",
-        "definition": "Κάτι που φοράμε στο πρόσωπο για να βλέπουμε καλύτερα."
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "plural",
-      "explain": "« γυαλιά » is plural only (pluralia tantum). Example: Φοράω τα γυαλιά μου για να διαβάσω.",
-      "source": {
-        "entry": "el:gyalia:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a2/general.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%B3%CF%85%CE%B1%CE%BB%CE%B9%CE%AC"
-      },
-      "tags": [
-        "general",
-        "miscellaneous"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "el:gymnastiki:noun#number",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -16402,52 +16309,6 @@
       "tags": [
         "clothing",
         "general"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "el:kourema:noun#number",
-      "owner": "COSYdictionary",
-      "lang": "el",
-      "level": "A2",
-      "facet": "word.number",
-      "format": "choice",
-      "prompt": "Which number does this noun have?",
-      "stimulus": {
-        "text": "κούρεμα",
-        "definition": "το κόψιμο των μαλλιών"
-      },
-      "options": [
-        {
-          "value": "singular",
-          "label": "Singular only"
-        },
-        {
-          "value": "both",
-          "label": "Singular and plural"
-        },
-        {
-          "value": "plural",
-          "label": "Plural only"
-        },
-        {
-          "value": "invariable",
-          "label": "Same form in both"
-        }
-      ],
-      "answer": "both",
-      "explain": "« κούρεμα » has a singular and a plural: « κουρέματα ». Example: Χρειάζομαι κούρεμα.",
-      "source": {
-        "entry": "el:kourema:noun",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/el/a2/body.json"
-      },
-      "links": {
-        "entry": "vocabulary/el/index.html?word=%CE%BA%CE%BF%CF%8D%CF%81%CE%B5%CE%BC%CE%B1"
-      },
-      "tags": [
-        "body",
-        "fitness_hygiene"
       ]
     },
     {

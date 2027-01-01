@@ -15,13 +15,13 @@
         "emoji": "🍽️"
       },
       "A2": {
-        "id": "ru:kemping:noun",
-        "word": "кемпинг",
+        "id": "ru:lekarstvo:noun",
+        "word": "лекарство",
         "pos": "noun",
-        "definition": "Лагерь для автотуристов с палатками.",
-        "example": "Мы остановились в хорошем летнем кемпинге у озера.",
-        "gender": "masculine",
-        "emoji": "🏕️"
+        "definition": "Медицинское средство для лечения и выздоровления.",
+        "example": "Врач выписал больному эффективное новое лекарство сегодня.",
+        "gender": "neuter",
+        "emoji": "💊"
       },
       "B1": {
         "id": "ru:netvorking:noun",
@@ -76,15 +76,13 @@
         "emoji": "🗺️"
       },
       "A2": {
-        "id": "ru:zloi:adjective",
-        "word": "злой",
-        "pos": "adjective",
-        "definition": "Испытывающий раздражение и сильный гнев.",
-        "example": "Злой человек громко кричит на всех вокруг.",
-        "emoji": "😡",
-        "antonyms": [
-          "добрый"
-        ]
+        "id": "ru:kachestvo:noun",
+        "word": "качество",
+        "pos": "noun",
+        "definition": "Насколько товар хорош.",
+        "example": "Качество этих ботинок высокое.",
+        "gender": "neuter",
+        "emoji": "⭐"
       },
       "B1": {
         "id": "ru:optimizm:noun",
@@ -138,13 +136,13 @@
         "emoji": "🔤"
       },
       "A2": {
-        "id": "ru:perevod:noun",
-        "word": "перевод",
+        "id": "ru:orekh:noun",
+        "word": "орех",
         "pos": "noun",
-        "definition": "Отправка денег со счёта на счёт.",
-        "example": "Перевод идёт два дня.",
+        "definition": "Плод в твердой скорлупе со съедобным ядром.",
+        "example": "Белка прячет сухие грецкие орехи в дупле дерева.",
         "gender": "masculine",
-        "emoji": "💸"
+        "emoji": "🥜"
       },
       "B1": {
         "id": "ru:navyk:noun",
@@ -198,12 +196,12 @@
         "emoji": "🧅"
       },
       "A2": {
-        "id": "ru:komanda:noun",
-        "word": "команда",
+        "id": "ru:soobshchestvo:noun",
+        "word": "сообщество",
         "pos": "noun",
-        "definition": "Группа спортсменов, выступающих совместно на матче.",
-        "example": "Наша футбольная команда выиграла важную игру вчера.",
-        "gender": "feminine",
+        "definition": "Группа людей, живущих в одной местности или имеющих общие интересы.",
+        "example": "Наше сообщество помогает новичкам.",
+        "gender": "neuter",
         "emoji": "👥"
       },
       "B1": {
@@ -262,13 +260,13 @@
         ]
       },
       "A2": {
-        "id": "ru:lekarstvo:noun",
-        "word": "лекарство",
+        "id": "ru:sdacha:noun",
+        "word": "сдача",
         "pos": "noun",
-        "definition": "Медицинское средство для лечения и выздоровления.",
-        "example": "Врач выписал больному эффективное новое лекарство сегодня.",
-        "gender": "neuter",
-        "emoji": "💊"
+        "definition": "Деньги, возвращаемые покупателю с большей суммы.",
+        "example": "Кассир вернул мне сдачу бумажными купюрами и монетами.",
+        "gender": "feminine",
+        "emoji": "🪙"
       },
       "B1": {
         "id": "ru:terapiya:noun",
@@ -329,13 +327,13 @@
         ]
       },
       "A2": {
-        "id": "ru:kachestvo:noun",
-        "word": "качество",
+        "id": "ru:navodneniye:noun",
+        "word": "наводнение",
         "pos": "noun",
-        "definition": "Насколько товар хорош.",
-        "example": "Качество этих ботинок высокое.",
+        "definition": "Вода, которая заливает землю.",
+        "example": "Наводнение затопило дороги.",
         "gender": "neuter",
-        "emoji": "⭐"
+        "emoji": "🌊"
       },
       "B1": {
         "id": "ru:shashlyk:noun",
@@ -394,13 +392,13 @@
         "emoji": "🛏️"
       },
       "A2": {
-        "id": "ru:orekh:noun",
-        "word": "орех",
+        "id": "ru:raspisaniye:noun",
+        "word": "расписание",
         "pos": "noun",
-        "definition": "Плод в твердой скорлупе со съедобным ядром.",
-        "example": "Белка прячет сухие грецкие орехи в дупле дерева.",
-        "gender": "masculine",
-        "emoji": "🥜"
+        "definition": "График выполнения уроков или движения поездов.",
+        "example": "Новое расписание занятий висит на стене около кабинета.",
+        "gender": "neuter",
+        "emoji": "📅"
       },
       "B1": {
         "id": "ru:ravenstvo:noun",
@@ -462,13 +460,16 @@
         "emoji": "🏬"
       },
       "A2": {
-        "id": "ru:soobshchestvo:noun",
-        "word": "сообщество",
+        "id": "ru:svoboda:noun",
+        "word": "свобода",
         "pos": "noun",
-        "definition": "Группа людей, живущих в одной местности или имеющих общие интересы.",
-        "example": "Наше сообщество помогает новичкам.",
-        "gender": "neuter",
-        "emoji": "👥"
+        "definition": "Возможность действовать по своей собственной воле.",
+        "example": "Свобода слова является важной ценностью любого общества.",
+        "gender": "feminine",
+        "emoji": "🕊️",
+        "antonyms": [
+          "рабство"
+        ]
       },
       "B1": {
         "id": "ru:ozhidanie:noun",
@@ -526,13 +527,13 @@
         "emoji": "👞"
       },
       "A2": {
-        "id": "ru:sdacha:noun",
-        "word": "сдача",
+        "id": "ru:ipoteka:noun",
+        "word": "ипотека",
         "pos": "noun",
-        "definition": "Деньги, возвращаемые покупателю с большей суммы.",
-        "example": "Кассир вернул мне сдачу бумажными купюрами и монетами.",
+        "definition": "Кредит в банке на покупку дома или квартиры.",
+        "example": "У них большая ипотека.",
         "gender": "feminine",
-        "emoji": "🪙"
+        "emoji": "🏠"
       },
       "B1": {
         "id": "ru:ustoychivyy:adjective",
@@ -587,13 +588,13 @@
         "emoji": "🦁"
       },
       "A2": {
-        "id": "ru:navodneniye:noun",
-        "word": "наводнение",
+        "id": "ru:shakhmaty:noun",
+        "word": "шахматы",
         "pos": "noun",
-        "definition": "Вода, которая заливает землю.",
-        "example": "Наводнение затопило дороги.",
-        "gender": "neuter",
-        "emoji": "🌊"
+        "definition": "Настольная логическая игра фигурами на доске.",
+        "example": "Отец и сын играют в шахматы каждый вечер.",
+        "gender": "plural",
+        "emoji": "♟️"
       },
       "B1": {
         "id": "ru:konflikt:noun",
@@ -652,13 +653,15 @@
         "emoji": "🛍️"
       },
       "A2": {
-        "id": "ru:raspisaniye:noun",
-        "word": "расписание",
-        "pos": "noun",
-        "definition": "График выполнения уроков или движения поездов.",
-        "example": "Новое расписание занятий висит на стене около кабинета.",
-        "gender": "neuter",
-        "emoji": "📅"
+        "id": "ru:shchedryi:adjective",
+        "word": "щедрый",
+        "pos": "adjective",
+        "definition": "Охотно делящийся своими деньгами и подарками.",
+        "example": "Щедрый дедушка подарил внукам новые интересные игрушки.",
+        "emoji": "🎁",
+        "antonyms": [
+          "скупой"
+        ]
       },
       "B1": {
         "id": "ru:profilaktika:noun",
@@ -715,16 +718,13 @@
         "emoji": "🗓️"
       },
       "A2": {
-        "id": "ru:svoboda:noun",
-        "word": "свобода",
+        "id": "ru:gitara:noun",
+        "word": "гитара",
         "pos": "noun",
-        "definition": "Возможность действовать по своей собственной воле.",
-        "example": "Свобода слова является важной ценностью любого общества.",
+        "definition": "Струнный щипковый музыкальный инструмент.",
+        "example": "Брат научился отлично играть на гитаре.",
         "gender": "feminine",
-        "emoji": "🕊️",
-        "antonyms": [
-          "рабство"
-        ]
+        "emoji": "🎸"
       },
       "B1": {
         "id": "ru:pelmen:noun",
@@ -782,13 +782,13 @@
         ]
       },
       "A2": {
-        "id": "ru:ipoteka:noun",
-        "word": "ипотека",
+        "id": "ru:fail:noun",
+        "word": "файл",
         "pos": "noun",
-        "definition": "Кредит в банке на покупку дома или квартиры.",
-        "example": "У них большая ипотека.",
-        "gender": "feminine",
-        "emoji": "🏠"
+        "definition": "Блок информации, хранящийся на диске компьютера.",
+        "example": "Я сохранил нужный текстовый файл в рабочей папке.",
+        "gender": "masculine",
+        "emoji": "📁"
       },
       "B1": {
         "id": "ru:simptom:noun",
@@ -847,13 +847,15 @@
         "emoji": "🪑"
       },
       "A2": {
-        "id": "ru:shakhmaty:noun",
-        "word": "шахматы",
-        "pos": "noun",
-        "definition": "Настольная логическая игра фигурами на доске.",
-        "example": "Отец и сын играют в шахматы каждый вечер.",
-        "gender": "plural",
-        "emoji": "♟️"
+        "id": "ru:zanyatyi:adjective",
+        "word": "занятый",
+        "pos": "adjective",
+        "definition": "Поглощённый работой, имеющий много разных дел.",
+        "example": "Мой отец сегодня очень занятый человек на работе.",
+        "emoji": "💼",
+        "antonyms": [
+          "свободный"
+        ]
       },
       "B1": {
         "id": "ru:psikholog:noun",
@@ -912,14 +914,14 @@
         "emoji": "🧥"
       },
       "A2": {
-        "id": "ru:shchedryi:adjective",
-        "word": "щедрый",
+        "id": "ru:solnechnyi:adjective",
+        "word": "солнечный",
         "pos": "adjective",
-        "definition": "Охотно делящийся своими деньгами и подарками.",
-        "example": "Щедрый дедушка подарил внукам новые интересные игрушки.",
-        "emoji": "🎁",
+        "definition": "Освещённый ярким светом нашего солнца день.",
+        "example": "Сегодня был замечательный тёплый солнечный день для прогулки.",
+        "emoji": "☀️",
         "antonyms": [
-          "скупой"
+          "пасмурный"
         ]
       },
       "B1": {
@@ -977,13 +979,13 @@
         "emoji": "📍"
       },
       "A2": {
-        "id": "ru:gitara:noun",
-        "word": "гитара",
+        "id": "ru:yurist:noun",
+        "word": "юрист",
         "pos": "noun",
-        "definition": "Струнный щипковый музыкальный инструмент.",
-        "example": "Брат научился отлично играть на гитаре.",
-        "gender": "feminine",
-        "emoji": "🎸"
+        "definition": "Специалист по юридическим вопросам и законам.",
+        "example": "Известный юрист помогает людям в суде.",
+        "gender": "masculine",
+        "emoji": "⚖️"
       },
       "B1": {
         "id": "ru:vygoranie:noun",
@@ -1042,13 +1044,13 @@
         "emoji": "👨‍⚕️"
       },
       "A2": {
-        "id": "ru:fail:noun",
-        "word": "файл",
+        "id": "ru:parkovka:noun",
+        "word": "парковка",
         "pos": "noun",
-        "definition": "Блок информации, хранящийся на диске компьютера.",
-        "example": "Я сохранил нужный текстовый файл в рабочей папке.",
-        "gender": "masculine",
-        "emoji": "📁"
+        "definition": "Специально отведенное место для стоянки автомобилей.",
+        "example": "Отец оставил свою новую машину на удобной парковке.",
+        "gender": "feminine",
+        "emoji": "🅿️"
       },
       "B1": {
         "id": "ru:razvod:noun",
@@ -1110,14 +1112,14 @@
         ]
       },
       "A2": {
-        "id": "ru:zanyatyi:adjective",
-        "word": "занятый",
+        "id": "ru:prostoi:adjective",
+        "word": "простой",
         "pos": "adjective",
-        "definition": "Поглощённый работой, имеющий много разных дел.",
-        "example": "Мой отец сегодня очень занятый человек на работе.",
-        "emoji": "💼",
+        "definition": "Несложный для понимания, доступный всем.",
+        "example": "Учитель задал нам простую и понятную задачу.",
+        "emoji": "🧩",
         "antonyms": [
-          "свободный"
+          "сложный"
         ]
       },
       "B1": {
@@ -1181,15 +1183,13 @@
         "emoji": "🇦🇹"
       },
       "A2": {
-        "id": "ru:solnechnyi:adjective",
-        "word": "солнечный",
-        "pos": "adjective",
-        "definition": "Освещённый ярким светом нашего солнца день.",
-        "example": "Сегодня был замечательный тёплый солнечный день для прогулки.",
-        "emoji": "☀️",
-        "antonyms": [
-          "пасмурный"
-        ]
+        "id": "ru:tuman:noun",
+        "word": "туман",
+        "pos": "noun",
+        "definition": "Густое облако пара около самой земли.",
+        "example": "Густой белый туман опустился на город ранним утром.",
+        "gender": "masculine",
+        "emoji": "🌫️"
       },
       "B1": {
         "id": "ru:kvas:noun",
@@ -1245,13 +1245,13 @@
         ]
       },
       "A2": {
-        "id": "ru:yurist:noun",
-        "word": "юрист",
+        "id": "ru:etazh:noun",
+        "word": "этаж",
         "pos": "noun",
-        "definition": "Специалист по юридическим вопросам и законам.",
-        "example": "Известный юрист помогает людям в суде.",
+        "definition": "Один уровень здания.",
+        "example": "Мы живём на пятом этаже.",
         "gender": "masculine",
-        "emoji": "⚖️"
+        "emoji": "🏢"
       },
       "B1": {
         "id": "ru:odnako:adverb",
@@ -1302,13 +1302,13 @@
         "emoji": "🇬🇷"
       },
       "A2": {
-        "id": "ru:parkovka:noun",
-        "word": "парковка",
+        "id": "ru:shans:noun",
+        "word": "шанс",
         "pos": "noun",
-        "definition": "Специально отведенное место для стоянки автомобилей.",
-        "example": "Отец оставил свою новую машину на удобной парковке.",
-        "gender": "feminine",
-        "emoji": "🅿️"
+        "definition": "Возможность получить хороший результат.",
+        "example": "У тебя есть шанс всё изменить.",
+        "gender": "masculine",
+        "emoji": "🍀"
       },
       "B1": {
         "id": "ru:rekruter:noun",
@@ -1370,15 +1370,13 @@
         ]
       },
       "A2": {
-        "id": "ru:prostoi:adjective",
-        "word": "простой",
-        "pos": "adjective",
-        "definition": "Несложный для понимания, доступный всем.",
-        "example": "Учитель задал нам простую и понятную задачу.",
-        "emoji": "🧩",
-        "antonyms": [
-          "сложный"
-        ]
+        "id": "ru:koren:noun",
+        "word": "корень",
+        "pos": "noun",
+        "definition": "Подземная часть растения для получения воды.",
+        "example": "Мощный корень старого дерева уходит глубоко под землю.",
+        "gender": "masculine",
+        "emoji": "🪴"
       },
       "B1": {
         "id": "ru:ambitsiya:noun",
@@ -1445,13 +1443,12 @@
         ]
       },
       "A2": {
-        "id": "ru:tuman:noun",
-        "word": "туман",
-        "pos": "noun",
-        "definition": "Густое облако пара около самой земли.",
-        "example": "Густой белый туман опустился на город ранним утром.",
-        "gender": "masculine",
-        "emoji": "🌫️"
+        "id": "ru:nedavnii:adjective",
+        "word": "недавний",
+        "pos": "adjective",
+        "definition": "Произошедший недавно.",
+        "example": "Недавний разговор многое изменил.",
+        "emoji": "🕒"
       },
       "B1": {
         "id": "ru:neravenstvo:noun",
@@ -1511,13 +1508,13 @@
         "emoji": "🥪"
       },
       "A2": {
-        "id": "ru:etazh:noun",
-        "word": "этаж",
+        "id": "ru:kapusta:noun",
+        "word": "капуста",
         "pos": "noun",
-        "definition": "Один уровень здания.",
-        "example": "Мы живём на пятом этаже.",
-        "gender": "masculine",
-        "emoji": "🏢"
+        "definition": "Огородный овощ со сложенными в кочан листьями.",
+        "example": "Бабушка приготовила вкусные голубцы из свежей капусты.",
+        "gender": "feminine",
+        "emoji": "🥬"
       },
       "B1": {
         "id": "ru:pensiya:noun",
@@ -1578,13 +1575,13 @@
         ]
       },
       "A2": {
-        "id": "ru:shans:noun",
-        "word": "шанс",
+        "id": "ru:byudzhet:noun",
+        "word": "бюджет",
         "pos": "noun",
-        "definition": "Возможность получить хороший результат.",
-        "example": "У тебя есть шанс всё изменить.",
+        "definition": "План того, как тратить деньги.",
+        "example": "Нам нужен ежемесячный бюджет.",
         "gender": "masculine",
-        "emoji": "🍀"
+        "emoji": "📊"
       },
       "B1": {
         "id": "ru:otvetstvennost:noun",
@@ -1640,13 +1637,13 @@
         "emoji": "📋"
       },
       "A2": {
-        "id": "ru:koren:noun",
-        "word": "корень",
+        "id": "ru:koshelyok:noun",
+        "word": "кошелёк",
         "pos": "noun",
-        "definition": "Подземная часть растения для получения воды.",
-        "example": "Мощный корень старого дерева уходит глубоко под землю.",
+        "definition": "Карманная сумочка для хранения денег и карт.",
+        "example": "Она положила сдачу в свой новый кожаный кошелёк.",
         "gender": "masculine",
-        "emoji": "🪴"
+        "emoji": "👛"
       },
       "B1": {
         "id": "ru:programmist:noun",
@@ -1707,12 +1704,13 @@
         "emoji": "⏱️"
       },
       "A2": {
-        "id": "ru:nedavnii:adjective",
-        "word": "недавний",
-        "pos": "adjective",
-        "definition": "Произошедший недавно.",
-        "example": "Недавний разговор многое изменил.",
-        "emoji": "🕒"
+        "id": "ru:prjamougolnik:noun",
+        "word": "прямоугольник",
+        "pos": "noun",
+        "definition": "Фигура с четырьмя прямыми углами.",
+        "example": "Книга имеет форму прямоугольника.",
+        "gender": "masculine",
+        "emoji": "▭"
       },
       "B1": {
         "id": "ru:volonter:noun",
@@ -1772,13 +1770,13 @@
         ]
       },
       "A2": {
-        "id": "ru:kapusta:noun",
-        "word": "капуста",
+        "id": "ru:semya-seed:noun",
+        "word": "семя",
         "pos": "noun",
-        "definition": "Огородный овощ со сложенными в кочан листьями.",
-        "example": "Бабушка приготовила вкусные голубцы из свежей капусты.",
-        "gender": "feminine",
-        "emoji": "🥬"
+        "definition": "Зародыш растения для сажания в землю.",
+        "example": "Фермер посадил семя пшеницы в мягкую почву.",
+        "gender": "neuter",
+        "emoji": "🌱"
       },
       "B1": {
         "id": "ru:samozanyatyy:adjective",
@@ -1831,17 +1829,17 @@
         "word": "гордый",
         "pos": "adjective",
         "definition": "Рад тому, что получилось хорошо.",
-        "example": "Папа гордый за меня.",
+        "example": "У отца гордый вид.",
         "emoji": "🦁"
       },
       "A2": {
-        "id": "ru:byudzhet:noun",
-        "word": "бюджет",
+        "id": "ru:video:noun",
+        "word": "видео",
         "pos": "noun",
-        "definition": "План того, как тратить деньги.",
-        "example": "Нам нужен ежемесячный бюджет.",
-        "gender": "masculine",
-        "emoji": "📊"
+        "definition": "Электронная запись движущегося изображения со звуком.",
+        "example": "Дети смотрят интересное обучающее видео на нашем уроке.",
+        "gender": "neuter",
+        "emoji": "📹"
       },
       "B1": {
         "id": "ru:sokrashchenie:noun",
@@ -1891,24 +1889,21 @@
     },
     "2027-12-30": {
       "A1": {
-        "id": "ru:horoshyi:adjective",
-        "word": "хороший",
+        "id": "ru:pryamoi:adjective",
+        "word": "прямой",
         "pos": "adjective",
-        "definition": "Обладающий положительными качествами, приятный.",
-        "example": "Это очень хороший новый фильм.",
-        "emoji": "👍",
-        "antonyms": [
-          "плохой"
-        ]
+        "definition": "Ровный, без изгибов; откровенный.",
+        "example": "Прямой путь короче.",
+        "emoji": "➡️"
       },
       "A2": {
-        "id": "ru:koshelyok:noun",
-        "word": "кошелёк",
+        "id": "ru:morkov:noun",
+        "word": "морковь",
         "pos": "noun",
-        "definition": "Карманная сумочка для хранения денег и карт.",
-        "example": "Она положила сдачу в свой новый кожаный кошелёк.",
-        "gender": "masculine",
-        "emoji": "👛"
+        "definition": "Оранжевый сладковатый корнеплод, используемый в супах.",
+        "example": "Мама добавляет оранжевую сладкую морковь в горячий суп.",
+        "gender": "feminine",
+        "emoji": "🥕"
       },
       "B1": {
         "id": "ru:strakhovka:noun",
@@ -1961,21 +1956,22 @@
     },
     "2027-12-31": {
       "A1": {
-        "id": "ru:udivitelnyy:adjective",
-        "word": "удивительный",
-        "pos": "adjective",
-        "definition": "Вызывающий большое удивление или восхищение.",
-        "example": "Учитель рассказал нам очень удивительный факты сегодня.",
-        "emoji": "😲"
+        "id": "ru:usy:noun",
+        "word": "усы",
+        "pos": "noun",
+        "definition": "Волосы над верхней губой человека.",
+        "example": "Наш учитель носит аккуратные тёмные усы.",
+        "gender": "plural",
+        "emoji": "👨"
       },
       "A2": {
-        "id": "ru:prjamougolnik:noun",
-        "word": "прямоугольник",
+        "id": "ru:zaderzhka:noun",
+        "word": "задержка",
         "pos": "noun",
-        "definition": "Фигура с четырьмя прямыми углами.",
-        "example": "Книга имеет форму прямоугольника.",
-        "gender": "masculine",
-        "emoji": "▭"
+        "definition": "Опоздание рейса по времени от графика.",
+        "example": "Задержка самолёта произошла из-за сильного тумана над городом.",
+        "gender": "feminine",
+        "emoji": "⏳"
       },
       "B1": {
         "id": "ru:dokhod:noun",

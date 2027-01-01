@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1305,
+  "count": 1314,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1435,6 +1435,33 @@
       "tags": [
         "descriptors",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:boroda:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Волосяной покров на нижней части лица мужчины."
+      },
+      "answer": "борода",
+      "explain": "« борода » means: Волосяной покров на нижней части лица мужчины. Example: У старого дедушки густая седая борода.",
+      "source": {
+        "entry": "ru:boroda:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D0%B0"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -6472,7 +6499,7 @@
         "text": "Рад тому, что получилось хорошо."
       },
       "answer": "гордый",
-      "explain": "« гордый » means: Рад тому, что получилось хорошо. Example: Папа гордый за меня.",
+      "explain": "« гордый » means: Рад тому, что получилось хорошо. Example: У отца гордый вид.",
       "source": {
         "entry": "ru:gordyi:adjective",
         "repo": "COSYdictionary",
@@ -6877,7 +6904,7 @@
         "text": "Хочет плакать."
       },
       "answer": "грустный",
-      "explain": "« грустный » means: Хочет плакать. Example: Он сегодня грустный.",
+      "explain": "« грустный » means: Хочет плакать. Example: У него грустный голос.",
       "source": {
         "entry": "ru:grustnyi:adjective",
         "repo": "COSYdictionary",
@@ -7633,7 +7660,7 @@
         "text": "Чувствует страх."
       },
       "answer": "испуганный",
-      "explain": "« испуганный » means: Чувствует страх. Example: Пёс испуганный.",
+      "explain": "« испуганный » means: Чувствует страх. Example: Это испуганный котёнок.",
       "source": {
         "entry": "ru:ispugannyi:adjective",
         "repo": "COSYdictionary",
@@ -8864,6 +8891,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:khudoi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Такой, у кого мало веса."
+      },
+      "answer": "худой",
+      "explain": "« худой » means: Такой, у кого мало веса. Example: Мой брат худой.",
+      "source": {
+        "entry": "ru:khudoi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%85%D1%83%D0%B4%D0%BE%D0%B9"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:kilogramm:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -9641,8 +9695,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%BA%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D1%8B%D0%B9"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -9859,6 +9913,33 @@
       "tags": [
         "grammar",
         "pronouns"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:kudryavyi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "С множеством маленьких завитков."
+      },
+      "answer": "кудрявый",
+      "explain": "« кудрявый » means: С множеством маленьких завитков. Example: Он кудрявый.",
+      "source": {
+        "entry": "ru:kudryavyi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BA%D1%83%D0%B4%D1%80%D1%8F%D0%B2%D1%8B%D0%B9"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -13691,8 +13772,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%BD%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%B8%D0%B2%D1%8B%D0%B9"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -13978,7 +14059,7 @@
         "text": "Волнуется перед важным делом."
       },
       "answer": "нервный",
-      "explain": "« нервный » means: Волнуется перед важным делом. Example: Он нервный перед экзаменом.",
+      "explain": "« нервный » means: Волнуется перед важным делом. Example: Мой сосед — нервный человек.",
       "source": {
         "entry": "ru:nervnyi:adjective",
         "repo": "COSYdictionary",
@@ -15286,6 +15367,33 @@
       "tags": [
         "grammar",
         "adverbs"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:ochki:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Оптический прибор со стеклами для коррекции зрения."
+      },
+      "answer": "очки",
+      "explain": "« очки » means: Оптический прибор со стеклами для коррекции зрения. Example: Дедушка надевает очки перед чтением свежей газеты.",
+      "source": {
+        "entry": "ru:ochki:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BE%D1%87%D0%BA%D0%B8"
+      },
+      "tags": [
+        "objects",
+        "personal_items"
       ]
     },
     {
@@ -21743,6 +21851,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:pryamoi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Ровный, без изгибов; откровенный."
+      },
+      "answer": "прямой",
+      "explain": "« прямой » means: Ровный, без изгибов; откровенный. Example: Прямой путь короче.",
+      "source": {
+        "entry": "ru:pryamoi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B9"
+      },
+      "tags": [
+        "descriptors",
+        "quality_condition"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:prygat:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -22672,7 +22807,7 @@
         "text": "Без стресса, после отдыха."
       },
       "answer": "расслабленный",
-      "explain": "« расслабленный » means: Без стресса, после отдыха. Example: Вечером кот расслабленный.",
+      "explain": "« расслабленный » means: Без стресса, после отдыха. Example: Какой расслабленный кот!",
       "source": {
         "entry": "ru:rasslablennyy:adjective",
         "repo": "COSYdictionary",
@@ -23752,7 +23887,7 @@
         "text": "Чувствует себя очень хорошо и радостно."
       },
       "answer": "счастливый",
-      "explain": "« счастливый » means: Чувствует себя очень хорошо и радостно. Example: Сегодня мой брат счастливый.",
+      "explain": "« счастливый » means: Чувствует себя очень хорошо и радостно. Example: Сегодня у меня счастливый день.",
       "source": {
         "entry": "ru:schastlivyi:adjective",
         "repo": "COSYdictionary",
@@ -24454,7 +24589,7 @@
         "text": "Очень злой на кого-то."
       },
       "answer": "сердитый",
-      "explain": "« сердитый » means: Очень злой на кого-то. Example: Почему ты такой сердитый?",
+      "explain": "« сердитый » means: Очень злой на кого-то. Example: У папы сердитый вид.",
       "source": {
         "entry": "ru:serdityy:adjective",
         "repo": "COSYdictionary",
@@ -25598,8 +25733,8 @@
         "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B8%D0%BC%D0%BF%D0%B0%D1%82%D0%B8%D1%87%D0%BD%D1%8B%D0%B9"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -26479,7 +26614,7 @@
         "text": "Хочет спать."
       },
       "answer": "сонный",
-      "explain": "« сонный » means: Хочет спать. Example: Ребёнок сонный.",
+      "explain": "« сонный » means: Хочет спать. Example: Сонный ребёнок идёт спать.",
       "source": {
         "entry": "ru:sonnyi:adjective",
         "repo": "COSYdictionary",
@@ -27019,7 +27154,7 @@
         "text": "Без волнения."
       },
       "answer": "спокойный",
-      "explain": "« спокойный » means: Без волнения. Example: Он спокойный перед тестом.",
+      "explain": "« спокойный » means: Без волнения. Example: Какой спокойный ребёнок!",
       "source": {
         "entry": "ru:spokoinyi:adjective",
         "repo": "COSYdictionary",
@@ -27602,6 +27737,60 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:strizhka:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Форма волос после парикмахера."
+      },
+      "answer": "стрижка",
+      "explain": "« стрижка » means: Форма волос после парикмахера. Example: Мне нравится твоя стрижка.",
+      "source": {
+        "entry": "ru:strizhka:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D1%82%D1%80%D0%B8%D0%B6%D0%BA%D0%B0"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:stroinyi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Худой и красивый."
+      },
+      "answer": "стройный",
+      "explain": "« стройный » means: Худой и красивый. Example: Он высокий и стройный.",
+      "source": {
+        "entry": "ru:stroinyi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BD%D1%8B%D0%B9"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:stroitel:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -27866,8 +28055,8 @@
         "entry": "vocabulary/ru/index.html?word=%D1%81%D0%B2%D0%B5%D1%82%D0%BB%D1%8B%D0%B9"
       },
       "tags": [
-        "colors",
-        "general"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -30356,6 +30545,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:ulybka:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Радостное движение губ."
+      },
+      "answer": "улыбка",
+      "explain": "« улыбка » means: Радостное движение губ. Example: У тебя красивая улыбка.",
+      "source": {
+        "entry": "ru:ulybka:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%83%D0%BB%D1%8B%D0%B1%D0%BA%D0%B0"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:ulybnutsya:verb#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -30622,6 +30838,33 @@
       "tags": [
         "emotions",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:usy:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "Волосы над верхней губой человека."
+      },
+      "answer": "усы",
+      "explain": "« усы » means: Волосы над верхней губой человека. Example: Наш учитель носит аккуратные тёмные усы.",
+      "source": {
+        "entry": "ru:usy:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%83%D1%81%D1%8B"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -33401,8 +33644,8 @@
         "entry": "vocabulary/ru/index.html?word=%D0%B2%D1%8B%D1%81%D0%BE%D0%BA%D0%B8%D0%B9"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -33472,7 +33715,7 @@
         "text": "Очень радуется перед событием."
       },
       "answer": "взволнованный",
-      "explain": "« взволнованный » means: Очень радуется перед событием. Example: Он взволнованный перед поездкой.",
+      "explain": "« взволнованный » means: Очень радуется перед событием. Example: Взволнованный мальчик ждёт подарок.",
       "source": {
         "entry": "ru:vzvolnovannyi:adjective",
         "repo": "COSYdictionary",

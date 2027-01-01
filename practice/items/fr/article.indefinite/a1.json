@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.indefinite",
   "level": "A1",
-  "count": 743,
+  "count": 745,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1985,6 +1985,46 @@
       "tags": [
         "Voyages & Transport",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:barbe:noun#article:indefinite",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ barbe",
+        "emoji": "🧔",
+        "transcription": "/baʁb/",
+        "definition": "Poils poussant sur les joues et le menton."
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« barbe » is feminine, so « une barbe ». Example: Mon grand-père a une longue barbe blanche.",
+      "source": {
+        "entry": "fr:barbe:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=barbe"
+      },
+      "tags": [
+        "Les gens",
+        "Apparence physique"
       ]
     },
     {
@@ -17377,6 +17417,46 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "fr:moustache:noun#article:indefinite",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.indefinite",
+      "format": "choice",
+      "prompt": "Choose the indefinite article.",
+      "stimulus": {
+        "text": "___ moustache",
+        "emoji": "👨",
+        "transcription": "/mus.taʃ/",
+        "definition": "Poils poussant au-dessus de la lèvre supérieure."
+      },
+      "options": [
+        {
+          "value": "un",
+          "label": "un"
+        },
+        {
+          "value": "une",
+          "label": "une"
+        }
+      ],
+      "answer": "une",
+      "explain": "« moustache » is feminine, so « une moustache ». Example: Il a une moustache noire très élégante.",
+      "source": {
+        "entry": "fr:moustache:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=moustache"
+      },
+      "tags": [
+        "Les gens",
+        "Apparence physique"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "fr:mouton-laine:noun#article:indefinite",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -26197,8 +26277,8 @@
         "entry": "vocabulary/fr/index.html?word=sourire"
       },
       "tags": [
-        "Émotions & Sentiments",
-        "Sentiments positifs"
+        "Les gens",
+        "Apparence physique"
       ]
     },
     {

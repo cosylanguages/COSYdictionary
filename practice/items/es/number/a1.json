@@ -4,7 +4,7 @@
   "lang": "es",
   "facet": "word.number",
   "level": "A1",
-  "count": 479,
+  "count": 487,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -3701,6 +3701,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:cara:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "cara",
+        "emoji": "😊",
+        "transcription": "/ˈkaɾa/",
+        "definition": "La parte delantera de la cabeza."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« cara » has a singular and a plural: « caras ». Example: La cara está limpia.",
+      "source": {
+        "entry": "es:cara:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=cara"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:carniceria:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -5666,6 +5714,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:cuello:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "cuello",
+        "emoji": "🧣",
+        "transcription": "/ˈkweʝo/",
+        "definition": "La parte del cuerpo entre la cabeza y los hombros."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« cuello » has a singular and a plural: « cuellos ». Example: Me duele el cuello.",
+      "source": {
+        "entry": "es:cuello:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=cuello"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:cumpleanos:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -5806,6 +5902,54 @@
       "tags": [
         "geography",
         "nationalities_languages"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:dedo:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "dedo",
+        "emoji": "☝️",
+        "transcription": "/ˈdeðo/",
+        "definition": "La parte de la mano con uña."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« dedo » has a singular and a plural: « dedos ». Example: El dedo está cortado.",
+      "source": {
+        "entry": "es:dedo:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=dedo"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -6959,6 +7103,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "es:espalda:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "espalda",
+        "emoji": "🧍",
+        "transcription": "/esˈpalda/",
+        "definition": "La parte posterior del cuerpo entre los hombros y la cintura."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« espalda » has a singular and a plural: « espaldas ». Example: Me duele la espalda después de trabajar.",
+      "source": {
+        "entry": "es:espalda:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=espalda"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "es:espanol:noun#number",
       "owner": "COSYdictionary",
       "lang": "es",
@@ -7435,6 +7627,54 @@
       "tags": [
         "navigation",
         "cardinal_directions"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:estomago:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "estómago",
+        "emoji": "🫃",
+        "transcription": "/esˈtomaɣo/",
+        "definition": "El órgano que recibe la comida."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« estómago » has a singular and a plural: « estómagos ». Example: El estómago duele.",
+      "source": {
+        "entry": "es:estomago:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=est%C3%B3mago"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -8585,6 +8825,54 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:gafas:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "gafas",
+        "emoji": "👓",
+        "transcription": "/ˈɡa.fas/",
+        "definition": "Objeto con dos lentes que se usa para corregir la vista."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« gafas » is plural only (pluralia tantum). Example: Necesito gafas para leer.",
+      "source": {
+        "entry": "es:gafas:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=gafas"
+      },
+      "tags": [
+        "clothing",
+        "everyday_wear"
       ]
     },
     {
@@ -9832,6 +10120,54 @@
       "tags": [
         "people",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:hombro:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "hombro",
+        "emoji": "💪",
+        "transcription": "/ˈombɾo/",
+        "definition": "La parte del cuerpo entre el cuello y el brazo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« hombro » has a singular and a plural: « hombros ». Example: Llevo la bolsa en el hombro.",
+      "source": {
+        "entry": "es:hombro:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=hombro"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -19042,6 +19378,54 @@
       "tags": [
         "nature",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "es:rodilla:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "es",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "rodilla",
+        "emoji": "🦵",
+        "transcription": "/roˈðiʝa/",
+        "definition": "La parte entre la pierna y el muslo."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« rodilla » has a singular and a plural: « rodillas ». Example: La rodilla duele.",
+      "source": {
+        "entry": "es:rodilla:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/es/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/es/index.html?word=rodilla"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {

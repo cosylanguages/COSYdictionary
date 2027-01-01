@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "A1",
-  "count": 538,
+  "count": 541,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -1409,6 +1409,53 @@
       "tags": [
         "travel",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:boroda:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "борода",
+        "emoji": "🧔",
+        "definition": "Волосяной покров на нижней части лица мужчины."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« борода » has a singular and a plural: « бороды ». Example: У старого дедушки густая седая борода.",
+      "source": {
+        "entry": "ru:boroda:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D0%B0"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -12177,6 +12224,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ru:ochki:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "очки",
+        "emoji": "👓",
+        "definition": "Оптический прибор со стеклами для коррекции зрения."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« очки » is plural only (pluralia tantum). Example: Дедушка надевает очки перед чтением свежей газеты.",
+      "source": {
+        "entry": "ru:ochki:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D0%BE%D1%87%D0%BA%D0%B8"
+      },
+      "tags": [
+        "objects",
+        "personal_items"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ru:odeyalo:noun#number",
       "owner": "COSYdictionary",
       "lang": "ru",
@@ -22197,6 +22291,53 @@
       "tags": [
         "education",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:usy:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "усы",
+        "emoji": "👨",
+        "definition": "Волосы над верхней губой человека."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "plural",
+      "explain": "« усы » is plural only (pluralia tantum). Example: Наш учитель носит аккуратные тёмные усы.",
+      "source": {
+        "entry": "ru:usy:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%83%D1%81%D1%8B"
+      },
+      "tags": [
+        "people",
+        "physical_appearance"
       ]
     },
     {

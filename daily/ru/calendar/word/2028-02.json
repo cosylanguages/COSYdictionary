@@ -16,13 +16,13 @@
         ]
       },
       "A2": {
-        "id": "ru:moroz:noun",
-        "word": "мороз",
+        "id": "ru:dlitelnost:noun",
+        "word": "длительность",
         "pos": "noun",
-        "definition": "Сильный холод на улице.",
-        "example": "В январе стоят морозы.",
-        "gender": "masculine",
-        "emoji": "❄️"
+        "definition": "Время, которое что-то продолжается.",
+        "example": "Длительность фильма — два часа.",
+        "gender": "feminine",
+        "emoji": "⏱️"
       },
       "B1": {
         "id": "ru:debaty:noun",
@@ -74,13 +74,13 @@
         "emoji": "⌛"
       },
       "A2": {
-        "id": "ru:kompromiss:noun",
-        "word": "компромисс",
+        "id": "ru:garantiya:noun",
+        "word": "гарантия",
         "pos": "noun",
-        "definition": "Соглашение, при котором обе стороны принимают меньше, чем хотели.",
-        "example": "Хорошие отношения требуют компромисса.",
-        "gender": "masculine",
-        "emoji": "🤝"
+        "definition": "Обещание, что всё будет именно так.",
+        "example": "Гарантия на телефон — год.",
+        "gender": "feminine",
+        "emoji": "🛡️"
       },
       "B1": {
         "id": "ru:rost:noun",
@@ -136,13 +136,15 @@
         "emoji": "🥣"
       },
       "A2": {
-        "id": "ru:adaptatsiya:noun",
-        "word": "адаптация",
-        "pos": "noun",
-        "definition": "Привыкание к новым условиям.",
-        "example": "Адаптация в новой стране требует времени.",
-        "gender": "feminine",
-        "emoji": "🔄"
+        "id": "ru:bezopasnyi:adjective",
+        "word": "безопасный",
+        "pos": "adjective",
+        "definition": "Защищённый от любой угрозы и опасности.",
+        "example": "В этой игровой зоне созданы безопасные условия.",
+        "emoji": "🛡️",
+        "antonyms": [
+          "опасный"
+        ]
       },
       "B1": {
         "id": "ru:neboskryob:noun",
@@ -188,22 +190,24 @@
     },
     "2028-02-04": {
       "A1": {
-        "id": "ru:lampa:noun",
-        "word": "лампа",
-        "pos": "noun",
-        "definition": "Прибор, который даёт свет.",
-        "example": "Лампа освещает комнату.",
-        "gender": "feminine",
-        "emoji": "💡"
+        "id": "ru:horoshyi:adjective",
+        "word": "хороший",
+        "pos": "adjective",
+        "definition": "Обладающий положительными качествами, приятный.",
+        "example": "Это очень хороший новый фильм.",
+        "emoji": "👍",
+        "antonyms": [
+          "плохой"
+        ]
       },
       "A2": {
-        "id": "ru:zavod:noun",
-        "word": "завод",
+        "id": "ru:chaevye:noun",
+        "word": "чаевые",
         "pos": "noun",
-        "definition": "Крупное промышленное предприятие с машинами.",
-        "example": "Большой завод производит современные автомобили для нашей страны.",
-        "gender": "masculine",
-        "emoji": "🏭"
+        "definition": "Деньги сверх счёта за обслуживание.",
+        "example": "Мы оставили чаевые официанту.",
+        "gender": "plural",
+        "emoji": "💵"
       },
       "B1": {
         "id": "ru:pentkhaus:noun",
@@ -254,13 +258,13 @@
         "emoji": "👕"
       },
       "A2": {
-        "id": "ru:dlitelnost:noun",
-        "word": "длительность",
+        "id": "ru:perspektiva:noun",
+        "word": "перспектива",
         "pos": "noun",
-        "definition": "Время, которое что-то продолжается.",
-        "example": "Длительность фильма — два часа.",
+        "definition": "Возможность в будущем.",
+        "example": "У проекта хорошие перспективы.",
         "gender": "feminine",
-        "emoji": "⏱️"
+        "emoji": "🔭"
       },
       "B1": {
         "id": "ru:razocharovanie:noun",
@@ -315,13 +319,13 @@
         "emoji": "🇮🇹"
       },
       "A2": {
-        "id": "ru:garantiya:noun",
-        "word": "гарантия",
+        "id": "ru:pekarnya:noun",
+        "word": "пекарня",
         "pos": "noun",
-        "definition": "Обещание, что всё будет именно так.",
-        "example": "Гарантия на телефон — год.",
+        "definition": "Заведение, где выпекают и продают свежий хлеб.",
+        "example": "Утром из нашей местной пекарни пахнет свежим хлебом.",
         "gender": "feminine",
-        "emoji": "🛡️"
+        "emoji": "🥖"
       },
       "B1": {
         "id": "ru:shag:noun",
@@ -383,15 +387,13 @@
         ]
       },
       "A2": {
-        "id": "ru:bezopasnyi:adjective",
-        "word": "безопасный",
-        "pos": "adjective",
-        "definition": "Защищённый от любой угрозы и опасности.",
-        "example": "В этой игровой зоне созданы безопасные условия.",
-        "emoji": "🛡️",
-        "antonyms": [
-          "опасный"
-        ]
+        "id": "ru:kompaniya:noun",
+        "word": "компания",
+        "pos": "noun",
+        "definition": "Торговое или промышленное предприятие для бизнеса.",
+        "example": "Наша международная компания занимается разработкой новых современных программ.",
+        "gender": "feminine",
+        "emoji": "🏢"
       },
       "B1": {
         "id": "ru:klassika:noun",
@@ -444,13 +446,13 @@
         "emoji": "😫"
       },
       "A2": {
-        "id": "ru:chaevye:noun",
-        "word": "чаевые",
+        "id": "ru:okhrana:noun",
+        "word": "охрана",
         "pos": "noun",
-        "definition": "Деньги сверх счёта за обслуживание.",
-        "example": "Мы оставили чаевые официанту.",
-        "gender": "plural",
-        "emoji": "💵"
+        "definition": "Защита природы или людей.",
+        "example": "Охрана леса — задача государства.",
+        "gender": "feminine",
+        "emoji": "🛡️"
       },
       "B1": {
         "id": "ru:pisatel:noun",
@@ -499,13 +501,13 @@
         "emoji": "🇲🇽"
       },
       "A2": {
-        "id": "ru:perspektiva:noun",
-        "word": "перспектива",
+        "id": "ru:fotograf:noun",
+        "word": "фотограф",
         "pos": "noun",
-        "definition": "Возможность в будущем.",
-        "example": "У проекта хорошие перспективы.",
-        "gender": "feminine",
-        "emoji": "🔭"
+        "definition": "Человек, профессионально занимающийся фотосъёмкой людей и событий.",
+        "example": "Профессиональный фотограф сделал серию красивых снимков на празднике.",
+        "gender": "masculine",
+        "emoji": "📷"
       },
       "B1": {
         "id": "ru:korruptsiya:noun",
@@ -560,13 +562,12 @@
         "emoji": "🛠️"
       },
       "A2": {
-        "id": "ru:pekarnya:noun",
-        "word": "пекарня",
-        "pos": "noun",
-        "definition": "Заведение, где выпекают и продают свежий хлеб.",
-        "example": "Утром из нашей местной пекарни пахнет свежим хлебом.",
-        "gender": "feminine",
-        "emoji": "🥖"
+        "id": "ru:lyubopytnyi:adjective",
+        "word": "любопытный",
+        "pos": "adjective",
+        "definition": "Проявляющий повышенный интерес ко всему новому.",
+        "example": "Любопытный ребенок задаёт много разных вопросов взрослым.",
+        "emoji": "🧐"
       },
       "B1": {
         "id": "ru:svet:noun",
@@ -623,13 +624,13 @@
         "emoji": "🎨"
       },
       "A2": {
-        "id": "ru:kompaniya:noun",
-        "word": "компания",
+        "id": "ru:burya:noun",
+        "word": "буря",
         "pos": "noun",
-        "definition": "Торговое или промышленное предприятие для бизнеса.",
-        "example": "Наша международная компания занимается разработкой новых современных программ.",
+        "definition": "Сильный ненастный ветер с грозой и дождём.",
+        "example": "Страшная сильная буря повалила старое дерево в парке.",
         "gender": "feminine",
-        "emoji": "🏢"
+        "emoji": "🌩️"
       },
       "B1": {
         "id": "ru:otnoshenie:noun",
@@ -683,13 +684,13 @@
         "emoji": "🐴"
       },
       "A2": {
-        "id": "ru:okhrana:noun",
-        "word": "охрана",
+        "id": "ru:match:noun",
+        "word": "матч",
         "pos": "noun",
-        "definition": "Защита природы или людей.",
-        "example": "Охрана леса — задача государства.",
-        "gender": "feminine",
-        "emoji": "🛡️"
+        "definition": "Спортивное состязание двух команд по правилам.",
+        "example": "Болельщики смотрели захватывающий футбольный матч по телевизору.",
+        "gender": "masculine",
+        "emoji": "⚽"
       },
       "B1": {
         "id": "ru:lichnost:noun",
@@ -748,13 +749,13 @@
         "emoji": "🥦"
       },
       "A2": {
-        "id": "ru:fotograf:noun",
-        "word": "фотограф",
+        "id": "ru:period:noun",
+        "word": "период",
         "pos": "noun",
-        "definition": "Человек, профессионально занимающийся фотосъёмкой людей и событий.",
-        "example": "Профессиональный фотограф сделал серию красивых снимков на празднике.",
+        "definition": "Промежуток времени с началом и концом.",
+        "example": "Это трудный период в его жизни.",
         "gender": "masculine",
-        "emoji": "📷"
+        "emoji": "📆"
       },
       "B1": {
         "id": "ru:zhilyo:noun",
@@ -807,12 +808,12 @@
         "emoji": "🌍"
       },
       "A2": {
-        "id": "ru:lyubopytnyi:adjective",
-        "word": "любопытный",
+        "id": "ru:elegantnyi:adjective",
+        "word": "элегантный",
         "pos": "adjective",
-        "definition": "Проявляющий повышенный интерес ко всему новому.",
-        "example": "Любопытный ребенок задаёт много разных вопросов взрослым.",
-        "emoji": "🧐"
+        "definition": "Изысканный, изящный в одежде и манерах.",
+        "example": "На вечеринку он надел элегантный чёрный костюм.",
+        "emoji": "🎩"
       },
       "B1": {
         "id": "ru:orkestr:noun",
@@ -865,13 +866,15 @@
         "emoji": "🦋"
       },
       "A2": {
-        "id": "ru:burya:noun",
-        "word": "буря",
-        "pos": "noun",
-        "definition": "Сильный ненастный ветер с грозой и дождём.",
-        "example": "Страшная сильная буря повалила старое дерево в парке.",
-        "gender": "feminine",
-        "emoji": "🌩️"
+        "id": "ru:uverennyi:adjective",
+        "word": "уверенный",
+        "pos": "adjective",
+        "definition": "Твёрдо убежденный в своей правоте человек.",
+        "example": "Уверенный студент отлично ответил на все вопросы.",
+        "emoji": "💪",
+        "antonyms": [
+          "сомневающийся"
+        ]
       },
       "B1": {
         "id": "ru:volshebnik:noun",
@@ -928,13 +931,13 @@
         "emoji": "🛋️"
       },
       "A2": {
-        "id": "ru:match:noun",
-        "word": "матч",
+        "id": "ru:dolina:noun",
+        "word": "долина",
         "pos": "noun",
-        "definition": "Спортивное состязание двух команд по правилам.",
-        "example": "Болельщики смотрели захватывающий футбольный матч по телевизору.",
-        "gender": "masculine",
-        "emoji": "⚽"
+        "definition": "Узкая равнинная полоса между горными хребтами.",
+        "example": "Красивая зеленая долина расположена между высокими горами.",
+        "gender": "feminine",
+        "emoji": "🏞️"
       },
       "B1": {
         "id": "ru:otchayanie:noun",
@@ -988,13 +991,12 @@
         "emoji": "✈️"
       },
       "A2": {
-        "id": "ru:period:noun",
-        "word": "период",
-        "pos": "noun",
-        "definition": "Промежуток времени с началом и концом.",
-        "example": "Это трудный период в его жизни.",
-        "gender": "masculine",
-        "emoji": "📆"
+        "id": "ru:mestnyi:adjective",
+        "word": "местный",
+        "pos": "adjective",
+        "definition": "Относящийся к данной местности.",
+        "example": "Местный рынок работает утром.",
+        "emoji": "📍"
       },
       "B1": {
         "id": "ru:zarabotok:noun",
@@ -1048,12 +1050,12 @@
         "emoji": "📜"
       },
       "A2": {
-        "id": "ru:elegantnyi:adjective",
-        "word": "элегантный",
+        "id": "ru:obshchii:adjective",
+        "word": "общий",
         "pos": "adjective",
-        "definition": "Изысканный, изящный в одежде и манерах.",
-        "example": "На вечеринку он надел элегантный чёрный костюм.",
-        "emoji": "🎩"
+        "definition": "Относящийся ко всем; совместный.",
+        "example": "Общий проект объединил студентов.",
+        "emoji": "📍"
       },
       "B1": {
         "id": "ru:otkhody:noun",
@@ -1116,15 +1118,13 @@
         "emoji": "👨‍⚕️"
       },
       "A2": {
-        "id": "ru:uverennyi:adjective",
-        "word": "уверенный",
-        "pos": "adjective",
-        "definition": "Твёрдо убежденный в своей правоте человек.",
-        "example": "Уверенный студент отлично ответил на все вопросы.",
-        "emoji": "💪",
-        "antonyms": [
-          "сомневающийся"
-        ]
+        "id": "ru:rasprodazha:noun",
+        "word": "распродажа",
+        "pos": "noun",
+        "definition": "Торговля товарами по сниженным ценам.",
+        "example": "Большая сезонная распродажа началась в торговом центре вчера.",
+        "gender": "feminine",
+        "emoji": "🛍️"
       },
       "B1": {
         "id": "ru:uprazhneniye:noun",
@@ -1178,13 +1178,13 @@
         "emoji": "🥩"
       },
       "A2": {
-        "id": "ru:dolina:noun",
-        "word": "долина",
+        "id": "ru:raion:noun",
+        "word": "район",
         "pos": "noun",
-        "definition": "Узкая равнинная полоса между горными хребтами.",
-        "example": "Красивая зеленая долина расположена между высокими горами.",
-        "gender": "feminine",
-        "emoji": "🏞️"
+        "definition": "Местность вокруг вашего дома.",
+        "example": "Мы живем в безопасном районе.",
+        "gender": "masculine",
+        "emoji": "🏘️"
       },
       "B1": {
         "id": "ru:tekhnologiya:noun",
@@ -1239,12 +1239,13 @@
         "emoji": "🧥"
       },
       "A2": {
-        "id": "ru:mestnyi:adjective",
-        "word": "местный",
-        "pos": "adjective",
-        "definition": "Относящийся к данной местности.",
-        "example": "Местный рынок работает утром.",
-        "emoji": "📍"
+        "id": "ru:koltso:noun",
+        "word": "кольцо",
+        "pos": "noun",
+        "definition": "Ювелирное украшение в виде круга на палец.",
+        "example": "На её пальце блестит красивое золотое кольцо.",
+        "gender": "neuter",
+        "emoji": "💍"
       },
       "B1": {
         "id": "ru:obucheniye:noun",
@@ -1296,12 +1297,13 @@
         "emoji": "🔮"
       },
       "A2": {
-        "id": "ru:obshchii:adjective",
-        "word": "общий",
-        "pos": "adjective",
-        "definition": "Относящийся ко всем; совместный.",
-        "example": "Общий проект объединил студентов.",
-        "emoji": "📍"
+        "id": "ru:soveshchaniye:noun",
+        "word": "совещание",
+        "pos": "noun",
+        "definition": "Рабочая встреча коллектива.",
+        "example": "Совещание в десять утра.",
+        "gender": "neuter",
+        "emoji": "👥"
       },
       "B1": {
         "id": "ru:gipoteza:noun",
@@ -1355,13 +1357,13 @@
         "emoji": "🗓️"
       },
       "A2": {
-        "id": "ru:rasprodazha:noun",
-        "word": "распродажа",
+        "id": "ru:povyshenie:noun",
+        "word": "повышение",
         "pos": "noun",
-        "definition": "Торговля товарами по сниженным ценам.",
-        "example": "Большая сезонная распродажа началась в торговом центре вчера.",
-        "gender": "feminine",
-        "emoji": "🛍️"
+        "definition": "Переход на более высокую и лучше оплачиваемую должность в той же компании.",
+        "example": "В прошлом месяце он получил повышение.",
+        "gender": "neuter",
+        "emoji": "📈"
       },
       "B1": {
         "id": "ru:kriteriy:noun",
@@ -1413,20 +1415,20 @@
         "word": "грустный",
         "pos": "adjective",
         "definition": "Хочет плакать.",
-        "example": "Он сегодня грустный.",
+        "example": "У него грустный голос.",
         "emoji": "😢",
         "antonyms": [
           "счастливый"
         ]
       },
       "A2": {
-        "id": "ru:raion:noun",
-        "word": "район",
+        "id": "ru:tamozhnya:noun",
+        "word": "таможня",
         "pos": "noun",
-        "definition": "Местность вокруг вашего дома.",
-        "example": "Мы живем в безопасном районе.",
-        "gender": "masculine",
-        "emoji": "🏘️"
+        "definition": "Государственное учреждение для контроля багажа на границе.",
+        "example": "Все пассажиры быстро прошли таможню в международном аэропорту.",
+        "gender": "feminine",
+        "emoji": "🛃"
       },
       "B1": {
         "id": "ru:teoriya:noun",
@@ -1481,13 +1483,12 @@
         "emoji": "👍"
       },
       "A2": {
-        "id": "ru:koltso:noun",
-        "word": "кольцо",
-        "pos": "noun",
-        "definition": "Ювелирное украшение в виде круга на палец.",
-        "example": "На её пальце блестит красивое золотое кольцо.",
-        "gender": "neuter",
-        "emoji": "💍"
+        "id": "ru:praktichnyi:adjective",
+        "word": "практичный",
+        "pos": "adjective",
+        "definition": "Удобный и полезный в использовании.",
+        "example": "Практичный рюкзак удобен в поездке.",
+        "emoji": "🛠️"
       },
       "B1": {
         "id": "ru:tishina:noun",
@@ -1542,13 +1543,13 @@
         "emoji": "🇵🇱"
       },
       "A2": {
-        "id": "ru:soveshchaniye:noun",
-        "word": "совещание",
+        "id": "ru:zamorozki:noun",
+        "word": "заморозки",
         "pos": "noun",
-        "definition": "Рабочая встреча коллектива.",
-        "example": "Совещание в десять утра.",
-        "gender": "neuter",
-        "emoji": "👥"
+        "definition": "Ночной холод ниже нуля осенью.",
+        "example": "В мае бывают заморозки.",
+        "gender": "plural",
+        "emoji": "🌾"
       },
       "B1": {
         "id": "ru:otkrytiye:noun",
@@ -1603,13 +1604,13 @@
         "emoji": "👜"
       },
       "A2": {
-        "id": "ru:povyshenie:noun",
-        "word": "повышение",
+        "id": "ru:otsenka:noun",
+        "word": "оценка",
         "pos": "noun",
-        "definition": "Переход на более высокую и лучше оплачиваемую должность в той же компании.",
-        "example": "В прошлом месяце он получил повышение.",
-        "gender": "neuter",
-        "emoji": "📈"
+        "definition": "Балл за работу студента.",
+        "example": "Я получил хорошую оценку.",
+        "gender": "feminine",
+        "emoji": "🔢"
       },
       "B1": {
         "id": "ru:stil:noun",
@@ -1662,13 +1663,13 @@
         "emoji": "🥛"
       },
       "A2": {
-        "id": "ru:tamozhnya:noun",
-        "word": "таможня",
+        "id": "ru:grafik:noun",
+        "word": "график",
         "pos": "noun",
-        "definition": "Государственное учреждение для контроля багажа на границе.",
-        "example": "Все пассажиры быстро прошли таможню в международном аэропорту.",
-        "gender": "feminine",
-        "emoji": "🛃"
+        "definition": "Расписание работы или встреч.",
+        "example": "График работы изменился.",
+        "gender": "masculine",
+        "emoji": "🗓️"
       },
       "B1": {
         "id": "ru:personazh:noun",
@@ -1725,12 +1726,15 @@
         "emoji": "🎙️"
       },
       "A2": {
-        "id": "ru:praktichnyi:adjective",
-        "word": "практичный",
+        "id": "ru:oblachnyi:adjective",
+        "word": "облачный",
         "pos": "adjective",
-        "definition": "Удобный и полезный в использовании.",
-        "example": "Практичный рюкзак удобен в поездке.",
-        "emoji": "🛠️"
+        "definition": "Закрытый белыми облаками день на улице.",
+        "example": "Сегодня стоит облачный день без дождя в городе.",
+        "emoji": "⛅",
+        "antonyms": [
+          "ясный"
+        ]
       },
       "B1": {
         "id": "ru:steklo:noun",
