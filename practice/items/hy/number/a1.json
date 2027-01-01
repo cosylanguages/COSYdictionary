@@ -4,7 +4,7 @@
   "lang": "hy",
   "facet": "word.number",
   "level": "A1",
-  "count": 467,
+  "count": 468,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -16535,6 +16535,53 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "hy:ser:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "hy",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "սեր",
+        "emoji": "❤️",
+        "definition": "Մեկի հանդեպ ջերմ զգացմունք։"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« սեր » is uncountable, so it is used in the singular only. Example: Մոր սերն անսահման է։",
+      "source": {
+        "entry": "hy:ser:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/hy/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/hy/index.html?word=%D5%BD%D5%A5%D6%80"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {

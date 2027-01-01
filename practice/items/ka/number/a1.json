@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.number",
   "level": "A1",
-  "count": 619,
+  "count": 624,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5744,8 +5744,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%90%E1%83%9C%E1%83%AA%E1%83%93%E1%83%90"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -6350,8 +6350,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%A6%E1%83%98%E1%83%9B%E1%83%98%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "positive_feelings"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -13241,6 +13241,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:mkhari:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "მხარი",
+        "emoji": "💪",
+        "definition": "სხეულის ნაწილი კისრის გვერდით, ხელის სახსარი."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« მხარი » has a singular and a plural: « მხრები ». Example: მხარი ჩანთის სიმძიმისგან დაგვიძაბა.",
+      "source": {
+        "entry": "ka:mkhari:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:mkhatvroba:noun#number",
       "owner": "COSYdictionary",
       "lang": "ka",
@@ -13284,6 +13331,53 @@
       "tags": [
         "arts",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:mklavi:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "მკლავი",
+        "emoji": "💪",
+        "definition": "ხელის ზედა ნაწილი მხრიდან იდაყვამდე."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« მკლავი » has a singular and a plural: « მკლავები ». Example: მკლავი ვარჯიშის შემდეგ მტკივა.",
+      "source": {
+        "entry": "ka:mklavi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%99%E1%83%9A%E1%83%90%E1%83%95%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -14497,6 +14591,53 @@
       "tags": [
         "weather",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:mukhli:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "მუხლი",
+        "emoji": "🦵",
+        "definition": "ფეხის სახსარი ბარძაყსა და წვივს შორის."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« მუხლი » has a singular and a plural: « მუხლები ». Example: მუხლი ვარჯიშის დროს მტკივა.",
+      "source": {
+        "entry": "ka:mukhli:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%A3%E1%83%AE%E1%83%9A%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -26053,6 +26194,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:terpi:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ტერფი",
+        "emoji": "🦶",
+        "definition": "ფეხის ქვედა ნაწილი, რომელზეც ადამიანი დგას."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ტერფი » has a singular and a plural: « ტერფები ». Example: ტერფი ცივ იატაკზე შემეხო.",
+      "source": {
+        "entry": "ka:terpi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A4%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:tevzi:noun#number",
       "owner": "COSYdictionary",
       "lang": "ka",
@@ -28950,6 +29138,53 @@
       "tags": [
         "measurement",
         "dimensions_weight"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:zurgi:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "ზურგი",
+        "emoji": "🧍",
+        "definition": "სხეულის უკანა ნაწილი კისრიდან წელამდე."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« ზურგი » has a singular and a plural: « ზურგები ». Example: ზურგი მძიმე ტვირთისგან მტკივა.",
+      "source": {
+        "entry": "ka:zurgi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%96%E1%83%A3%E1%83%A0%E1%83%92%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     }
   ]

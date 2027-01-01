@@ -4,7 +4,7 @@
   "lang": "ka",
   "facet": "word.vocab.recall",
   "level": "A1",
-  "count": 1122,
+  "count": 1129,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -164,8 +164,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%A6%E1%83%94%E1%83%9A%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -542,8 +542,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%90%E1%83%9B%E1%83%90%E1%83%A7%E1%83%98"
       },
       "tags": [
-        "personality",
-        "personality_traits"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -1757,8 +1757,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%91%E1%83%94%E1%83%93%E1%83%9C%E1%83%98%E1%83%94%E1%83%A0%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -5753,8 +5753,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%90%E1%83%91%E1%83%A0%E1%83%90%E1%83%96%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -6266,8 +6266,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%90%E1%83%99%E1%83%95%E1%83%98%E1%83%A0%E1%83%95%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -6779,8 +6779,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%92%E1%83%90%E1%83%9C%E1%83%AA%E1%83%93%E1%83%90"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -7508,8 +7508,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%A6%E1%83%98%E1%83%9B%E1%83%98%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "positive_feelings"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -10154,8 +10154,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%99%E1%83%94%E1%83%97%E1%83%98%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "personality",
-        "character"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -11882,8 +11882,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%9A%E1%83%90%E1%83%9B%E1%83%90%E1%83%96%E1%83%98"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -12233,8 +12233,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%90%E1%83%A6%E1%83%90%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -13475,7 +13475,7 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%94%E1%83%92%E1%83%9D%E1%83%91%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -14345,6 +14345,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:mkhari:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "სხეულის ნაწილი კისრის გვერდით, ხელის სახსარი."
+      },
+      "answer": "მხარი",
+      "explain": "« მხარი » means: სხეულის ნაწილი კისრის გვერდით, ხელის სახსარი. Example: მხარი ჩანთის სიმძიმისგან დაგვიძაბა.",
+      "source": {
+        "entry": "ka:mkhari:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%AE%E1%83%90%E1%83%A0%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:mkhatvroba:noun#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ka",
@@ -14395,6 +14422,33 @@
       "tags": [
         "personality",
         "personality_traits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:mklavi:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "ხელის ზედა ნაწილი მხრიდან იდაყვამდე."
+      },
+      "answer": "მკლავი",
+      "explain": "« მკლავი » means: ხელის ზედა ნაწილი მხრიდან იდაყვამდე. Example: მკლავი ვარჯიშის შემდეგ მტკივა.",
+      "source": {
+        "entry": "ka:mklavi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%99%E1%83%9A%E1%83%90%E1%83%95%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -14555,8 +14609,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%9D%E1%83%93%E1%83%A3%E1%83%9C%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -15068,7 +15122,7 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%9D%E1%83%A0%E1%83%AA%E1%83%AE%E1%83%95%E1%83%98"
       },
       "tags": [
-        "personality",
+        "people",
         "personality_traits"
       ]
     },
@@ -15392,8 +15446,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%9D%E1%83%AC%E1%83%A7%E1%83%94%E1%83%9C%E1%83%98%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -15743,8 +15797,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%A8%E1%83%98%E1%83%94%E1%83%A0%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -15799,6 +15853,33 @@
       "tags": [
         "weather",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:mshvidi:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "ხმაურის გარეშე, სიწყნარით სავსე."
+      },
+      "answer": "მშვიდი",
+      "explain": "« მშვიდი » means: ხმაურის გარეშე, სიწყნარით სავსე. Example: მშვიდ უბანში ვცხოვრობთ.",
+      "source": {
+        "entry": "ka:mshvidi:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%A8%E1%83%95%E1%83%98%E1%83%93%E1%83%98"
+      },
+      "tags": [
+        "people",
+        "emotions"
       ]
     },
     {
@@ -16204,6 +16285,33 @@
       "tags": [
         "weather",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:mukhli:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "ფეხის სახსარი ბარძაყსა და წვივს შორის."
+      },
+      "answer": "მუხლი",
+      "explain": "« მუხლი » means: ფეხის სახსარი ბარძაყსა და წვივს შორის. Example: მუხლი ვარჯიშის დროს მტკივა.",
+      "source": {
+        "entry": "ka:mukhli:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%9B%E1%83%A3%E1%83%AE%E1%83%9A%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {
@@ -17039,8 +17147,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%9C%E1%83%94%E1%83%A0%E1%83%95%E1%83%98%E1%83%A3%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -22331,8 +22439,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%90%E1%83%A1%E1%83%90%E1%83%AA%E1%83%98%E1%83%9A%E1%83%9D"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -22414,6 +22522,33 @@
       "tags": [
         "descriptors",
         "quality_condition"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:sasiamovno:adjective#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "რაც სიხარულსა და კმაყოფილებას იწვევს."
+      },
+      "answer": "სასიამოვნო",
+      "explain": "« სასიამოვნო » means: რაც სიხარულსა და კმაყოფილებას იწვევს. Example: სასიამოვნო საღამო გვქონდა.",
+      "source": {
+        "entry": "ka:sasiamovno:adjective",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%90%E1%83%A1%E1%83%98%E1%83%90%E1%83%9B%E1%83%9D%E1%83%95%E1%83%9C%E1%83%9D"
+      },
+      "tags": [
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -24032,8 +24167,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%A8%E1%83%94%E1%83%A8%E1%83%98%E1%83%9C%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -24113,8 +24248,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%A8%E1%83%94%E1%83%AC%E1%83%A3%E1%83%AE%E1%83%94%E1%83%91%E1%83%A3%E1%83%9A%E1%83%98"
       },
       "tags": [
-        "emotions",
-        "general"
+        "people",
+        "emotions"
       ]
     },
     {
@@ -24842,8 +24977,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%A1%E1%83%98%E1%83%9B%E1%83%9E%E1%83%90%E1%83%97%E1%83%98%E1%83%A3%E1%83%A0%E1%83%98"
       },
       "tags": [
-        "personality",
-        "personality_traits"
+        "people",
+        "physical_appearance"
       ]
     },
     {
@@ -26954,6 +27089,33 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "ka:terpi:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "ფეხის ქვედა ნაწილი, რომელზეც ადამიანი დგას."
+      },
+      "answer": "ტერფი",
+      "explain": "« ტერფი » means: ფეხის ქვედა ნაწილი, რომელზეც ადამიანი დგას. Example: ტერფი ცივ იატაკზე შემეხო.",
+      "source": {
+        "entry": "ka:terpi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%A2%E1%83%94%E1%83%A0%E1%83%A4%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "ka:tetri:adjective#vocab:recall",
       "owner": "COSYdictionary",
       "lang": "ka",
@@ -28379,8 +28541,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%AC%E1%83%A7%E1%83%9C%E1%83%90%E1%83%A0%E1%83%98"
       },
       "tags": [
-        "descriptors",
-        "general"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -29918,8 +30080,8 @@
         "entry": "vocabulary/ka/index.html?word=%E1%83%96%E1%83%90%E1%83%A0%E1%83%9B%E1%83%90%E1%83%AA%E1%83%98"
       },
       "tags": [
-        "personality",
-        "behavior"
+        "people",
+        "personality_traits"
       ]
     },
     {
@@ -30298,6 +30460,33 @@
       "tags": [
         "personality",
         "personality_traits"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ka:zurgi:noun#vocab:recall",
+      "owner": "COSYdictionary",
+      "lang": "ka",
+      "level": "A1",
+      "facet": "word.vocab.recall",
+      "format": "type",
+      "prompt": "Type the word that means this.",
+      "stimulus": {
+        "text": "სხეულის უკანა ნაწილი კისრიდან წელამდე."
+      },
+      "answer": "ზურგი",
+      "explain": "« ზურგი » means: სხეულის უკანა ნაწილი კისრიდან წელამდე. Example: ზურგი მძიმე ტვირთისგან მტკივა.",
+      "source": {
+        "entry": "ka:zurgi:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ka/a1/people.json"
+      },
+      "links": {
+        "entry": "vocabulary/ka/index.html?word=%E1%83%96%E1%83%A3%E1%83%A0%E1%83%92%E1%83%98"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     }
   ]

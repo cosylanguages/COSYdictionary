@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- People: added Appearance, Character and Feelings decks in hy, ka, ba, br, cv, tt from existing words only (20 moved to A1); definitions unchanged.
+
 - French: checked all C2 idioms; corrected 7 and merged 6 repeated entries (aliases added).
 
 - French: corrected 4 idiom entries against dictionaries and removed 1 duplicate and 4 expressions not found in any source searched (aliases added).
