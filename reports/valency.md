@@ -41,8 +41,8 @@ Invalid patterns or transitivity conflicts: **0**
 | A1 | 1518 |
 | A2 | 1482 |
 | B1 | 1038 |
-| B2 | 959 |
-| C1 | 650 |
+| B2 | 960 |
+| C1 | 649 |
 | C2 | 540 |
 
 ## Pattern frequency

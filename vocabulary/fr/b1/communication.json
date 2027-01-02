@@ -1069,7 +1069,7 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-11",
+    "updated": "2027-01-02",
     "transcription": "/so.te dy kɔ.k‿a l‿ɑn/",
     "unit_type": "idiom",
     "pos": "verb",
@@ -1077,7 +1077,10 @@
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "sense_group": "fr:sauter-du-coq-à-lâne:verb"
+    "sense_group": "fr:sauter-du-coq-à-lâne:verb",
+    "alternative_forms": [
+      "passer du coq à l'âne"
+    ]
   },
   {
     "id": "fr:avoir-le-coup-de-foudre:idiom",
@@ -2656,35 +2659,6 @@
     "sense_group": "fr:dormir-comme-un-loir:verb"
   },
   {
-    "id": "fr:pleuvoir-des-cordes:idiom",
-    "word": "pleuvoir des cordes",
-    "level": "B1",
-    "introduced_at": "B1",
-    "form": "idiom",
-    "language": "fr",
-    "cefr_views": {
-      "B1": {
-        "definitions": [
-          "Pleuvoir très abondamment et fortement."
-        ],
-        "examples": [
-          "Prends ton parapluie, il pleut des cordes dehors."
-        ]
-      }
-    },
-    "theme": "Communication",
-    "sub_theme": "Général",
-    "updated": "2026-12-11",
-    "transcription": "/plœ.vwaʁ de kɔʁd/",
-    "emoji": "💬",
-    "no_antonym": true,
-    "unit_type": "idiom",
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "register": "neutral",
-    "sense_group": "fr:pleuvoir-des-cordes:verb"
-  },
-  {
     "id": "fr:avoir-une-faim-de-loup:idiom",
     "word": "avoir une faim de loup",
     "level": "B1",
@@ -3935,14 +3909,17 @@
     },
     "theme": "Communication",
     "sub_theme": "Général",
-    "updated": "2026-12-11",
+    "updated": "2027-01-02",
     "transcription": "/ʁə.və.nɔ̃ a no mu.tɔ̃/",
     "unit_type": "idiom",
     "pos": "sentence",
     "register": "neutral",
     "no_emoji": true,
     "no_antonym": true,
-    "sense_group": "fr:revenons-à-nos-moutons:sentence"
+    "sense_group": "fr:revenons-à-nos-moutons:sentence",
+    "alternative_forms": [
+      "revenir à ses moutons"
+    ]
   },
   {
     "id": "fr:apres-la-pluie-le-beau-temps:idiom",
@@ -5231,31 +5208,36 @@
     "sense_group": "fr:il-nest-jamais-trop-tard-pour-bien-faire:clause"
   },
   {
-    "id": "fr:il-faut-battre-le-fer-tant-qu-il-est-chaud:proverb",
-    "word": "Il faut battre le fer tant qu'il est chaud",
+    "id": "fr:battre-le-fer-tant-qu-il-est-chaud:idiom",
+    "word": "battre le fer tant qu'il est chaud",
     "level": "B1",
+    "introduced_at": "B1",
+    "form": "idiom",
     "language": "fr",
-    "theme": "Communication",
-    "sub_theme": "Expressions sociales",
-    "updated": "2026-12-13",
-    "no_emoji": true,
-    "no_antonym": true,
-    "domain": "Général, Oral",
-    "pos": "clause",
-    "unit_type": "proverb",
-    "register": "neutral",
     "cefr_views": {
       "B1": {
         "definitions": [
-          "Il faut agir vite quand l'occasion se présente."
+          "Profiter sans attendre d'une occasion favorable."
         ],
         "examples": [
           "Envoie ta candidature maintenant : il faut battre le fer tant qu'il est chaud."
         ]
       }
     },
-    "introduced_at": "B1",
-    "sense_group": "fr:il-faut-battre-le-fer-tant-quil-est-chaud:clause"
+    "theme": "Communication",
+    "sub_theme": "Général",
+    "updated": "2027-01-02",
+    "transcription": "/ba.tʁə lə fɛʁ tɑ̃ k‿i.l‿ɛ ʃo/",
+    "unit_type": "idiom",
+    "pos": "verb",
+    "transitivity": "intransitive",
+    "register": "neutral",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "fr:battre-le-fer-tant-quil-est-chaud:verb",
+    "alternative_forms": [
+      "il faut battre le fer tant qu'il est chaud"
+    ]
   },
   {
     "id": "fr:j-avoue:phrase",
@@ -6886,31 +6868,37 @@
     "sense_group": "fr:meilleurs-vœux:interjection"
   },
   {
-    "id": "fr:il-ne-faut-pas-mettre-la-charrue-avant-les-boeufs:proverb",
-    "word": "Il ne faut pas mettre la charrue avant les bœufs",
+    "id": "fr:mettre-la-charrue-avant-les-boeufs:idiom",
+    "word": "mettre la charrue avant les bœufs",
     "level": "B1",
+    "introduced_at": "B1",
+    "form": "idiom",
     "language": "fr",
-    "theme": "Communication",
-    "sub_theme": "Expressions sociales",
-    "updated": "2026-12-13",
-    "no_emoji": true,
-    "no_antonym": true,
-    "domain": "Général, Oral",
-    "pos": "clause",
-    "unit_type": "proverb",
-    "register": "neutral",
     "cefr_views": {
       "B1": {
         "definitions": [
-          "Il faut respecter l'ordre logique des étapes."
+          "Faire les choses dans le mauvais ordre."
         ],
         "examples": [
           "Commence par le budget avant les achats : il ne faut pas mettre la charrue avant les bœufs."
         ]
       }
     },
-    "introduced_at": "B1",
-    "sense_group": "fr:il-ne-faut-pas-mettre-la-charrue-avant-les-bœufs:clause"
+    "theme": "Communication",
+    "sub_theme": "Général",
+    "updated": "2027-01-02",
+    "transcription": "/mɛtʁ la ʃa.ʁy a.vɑ̃ le bø/",
+    "unit_type": "idiom",
+    "pos": "verb",
+    "register": "neutral",
+    "transitivity": "intransitive",
+    "no_emoji": true,
+    "no_antonym": true,
+    "sense_group": "fr:mettre-la-charrue-avant-les-bœufs:verb",
+    "alternative_forms": [
+      "il ne faut pas mettre la charrue avant les bœufs",
+      "mettre la charrue devant les bœufs"
+    ]
   },
   {
     "id": "fr:l-appetit-vient-en-mangeant:proverb",

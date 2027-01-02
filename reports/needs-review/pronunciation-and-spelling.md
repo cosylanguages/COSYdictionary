@@ -40,8 +40,6 @@ All C2 idioms were read; doubtful ones were searched. Still unconfirmed:
 
 French B1, B2 and C1 idioms have been read and the clear errors fixed. A2 idioms have not had this check.
 
-Same expression as a verb phrase and as a full sentence, not merged: battre le fer tant qu'il est chaud; mettre la charrue avant les bœufs; jeter de l'huile sur le feu; vendre la peau de l'ours.
-
 ### Other languages
 
 - it: mantenere un contegno geratico ("geratico" is a rare variant of "ieratico"; the definition and example use "ieratico")

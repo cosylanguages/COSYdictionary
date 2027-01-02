@@ -203,6 +203,11 @@
       },
       "description": "Region code -> short learner-facing note in English"
     },
+    "alternative_forms": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 },
+      "description": "Other wordings of the same expression. Searchable; used instead of a second entry."
+    },
     "spelling_variants": {
       "type": "object",
       "propertyNames": {

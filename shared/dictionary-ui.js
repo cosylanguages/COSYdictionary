@@ -3269,6 +3269,7 @@ export async function initDictionaryUI(container, options = {}) {
         for (const form of verbForms.get(word) || []) forms.add(form);
       }
       const names = [word, normalizeText(displayWord(entry))];
+      for (const other of entry.alternative_forms || []) names.push(normalizeText(other));
       // "der Hund" and "l'eau" should find the noun they belong to.
       if (entry.article) {
         const article = normalizeText(entry.article);
@@ -5023,6 +5024,10 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
             html += `<button type="button" class="cosy-dict-audio-btn" data-speech-text="${escapeHtml(displayWord(fullEntry))}">${escapeHtml(i18n.listen || "Listen")}</button>`;
           }
           html += `</div>`;
+        }
+
+        if (Array.isArray(fullEntry.alternative_forms) && fullEntry.alternative_forms.length) {
+          html += `<div class="cosy-dict-meta-row cosy-dict-alt-forms">≈ ${escapeHtml(fullEntry.alternative_forms.join(' · '))}</div>`;
         }
 
         // Secondary part-of-speech role. Idioms and proverbs are phrases, so they
