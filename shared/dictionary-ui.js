@@ -4364,8 +4364,11 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
 
     section.querySelectorAll('[data-brainstorm-id]').forEach((tile) => {
       tile.addEventListener('click', () => {
-        const entry = entryMap.get(tile.getAttribute('data-brainstorm-id'));
-        if (!entry) return;
+        const picked = entryMap.get(tile.getAttribute('data-brainstorm-id'));
+        if (!picked) return;
+        // The results list shows the preferred variety ("colour" for "color"),
+        // so open that entry or no card matches.
+        const entry = (preferredVariety && entryForVariety(picked)) || picked;
         activeState.mode = 'search';
         activeState.searchQuery = displayWord(entry);
         activeState.expandedEntryId = entry.id;

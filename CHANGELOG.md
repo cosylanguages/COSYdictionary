@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- Brainstorm: clicking a word that has a preferred-variety form (such as "color" / "colour") opens its card again.
+
 - English: merged 36 doubled idioms into their main entries (aliases added; other wordings kept in `alternative_forms`).
 
 - French: checked A2 idioms; corrected 13 entries.
