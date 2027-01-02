@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.gender",
   "level": "A1",
-  "count": 474,
+  "count": 476,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4284,6 +4284,51 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:capital:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "capital",
+        "transcription": "/kɐpiˈtaɫ/",
+        "definition": "Cidade principal de um país.",
+        "example": "A capital é Lisboa."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« capital » is feminine. Example: A capital é Lisboa.",
+      "source": {
+        "entry": "pt:capital:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=capital",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "society",
+        "demographics"
       ]
     },
     {
@@ -11219,6 +11264,52 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:lingua:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "língua",
+        "emoji": "👅",
+        "transcription": "/ˈlĩɡwɐ/",
+        "definition": "A parte da boca para falar e comer.",
+        "example": "A língua está quente."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« língua » is feminine. Example: A língua está quente.",
+      "source": {
+        "entry": "pt:lingua:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=l%C3%ADngua",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/pt/genre/"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {

@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.article.definite",
   "level": "A1",
-  "count": 705,
+  "count": 706,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -2731,6 +2731,46 @@
       "tags": [
         "Éducation & Écoles",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:capitale:noun#article:definite",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.article.definite",
+      "format": "choice",
+      "prompt": "Choose the definite article.",
+      "stimulus": {
+        "text": "___ capitale",
+        "emoji": "🏛️",
+        "transcription": "/ka.pi.tal/",
+        "definition": "Ville principale d'un pays où siège le gouvernement."
+      },
+      "options": [
+        {
+          "value": "le",
+          "label": "le"
+        },
+        {
+          "value": "la",
+          "label": "la"
+        }
+      ],
+      "answer": "la",
+      "explain": "« capitale » is feminine, so « la capitale ». Example: Paris est la capitale de la France.",
+      "source": {
+        "entry": "fr:capitale:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=capitale"
+      },
+      "tags": [
+        "Navigation",
+        "Points cardinaux"
       ]
     },
     {

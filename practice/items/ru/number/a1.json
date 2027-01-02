@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.number",
   "level": "A1",
-  "count": 541,
+  "count": 542,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -20186,6 +20186,53 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:stolitsa:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "столица",
+        "emoji": "🏛️",
+        "definition": "Главный город государства, где находится правительство."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« столица » has a singular and a plural: « столицы ». Example: Москва — это огромная и очень красивая столица России.",
+      "source": {
+        "entry": "ru:stolitsa:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D1%82%D0%BE%D0%BB%D0%B8%D1%86%D0%B0"
+      },
+      "tags": [
+        "navigation",
+        "cardinal_directions"
       ]
     },
     {

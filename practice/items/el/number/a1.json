@@ -4,7 +4,7 @@
   "lang": "el",
   "facet": "word.number",
   "level": "A1",
-  "count": 577,
+  "count": 579,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -20171,6 +20171,52 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "el:proteuousa:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "πρωτεύουσα",
+        "definition": "η κύρια πόλη μιας χώρας"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« πρωτεύουσα » has a singular and a plural: « πρωτεύουσες ». Example: Η Αθήνα είναι η πρωτεύουσα της Ελλάδας.",
+      "source": {
+        "entry": "el:proteuousa:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%80%CF%81%CF%89%CF%84%CE%B5%CF%8D%CE%BF%CF%85%CF%83%CE%B1"
+      },
+      "tags": [
+        "geography",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "el:protimisi:noun#number",
       "owner": "COSYdictionary",
       "lang": "el",
@@ -21943,6 +21989,52 @@
       },
       "tags": [
         "education",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "el:simaia:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "el",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "σημαία",
+        "definition": "ύφασμα που συμβολίζει χώρα"
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« σημαία » has a singular and a plural: « σημαίες ». Example: Η ελληνική σημαία είναι γαλανόλευκη.",
+      "source": {
+        "entry": "el:simaia:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/el/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/el/index.html?word=%CF%83%CE%B7%CE%BC%CE%B1%CE%AF%CE%B1"
+      },
+      "tags": [
+        "objects",
         "general"
       ]
     },

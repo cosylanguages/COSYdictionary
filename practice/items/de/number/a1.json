@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.number",
   "level": "A1",
-  "count": 478,
+  "count": 488,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -148,6 +148,54 @@
       "tags": [
         "communication",
         "personal_info"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:aegypten:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Ägypten",
+        "emoji": "🇪🇬",
+        "transcription": "/ɛˈɡʏptn̩/",
+        "definition": "Ein Land mit alten Bauwerken."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« Ägypten » has the same form in the singular and the plural. Example: Ägypten hat alte Bauwerke.",
+      "source": {
+        "entry": "de:aegypten:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=%C3%84gypten"
+      },
+      "tags": [
+        "travel",
+        "general"
       ]
     },
     {
@@ -3885,6 +3933,54 @@
       "tags": [
         "time",
         "days_months_seasons"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:deutschland:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Deutschland",
+        "emoji": "🇩🇪",
+        "transcription": "/ˈdɔʏtʃlant/",
+        "definition": "Ein Staat in Mitteleuropa mit der Hauptstadt Berlin."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« Deutschland » has the same form in the singular and the plural. Example: Deutschland hat viele historische Städte und eine schöne Landschaft.",
+      "source": {
+        "entry": "de:deutschland:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Deutschland"
+      },
+      "tags": [
+        "travel",
+        "general"
       ]
     },
     {
@@ -8339,6 +8435,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:hauptstadt:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Hauptstadt",
+        "transcription": "/ˈhaʊ̯ptˌʃtat/",
+        "definition": "Die wichtigste Stadt eines Landes."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Hauptstadt » has a singular and a plural: « Hauptstädte ». Example: Berlin ist die Hauptstadt von Deutschland.",
+      "source": {
+        "entry": "de:hauptstadt:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Hauptstadt"
+      },
+      "tags": [
+        "geography",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:haus:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -10448,6 +10591,54 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:kanada:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Kanada",
+        "emoji": "🇨🇦",
+        "transcription": "/ˈkaːnada/",
+        "definition": "Ein Land in Nordamerika."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« Kanada » has the same form in the singular and the plural. Example: Kanada ist bekannt für seine beeindruckenden Wälder und Seen.",
+      "source": {
+        "entry": "de:kanada:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Kanada"
+      },
+      "tags": [
+        "travel",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:kanadier:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -11887,6 +12078,100 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:land:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Land",
+        "transcription": "/lant/",
+        "definition": "Ein Staat oder ein größeres Gebiet."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Land » has a singular and a plural: « Länder ». Example: Deutschland ist ein Land in Europa.",
+      "source": {
+        "entry": "de:land:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Land"
+      },
+      "tags": [
+        "geography",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:landkarte:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Landkarte",
+        "transcription": "/ˈlantˌkaʁtə/",
+        "definition": "Ein Bild, das Länder und Straßen von oben zeigt."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Landkarte » has a singular and a plural: « Landkarten ». Example: Auf der Landkarte suchen wir den See.",
+      "source": {
+        "entry": "de:landkarte:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Landkarte"
+      },
+      "tags": [
+        "travel",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:laptop:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -12836,6 +13121,54 @@
       },
       "tags": [
         "objects",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:mexiko:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Mexiko",
+        "emoji": "🇲🇽",
+        "transcription": "/ˈmɛksiko/",
+        "definition": "Ein Land in Amerika."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« Mexiko » has the same form in the singular and the plural. Example: Mexiko zieht jedes Jahr Millionen von Touristen an.",
+      "source": {
+        "entry": "de:mexiko:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Mexiko"
+      },
+      "tags": [
+        "travel",
         "general"
       ]
     },
@@ -15373,6 +15706,54 @@
       },
       "tags": [
         "work",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:portugal:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Portugal",
+        "emoji": "🇵🇹",
+        "transcription": "/ˈpɔʁtuɡal/",
+        "definition": "Ein Staat in Westeuropa mit der Hauptstadt Lissabon."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "invariable",
+      "explain": "« Portugal » has the same form in the singular and the plural. Example: Portugal hat lange Strände.",
+      "source": {
+        "entry": "de:portugal:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Portugal"
+      },
+      "tags": [
+        "travel",
         "general"
       ]
     },
@@ -18537,6 +18918,53 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:sprache:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Sprache",
+        "transcription": "/ˈʃpʁaːxə/",
+        "definition": "Ein System von Wörtern, mit dem Menschen sprechen."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« Sprache » has a singular and a plural: « Sprachen ». Example: Deutsch ist eine schöne Sprache.",
+      "source": {
+        "entry": "de:sprache:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Sprache"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:spuele:noun#number",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -21688,6 +22116,53 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:welt:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "Welt",
+        "transcription": "/vɛlt/",
+        "definition": "Alle Länder und Menschen auf der Erde."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "singular",
+      "explain": "« Welt » is uncountable, so it is used in the singular only. Example: Sie reist um die Welt.",
+      "source": {
+        "entry": "de:welt:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Welt"
+      },
+      "tags": [
+        "geography",
         "general"
       ]
     },

@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.agreement",
   "level": "A2",
-  "count": 148,
+  "count": 144,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -16,7 +16,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la culture ___",
+        "text": "la pollution ___",
         "emoji": "📍",
         "transcription": "/ak.tɥɛl/",
         "definition": "Se produisant ou existant maintenant."
@@ -40,7 +40,7 @@
         }
       ],
       "answer": "actuelle",
-      "explain": "« la culture » is feminine singular, so « actuel » becomes « actuelle ».",
+      "explain": "« la pollution » is feminine singular, so « actuel » becomes « actuelle ».",
       "source": {
         "entry": "fr:actuel:adjective",
         "repo": "COSYdictionary",
@@ -112,7 +112,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "l'affaire ___",
+        "text": "l'ambulance ___",
         "transcription": "/administʁatif/",
         "definition": "Qui concerne l’administration."
       },
@@ -135,7 +135,7 @@
         }
       ],
       "answer": "administrative",
-      "explain": "« l'affaire » is feminine singular, so « administratif » becomes « administrative ».",
+      "explain": "« l'ambulance » is feminine singular, so « administratif » becomes « administrative ».",
       "source": {
         "entry": "fr:administratif:adjective",
         "repo": "COSYdictionary",
@@ -206,7 +206,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la climatisation ___",
+        "text": "la série ___",
         "transcription": "/a.lɔ̃.ʒe/",
         "definition": "Qui est long ou couché."
       },
@@ -229,7 +229,7 @@
         }
       ],
       "answer": "allongée",
-      "explain": "« la climatisation » is feminine singular, so « allongé » becomes « allongée ».",
+      "explain": "« la série » is feminine singular, so « allongé » becomes « allongée ».",
       "source": {
         "entry": "fr:allonge:adjective",
         "repo": "COSYdictionary",
@@ -300,7 +300,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la friteuse ___",
+        "text": "la carotte ___",
         "emoji": "🏛️",
         "transcription": "/ɑ̃.sjɛ̃/",
         "definition": "Qui est très vieux."
@@ -324,7 +324,7 @@
         }
       ],
       "answer": "ancienne",
-      "explain": "« la friteuse » is feminine singular, so « ancien » becomes « ancienne ».",
+      "explain": "« la carotte » is feminine singular, so « ancien » becomes « ancienne ».",
       "source": {
         "entry": "fr:ancien:adjective",
         "repo": "COSYdictionary",
@@ -396,7 +396,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la veine ___",
+        "text": "la carotte ___",
         "transcription": "/a.ni.mal/",
         "definition": "Qui concerne les animaux."
       },
@@ -419,7 +419,7 @@
         }
       ],
       "answer": "animale",
-      "explain": "« la veine » is feminine singular, so « animal » becomes « animale ».",
+      "explain": "« la carotte » is feminine singular, so « animal » becomes « animale ».",
       "source": {
         "entry": "fr:animal:adjective",
         "repo": "COSYdictionary",
@@ -576,100 +576,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:australien:adjective#agreement:fs",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.agreement",
-      "format": "choice",
-      "prompt": "Choose the form that agrees.",
-      "stimulus": {
-        "text": "la batterie ___",
-        "transcription": "/ostʁaljɛ̃/",
-        "definition": "Qui concerne l’Australie."
-      },
-      "options": [
-        {
-          "value": "australien",
-          "label": "australien"
-        },
-        {
-          "value": "australienne",
-          "label": "australienne"
-        },
-        {
-          "value": "australiens",
-          "label": "australiens"
-        },
-        {
-          "value": "australiennes",
-          "label": "australiennes"
-        }
-      ],
-      "answer": "australienne",
-      "explain": "« la batterie » is feminine singular, so « australien » becomes « australienne ».",
-      "source": {
-        "entry": "fr:australien:adjective",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/descriptors.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=australien"
-      },
-      "tags": [
-        "Géographie",
-        "Nationalités et langues"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:australien:adjective#agreement:ms",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.agreement",
-      "format": "choice",
-      "prompt": "Choose the form that agrees.",
-      "stimulus": {
-        "text": "le radiateur ___",
-        "transcription": "/ostʁaljɛ̃/",
-        "definition": "Qui concerne l’Australie."
-      },
-      "options": [
-        {
-          "value": "australien",
-          "label": "australien"
-        },
-        {
-          "value": "australienne",
-          "label": "australienne"
-        },
-        {
-          "value": "australiens",
-          "label": "australiens"
-        },
-        {
-          "value": "australiennes",
-          "label": "australiennes"
-        }
-      ],
-      "answer": "australien",
-      "explain": "« le radiateur » is masculine singular, so « australien » stays « australien ».",
-      "source": {
-        "entry": "fr:australien:adjective",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/descriptors.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=australien"
-      },
-      "tags": [
-        "Géographie",
-        "Nationalités et langues"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "fr:bourgeois:adjective#agreement:fs",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -678,7 +584,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la catégorie ___",
+        "text": "la naissance ___",
         "transcription": "/buʁʒwa/",
         "definition": "Qui appartient à une classe sociale aisée."
       },
@@ -697,7 +603,7 @@
         }
       ],
       "answer": "bourgeoise",
-      "explain": "« la catégorie » is feminine singular, so « bourgeois » becomes « bourgeoise ».",
+      "explain": "« la naissance » is feminine singular, so « bourgeois » becomes « bourgeoise ».",
       "source": {
         "entry": "fr:bourgeois:adjective",
         "repo": "COSYdictionary",
@@ -764,7 +670,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la capitale ___",
+        "text": "la tour ___",
         "transcription": "/bʁeziljɛ̃/",
         "definition": "Qui concerne le Brésil."
       },
@@ -787,7 +693,7 @@
         }
       ],
       "answer": "brésilienne",
-      "explain": "« la capitale » is feminine singular, so « brésilien » becomes « brésilienne ».",
+      "explain": "« la tour » is feminine singular, so « brésilien » becomes « brésilienne ».",
       "source": {
         "entry": "fr:bresilien:adjective",
         "repo": "COSYdictionary",
@@ -858,7 +764,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la faune ___",
+        "text": "la médaille ___",
         "transcription": "/kaʁ.di.nal/",
         "definition": "Qui indique un nombre."
       },
@@ -881,7 +787,7 @@
         }
       ],
       "answer": "cardinale",
-      "explain": "« la faune » is feminine singular, so « cardinal » becomes « cardinale ».",
+      "explain": "« la médaille » is feminine singular, so « cardinal » becomes « cardinale ».",
       "source": {
         "entry": "fr:cardinal:adjective",
         "repo": "COSYdictionary",
@@ -952,7 +858,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la raquette ___",
+        "text": "l'abstention ___",
         "emoji": "🤗",
         "transcription": "/ʃa.lœ.ʁø/",
         "definition": "Qui est amical et agréable."
@@ -972,7 +878,7 @@
         }
       ],
       "answer": "chaleureuse",
-      "explain": "« la raquette » is feminine singular, so « chaleureux » becomes « chaleureuse ».",
+      "explain": "« l'abstention » is feminine singular, so « chaleureux » becomes « chaleureuse ».",
       "source": {
         "entry": "fr:chaleureux:adjective",
         "repo": "COSYdictionary",
@@ -1040,7 +946,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la perpétuité ___",
+        "text": "la quinzaine ___",
         "transcription": "/ʃatɛ̃/",
         "definition": "Qui a la couleur du marron clair."
       },
@@ -1063,7 +969,7 @@
         }
       ],
       "answer": "châtaine",
-      "explain": "« la perpétuité » is feminine singular, so « châtain » becomes « châtaine ».",
+      "explain": "« la quinzaine » is feminine singular, so « châtain » becomes « châtaine ».",
       "source": {
         "entry": "fr:chatain:adjective",
         "repo": "COSYdictionary",
@@ -1134,7 +1040,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "l'interdiction ___",
+        "text": "la centrifugeuse ___",
         "transcription": "/kɔ̃.plɛ/",
         "definition": "Qui ne manque de rien."
       },
@@ -1157,7 +1063,7 @@
         }
       ],
       "answer": "complète",
-      "explain": "« l'interdiction » is feminine singular, so « complet » becomes « complète ».",
+      "explain": "« la centrifugeuse » is feminine singular, so « complet » becomes « complète ».",
       "source": {
         "entry": "fr:complet:adjective",
         "repo": "COSYdictionary",
@@ -1228,7 +1134,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "l'ombre ___",
+        "text": "l'île ___",
         "transcription": "/kɔ̃tɑ̃pɔʁɛ̃/",
         "definition": "Qui est de notre temps."
       },
@@ -1251,7 +1157,7 @@
         }
       ],
       "answer": "contemporaine",
-      "explain": "« l'ombre » is feminine singular, so « contemporain » becomes « contemporaine ».",
+      "explain": "« l'île » is feminine singular, so « contemporain » becomes « contemporaine ».",
       "source": {
         "entry": "fr:contemporain:adjective",
         "repo": "COSYdictionary",
@@ -1322,7 +1228,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la confiance ___",
+        "text": "la liberté ___",
         "transcription": "/kɥi/",
         "definition": "Qui a été préparé par la chaleur."
       },
@@ -1345,7 +1251,7 @@
         }
       ],
       "answer": "cuite",
-      "explain": "« la confiance » is feminine singular, so « cuit » becomes « cuite ».",
+      "explain": "« la liberté » is feminine singular, so « cuit » becomes « cuite ».",
       "source": {
         "entry": "fr:cuit:adjective",
         "repo": "COSYdictionary",
@@ -1416,7 +1322,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la feuille ___",
+        "text": "la goutte ___",
         "transcription": "/kyltive/",
         "definition": "Qui sait beaucoup de choses."
       },
@@ -1439,7 +1345,7 @@
         }
       ],
       "answer": "cultivée",
-      "explain": "« la feuille » is feminine singular, so « cultivé » becomes « cultivée ».",
+      "explain": "« la goutte » is feminine singular, so « cultivé » becomes « cultivée ».",
       "source": {
         "entry": "fr:cultive:adjective",
         "repo": "COSYdictionary",
@@ -1510,7 +1416,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la bague ___",
+        "text": "la prune ___",
         "transcription": "/dɛʁ.nje/",
         "definition": "Qui vient après tous les autres."
       },
@@ -1533,7 +1439,7 @@
         }
       ],
       "answer": "dernière",
-      "explain": "« la bague » is feminine singular, so « dernier » becomes « dernière ».",
+      "explain": "« la prune » is feminine singular, so « dernier » becomes « dernière ».",
       "source": {
         "entry": "fr:dernier:adjective",
         "repo": "COSYdictionary",
@@ -1604,7 +1510,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la marmite ___",
+        "text": "la pelle ___",
         "transcription": "/di.vɛʁ/",
         "definition": "Qui est de plusieurs sortes."
       },
@@ -1623,7 +1529,7 @@
         }
       ],
       "answer": "diverse",
-      "explain": "« la marmite » is feminine singular, so « divers » becomes « diverse ».",
+      "explain": "« la pelle » is feminine singular, so « divers » becomes « diverse ».",
       "source": {
         "entry": "fr:divers:adjective",
         "repo": "COSYdictionary",
@@ -1690,7 +1596,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la vitamine ___",
+        "text": "la radiation ___",
         "transcription": "/e.ɡal/",
         "definition": "Qui a la même valeur."
       },
@@ -1713,7 +1619,7 @@
         }
       ],
       "answer": "égale",
-      "explain": "« la vitamine » is feminine singular, so « égal » becomes « égale ».",
+      "explain": "« la radiation » is feminine singular, so « égal » becomes « égale ».",
       "source": {
         "entry": "fr:egal:adjective",
         "repo": "COSYdictionary",
@@ -1784,7 +1690,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "l'éponge ___",
+        "text": "la rédaction ___",
         "emoji": "✨",
         "transcription": "/e.le.ɡɑ̃/",
         "definition": "Qui a du goût dans ses vêtements."
@@ -1808,7 +1714,7 @@
         }
       ],
       "answer": "élégante",
-      "explain": "« l'éponge » is feminine singular, so « élégant » becomes « élégante ».",
+      "explain": "« la rédaction » is feminine singular, so « élégant » becomes « élégante ».",
       "source": {
         "entry": "fr:elegant:adjective",
         "repo": "COSYdictionary",
@@ -1880,7 +1786,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la base ___",
+        "text": "la perte ___",
         "transcription": "/e.pɛ/",
         "definition": "Qui a une grande largeur."
       },
@@ -1899,7 +1805,7 @@
         }
       ],
       "answer": "épaisse",
-      "explain": "« la base » is feminine singular, so « épais » becomes « épaisse ».",
+      "explain": "« la perte » is feminine singular, so « épais » becomes « épaisse ».",
       "source": {
         "entry": "fr:epais:adjective",
         "repo": "COSYdictionary",
@@ -1966,7 +1872,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la carotte ___",
+        "text": "la foule ___",
         "transcription": "/e.tʁɑ̃.ʒe/",
         "definition": "Qui vient d’un autre pays."
       },
@@ -1989,7 +1895,7 @@
         }
       ],
       "answer": "étrangère",
-      "explain": "« la carotte » is feminine singular, so « étranger » becomes « étrangère ».",
+      "explain": "« la foule » is feminine singular, so « étranger » becomes « étrangère ».",
       "source": {
         "entry": "fr:etranger:adjective",
         "repo": "COSYdictionary",
@@ -2060,7 +1966,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la paupière ___",
+        "text": "la loi ___",
         "transcription": "/ɛks.pɛʁ/",
         "definition": "Qui connaît très bien son sujet."
       },
@@ -2083,7 +1989,7 @@
         }
       ],
       "answer": "experte",
-      "explain": "« la paupière » is feminine singular, so « expert » becomes « experte ».",
+      "explain": "« la loi » is feminine singular, so « expert » becomes « experte ».",
       "source": {
         "entry": "fr:expert:adjective",
         "repo": "COSYdictionary",
@@ -2154,7 +2060,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la police ___",
+        "text": "la friteuse ___",
         "transcription": "/fatigɑ̃/",
         "definition": "Qui fatigue."
       },
@@ -2177,7 +2083,7 @@
         }
       ],
       "answer": "fatigante",
-      "explain": "« la police » is feminine singular, so « fatigant » becomes « fatigante ».",
+      "explain": "« la friteuse » is feminine singular, so « fatigant » becomes « fatigante ».",
       "source": {
         "entry": "fr:fatigant:adjective",
         "repo": "COSYdictionary",
@@ -2248,7 +2154,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la convocation ___",
+        "text": "la peur ___",
         "emoji": "❌",
         "transcription": "/fo/",
         "definition": "Qui n'est pas conforme à la vérité."
@@ -2268,7 +2174,7 @@
         }
       ],
       "answer": "fausse",
-      "explain": "« la convocation » is feminine singular, so « faux » becomes « fausse ».",
+      "explain": "« la peur » is feminine singular, so « faux » becomes « fausse ».",
       "source": {
         "entry": "fr:faux:adjective",
         "repo": "COSYdictionary",
@@ -2336,7 +2242,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la déclaration ___",
+        "text": "la pub ___",
         "transcription": "/fe.mi.nɛ̃/",
         "definition": "Qui concerne les femmes."
       },
@@ -2359,7 +2265,7 @@
         }
       ],
       "answer": "féminine",
-      "explain": "« la déclaration » is feminine singular, so « féminin » becomes « féminine ».",
+      "explain": "« la pub » is feminine singular, so « féminin » becomes « féminine ».",
       "source": {
         "entry": "fr:feminin:adjective",
         "repo": "COSYdictionary",
@@ -2430,7 +2336,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la tristesse ___",
+        "text": "la bâche ___",
         "transcription": "/feʁje/",
         "definition": "Qui est un jour sans travail."
       },
@@ -2453,7 +2359,7 @@
         }
       ],
       "answer": "fériée",
-      "explain": "« la tristesse » is feminine singular, so « férié » becomes « fériée ».",
+      "explain": "« la bâche » is feminine singular, so « férié » becomes « fériée ».",
       "source": {
         "entry": "fr:ferie:adjective",
         "repo": "COSYdictionary",
@@ -2524,7 +2430,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "l'aiguille ___",
+        "text": "l'extension ___",
         "transcription": "/fyme/",
         "definition": "Qui a été exposé à la fumée."
       },
@@ -2547,7 +2453,7 @@
         }
       ],
       "answer": "fumée",
-      "explain": "« l'aiguille » is feminine singular, so « fumé » becomes « fumée ».",
+      "explain": "« l'extension » is feminine singular, so « fumé » becomes « fumée ».",
       "source": {
         "entry": "fr:fume:adjective",
         "repo": "COSYdictionary",
@@ -2618,7 +2524,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "l'aile ___",
+        "text": "la force ___",
         "emoji": "🔮",
         "transcription": "/fy.tyʁ/",
         "definition": "Pas encore produit ; relatif à un moment ultérieur."
@@ -2642,7 +2548,7 @@
         }
       ],
       "answer": "future",
-      "explain": "« l'aile » is feminine singular, so « futur » becomes « future ».",
+      "explain": "« la force » is feminine singular, so « futur » becomes « future ».",
       "source": {
         "entry": "fr:futur:adjective",
         "repo": "COSYdictionary",
@@ -2714,7 +2620,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la brouette ___",
+        "text": "la cheville ___",
         "transcription": "/y.mɛ̃/",
         "definition": "Qui concerne les personnes."
       },
@@ -2737,7 +2643,7 @@
         }
       ],
       "answer": "humaine",
-      "explain": "« la brouette » is feminine singular, so « humain » becomes « humaine ».",
+      "explain": "« la cheville » is feminine singular, so « humain » becomes « humaine ».",
       "source": {
         "entry": "fr:humain:adjective",
         "repo": "COSYdictionary",
@@ -2808,7 +2714,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la recette ___",
+        "text": "la scène ___",
         "transcription": "/ɛ̃kɔny/",
         "definition": "Qui n’est pas connu."
       },
@@ -2831,7 +2737,7 @@
         }
       ],
       "answer": "inconnue",
-      "explain": "« la recette » is feminine singular, so « inconnu » becomes « inconnue ».",
+      "explain": "« la scène » is feminine singular, so « inconnu » becomes « inconnue ».",
       "source": {
         "entry": "fr:inconnu:adjective",
         "repo": "COSYdictionary",
@@ -2902,7 +2808,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la sensation ___",
+        "text": "la notification ___",
         "transcription": "/ɛ̃djɛ̃/",
         "definition": "Qui concerne l’Inde."
       },
@@ -2925,7 +2831,7 @@
         }
       ],
       "answer": "indienne",
-      "explain": "« la sensation » is feminine singular, so « indien » becomes « indienne ».",
+      "explain": "« la notification » is feminine singular, so « indien » becomes « indienne ».",
       "source": {
         "entry": "fr:indien:adjective",
         "repo": "COSYdictionary",
@@ -2996,7 +2902,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la partie ___",
+        "text": "la côte ___",
         "transcription": "/ɛ̃dystʁijɛl/",
         "definition": "Qui concerne l’industrie."
       },
@@ -3019,7 +2925,7 @@
         }
       ],
       "answer": "industrielle",
-      "explain": "« la partie » is feminine singular, so « industriel » becomes « industrielle ».",
+      "explain": "« la côte » is feminine singular, so « industriel » becomes « industrielle ».",
       "source": {
         "entry": "fr:industriel:adjective",
         "repo": "COSYdictionary",
@@ -3090,7 +2996,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la cascade ___",
+        "text": "la tâche ___",
         "transcription": "/inɔsɑ̃/",
         "definition": "Qui n’a pas fait de mal."
       },
@@ -3113,7 +3019,7 @@
         }
       ],
       "answer": "innocente",
-      "explain": "« la cascade » is feminine singular, so « innocent » becomes « innocente ».",
+      "explain": "« la tâche » is feminine singular, so « innocent » becomes « innocente ».",
       "source": {
         "entry": "fr:innocent:adjective",
         "repo": "COSYdictionary",
@@ -3184,7 +3090,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la victime ___",
+        "text": "la vitrine ___",
         "emoji": "💡",
         "transcription": "/ɛ̃.te.ʁɛ.sɑ̃/",
         "definition": "Qui éveille l'intérêt et la curiosité."
@@ -3208,7 +3114,7 @@
         }
       ],
       "answer": "intéressante",
-      "explain": "« la victime » is feminine singular, so « intéressant » becomes « intéressante ».",
+      "explain": "« la vitrine » is feminine singular, so « intéressant » becomes « intéressante ».",
       "source": {
         "entry": "fr:interessant:adjective",
         "repo": "COSYdictionary",
@@ -3272,92 +3178,6 @@
     },
     {
       "schema": "cosy.practice.item/1",
-      "id": "fr:japonais:adjective#agreement:fs",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.agreement",
-      "format": "choice",
-      "prompt": "Choose the form that agrees.",
-      "stimulus": {
-        "text": "la population ___",
-        "transcription": "/ʒapɔnɛ/",
-        "definition": "Qui concerne le Japon."
-      },
-      "options": [
-        {
-          "value": "japonais",
-          "label": "japonais"
-        },
-        {
-          "value": "japonaise",
-          "label": "japonaise"
-        },
-        {
-          "value": "japonaises",
-          "label": "japonaises"
-        }
-      ],
-      "answer": "japonaise",
-      "explain": "« la population » is feminine singular, so « japonais » becomes « japonaise ».",
-      "source": {
-        "entry": "fr:japonais:adjective",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/descriptors.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=japonais"
-      },
-      "tags": [
-        "Géographie",
-        "Nationalités et langues"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
-      "id": "fr:japonais:adjective#agreement:ms",
-      "owner": "COSYdictionary",
-      "lang": "fr",
-      "level": "A2",
-      "facet": "word.agreement",
-      "format": "choice",
-      "prompt": "Choose the form that agrees.",
-      "stimulus": {
-        "text": "l'accord ___",
-        "transcription": "/ʒapɔnɛ/",
-        "definition": "Qui concerne le Japon."
-      },
-      "options": [
-        {
-          "value": "japonais",
-          "label": "japonais"
-        },
-        {
-          "value": "japonaise",
-          "label": "japonaise"
-        },
-        {
-          "value": "japonaises",
-          "label": "japonaises"
-        }
-      ],
-      "answer": "japonais",
-      "explain": "« l'accord » is masculine singular, so « japonais » stays « japonais ».",
-      "source": {
-        "entry": "fr:japonais:adjective",
-        "repo": "COSYdictionary",
-        "path": "vocabulary/fr/a2/descriptors.json"
-      },
-      "links": {
-        "entry": "vocabulary/fr/index.html?word=japonais"
-      },
-      "tags": [
-        "Géographie",
-        "Nationalités et langues"
-      ]
-    },
-    {
-      "schema": "cosy.practice.item/1",
       "id": "fr:latin:adjective#agreement:fs",
       "owner": "COSYdictionary",
       "lang": "fr",
@@ -3366,7 +3186,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "l'élection ___",
+        "text": "la toux ___",
         "transcription": "/latɛ̃/",
         "definition": "Qui concerne la langue latine."
       },
@@ -3389,7 +3209,7 @@
         }
       ],
       "answer": "latine",
-      "explain": "« l'élection » is feminine singular, so « latin » becomes « latine ».",
+      "explain": "« la toux » is feminine singular, so « latin » becomes « latine ».",
       "source": {
         "entry": "fr:latin:adjective",
         "repo": "COSYdictionary",
@@ -3460,7 +3280,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la balance ___",
+        "text": "la peinture ___",
         "transcription": "/maʁɔkɛ̃/",
         "definition": "Qui concerne le Maroc."
       },
@@ -3483,7 +3303,7 @@
         }
       ],
       "answer": "marocaine",
-      "explain": "« la balance » is feminine singular, so « marocain » becomes « marocaine ».",
+      "explain": "« la peinture » is feminine singular, so « marocain » becomes « marocaine ».",
       "source": {
         "entry": "fr:marocain:adjective",
         "repo": "COSYdictionary",
@@ -3554,7 +3374,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la bouteille ___",
+        "text": "la liberté ___",
         "emoji": "😄",
         "transcription": "/maʁɑ̃/",
         "definition": "Qui fait rire."
@@ -3578,7 +3398,7 @@
         }
       ],
       "answer": "marrante",
-      "explain": "« la bouteille » is feminine singular, so « marrant » becomes « marrante ».",
+      "explain": "« la liberté » is feminine singular, so « marrant » becomes « marrante ».",
       "source": {
         "entry": "fr:marrant:adjective",
         "repo": "COSYdictionary",
@@ -3650,7 +3470,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la réaction ___",
+        "text": "la face ___",
         "transcription": "/mas.ky.lɛ̃/",
         "definition": "Qui concerne les hommes."
       },
@@ -3673,7 +3493,7 @@
         }
       ],
       "answer": "masculine",
-      "explain": "« la réaction » is feminine singular, so « masculin » becomes « masculine ».",
+      "explain": "« la face » is feminine singular, so « masculin » becomes « masculine ».",
       "source": {
         "entry": "fr:masculin:adjective",
         "repo": "COSYdictionary",
@@ -3744,7 +3564,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la vaisselle ___",
+        "text": "la toux ___",
         "transcription": "/matɛʁnɛl/",
         "definition": "Qui concerne la mère."
       },
@@ -3767,7 +3587,7 @@
         }
       ],
       "answer": "maternelle",
-      "explain": "« la vaisselle » is feminine singular, so « maternel » becomes « maternelle ».",
+      "explain": "« la toux » is feminine singular, so « maternel » becomes « maternelle ».",
       "source": {
         "entry": "fr:maternel:adjective",
         "repo": "COSYdictionary",
@@ -3838,7 +3658,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la pelle ___",
+        "text": "la construction ___",
         "transcription": "/medjeval/",
         "definition": "Qui vient du temps des châteaux."
       },
@@ -3861,7 +3681,7 @@
         }
       ],
       "answer": "médiévale",
-      "explain": "« la pelle » is feminine singular, so « médiéval » becomes « médiévale ».",
+      "explain": "« la construction » is feminine singular, so « médiéval » becomes « médiévale ».",
       "source": {
         "entry": "fr:medieval:adjective",
         "repo": "COSYdictionary",
@@ -3932,7 +3752,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la mairie ___",
+        "text": "la fraction ___",
         "emoji": "🌟",
         "transcription": "/mɛ.jœʁ/",
         "definition": "Plus bon qu'un autre."
@@ -3956,7 +3776,7 @@
         }
       ],
       "answer": "meilleure",
-      "explain": "« la mairie » is feminine singular, so « meilleur » becomes « meilleure ».",
+      "explain": "« la fraction » is feminine singular, so « meilleur » becomes « meilleure ».",
       "source": {
         "entry": "fr:meilleur:adjective",
         "repo": "COSYdictionary",
@@ -4028,7 +3848,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la joie ___",
+        "text": "la notification ___",
         "transcription": "/mɑ̃syɛl/",
         "definition": "Qui arrive chaque mois."
       },
@@ -4051,7 +3871,7 @@
         }
       ],
       "answer": "mensuelle",
-      "explain": "« la joie » is feminine singular, so « mensuel » becomes « mensuelle ».",
+      "explain": "« la notification » is feminine singular, so « mensuel » becomes « mensuelle ».",
       "source": {
         "entry": "fr:mensuel:adjective",
         "repo": "COSYdictionary",
@@ -4122,7 +3942,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la pollution ___",
+        "text": "la république ___",
         "emoji": "🥰",
         "transcription": "/miɲɔ̃/",
         "definition": "Qui est joli et agréable."
@@ -4146,7 +3966,7 @@
         }
       ],
       "answer": "mignonne",
-      "explain": "« la pollution » is feminine singular, so « mignon » becomes « mignonne ».",
+      "explain": "« la république » is feminine singular, so « mignon » becomes « mignonne ».",
       "source": {
         "entry": "fr:mignon:adjective",
         "repo": "COSYdictionary",
@@ -4218,7 +4038,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "l'organisation ___",
+        "text": "l'aiguille ___",
         "transcription": "/mineʁal/",
         "definition": "Qui vient des pierres."
       },
@@ -4241,7 +4061,7 @@
         }
       ],
       "answer": "minérale",
-      "explain": "« l'organisation » is feminine singular, so « minéral » becomes « minérale ».",
+      "explain": "« l'aiguille » is feminine singular, so « minéral » becomes « minérale ».",
       "source": {
         "entry": "fr:mineral:adjective",
         "repo": "COSYdictionary",
@@ -4312,7 +4132,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la fréquence ___",
+        "text": "la position ___",
         "transcription": "/mɔnymɑ̃tal/",
         "definition": "Qui est très grand."
       },
@@ -4335,7 +4155,7 @@
         }
       ],
       "answer": "monumentale",
-      "explain": "« la fréquence » is feminine singular, so « monumental » becomes « monumentale ».",
+      "explain": "« la position » is feminine singular, so « monumental » becomes « monumentale ».",
       "source": {
         "entry": "fr:monumental:adjective",
         "repo": "COSYdictionary",
@@ -4406,7 +4226,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la raquette ___",
+        "text": "la mémoire ___",
         "transcription": "/myʁal/",
         "definition": "Qui est fixé sur un mur."
       },
@@ -4429,7 +4249,7 @@
         }
       ],
       "answer": "murale",
-      "explain": "« la raquette » is feminine singular, so « mural » becomes « murale ».",
+      "explain": "« la mémoire » is feminine singular, so « mural » becomes « murale ».",
       "source": {
         "entry": "fr:mural:adjective",
         "repo": "COSYdictionary",
@@ -4500,7 +4320,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la moitié ___",
+        "text": "la lumière ___",
         "transcription": "/myzylmɑ̃/",
         "definition": "Qui suit les règles d’une religion."
       },
@@ -4523,7 +4343,7 @@
         }
       ],
       "answer": "musulmane",
-      "explain": "« la moitié » is feminine singular, so « musulman » becomes « musulmane ».",
+      "explain": "« la lumière » is feminine singular, so « musulman » becomes « musulmane ».",
       "source": {
         "entry": "fr:musulman:adjective",
         "repo": "COSYdictionary",
@@ -4594,7 +4414,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la victime ___",
+        "text": "la police ___",
         "transcription": "/nɔ̃.bʁø/",
         "definition": "Qui est en grand nombre."
       },
@@ -4613,7 +4433,7 @@
         }
       ],
       "answer": "nombreuse",
-      "explain": "« la victime » is feminine singular, so « nombreux » becomes « nombreuse ».",
+      "explain": "« la police » is feminine singular, so « nombreux » becomes « nombreuse ».",
       "source": {
         "entry": "fr:nombreux:adjective",
         "repo": "COSYdictionary",
@@ -4680,7 +4500,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la menace ___",
+        "text": "la faune ___",
         "transcription": "/nyl/",
         "definition": "Qui n’a aucune valeur."
       },
@@ -4703,7 +4523,7 @@
         }
       ],
       "answer": "nulle",
-      "explain": "« la menace » is feminine singular, so « nul » becomes « nulle ».",
+      "explain": "« la faune » is feminine singular, so « nul » becomes « nulle ».",
       "source": {
         "entry": "fr:nul:adjective",
         "repo": "COSYdictionary",
@@ -4774,7 +4594,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la faune ___",
+        "text": "la pastèque ___",
         "transcription": "/paʁizjɛ̃/",
         "definition": "Qui concerne Paris."
       },
@@ -4797,7 +4617,7 @@
         }
       ],
       "answer": "parisienne",
-      "explain": "« la faune » is feminine singular, so « parisien » becomes « parisienne ».",
+      "explain": "« la pastèque » is feminine singular, so « parisien » becomes « parisienne ».",
       "source": {
         "entry": "fr:parisien:adjective",
         "repo": "COSYdictionary",
@@ -4868,7 +4688,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la formule ___",
+        "text": "la face ___",
         "transcription": "/pɛʁdy/",
         "definition": "Qui ne sait pas où il est."
       },
@@ -4891,7 +4711,7 @@
         }
       ],
       "answer": "perdue",
-      "explain": "« la formule » is feminine singular, so « perdu » becomes « perdue ».",
+      "explain": "« la face » is feminine singular, so « perdu » becomes « perdue ».",
       "source": {
         "entry": "fr:perdu:adjective",
         "repo": "COSYdictionary",
@@ -4962,7 +4782,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la construction ___",
+        "text": "l'énergie ___",
         "transcription": "/pjetɔ̃/",
         "definition": "Qui concerne les personnes qui marchent."
       },
@@ -4985,7 +4805,7 @@
         }
       ],
       "answer": "piétonne",
-      "explain": "« la construction » is feminine singular, so « piéton » becomes « piétonne ».",
+      "explain": "« l'énergie » is feminine singular, so « piéton » becomes « piétonne ».",
       "source": {
         "entry": "fr:pieton:adjective",
         "repo": "COSYdictionary",
@@ -5056,7 +4876,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la tour ___",
+        "text": "la piscine ___",
         "transcription": "/pɔlyɑ̃/",
         "definition": "Qui n’est pas bon pour la nature."
       },
@@ -5079,7 +4899,7 @@
         }
       ],
       "answer": "polluante",
-      "explain": "« la tour » is feminine singular, so « polluant » becomes « polluante ».",
+      "explain": "« la piscine » is feminine singular, so « polluant » becomes « polluante ».",
       "source": {
         "entry": "fr:polluant:adjective",
         "repo": "COSYdictionary",
@@ -5150,7 +4970,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la peinture ___",
+        "text": "la publicité ___",
         "emoji": "💎",
         "transcription": "/pʁesjø/",
         "definition": "Qui est très important."
@@ -5170,7 +4990,7 @@
         }
       ],
       "answer": "précieuse",
-      "explain": "« la peinture » is feminine singular, so « précieux » becomes « précieuse ».",
+      "explain": "« la publicité » is feminine singular, so « précieux » becomes « précieuse ».",
       "source": {
         "entry": "fr:precieux:adjective",
         "repo": "COSYdictionary",
@@ -5238,7 +5058,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la couette ___",
+        "text": "la guitare ___",
         "transcription": "/pʁesi/",
         "definition": "Qui est clair et exact."
       },
@@ -5257,7 +5077,7 @@
         }
       ],
       "answer": "précise",
-      "explain": "« la couette » is feminine singular, so « précis » becomes « précise ».",
+      "explain": "« la guitare » is feminine singular, so « précis » becomes « précise ».",
       "source": {
         "entry": "fr:precis:adjective",
         "repo": "COSYdictionary",
@@ -5324,7 +5144,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la serpillière ___",
+        "text": "la prolongation ___",
         "transcription": "/pʁezɑ̃/",
         "definition": "Qui est là."
       },
@@ -5347,7 +5167,7 @@
         }
       ],
       "answer": "présente",
-      "explain": "« la serpillière » is feminine singular, so « présent » becomes « présente ».",
+      "explain": "« la prolongation » is feminine singular, so « présent » becomes « présente ».",
       "source": {
         "entry": "fr:present:adjective",
         "repo": "COSYdictionary",
@@ -5418,7 +5238,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la foule ___",
+        "text": "la rédaction ___",
         "transcription": "/pʁɔ.ʃɛ̃/",
         "definition": "Qui vient juste après."
       },
@@ -5441,7 +5261,7 @@
         }
       ],
       "answer": "prochaine",
-      "explain": "« la foule » is feminine singular, so « prochain » becomes « prochaine ».",
+      "explain": "« la rédaction » is feminine singular, so « prochain » becomes « prochaine ».",
       "source": {
         "entry": "fr:prochain:adjective",
         "repo": "COSYdictionary",
@@ -5512,7 +5332,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la mâchoire ___",
+        "text": "la tristesse ___",
         "emoji": "🏛️",
         "transcription": "/py.blik/",
         "definition": "Qui est accessible à tous."
@@ -5536,7 +5356,7 @@
         }
       ],
       "answer": "publique",
-      "explain": "« la mâchoire » is feminine singular, so « public » becomes « publique ».",
+      "explain": "« la tristesse » is feminine singular, so « public » becomes « publique ».",
       "source": {
         "entry": "fr:public:adjective",
         "repo": "COSYdictionary",
@@ -5608,7 +5428,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la blessure ___",
+        "text": "la piscine ___",
         "transcription": "/pɥi.sɑ̃/",
         "definition": "Qui a beaucoup de force."
       },
@@ -5631,7 +5451,7 @@
         }
       ],
       "answer": "puissante",
-      "explain": "« la blessure » is feminine singular, so « puissant » becomes « puissante ».",
+      "explain": "« la piscine » is feminine singular, so « puissant » becomes « puissante ».",
       "source": {
         "entry": "fr:puissant:adjective",
         "repo": "COSYdictionary",
@@ -5702,7 +5522,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la société ___",
+        "text": "la compagnie ___",
         "transcription": "/kebekwa/",
         "definition": "Qui concerne le Québec."
       },
@@ -5721,7 +5541,7 @@
         }
       ],
       "answer": "québécoise",
-      "explain": "« la société » is feminine singular, so « québécois » becomes « québécoise ».",
+      "explain": "« la compagnie » is feminine singular, so « québécois » becomes « québécoise ».",
       "source": {
         "entry": "fr:quebecois:adjective",
         "repo": "COSYdictionary",
@@ -5788,7 +5608,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "l'installations ___",
+        "text": "la bru ___",
         "transcription": "/ʁɔmɛ̃/",
         "definition": "Qui concerne Rome."
       },
@@ -5811,7 +5631,7 @@
         }
       ],
       "answer": "romaine",
-      "explain": "« l'installations » is feminine singular, so « romain » becomes « romaine ».",
+      "explain": "« la bru » is feminine singular, so « romain » becomes « romaine ».",
       "source": {
         "entry": "fr:romain:adjective",
         "repo": "COSYdictionary",
@@ -5882,7 +5702,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la paupière ___",
+        "text": "la molécule ___",
         "transcription": "/ʁu/",
         "definition": "Qui a une couleur entre le jaune et le rouge."
       },
@@ -5901,7 +5721,7 @@
         }
       ],
       "answer": "rousse",
-      "explain": "« la paupière » is feminine singular, so « roux » becomes « rousse ».",
+      "explain": "« la molécule » is feminine singular, so « roux » becomes « rousse ».",
       "source": {
         "entry": "fr:roux:adjective",
         "repo": "COSYdictionary",
@@ -5968,7 +5788,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la prise ___",
+        "text": "la pastèque ___",
         "emoji": "👑",
         "transcription": "/ʁwajal/",
         "definition": "Qui concerne le roi."
@@ -5992,7 +5812,7 @@
         }
       ],
       "answer": "royale",
-      "explain": "« la prise » is feminine singular, so « royal » becomes « royale ».",
+      "explain": "« la pastèque » is feminine singular, so « royal » becomes « royale ».",
       "source": {
         "entry": "fr:royal:adjective",
         "repo": "COSYdictionary",
@@ -6064,7 +5884,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la cuisson ___",
+        "text": "la quittance ___",
         "transcription": "/sɛzonje/",
         "definition": "Qui dépend de la saison."
       },
@@ -6087,7 +5907,7 @@
         }
       ],
       "answer": "saisonnière",
-      "explain": "« la cuisson » is feminine singular, so « saisonnier » becomes « saisonnière ».",
+      "explain": "« la quittance » is feminine singular, so « saisonnier » becomes « saisonnière ».",
       "source": {
         "entry": "fr:saisonnier:adjective",
         "repo": "COSYdictionary",
@@ -6158,7 +5978,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la carafe ___",
+        "text": "la difficulté ___",
         "transcription": "/sɔ.sjal/",
         "definition": "Qui concerne la société."
       },
@@ -6181,7 +6001,7 @@
         }
       ],
       "answer": "sociale",
-      "explain": "« la carafe » is feminine singular, so « social » becomes « sociale ».",
+      "explain": "« la difficulté » is feminine singular, so « social » becomes « sociale ».",
       "source": {
         "entry": "fr:social:adjective",
         "repo": "COSYdictionary",
@@ -6252,7 +6072,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la fièvre ___",
+        "text": "l'installations ___",
         "transcription": "/su.dɛ̃/",
         "definition": "Qui arrive vite et sans prévenir."
       },
@@ -6275,7 +6095,7 @@
         }
       ],
       "answer": "soudaine",
-      "explain": "« la fièvre » is feminine singular, so « soudain » becomes « soudaine ».",
+      "explain": "« l'installations » is feminine singular, so « soudain » becomes « soudaine ».",
       "source": {
         "entry": "fr:soudain:adjective",
         "repo": "COSYdictionary",
@@ -6346,7 +6166,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la densité ___",
+        "text": "la vidéo ___",
         "emoji": "😊",
         "transcription": "/suʁjɑ̃/",
         "definition": "Qui sourit."
@@ -6370,7 +6190,7 @@
         }
       ],
       "answer": "souriante",
-      "explain": "« la densité » is feminine singular, so « souriant » becomes « souriante ».",
+      "explain": "« la vidéo » is feminine singular, so « souriant » becomes « souriante ».",
       "source": {
         "entry": "fr:souriant:adjective",
         "repo": "COSYdictionary",
@@ -6442,7 +6262,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la profession ___",
+        "text": "la chaleur ___",
         "transcription": "/sɥivɑ̃/",
         "definition": "Qui vient après."
       },
@@ -6465,7 +6285,7 @@
         }
       ],
       "answer": "suivante",
-      "explain": "« la profession » is feminine singular, so « suivant » becomes « suivante ».",
+      "explain": "« la chaleur » is feminine singular, so « suivant » becomes « suivante ».",
       "source": {
         "entry": "fr:suivant:adjective",
         "repo": "COSYdictionary",
@@ -6536,7 +6356,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la vaisselle ___",
+        "text": "la période ___",
         "emoji": "😱",
         "transcription": "/tɛʁifjɑ̃/",
         "definition": "Qui fait très peur."
@@ -6560,7 +6380,7 @@
         }
       ],
       "answer": "terrifiante",
-      "explain": "« la vaisselle » is feminine singular, so « terrifiant » becomes « terrifiante ».",
+      "explain": "« la période » is feminine singular, so « terrifiant » becomes « terrifiante ».",
       "source": {
         "entry": "fr:terrifiant:adjective",
         "repo": "COSYdictionary",
@@ -6632,7 +6452,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la décennie ___",
+        "text": "la sauteuse ___",
         "transcription": "/tɔ.tal/",
         "definition": "Qui est complet."
       },
@@ -6655,7 +6475,7 @@
         }
       ],
       "answer": "totale",
-      "explain": "« la décennie » is feminine singular, so « total » becomes « totale ».",
+      "explain": "« la sauteuse » is feminine singular, so « total » becomes « totale ».",
       "source": {
         "entry": "fr:total:adjective",
         "repo": "COSYdictionary",
@@ -6726,7 +6546,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la moppe ___",
+        "text": "la force ___",
         "transcription": "/vɛ̃/",
         "definition": "Qui n’a pas de résultat."
       },
@@ -6749,7 +6569,7 @@
         }
       ],
       "answer": "vaine",
-      "explain": "« la moppe » is feminine singular, so « vain » becomes « vaine ».",
+      "explain": "« la force » is feminine singular, so « vain » becomes « vaine ».",
       "source": {
         "entry": "fr:vain:adjective",
         "repo": "COSYdictionary",
@@ -6820,7 +6640,7 @@
       "format": "choice",
       "prompt": "Choose the form that agrees.",
       "stimulus": {
-        "text": "la base ___",
+        "text": "la poitrine ___",
         "transcription": "/vjɔ.lɑ̃/",
         "definition": "Qui fait mal ou agit avec force."
       },
@@ -6843,7 +6663,7 @@
         }
       ],
       "answer": "violente",
-      "explain": "« la base » is feminine singular, so « violent » becomes « violente ».",
+      "explain": "« la poitrine » is feminine singular, so « violent » becomes « violente ».",
       "source": {
         "entry": "fr:violent:adjective",
         "repo": "COSYdictionary",

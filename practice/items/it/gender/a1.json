@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.gender",
   "level": "A1",
-  "count": 681,
+  "count": 682,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4732,6 +4732,52 @@
       "tags": [
         "health",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:capitale:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "capitale",
+        "emoji": "🏛️",
+        "transcription": "/ka.piˈtaː.le/",
+        "definition": "Città sede del governo centrale e delle istituzioni.",
+        "example": "Roma è la storica capitale dell'Italia."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« capitale » is feminine (la capitale). Example: Roma è la storica capitale dell'Italia.",
+      "source": {
+        "entry": "it:capitale:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=capitale",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/it/genre/"
+      },
+      "tags": [
+        "travel",
+        "vehicles_transportation"
       ]
     },
     {

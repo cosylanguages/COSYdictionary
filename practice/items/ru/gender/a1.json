@@ -4,7 +4,7 @@
   "lang": "ru",
   "facet": "word.gender",
   "level": "A1",
-  "count": 523,
+  "count": 524,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -18611,6 +18611,51 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "ru:stolitsa:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "ru",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "столица",
+        "emoji": "🏛️",
+        "definition": "Главный город государства, где находится правительство.",
+        "example": "Москва — это огромная и очень красивая столица России."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« столица » is feminine. Example: Москва — это огромная и очень красивая столица России.",
+      "source": {
+        "entry": "ru:stolitsa:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/ru/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/ru/index.html?word=%D1%81%D1%82%D0%BE%D0%BB%D0%B8%D1%86%D0%B0",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/ru/genre/"
+      },
+      "tags": [
+        "navigation",
+        "cardinal_directions"
       ]
     },
     {

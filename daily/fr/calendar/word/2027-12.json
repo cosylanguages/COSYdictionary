@@ -16,13 +16,16 @@
         "emoji": "🧱"
       },
       "A2": {
-        "id": "fr:enceinte:adjective",
-        "word": "enceinte",
+        "id": "fr:bonde:adjective",
+        "word": "bondé",
         "pos": "adjective",
-        "definition": "Se dit d'une femme qui attend un bébé.",
-        "example": "Sa sœur est enceinte de cinq mois.",
-        "transcription": "/ɑ̃.sɛ̃t/",
-        "emoji": "🤰"
+        "definition": "Rempli d'une grande foule de personnes.",
+        "example": "Le métro était bondé ce matin à huit heures.",
+        "transcription": "/bɔ̃.de/",
+        "emoji": "👥",
+        "antonyms": [
+          "vide"
+        ]
       },
       "B1": {
         "id": "fr:literie:noun",
@@ -79,15 +82,15 @@
         "emoji": "🐒"
       },
       "A2": {
-        "id": "fr:bonde:adjective",
-        "word": "bondé",
+        "id": "fr:ensoleille:adjective",
+        "word": "ensoleillé",
         "pos": "adjective",
-        "definition": "Rempli d'une grande foule de personnes.",
-        "example": "Le métro était bondé ce matin à huit heures.",
-        "transcription": "/bɔ̃.de/",
-        "emoji": "👥",
+        "definition": "Où le soleil brille.",
+        "example": "Le temps est très ensoleillé ce matin.",
+        "transcription": "/ɑ̃.sɔ.lɛ.je/",
+        "emoji": "☀️",
         "antonyms": [
-          "vide"
+          "nuageux"
         ]
       },
       "B1": {
@@ -146,16 +149,13 @@
         "emoji": "🧥"
       },
       "A2": {
-        "id": "fr:ensoleille:adjective",
-        "word": "ensoleillé",
+        "id": "fr:jaloux:adjective",
+        "word": "jaloux",
         "pos": "adjective",
-        "definition": "Où le soleil brille.",
-        "example": "Le temps est très ensoleillé ce matin.",
-        "transcription": "/ɑ̃.sɔ.lɛ.je/",
-        "emoji": "☀️",
-        "antonyms": [
-          "nuageux"
-        ]
+        "definition": "Envieux du succès ou des biens des autres.",
+        "example": "Le petit garçon est jaloux de son frère.",
+        "transcription": "/ʒa.lu/",
+        "emoji": "😒"
       },
       "B1": {
         "id": "fr:unite:noun",
@@ -227,13 +227,15 @@
         "emoji": "🏠"
       },
       "A2": {
-        "id": "fr:jaloux:adjective",
-        "word": "jaloux",
-        "pos": "adjective",
-        "definition": "Envieux du succès ou des biens des autres.",
-        "example": "Le petit garçon est jaloux de son frère.",
-        "transcription": "/ʒa.lu/",
-        "emoji": "😒"
+        "id": "fr:pont:noun",
+        "word": "pont",
+        "pos": "noun",
+        "definition": "Ouvrage reliant deux rives au-dessus d'un cours d'eau.",
+        "example": "Le vieux pont traverse la rivière.",
+        "transcription": "/pɔ̃/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🌉"
       },
       "B1": {
         "id": "fr:profil:noun",
@@ -291,15 +293,15 @@
         "emoji": "🗓️"
       },
       "A2": {
-        "id": "fr:pont:noun",
-        "word": "pont",
+        "id": "fr:lac:noun",
+        "word": "lac",
         "pos": "noun",
-        "definition": "Ouvrage reliant deux rives au-dessus d'un cours d'eau.",
-        "example": "Le vieux pont traverse la rivière.",
-        "transcription": "/pɔ̃/",
+        "definition": "Grande étendue d'eau entourée de terre.",
+        "example": "L'eau transparente du lac est paisible.",
+        "transcription": "/lak/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🌉"
+        "emoji": "🏞️"
       },
       "B1": {
         "id": "fr:auteur:noun",
@@ -364,15 +366,13 @@
         "emoji": "✨"
       },
       "A2": {
-        "id": "fr:lac:noun",
-        "word": "lac",
-        "pos": "noun",
-        "definition": "Grande étendue d'eau entourée de terre.",
-        "example": "L'eau transparente du lac est paisible.",
-        "transcription": "/lak/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🏞️"
+        "id": "fr:stressant:adjective",
+        "word": "stressant",
+        "pos": "adjective",
+        "definition": "Qui rend inquiet.",
+        "example": "Son travail est très stressant.",
+        "transcription": "/stʁɛ.sɑ̃/",
+        "emoji": "😫"
       },
       "B1": {
         "id": "fr:eventualite:noun",
@@ -433,13 +433,13 @@
         ]
       },
       "A2": {
-        "id": "fr:stressant:adjective",
-        "word": "stressant",
+        "id": "fr:fiable:adjective",
+        "word": "fiable",
         "pos": "adjective",
-        "definition": "Qui rend inquiet.",
-        "example": "Son travail est très stressant.",
-        "transcription": "/stʁɛ.sɑ̃/",
-        "emoji": "😫"
+        "definition": "Sur qui on peut compter ; de confiance.",
+        "example": "C'est la personne la plus fiable de l'équipe.",
+        "transcription": "/fjabl/",
+        "emoji": "🤝"
       },
       "B1": {
         "id": "fr:varie:adjective",
@@ -498,13 +498,16 @@
         "emoji": "✨"
       },
       "A2": {
-        "id": "fr:fiable:adjective",
-        "word": "fiable",
-        "pos": "adjective",
-        "definition": "Sur qui on peut compter ; de confiance.",
-        "example": "C'est la personne la plus fiable de l'équipe.",
-        "transcription": "/fjabl/",
-        "emoji": "🤝"
+        "id": "fr:peu:adverb",
+        "word": "peu",
+        "pos": "adverb",
+        "definition": "Une faible quantité.",
+        "example": "Il reste peu de temps avant le départ.",
+        "transcription": "/pø/",
+        "emoji": "🤏",
+        "antonyms": [
+          "beaucoup"
+        ]
       },
       "B1": {
         "id": "fr:desaccord:noun",
@@ -566,16 +569,15 @@
         ]
       },
       "A2": {
-        "id": "fr:peu:adverb",
-        "word": "peu",
-        "pos": "adverb",
-        "definition": "Une faible quantité.",
-        "example": "Il reste peu de temps avant le départ.",
-        "transcription": "/pø/",
-        "emoji": "🤏",
-        "antonyms": [
-          "beaucoup"
-        ]
+        "id": "fr:conseil:noun",
+        "word": "conseil",
+        "pos": "noun",
+        "definition": "Avis qu'on donne à quelqu'un sur ce qu'il doit faire.",
+        "example": "Elle m'a donné un bon conseil.",
+        "transcription": "/kɔ̃.sɛj/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "💬"
       },
       "B1": {
         "id": "fr:poteau:noun",
@@ -637,15 +639,15 @@
         "emoji": "🍫"
       },
       "A2": {
-        "id": "fr:conseil:noun",
-        "word": "conseil",
+        "id": "fr:electricien:noun",
+        "word": "électricien",
         "pos": "noun",
-        "definition": "Avis qu'on donne à quelqu'un sur ce qu'il doit faire.",
-        "example": "Elle m'a donné un bon conseil.",
-        "transcription": "/kɔ̃.sɛj/",
-        "article": "le",
+        "definition": "Personne qui répare les installations électriques.",
+        "example": "L'électricien vérifie les câbles et installe de nouvelles prises de courant.",
+        "transcription": "/e.lɛk.tʁi.sjɛ̃/",
+        "article": "l'",
         "gender": "masculine",
-        "emoji": "💬"
+        "emoji": "⚡"
       },
       "B1": {
         "id": "fr:minimum:noun",
@@ -700,15 +702,15 @@
         "emoji": "👞"
       },
       "A2": {
-        "id": "fr:electricien:noun",
-        "word": "électricien",
+        "id": "fr:plante:noun",
+        "word": "plante",
         "pos": "noun",
-        "definition": "Personne qui répare les installations électriques.",
-        "example": "L'électricien vérifie les câbles et installe de nouvelles prises de courant.",
-        "transcription": "/e.lɛk.tʁi.sjɛ̃/",
-        "article": "l'",
-        "gender": "masculine",
-        "emoji": "⚡"
+        "definition": "Être vivant végétal qui pousse en terre.",
+        "example": "J'arrose les vertes plantes du salon.",
+        "transcription": "/plɑ̃t/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🪴"
       },
       "B1": {
         "id": "fr:intelligence:noun",
@@ -764,15 +766,15 @@
         "emoji": "🛣️"
       },
       "A2": {
-        "id": "fr:plante:noun",
-        "word": "plante",
+        "id": "fr:moitie:noun",
+        "word": "moitié",
         "pos": "noun",
-        "definition": "Être vivant végétal qui pousse en terre.",
-        "example": "J'arrose les vertes plantes du salon.",
-        "transcription": "/plɑ̃t/",
+        "definition": "L'une des deux parties égales d'un tout.",
+        "example": "Il a mangé la moitié du gâteau.",
+        "transcription": "/mwa.tje/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🪴"
+        "emoji": "🌓"
       },
       "B1": {
         "id": "fr:pilule:noun",
@@ -832,15 +834,15 @@
         "emoji": "🏢"
       },
       "A2": {
-        "id": "fr:moitie:noun",
-        "word": "moitié",
+        "id": "fr:tonnerre:noun",
+        "word": "tonnerre",
         "pos": "noun",
-        "definition": "L'une des deux parties égales d'un tout.",
-        "example": "Il a mangé la moitié du gâteau.",
-        "transcription": "/mwa.tje/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🌓"
+        "definition": "Bruit fort causé par l'éclair.",
+        "example": "Le bruit du tonnerre a fait peur au chien.",
+        "transcription": "/tɔ.nɛʁ/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🌩️"
       },
       "B1": {
         "id": "fr:antecedent:noun",
@@ -893,18 +895,6 @@
     },
     "2027-12-14": {
       "A1": {
-        "id": "fr:lointain:adjective",
-        "word": "lointain",
-        "pos": "adjective",
-        "definition": "Qui est très loin.",
-        "example": "Il rêve de visiter des pays lointains.",
-        "transcription": "/lwɛ̃.tɛ̃/",
-        "emoji": "🏔️",
-        "antonyms": [
-          "proche"
-        ]
-      },
-      "A2": {
         "id": "fr:capitale:noun",
         "word": "capitale",
         "pos": "noun",
@@ -914,6 +904,17 @@
         "article": "la",
         "gender": "feminine",
         "emoji": "🏛️"
+      },
+      "A2": {
+        "id": "fr:fraise:noun",
+        "word": "fraise",
+        "pos": "noun",
+        "definition": "Petit fruit rouge et très parfumé.",
+        "example": "Les fraises du jardin sont sucrées et délicieuses.",
+        "transcription": "/fʁɛz/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🍓"
       },
       "B1": {
         "id": "fr:anodin:adjective",
@@ -983,15 +984,15 @@
         "emoji": "🛝"
       },
       "A2": {
-        "id": "fr:fraise:noun",
-        "word": "fraise",
+        "id": "fr:pharmacien:noun",
+        "word": "pharmacien",
         "pos": "noun",
-        "definition": "Petit fruit rouge et très parfumé.",
-        "example": "Les fraises du jardin sont sucrées et délicieuses.",
-        "transcription": "/fʁɛz/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🍓"
+        "definition": "Une personne qui vend des médicaments.",
+        "example": "Le pharmacien me donne un médicament.",
+        "transcription": "/faʁ.ma.sjɛ̃/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "💊"
       },
       "B1": {
         "id": "fr:bilan:noun",
@@ -1052,15 +1053,15 @@
         "emoji": "🏖️"
       },
       "A2": {
-        "id": "fr:pharmacien:noun",
-        "word": "pharmacien",
+        "id": "fr:couverts:noun",
+        "word": "couverts",
         "pos": "noun",
-        "definition": "Une personne qui vend des médicaments.",
-        "example": "Le pharmacien me donne un médicament.",
-        "transcription": "/faʁ.ma.sjɛ̃/",
-        "article": "le",
+        "definition": "Couteaux, fourchettes et cuillères de table.",
+        "example": "Mettez les couverts propres sur la table.",
+        "transcription": "/ku.vɛʁ/",
+        "article": "les",
         "gender": "masculine",
-        "emoji": "💊"
+        "emoji": "🍴"
       },
       "B1": {
         "id": "fr:plomberie:noun",
@@ -1126,15 +1127,13 @@
         "emoji": "🏎️"
       },
       "A2": {
-        "id": "fr:couverts:noun",
-        "word": "couverts",
-        "pos": "noun",
-        "definition": "Couteaux, fourchettes et cuillères de table.",
-        "example": "Mettez les couverts propres sur la table.",
-        "transcription": "/ku.vɛʁ/",
-        "article": "les",
-        "gender": "masculine",
-        "emoji": "🍴"
+        "id": "fr:independant:adjective",
+        "word": "indépendant",
+        "pos": "adjective",
+        "definition": "Qui n'a pas besoin de l'aide ou du soutien des autres.",
+        "example": "Elle est très indépendante et gère sa propre charge de travail.",
+        "transcription": "/ɛ̃depɑ̃dɑ̃/",
+        "emoji": "🦅"
       },
       "B1": {
         "id": "fr:isolement:noun",
@@ -1208,13 +1207,16 @@
         ]
       },
       "A2": {
-        "id": "fr:independant:adjective",
-        "word": "indépendant",
+        "id": "fr:patient:adjective",
+        "word": "patient",
         "pos": "adjective",
-        "definition": "Qui n'a pas besoin de l'aide ou du soutien des autres.",
-        "example": "Elle est très indépendante et gère sa propre charge de travail.",
-        "transcription": "/ɛ̃depɑ̃dɑ̃/",
-        "emoji": "🦅"
+        "definition": "Qui sait attendre sans s'énerver.",
+        "example": "Le professeur est très patient avec ses élèves.",
+        "transcription": "/pa.sjɑ̃/",
+        "emoji": "⏳",
+        "antonyms": [
+          "impatient"
+        ]
       },
       "B1": {
         "id": "fr:attitude:noun",
@@ -1281,16 +1283,15 @@
         "emoji": "🗓️"
       },
       "A2": {
-        "id": "fr:patient:adjective",
-        "word": "patient",
-        "pos": "adjective",
-        "definition": "Qui sait attendre sans s'énerver.",
-        "example": "Le professeur est très patient avec ses élèves.",
-        "transcription": "/pa.sjɑ̃/",
-        "emoji": "⏳",
-        "antonyms": [
-          "impatient"
-        ]
+        "id": "fr:caissier:noun",
+        "word": "caissier",
+        "pos": "noun",
+        "definition": "Personne qui encaisse l'argent dans un magasin.",
+        "example": "Le caissier enregistre mes articles souriant.",
+        "transcription": "/kɛ.sje/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🧑‍💼"
       },
       "B1": {
         "id": "fr:considerable:adjective",
@@ -1351,15 +1352,15 @@
         "emoji": "⌛"
       },
       "A2": {
-        "id": "fr:caissier:noun",
-        "word": "caissier",
+        "id": "fr:regard:noun",
+        "word": "regard",
         "pos": "noun",
-        "definition": "Personne qui encaisse l'argent dans un magasin.",
-        "example": "Le caissier enregistre mes articles souriant.",
-        "transcription": "/kɛ.sje/",
+        "definition": "Action d'orienter les yeux vers quelqu'un ou quelque chose.",
+        "example": "Il a jeté un regard rapide sur sa montre.",
+        "transcription": "/ʁə.ɡaʁ/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "🧑‍💼"
+        "emoji": "👀"
       },
       "B1": {
         "id": "fr:participation:noun",
@@ -1428,15 +1429,15 @@
         "emoji": "📱"
       },
       "A2": {
-        "id": "fr:regard:noun",
-        "word": "regard",
+        "id": "fr:chou:noun",
+        "word": "chou",
         "pos": "noun",
-        "definition": "Action d'orienter les yeux vers quelqu'un ou quelque chose.",
-        "example": "Il a jeté un regard rapide sur sa montre.",
-        "transcription": "/ʁə.ɡaʁ/",
+        "definition": "Légume à feuilles denses de couleur verte ou rouge.",
+        "example": "Ma grand-mère prépare une bonne soupe au chou.",
+        "transcription": "/ʃu/",
         "article": "le",
         "gender": "masculine",
-        "emoji": "👀"
+        "emoji": "🥬"
       },
       "B1": {
         "id": "fr:boxeur:noun",
@@ -1499,15 +1500,13 @@
         "emoji": "🛋️"
       },
       "A2": {
-        "id": "fr:chou:noun",
-        "word": "chou",
-        "pos": "noun",
-        "definition": "Légume à feuilles denses de couleur verte ou rouge.",
-        "example": "Ma grand-mère prépare une bonne soupe au chou.",
-        "transcription": "/ʃu/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🥬"
+        "id": "fr:confiant:adjective",
+        "word": "confiant",
+        "pos": "adjective",
+        "definition": "Sûr de sa propre capacité.",
+        "example": "Il présente avec assurance et est très confiant.",
+        "transcription": "/kɔ̃.fjɑ̃/",
+        "emoji": "✨"
       },
       "B1": {
         "id": "fr:ame:noun",
@@ -1570,13 +1569,13 @@
         "emoji": "🐴"
       },
       "A2": {
-        "id": "fr:confiant:adjective",
-        "word": "confiant",
+        "id": "fr:productif:adjective",
+        "word": "productif",
         "pos": "adjective",
-        "definition": "Sûr de sa propre capacité.",
-        "example": "Il présente avec assurance et est très confiant.",
-        "transcription": "/kɔ̃.fjɑ̃/",
-        "emoji": "✨"
+        "definition": "Qui fait ou produit beaucoup de travail utile.",
+        "example": "Le nouveau logiciel rend le travail productif.",
+        "transcription": "/pʁɔ.dyk.tif/",
+        "emoji": "⚙️"
       },
       "B1": {
         "id": "fr:sondage:noun",
@@ -1639,13 +1638,15 @@
         ]
       },
       "A2": {
-        "id": "fr:productif:adjective",
-        "word": "productif",
-        "pos": "adjective",
-        "definition": "Qui fait ou produit beaucoup de travail utile.",
-        "example": "Le nouveau logiciel rend le travail productif.",
-        "transcription": "/pʁɔ.dyk.tif/",
-        "emoji": "⚙️"
+        "id": "fr:election:noun",
+        "word": "élection",
+        "pos": "noun",
+        "definition": "Choix des dirigeants par le vote.",
+        "example": "L'élection aura lieu le mois prochain.",
+        "transcription": "/e.lɛk.sjɔ̃/",
+        "article": "l'",
+        "gender": "feminine",
+        "emoji": "🗳️"
       },
       "B1": {
         "id": "fr:convaincant:adjective",
@@ -1715,15 +1716,15 @@
         ]
       },
       "A2": {
-        "id": "fr:election:noun",
-        "word": "élection",
+        "id": "fr:bagages:noun",
+        "word": "bagages",
         "pos": "noun",
-        "definition": "Choix des dirigeants par le vote.",
-        "example": "L'élection aura lieu le mois prochain.",
-        "transcription": "/e.lɛk.sjɔ̃/",
-        "article": "l'",
-        "gender": "feminine",
-        "emoji": "🗳️"
+        "definition": "Ensemble des valises d'un voyageur.",
+        "example": "Laissez vos bagages à la consigne de la gare.",
+        "transcription": "/ba.ɡaʒ/",
+        "article": "les",
+        "gender": "masculine",
+        "emoji": "🧳"
       },
       "B1": {
         "id": "fr:financier:adjective",
@@ -1784,15 +1785,15 @@
         "emoji": "🥦"
       },
       "A2": {
-        "id": "fr:bagages:noun",
-        "word": "bagages",
+        "id": "fr:billet-banknote:noun",
+        "word": "billet",
         "pos": "noun",
-        "definition": "Ensemble des valises d'un voyageur.",
-        "example": "Laissez vos bagages à la consigne de la gare.",
-        "transcription": "/ba.ɡaʒ/",
-        "article": "les",
+        "definition": "Papier-monnaie émis par la banque.",
+        "example": "J'ai un billet de vingt euros dans ma poche.",
+        "transcription": "/bi.jɛ/",
+        "article": "le",
         "gender": "masculine",
-        "emoji": "🧳"
+        "emoji": "💵"
       },
       "B1": {
         "id": "fr:aigle:noun",
@@ -1856,15 +1857,15 @@
         ]
       },
       "A2": {
-        "id": "fr:billet-banknote:noun",
-        "word": "billet",
+        "id": "fr:graine:noun",
+        "word": "graine",
         "pos": "noun",
-        "definition": "Papier-monnaie émis par la banque.",
-        "example": "J'ai un billet de vingt euros dans ma poche.",
-        "transcription": "/bi.jɛ/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "💵"
+        "definition": "Organe végétal qui permet la germination.",
+        "example": "J'ai planté une petite graine de fleur.",
+        "transcription": "/ɡʁɛn/",
+        "article": "la",
+        "gender": "feminine",
+        "emoji": "🌱"
       },
       "B1": {
         "id": "fr:slogan:noun",
@@ -1937,15 +1938,15 @@
         "emoji": "🏙️"
       },
       "A2": {
-        "id": "fr:graine:noun",
-        "word": "graine",
+        "id": "fr:confiance:noun",
+        "word": "confiance",
         "pos": "noun",
-        "definition": "Organe végétal qui permet la germination.",
-        "example": "J'ai planté une petite graine de fleur.",
-        "transcription": "/ɡʁɛn/",
+        "definition": "Le fait de croire que quelqu'un est honnête et fiable.",
+        "example": "La confiance est importante dans une relation.",
+        "transcription": "/kɔ̃fjɑ̃s/",
         "article": "la",
         "gender": "feminine",
-        "emoji": "🌱"
+        "emoji": "🤝"
       },
       "B1": {
         "id": "fr:these:noun",
@@ -2012,15 +2013,15 @@
         "emoji": "🚗"
       },
       "A2": {
-        "id": "fr:confiance:noun",
-        "word": "confiance",
+        "id": "fr:dentiste:noun",
+        "word": "dentiste",
         "pos": "noun",
-        "definition": "Le fait de croire que quelqu'un est honnête et fiable.",
-        "example": "La confiance est importante dans une relation.",
-        "transcription": "/kɔ̃fjɑ̃s/",
-        "article": "la",
-        "gender": "feminine",
-        "emoji": "🤝"
+        "definition": "Médecin spécialisé dans le soin des dents.",
+        "example": "Je vais chez le dentiste une fois par an.",
+        "transcription": "/dɑ̃.tist/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "🦷"
       },
       "B1": {
         "id": "fr:crainte:noun",
@@ -2093,15 +2094,13 @@
         "emoji": "🐑"
       },
       "A2": {
-        "id": "fr:dentiste:noun",
-        "word": "dentiste",
-        "pos": "noun",
-        "definition": "Médecin spécialisé dans le soin des dents.",
-        "example": "Je vais chez le dentiste une fois par an.",
-        "transcription": "/dɑ̃.tist/",
-        "article": "le",
-        "gender": "masculine",
-        "emoji": "🦷"
+        "id": "fr:recent:adjective",
+        "word": "récent",
+        "pos": "adjective",
+        "definition": "S'étant produit il n'y a pas longtemps.",
+        "example": "Avez-vous vu les récents changements à la politique ?",
+        "transcription": "/ʁesɑ̃/",
+        "emoji": "🕒"
       },
       "B1": {
         "id": "fr:gamme:noun",
@@ -2169,13 +2168,15 @@
         "emoji": "☀️"
       },
       "A2": {
-        "id": "fr:recent:adjective",
-        "word": "récent",
-        "pos": "adjective",
-        "definition": "S'étant produit il n'y a pas longtemps.",
-        "example": "Avez-vous vu les récents changements à la politique ?",
-        "transcription": "/ʁesɑ̃/",
-        "emoji": "🕒"
+        "id": "fr:chef:noun",
+        "word": "chef",
+        "pos": "noun",
+        "definition": "Un cuisinier professionnel qui travaille dans un restaurant.",
+        "example": "Le chef prépare un délicieux repas.",
+        "transcription": "/ʃɛf/",
+        "article": "le",
+        "gender": "masculine",
+        "emoji": "👨‍🍳"
       },
       "B1": {
         "id": "fr:selectif:adjective",

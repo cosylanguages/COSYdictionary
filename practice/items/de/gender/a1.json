@@ -4,7 +4,7 @@
   "lang": "de",
   "facet": "word.gender",
   "level": "A1",
-  "count": 443,
+  "count": 448,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -7262,6 +7262,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:hauptstadt:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Hauptstadt",
+        "transcription": "/ˈhaʊ̯ptˌʃtat/",
+        "definition": "Die wichtigste Stadt eines Landes.",
+        "example": "Berlin ist die Hauptstadt von Deutschland."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Hauptstadt » is feminine. Example: Berlin ist die Hauptstadt von Deutschland.",
+      "source": {
+        "entry": "de:hauptstadt:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Hauptstadt",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "geography",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:haus:noun#gender",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -10475,6 +10520,96 @@
       "tags": [
         "housing",
         "furniture"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:land:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Land",
+        "transcription": "/lant/",
+        "definition": "Ein Staat oder ein größeres Gebiet.",
+        "example": "Deutschland ist ein Land in Europa."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "neuter",
+      "explain": "« Land » is neuter. Example: Deutschland ist ein Land in Europa.",
+      "source": {
+        "entry": "de:land:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Land",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "geography",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:landkarte:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Landkarte",
+        "transcription": "/ˈlantˌkaʁtə/",
+        "definition": "Ein Bild, das Länder und Straßen von oben zeigt.",
+        "example": "Auf der Landkarte suchen wir den See."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Landkarte » is feminine. Example: Auf der Landkarte suchen wir den See.",
+      "source": {
+        "entry": "de:landkarte:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Landkarte",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "travel",
+        "general"
       ]
     },
     {
@@ -16395,6 +16530,51 @@
     },
     {
       "schema": "cosy.practice.item/1",
+      "id": "de:sprache:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Sprache",
+        "transcription": "/ˈʃpʁaːxə/",
+        "definition": "Ein System von Wörtern, mit dem Menschen sprechen.",
+        "example": "Deutsch ist eine schöne Sprache."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Sprache » is feminine. Example: Deutsch ist eine schöne Sprache.",
+      "source": {
+        "entry": "de:sprache:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Sprache",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "communication",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
       "id": "de:spuele:noun#gender",
       "owner": "COSYdictionary",
       "lang": "de",
@@ -19234,6 +19414,51 @@
       },
       "tags": [
         "food",
+        "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "de:welt:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "de",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "Welt",
+        "transcription": "/vɛlt/",
+        "definition": "Alle Länder und Menschen auf der Erde.",
+        "example": "Sie reist um die Welt."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "neuter",
+          "label": "Neuter"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« Welt » is feminine. Example: Sie reist um die Welt.",
+      "source": {
+        "entry": "de:welt:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/de/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/de/index.html?word=Welt",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/de/genre/"
+      },
+      "tags": [
+        "geography",
         "general"
       ]
     },

@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.gender",
   "level": "A1",
-  "count": 875,
+  "count": 876,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5291,6 +5291,52 @@
       "tags": [
         "Éducation & Écoles",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:capitale:noun#gender",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.gender",
+      "format": "classify",
+      "prompt": "Choose the gender.",
+      "stimulus": {
+        "text": "capitale",
+        "emoji": "🏛️",
+        "transcription": "/ka.pi.tal/",
+        "definition": "Ville principale d'un pays où siège le gouvernement.",
+        "example": "Paris est la capitale de la France."
+      },
+      "options": [
+        {
+          "value": "masculine",
+          "label": "Masculine"
+        },
+        {
+          "value": "feminine",
+          "label": "Feminine"
+        },
+        {
+          "value": "common",
+          "label": "Common"
+        }
+      ],
+      "answer": "feminine",
+      "explain": "« capitale » is feminine (la capitale). Example: Paris est la capitale de la France.",
+      "source": {
+        "entry": "fr:capitale:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=capitale",
+        "tool": "https://cosylanguages.github.io/COSYtools/tools/fr/genre/"
+      },
+      "tags": [
+        "Navigation",
+        "Points cardinaux"
       ]
     },
     {

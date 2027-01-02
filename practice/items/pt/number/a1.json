@@ -4,7 +4,7 @@
   "lang": "pt",
   "facet": "word.number",
   "level": "A1",
-  "count": 485,
+  "count": 487,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4472,6 +4472,53 @@
       "tags": [
         "family",
         "immediate_family"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:capital:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "capital",
+        "transcription": "/kɐpiˈtaɫ/",
+        "definition": "Cidade principal de um país."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« capital » has a singular and a plural: « capitais ». Example: A capital é Lisboa.",
+      "source": {
+        "entry": "pt:capital:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=capital"
+      },
+      "tags": [
+        "society",
+        "demographics"
       ]
     },
     {
@@ -11993,6 +12040,54 @@
       "tags": [
         "food",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "pt:lingua:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "pt",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "língua",
+        "emoji": "👅",
+        "transcription": "/ˈlĩɡwɐ/",
+        "definition": "A parte da boca para falar e comer."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« língua » has a singular and a plural: « línguas ». Example: A língua está quente.",
+      "source": {
+        "entry": "pt:lingua:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/pt/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/pt/index.html?word=l%C3%ADngua"
+      },
+      "tags": [
+        "body",
+        "body_parts"
       ]
     },
     {

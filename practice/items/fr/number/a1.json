@@ -4,7 +4,7 @@
   "lang": "fr",
   "facet": "word.number",
   "level": "A1",
-  "count": 882,
+  "count": 883,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -5570,6 +5570,54 @@
       "tags": [
         "Éducation & Écoles",
         "Général"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "fr:capitale:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "fr",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "capitale",
+        "emoji": "🏛️",
+        "transcription": "/ka.pi.tal/",
+        "definition": "Ville principale d'un pays où siège le gouvernement."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« capitale » has a singular and a plural: « capitales ». Example: Paris est la capitale de la France.",
+      "source": {
+        "entry": "fr:capitale:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/fr/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/fr/index.html?word=capitale"
+      },
+      "tags": [
+        "Navigation",
+        "Points cardinaux"
       ]
     },
     {

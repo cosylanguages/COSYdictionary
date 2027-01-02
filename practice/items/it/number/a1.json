@@ -4,7 +4,7 @@
   "lang": "it",
   "facet": "word.number",
   "level": "A1",
-  "count": 686,
+  "count": 687,
   "items": [
     {
       "schema": "cosy.practice.item/1",
@@ -4938,6 +4938,54 @@
       "tags": [
         "health",
         "general"
+      ]
+    },
+    {
+      "schema": "cosy.practice.item/1",
+      "id": "it:capitale:noun#number",
+      "owner": "COSYdictionary",
+      "lang": "it",
+      "level": "A1",
+      "facet": "word.number",
+      "format": "choice",
+      "prompt": "Which number does this noun have?",
+      "stimulus": {
+        "text": "capitale",
+        "emoji": "🏛️",
+        "transcription": "/ka.piˈtaː.le/",
+        "definition": "Città sede del governo centrale e delle istituzioni."
+      },
+      "options": [
+        {
+          "value": "singular",
+          "label": "Singular only"
+        },
+        {
+          "value": "both",
+          "label": "Singular and plural"
+        },
+        {
+          "value": "plural",
+          "label": "Plural only"
+        },
+        {
+          "value": "invariable",
+          "label": "Same form in both"
+        }
+      ],
+      "answer": "both",
+      "explain": "« capitale » has a singular and a plural: « capitali ». Example: Roma è la storica capitale dell'Italia.",
+      "source": {
+        "entry": "it:capitale:noun",
+        "repo": "COSYdictionary",
+        "path": "vocabulary/it/a1/countries.json"
+      },
+      "links": {
+        "entry": "vocabulary/it/index.html?word=capitale"
+      },
+      "tags": [
+        "travel",
+        "vehicles_transportation"
       ]
     },
     {

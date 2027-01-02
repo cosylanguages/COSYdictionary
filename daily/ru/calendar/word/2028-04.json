@@ -13,13 +13,13 @@
         "emoji": "🇫🇮"
       },
       "A2": {
-        "id": "ru:ostrov:noun",
-        "word": "остров",
+        "id": "ru:naseleniye:noun",
+        "word": "население",
         "pos": "noun",
-        "definition": "Участок суши, омываемый со всех сторон водой.",
-        "example": "Туристы приехали на тёплый тропический остров летом.",
-        "gender": "masculine",
-        "emoji": "🏝️"
+        "definition": "Все жители, проживающие в определённом городе.",
+        "example": "Население этого большого города составляет несколько миллионов человек.",
+        "gender": "neuter",
+        "emoji": "👥"
       },
       "B1": {
         "id": "ru:zabota:noun",
@@ -85,13 +85,15 @@
         "emoji": "🏐"
       },
       "A2": {
-        "id": "ru:naseleniye:noun",
-        "word": "население",
-        "pos": "noun",
-        "definition": "Все жители, проживающие в определённом городе.",
-        "example": "Население этого большого города составляет несколько миллионов человек.",
-        "gender": "neuter",
-        "emoji": "👥"
+        "id": "ru:skuchnyi:adjective",
+        "word": "скучный",
+        "pos": "adjective",
+        "definition": "Не вызывающий интереса, навевающий скуку.",
+        "example": "Это был очень скучный старый фильм вчера.",
+        "emoji": "🥱",
+        "antonyms": [
+          "интересный"
+        ]
       },
       "B1": {
         "id": "ru:cherta:noun",
@@ -154,15 +156,12 @@
         "emoji": "🏷️"
       },
       "A2": {
-        "id": "ru:skuchnyi:adjective",
-        "word": "скучный",
+        "id": "ru:zapominayushchiysya:adjective",
+        "word": "запоминающийся",
         "pos": "adjective",
-        "definition": "Не вызывающий интереса, навевающий скуку.",
-        "example": "Это был очень скучный старый фильм вчера.",
-        "emoji": "🥱",
-        "antonyms": [
-          "интересный"
-        ]
+        "definition": "Который легко запомнить, яркий.",
+        "example": "Запоминающийся вечер с друзьями.",
+        "emoji": "🌟"
       },
       "B1": {
         "id": "ru:konkurentsiya:noun",
@@ -225,12 +224,12 @@
         "emoji": "🍯"
       },
       "A2": {
-        "id": "ru:zapominayushchiysya:adjective",
-        "word": "запоминающийся",
+        "id": "ru:terpelivyi:adjective",
+        "word": "терпеливый",
         "pos": "adjective",
-        "definition": "Который легко запомнить, яркий.",
-        "example": "Запоминающийся вечер с друзьями.",
-        "emoji": "🌟"
+        "definition": "Способный спокойной ждать без лишних жалоб.",
+        "example": "Терпеливый врач внимательно выслушал все жалобы пациента.",
+        "emoji": "⏳"
       },
       "B1": {
         "id": "ru:bolezn:noun",
@@ -287,12 +286,13 @@
         "emoji": "🇷🇺"
       },
       "A2": {
-        "id": "ru:terpelivyi:adjective",
-        "word": "терпеливый",
-        "pos": "adjective",
-        "definition": "Способный спокойной ждать без лишних жалоб.",
-        "example": "Терпеливый врач внимательно выслушал все жалобы пациента.",
-        "emoji": "⏳"
+        "id": "ru:energiya:noun",
+        "word": "энергия",
+        "pos": "noun",
+        "definition": "Сила для работы машин и электричества.",
+        "example": "Солнечная энергия помогает получать чистое электричество без отходов.",
+        "gender": "feminine",
+        "emoji": "⚡"
       },
       "B1": {
         "id": "ru:pribyl:noun",
@@ -348,13 +348,13 @@
         ]
       },
       "A2": {
-        "id": "ru:energiya:noun",
-        "word": "энергия",
+        "id": "ru:gid:noun",
+        "word": "гид",
         "pos": "noun",
-        "definition": "Сила для работы машин и электричества.",
-        "example": "Солнечная энергия помогает получать чистое электричество без отходов.",
-        "gender": "feminine",
-        "emoji": "⚡"
+        "definition": "Экскурсовод, показывающий достопримечательности туристам.",
+        "example": "Опытный гид рассказывает интересную историю старого красивого замка.",
+        "gender": "masculine",
+        "emoji": "🧑‍🏫"
       },
       "B1": {
         "id": "ru:nadyozhnost:noun",
@@ -408,13 +408,13 @@
         "emoji": "↔️"
       },
       "A2": {
-        "id": "ru:gid:noun",
-        "word": "гид",
+        "id": "ru:obsuzhdeniye:noun",
+        "word": "обсуждение",
         "pos": "noun",
-        "definition": "Экскурсовод, показывающий достопримечательности туристам.",
-        "example": "Опытный гид рассказывает интересную историю старого красивого замка.",
-        "gender": "masculine",
-        "emoji": "🧑‍🏫"
+        "definition": "Разговор, где все говорят о вопросе.",
+        "example": "После обсуждения приняли решение.",
+        "gender": "neuter",
+        "emoji": "💬"
       },
       "B1": {
         "id": "ru:domovladelets:noun",
@@ -467,13 +467,13 @@
         "emoji": "🔄"
       },
       "A2": {
-        "id": "ru:obsuzhdeniye:noun",
-        "word": "обсуждение",
+        "id": "ru:zapovednik:noun",
+        "word": "заповедник",
         "pos": "noun",
-        "definition": "Разговор, где все говорят о вопросе.",
-        "example": "После обсуждения приняли решение.",
-        "gender": "neuter",
-        "emoji": "💬"
+        "definition": "Охраняемая природная территория для редких животных.",
+        "example": "Национальный заповедник сохраняет редкие виды диких животных.",
+        "gender": "masculine",
+        "emoji": "🏞️"
       },
       "B1": {
         "id": "ru:kompozitsiya:noun",
@@ -525,13 +525,13 @@
         "emoji": "💃"
       },
       "A2": {
-        "id": "ru:zapovednik:noun",
-        "word": "заповедник",
+        "id": "ru:ustalost:noun",
+        "word": "усталость",
         "pos": "noun",
-        "definition": "Охраняемая природная территория для редких животных.",
-        "example": "Национальный заповедник сохраняет редкие виды диких животных.",
-        "gender": "masculine",
-        "emoji": "🏞️"
+        "definition": "Состояние, когда нет сил.",
+        "example": "После работы чувствуется усталость.",
+        "gender": "feminine",
+        "emoji": "😴"
       },
       "B1": {
         "id": "ru:set:noun",
@@ -573,24 +573,25 @@
     },
     "2028-04-10": {
       "A1": {
-        "id": "ru:nekrasivyi:adjective",
-        "word": "некрасивый",
-        "pos": "adjective",
-        "definition": "Непривлекательный внешне, не вызывающий радости.",
-        "example": "На улице стоит некрасивый старый дом.",
-        "emoji": "🏚️",
+        "id": "ru:vykhodnye:noun",
+        "word": "выходные",
+        "pos": "noun",
+        "definition": "Суббота и воскресенье, дни свободные от работы.",
+        "example": "В эти долгожданные выходные мы поедем за город.",
+        "gender": "plural",
+        "emoji": "🎉",
         "antonyms": [
-          "красивый"
+          "будни"
         ]
       },
       "A2": {
-        "id": "ru:ustalost:noun",
-        "word": "усталость",
+        "id": "ru:armiya:noun",
+        "word": "армия",
         "pos": "noun",
-        "definition": "Состояние, когда нет сил.",
-        "example": "После работы чувствуется усталость.",
+        "definition": "Вооружённые силы государства для защиты границ.",
+        "example": "Государственная армия защищает мирные границы нашей страны.",
         "gender": "feminine",
-        "emoji": "😴"
+        "emoji": "🪖"
       },
       "B1": {
         "id": "ru:santekhnika:noun",
@@ -645,13 +646,13 @@
         "emoji": "🍚"
       },
       "A2": {
-        "id": "ru:armiya:noun",
-        "word": "армия",
+        "id": "ru:zvonok:noun",
+        "word": "звонок",
         "pos": "noun",
-        "definition": "Вооружённые силы государства для защиты границ.",
-        "example": "Государственная армия защищает мирные границы нашей страны.",
-        "gender": "feminine",
-        "emoji": "🪖"
+        "definition": "Телефонный вызов или сигнал.",
+        "example": "Я жду важный звонок сегодня.",
+        "gender": "masculine",
+        "emoji": "📞"
       },
       "B1": {
         "id": "ru:sudba:noun",
@@ -708,13 +709,12 @@
         "emoji": "🍴"
       },
       "A2": {
-        "id": "ru:zvonok:noun",
-        "word": "звонок",
-        "pos": "noun",
-        "definition": "Телефонный вызов или сигнал.",
-        "example": "Я жду важный звонок сегодня.",
-        "gender": "masculine",
-        "emoji": "📞"
+        "id": "ru:atletichnyi:adjective",
+        "word": "атлетичный",
+        "pos": "adjective",
+        "definition": "С крепким, спортивным телосложением.",
+        "example": "Атлетичный юноша легко подтянулся.",
+        "emoji": "🏃"
       },
       "B1": {
         "id": "ru:smysl:noun",
@@ -757,21 +757,23 @@
     },
     "2028-04-13": {
       "A1": {
-        "id": "ru:shved:noun",
-        "word": "швед",
-        "pos": "noun",
-        "definition": "Мужчина из Швеции.",
-        "example": "Швед едет в Стокгольм.",
-        "gender": "masculine",
-        "emoji": "🇸🇪"
+        "id": "ru:nekrasivyi:adjective",
+        "word": "некрасивый",
+        "pos": "adjective",
+        "definition": "Непривлекательный внешне, не вызывающий радости.",
+        "example": "На улице стоит некрасивый старый дом.",
+        "emoji": "🏚️",
+        "antonyms": [
+          "красивый"
+        ]
       },
       "A2": {
-        "id": "ru:atletichnyi:adjective",
-        "word": "атлетичный",
+        "id": "ru:mezhdunarodnyi:adjective",
+        "word": "международный",
         "pos": "adjective",
-        "definition": "С крепким, спортивным телосложением.",
-        "example": "Атлетичный юноша легко подтянулся.",
-        "emoji": "🏃"
+        "definition": "Связанный с несколькими странами.",
+        "example": "Международный форум прошёл в Москве.",
+        "emoji": "🌎"
       },
       "B1": {
         "id": "ru:bednost:noun",
@@ -825,12 +827,12 @@
         "emoji": "🇧🇪"
       },
       "A2": {
-        "id": "ru:mezhdunarodnyi:adjective",
-        "word": "международный",
+        "id": "ru:opytnyi:adjective",
+        "word": "опытный",
         "pos": "adjective",
-        "definition": "Связанный с несколькими странами.",
-        "example": "Международный форум прошёл в Москве.",
-        "emoji": "🌎"
+        "definition": "Имеющий большой опыт.",
+        "example": "Опытный врач быстро поставил диагноз.",
+        "emoji": "🎓"
       },
       "B1": {
         "id": "ru:rabstvo:noun",
@@ -890,12 +892,13 @@
         ]
       },
       "A2": {
-        "id": "ru:opytnyi:adjective",
-        "word": "опытный",
-        "pos": "adjective",
-        "definition": "Имеющий большой опыт.",
-        "example": "Опытный врач быстро поставил диагноз.",
-        "emoji": "🎓"
+        "id": "ru:ekonomika:noun",
+        "word": "экономика",
+        "pos": "noun",
+        "definition": "Хозяйственная деятельность общества и производство товаров.",
+        "example": "Сильная экономика обеспечивает высокий уровень жизни в стране.",
+        "gender": "feminine",
+        "emoji": "📊"
       },
       "B1": {
         "id": "ru:proshchanie:noun",
@@ -954,13 +957,12 @@
         "emoji": "⏰"
       },
       "A2": {
-        "id": "ru:ekonomika:noun",
-        "word": "экономика",
-        "pos": "noun",
-        "definition": "Хозяйственная деятельность общества и производство товаров.",
-        "example": "Сильная экономика обеспечивает высокий уровень жизни в стране.",
-        "gender": "feminine",
-        "emoji": "📊"
+        "id": "ru:gotovyi:adjective",
+        "word": "готовый",
+        "pos": "adjective",
+        "definition": "Сделанный полностью, подготовленный к использованию.",
+        "example": "Вкусный горячий ужин уже был полностью готовым.",
+        "emoji": "✅"
       },
       "B1": {
         "id": "ru:prostranstvo:noun",
@@ -1018,12 +1020,12 @@
         ]
       },
       "A2": {
-        "id": "ru:gotovyi:adjective",
-        "word": "готовый",
+        "id": "ru:nadezhnyi:adjective",
+        "word": "надежный",
         "pos": "adjective",
-        "definition": "Сделанный полностью, подготовленный к использованию.",
-        "example": "Вкусный горячий ужин уже был полностью готовым.",
-        "emoji": "✅"
+        "definition": "Такой, на которого можно положиться.",
+        "example": "Надежный друг всегда поможет.",
+        "emoji": "🤝"
       },
       "B1": {
         "id": "ru:inflyatsiya:noun",
@@ -1069,23 +1071,22 @@
     },
     "2028-04-18": {
       "A1": {
-        "id": "ru:bogatyi:adjective",
-        "word": "богатый",
-        "pos": "adjective",
-        "definition": "Имеющий много денег и большого имущества.",
-        "example": "Богатый человек купил большой красивый дом.",
-        "emoji": "💎",
-        "antonyms": [
-          "бедный"
-        ]
+        "id": "ru:shved:noun",
+        "word": "швед",
+        "pos": "noun",
+        "definition": "Мужчина из Швеции.",
+        "example": "Швед едет в Стокгольм.",
+        "gender": "masculine",
+        "emoji": "🇸🇪"
       },
       "A2": {
-        "id": "ru:nadezhnyi:adjective",
-        "word": "надежный",
-        "pos": "adjective",
-        "definition": "Такой, на которого можно положиться.",
-        "example": "Надежный друг всегда поможет.",
-        "emoji": "🤝"
+        "id": "ru:otchet:noun",
+        "word": "отчёт",
+        "pos": "noun",
+        "definition": "Документ о сделанной работе.",
+        "example": "Отчёт нужен до пятницы.",
+        "gender": "masculine",
+        "emoji": "📊"
       },
       "B1": {
         "id": "ru:polet:noun",
@@ -1140,13 +1141,12 @@
         "emoji": "⏱️"
       },
       "A2": {
-        "id": "ru:otchet:noun",
-        "word": "отчёт",
-        "pos": "noun",
-        "definition": "Документ о сделанной работе.",
-        "example": "Отчёт нужен до пятницы.",
-        "gender": "masculine",
-        "emoji": "📊"
+        "id": "ru:kstati:adverb",
+        "word": "кстати",
+        "pos": "adverb",
+        "definition": "Вводное слово при добавлении новой мысли.",
+        "example": "Кстати, завтра мы идём в наш музей.",
+        "emoji": "💡"
       },
       "B1": {
         "id": "ru:remeslo:noun",
@@ -1190,21 +1190,23 @@
     },
     "2028-04-20": {
       "A1": {
-        "id": "ru:internet:noun",
-        "word": "интернет",
-        "pos": "noun",
-        "definition": "Всемирная компьютерная сеть для обмена информацией.",
-        "example": "Быстрый интернет позволяет работать и учиться удалённо дома.",
-        "gender": "masculine",
-        "emoji": "🌐"
+        "id": "ru:bogatyi:adjective",
+        "word": "богатый",
+        "pos": "adjective",
+        "definition": "Имеющий много денег и большого имущества.",
+        "example": "Богатый человек купил большой красивый дом.",
+        "emoji": "💎",
+        "antonyms": [
+          "бедный"
+        ]
       },
       "A2": {
-        "id": "ru:kstati:adverb",
-        "word": "кстати",
-        "pos": "adverb",
-        "definition": "Вводное слово при добавлении новой мысли.",
-        "example": "Кстати, завтра мы идём в наш музей.",
-        "emoji": "💡"
+        "id": "ru:zakhvatyvayushchiy:adjective",
+        "word": "захватывающий",
+        "pos": "adjective",
+        "definition": "Который держит внимание до конца.",
+        "example": "Захватывающий сюжет с первой минуты.",
+        "emoji": "🤩"
       },
       "B1": {
         "id": "ru:pechal:noun",
@@ -1250,21 +1252,22 @@
     },
     "2028-04-21": {
       "A1": {
-        "id": "ru:put:noun",
-        "word": "путь",
+        "id": "ru:internet:noun",
+        "word": "интернет",
         "pos": "noun",
-        "definition": "Направление движения к месту назначения.",
-        "example": "Наш путь проходит через красивый лес.",
+        "definition": "Всемирная компьютерная сеть для обмена информацией.",
+        "example": "Быстрый интернет позволяет работать и учиться удалённо дома.",
         "gender": "masculine",
-        "emoji": "🛣️"
+        "emoji": "🌐"
       },
       "A2": {
-        "id": "ru:zakhvatyvayushchiy:adjective",
-        "word": "захватывающий",
-        "pos": "adjective",
-        "definition": "Который держит внимание до конца.",
-        "example": "Захватывающий сюжет с первой минуты.",
-        "emoji": "🤩"
+        "id": "ru:okraina:noun",
+        "word": "окраина",
+        "pos": "noun",
+        "definition": "Часть города далеко от центра.",
+        "example": "Мы живём на окраине.",
+        "gender": "feminine",
+        "emoji": "🌆"
       },
       "B1": {
         "id": "ru:povedeniye:noun",
@@ -1310,22 +1313,22 @@
     },
     "2028-04-22": {
       "A1": {
-        "id": "ru:problema:noun",
-        "word": "проблема",
+        "id": "ru:put:noun",
+        "word": "путь",
         "pos": "noun",
-        "definition": "Сложная задача, требующая своего решения.",
-        "example": "У нас нет никаких проблем сегодня.",
-        "gender": "feminine",
-        "emoji": "⚠️"
+        "definition": "Направление движения к месту назначения.",
+        "example": "Наш путь проходит через красивый лес.",
+        "gender": "masculine",
+        "emoji": "🛣️"
       },
       "A2": {
-        "id": "ru:okraina:noun",
-        "word": "окраина",
+        "id": "ru:prezident:noun",
+        "word": "президент",
         "pos": "noun",
-        "definition": "Часть города далеко от центра.",
-        "example": "Мы живём на окраине.",
-        "gender": "feminine",
-        "emoji": "🌆"
+        "definition": "Выборный глава государства в республике.",
+        "example": "Президент выступает со своей праздничной речью по телевизору.",
+        "gender": "masculine",
+        "emoji": "🤵"
       },
       "B1": {
         "id": "ru:pamyat:noun",
@@ -1369,21 +1372,24 @@
     },
     "2028-04-23": {
       "A1": {
-        "id": "ru:korichnevyi:adjective",
-        "word": "коричневый",
-        "pos": "adjective",
-        "definition": "Как кофе или шоколад.",
-        "example": "У меня коричневый чемодан.",
-        "emoji": "🟤"
+        "id": "ru:problema:noun",
+        "word": "проблема",
+        "pos": "noun",
+        "definition": "Сложная задача, требующая своего решения.",
+        "example": "У нас нет никаких проблем сегодня.",
+        "gender": "feminine",
+        "emoji": "⚠️"
       },
       "A2": {
-        "id": "ru:prezident:noun",
-        "word": "президент",
-        "pos": "noun",
-        "definition": "Выборный глава государства в республике.",
-        "example": "Президент выступает со своей праздничной речью по телевизору.",
-        "gender": "masculine",
-        "emoji": "🤵"
+        "id": "ru:ostryi:adjective",
+        "word": "острый",
+        "pos": "adjective",
+        "definition": "Имеющий жгучий перечный вкус в пище.",
+        "example": "Этот мексиканский соус имеет очень острый вкус.",
+        "emoji": "🌶️",
+        "antonyms": [
+          "сладкий"
+        ]
       },
       "B1": {
         "id": "ru:zaklinanie:noun",
@@ -1428,24 +1434,21 @@
     },
     "2028-04-24": {
       "A1": {
-        "id": "ru:glaz:noun",
-        "word": "глаз",
-        "pos": "noun",
-        "definition": "Орган зрения человека и животных.",
-        "example": "У девочки красивые большие синие глаза.",
-        "gender": "masculine",
-        "emoji": "👁️"
+        "id": "ru:korichnevyi:adjective",
+        "word": "коричневый",
+        "pos": "adjective",
+        "definition": "Как кофе или шоколад.",
+        "example": "У меня коричневый чемодан.",
+        "emoji": "🟤"
       },
       "A2": {
-        "id": "ru:ostryi:adjective",
-        "word": "острый",
-        "pos": "adjective",
-        "definition": "Имеющий жгучий перечный вкус в пище.",
-        "example": "Этот мексиканский соус имеет очень острый вкус.",
-        "emoji": "🌶️",
-        "antonyms": [
-          "сладкий"
-        ]
+        "id": "ru:pekar:noun",
+        "word": "пекарь",
+        "pos": "noun",
+        "definition": "Мастер по выпечке хлеба, батонов и свежей сдобы в пекарне.",
+        "example": "Пекарь рано утром выпекает вкусный ржаной хлеб с хрустящей корочкой.",
+        "gender": "masculine",
+        "emoji": "🥖"
       },
       "B1": {
         "id": "ru:dykhanie:noun",
@@ -1496,21 +1499,24 @@
     },
     "2028-04-25": {
       "A1": {
-        "id": "ru:inogda:adverb",
-        "word": "иногда",
-        "pos": "adverb",
-        "definition": "Время от времени, не постоянно.",
-        "example": "Иногда зимой идет очень сильный снег.",
-        "emoji": "🔂"
+        "id": "ru:glaz:noun",
+        "word": "глаз",
+        "pos": "noun",
+        "definition": "Орган зрения человека и животных.",
+        "example": "У девочки красивые большие синие глаза.",
+        "gender": "masculine",
+        "emoji": "👁️"
       },
       "A2": {
-        "id": "ru:pekar:noun",
-        "word": "пекарь",
-        "pos": "noun",
-        "definition": "Мастер по выпечке хлеба, батонов и свежей сдобы в пекарне.",
-        "example": "Пекарь рано утром выпекает вкусный ржаной хлеб с хрустящей корочкой.",
-        "gender": "masculine",
-        "emoji": "🥖"
+        "id": "ru:sovremennyi:adjective",
+        "word": "современный",
+        "pos": "adjective",
+        "definition": "Относящийся к настоящему времени, эпохе.",
+        "example": "В центре города построили современный красивый офис.",
+        "emoji": "📱",
+        "antonyms": [
+          "древний"
+        ]
       },
       "B1": {
         "id": "ru:parametr:noun",
@@ -1557,26 +1563,21 @@
     },
     "2028-04-26": {
       "A1": {
-        "id": "ru:vmeste:adverb",
-        "word": "вместе",
+        "id": "ru:inogda:adverb",
+        "word": "иногда",
         "pos": "adverb",
-        "definition": "Совместно, в одном месте рядом.",
-        "example": "Мы вместе учимся в этой школе.",
-        "emoji": "🧑‍🤝‍🧑",
-        "antonyms": [
-          "отдельно"
-        ]
+        "definition": "Время от времени, не постоянно.",
+        "example": "Иногда зимой идет очень сильный снег.",
+        "emoji": "🔂"
       },
       "A2": {
-        "id": "ru:sovremennyi:adjective",
-        "word": "современный",
-        "pos": "adjective",
-        "definition": "Относящийся к настоящему времени, эпохе.",
-        "example": "В центре города построили современный красивый офис.",
-        "emoji": "📱",
-        "antonyms": [
-          "древний"
-        ]
+        "id": "ru:fotografirovanie-khobbi:noun",
+        "word": "фотографирование",
+        "pos": "noun",
+        "definition": "Съемка красивых кадров.",
+        "example": "Занимаюсь фотографированием природы.",
+        "gender": "neuter",
+        "emoji": "📷"
       },
       "B1": {
         "id": "ru:dramaturgiya:noun",
@@ -1621,22 +1622,23 @@
     },
     "2028-04-27": {
       "A1": {
-        "id": "ru:zub:noun",
-        "word": "зуб",
-        "pos": "noun",
-        "definition": "Костное образование во рту для пережёвывания.",
-        "example": "Дети чистят свои белые зубы утром.",
-        "gender": "masculine",
-        "emoji": "🦷"
+        "id": "ru:vmeste:adverb",
+        "word": "вместе",
+        "pos": "adverb",
+        "definition": "Совместно, в одном месте рядом.",
+        "example": "Мы вместе учимся в этой школе.",
+        "emoji": "🧑‍🤝‍🧑",
+        "antonyms": [
+          "отдельно"
+        ]
       },
       "A2": {
-        "id": "ru:fotografirovanie-khobbi:noun",
-        "word": "фотографирование",
-        "pos": "noun",
-        "definition": "Съемка красивых кадров.",
-        "example": "Занимаюсь фотографированием природы.",
-        "gender": "neuter",
-        "emoji": "📷"
+        "id": "ru:otvetstvennyi:adjective",
+        "word": "ответственный",
+        "pos": "adjective",
+        "definition": "Сознающий важность своих обязанностей.",
+        "example": "Ответственный работник не опаздывает.",
+        "emoji": "🛡️"
       },
       "B1": {
         "id": "ru:udivlenie:noun",
@@ -1687,20 +1689,22 @@
     },
     "2028-04-28": {
       "A1": {
-        "id": "ru:verno:adverb",
-        "word": "верно",
-        "pos": "adverb",
-        "definition": "Так, как правильно.",
-        "example": "Это верно, я согласен.",
-        "emoji": "☑️"
+        "id": "ru:zub:noun",
+        "word": "зуб",
+        "pos": "noun",
+        "definition": "Костное образование во рту для пережёвывания.",
+        "example": "Дети чистят свои белые зубы утром.",
+        "gender": "masculine",
+        "emoji": "🦷"
       },
       "A2": {
-        "id": "ru:otvetstvennyi:adjective",
-        "word": "ответственный",
-        "pos": "adjective",
-        "definition": "Сознающий важность своих обязанностей.",
-        "example": "Ответственный работник не опаздывает.",
-        "emoji": "🛡️"
+        "id": "ru:teatr:noun",
+        "word": "театр",
+        "pos": "noun",
+        "definition": "Учреждение для сценических представлений артистов.",
+        "example": "Вчера мы с семьёй ходили в городской театр.",
+        "gender": "masculine",
+        "emoji": "🎭"
       },
       "B1": {
         "id": "ru:faktor:noun",
@@ -1747,22 +1751,20 @@
     },
     "2028-04-29": {
       "A1": {
-        "id": "ru:koleno:noun",
-        "word": "колено",
-        "pos": "noun",
-        "definition": "Сустав, соединяющий бедро и голень ноги.",
-        "example": "Мальчик ушиб своё колено во время игры.",
-        "gender": "neuter",
-        "emoji": "🦵"
+        "id": "ru:verno:adverb",
+        "word": "верно",
+        "pos": "adverb",
+        "definition": "Так, как правильно.",
+        "example": "Это верно, я согласен.",
+        "emoji": "☑️"
       },
       "A2": {
-        "id": "ru:teatr:noun",
-        "word": "театр",
-        "pos": "noun",
-        "definition": "Учреждение для сценических представлений артистов.",
-        "example": "Вчера мы с семьёй ходили в городской театр.",
-        "gender": "masculine",
-        "emoji": "🎭"
+        "id": "ru:kvalifitsirovannyi:adjective",
+        "word": "квалифицированный",
+        "pos": "adjective",
+        "definition": "Имеющий необходимую подготовку и квалификацию.",
+        "example": "Квалифицированный мастер выполнил ремонт.",
+        "emoji": "✅"
       },
       "B1": {
         "id": "ru:temnota:noun",
@@ -1808,20 +1810,24 @@
     },
     "2028-04-30": {
       "A1": {
-        "id": "ru:eshchyo:adverb",
-        "word": "ещё",
-        "pos": "adverb",
-        "definition": "В дополнение, до сих пор.",
-        "example": "Я хочу выпить ещё стакан сока.",
-        "emoji": "⏳"
+        "id": "ru:koleno:noun",
+        "word": "колено",
+        "pos": "noun",
+        "definition": "Сустав, соединяющий бедро и голень ноги.",
+        "example": "Мальчик ушиб своё колено во время игры.",
+        "gender": "neuter",
+        "emoji": "🦵"
       },
       "A2": {
-        "id": "ru:kvalifitsirovannyi:adjective",
-        "word": "квалифицированный",
+        "id": "ru:interesnyi:adjective",
+        "word": "интересный",
         "pos": "adjective",
-        "definition": "Имеющий необходимую подготовку и квалификацию.",
-        "example": "Квалифицированный мастер выполнил ремонт.",
-        "emoji": "✅"
+        "definition": "Возбуждающий любопытство и глубокое внимание.",
+        "example": "Мы прочитали очень интересный новый рассказ вчера.",
+        "emoji": "💡",
+        "antonyms": [
+          "скучный"
+        ]
       },
       "B1": {
         "id": "ru:vospriyatiye:noun",
