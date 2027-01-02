@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- English: merged 36 doubled idioms into their main entries (aliases added; other wordings kept in `alternative_forms`).
+
 - French: checked A2 idioms; corrected 13 entries.
 
 - Personal information: added the A1 Countries and Nationality & languages decks in fr, es, it, de, pt, ru, el (94 new words, 119 language meanings added).

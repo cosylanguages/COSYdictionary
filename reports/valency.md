@@ -2,8 +2,8 @@
 
 Generated: 2027-01-02
 
-Entries with `valency`: **6187**
-Entries with a complement-taking transitivity but no `valency`: **850** (report-only)
+Entries with `valency`: **6184**
+Entries with a complement-taking transitivity but no `valency`: **849** (report-only)
 Invalid patterns or transitivity conflicts: **0**
 
 ## Coverage by language
@@ -15,7 +15,7 @@ Invalid patterns or transitivity conflicts: **0**
 | `cv` | 100 |
 | `de` | 337 |
 | `el` | 299 |
-| `en` | 2969 |
+| `en` | 2966 |
 | `es` | 222 |
 | `fr` | 562 |
 | `hy` | 116 |
@@ -29,7 +29,7 @@ Invalid patterns or transitivity conflicts: **0**
 
 | Form | Entries with valency |
 | --- | ---: |
-| `idiom` | 278 |
+| `idiom` | 275 |
 | `phrasal_verb` | 375 |
 | `phrase` | 18 |
 | `verb` | 5516 |
@@ -40,8 +40,8 @@ Invalid patterns or transitivity conflicts: **0**
 | --- | ---: |
 | A1 | 1518 |
 | A2 | 1482 |
-| B1 | 1038 |
-| B2 | 960 |
+| B1 | 1036 |
+| B2 | 959 |
 | C1 | 649 |
 | C2 | 540 |
 
@@ -59,10 +59,10 @@ Invalid patterns or transitivity conflicts: **0**
 | `to sth` | 86 |
 | `on sth` | 83 |
 | `adj` | 72 |
-| `in sth` | 71 |
+| `in sth` | 69 |
 | `with sb` | 67 |
 | `to sb` | 57 |
-| `with sth` | 47 |
+| `with sth` | 46 |
 | `for sth` | 42 |
 | `gerund` | 33 |
 | `into sth` | 33 |
@@ -495,7 +495,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `en:give-the-green-light:idiom` | B2 | `idiom` | `transitive` |
 | `en:have-a-soft-spot-for:idiom` | B2 | `idiom` | `prepositional` |
 | `en:have-a-green-thumb:idiom` | B2 | `idiom` | `transitive` |
-| `en:have-your-head-in-the-clouds:idiom` | B2 | `idiom` | `transitive` |
 | `en:call-it-a-draw:idiom` | B2 | `idiom` | `transitive` |
 | `en:hit-it-out-of-the-park:idiom` | B2 | `idiom` | `transitive` |
 | `en:have-time-on-your-hands:idiom` | B2 | `idiom` | `transitive` |
@@ -652,5 +651,6 @@ Invalid patterns or transitivity conflicts: **0**
 | `fr:s-opposer:verb` | B1 | `verb` | `prepositional` |
 | `fr:se-fier:verb` | B1 | `verb` | `prepositional` |
 | `fr:se-joindre:verb` | B1 | `verb` | `prepositional` |
-| … | | | 350 more |
+| `fr:s-adresser:verb` | B1 | `verb` | `prepositional` |
+| … | | | 349 more |
 

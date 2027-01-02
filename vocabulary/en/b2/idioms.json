@@ -424,35 +424,6 @@
     "sense_group": "en:close-shave:noun"
   },
   {
-    "id": "en:cooked-the-books:idiom",
-    "word": "Cooked the books",
-    "language": "en",
-    "form": "idiom",
-    "level": "B2",
-    "introduced_at": "B2",
-    "cefr_views": {
-      "B2": {
-        "definitions": [
-          "To falsify financial records."
-        ],
-        "examples": [
-          "The accountant cooked the books."
-        ]
-      }
-    },
-    "theme": "crime",
-    "sub_theme": "offenses",
-    "updated": "2026-12-13",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "unit_type": "idiom",
-    "register": "informal",
-    "transcription": "/kʊkt ðə bʊks/",
-    "sense_group": "en:cooked-the-books:verb"
-  },
-  {
     "id": "en:cream-of-the-crop:idiom",
     "word": "Cream of the crop",
     "language": "en",
@@ -1010,14 +981,17 @@
     },
     "theme": "emotions",
     "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
+    "updated": "2027-01-02",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "idiom",
     "register": "neutral",
     "transcription": "/ˈaɪsɪŋ ɔn ðə keɪk/",
-    "sense_group": "en:icing-on-the-cake:noun"
+    "sense_group": "en:icing-on-the-cake:noun",
+    "alternative_forms": [
+      "the icing on the cake"
+    ]
   },
   {
     "id": "en:in-a-bind:idiom",
@@ -1945,14 +1919,17 @@
     },
     "theme": "money",
     "sub_theme": "banking",
-    "updated": "2026-12-11",
+    "updated": "2027-01-02",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "idiom",
     "register": "neutral",
     "transcription": "/nɛst ɛg/",
-    "sense_group": "en:nest-egg:noun"
+    "sense_group": "en:nest-egg:noun",
+    "alternative_forms": [
+      "a nest egg"
+    ]
   },
   {
     "id": "en:new-kid-on-the-block:idiom",
@@ -3089,33 +3066,46 @@
     "sense_group": "en:saved-by-the-bell:sentence"
   },
   {
-    "id": "en:saving-for-a-rainy-day:idiom",
-    "word": "Saving for a rainy day",
+    "id": "en:save-for-a-rainy-day:idiom",
+    "word": "Save for a rainy day",
     "language": "en",
     "form": "idiom",
     "level": "B2",
     "introduced_at": "B2",
+    "theme": "communication",
     "cefr_views": {
-      "B2": {
+      "C1": {
         "definitions": [
-          "Putting money aside for the future."
+          "Reserve money or resources for future emergency needs"
         ],
         "examples": [
-          "She is saving for a rainy day."
+          "It is wise to save part of your salary for a rainy day.",
+          "It is wise to save a portion of your income for a rainy day."
+        ]
+      },
+      "B2": {
+        "definitions": [
+          "Reserve money or resources for future emergency needs"
+        ],
+        "examples": [
+          "It is wise to save part of your salary for a rainy day.",
+          "It is wise to save a portion of your income for a rainy day."
         ]
       }
     },
-    "theme": "money",
-    "sub_theme": "banking",
-    "updated": "2026-12-13",
+    "transcription": "/seɪv fɔː ə ˈreɪ.ni deɪ/",
     "no_emoji": true,
     "no_antonym": true,
+    "sub_theme": "general",
+    "updated": "2027-01-02",
+    "unit_type": "idiom",
     "pos": "verb",
     "transitivity": "intransitive",
-    "unit_type": "idiom",
     "register": "neutral",
-    "transcription": "/ˈseɪvɪŋ fər ə ˈreɪni deɪ/",
-    "sense_group": "en:saving-for-a-rainy-day:verb"
+    "sense_group": "en:save-for-a-rainy-day:verb",
+    "alternative_forms": [
+      "saving for a rainy day"
+    ]
   },
   {
     "id": "en:scare-the-pants-off-someone:idiom",
@@ -3591,14 +3581,17 @@
     },
     "theme": "work",
     "sub_theme": "general",
-    "updated": "2026-12-11",
+    "updated": "2027-01-02",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "adjective",
     "unit_type": "idiom",
     "register": "informal",
     "transcription": "/snoʊd ˈəndər/",
-    "sense_group": "en:snowed-under:adjective"
+    "sense_group": "en:snowed-under:adjective",
+    "alternative_forms": [
+      "be snowed under"
+    ]
   },
   {
     "id": "en:sour-grapes:idiom",
@@ -4160,14 +4153,17 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-11",
+    "updated": "2027-01-02",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "sentence",
     "unit_type": "idiom",
     "register": "neutral",
     "transcription": "/ðə ˈdɛvəl ɪz ɪn ðə ˈditeɪlz/",
-    "sense_group": "en:the-devil-is-in-the-details:sentence"
+    "sense_group": "en:the-devil-is-in-the-details:sentence",
+    "alternative_forms": [
+      "devil in the detail"
+    ]
   },
   {
     "id": "en:the-munchies:idiom",
@@ -4953,42 +4949,17 @@
     },
     "theme": "personality",
     "sub_theme": "behavior",
-    "updated": "2026-12-11",
+    "updated": "2027-01-02",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "noun",
     "unit_type": "idiom",
     "register": "informal",
     "transcription": "/wɛt ˈblæŋkɪt/",
-    "sense_group": "en:wet-blanket:noun"
-  },
-  {
-    "id": "en:white-lie:idiom",
-    "word": "White lie",
-    "language": "en",
-    "form": "idiom",
-    "level": "B2",
-    "introduced_at": "B2",
-    "cefr_views": {
-      "B2": {
-        "definitions": [
-          "A small, harmless lie."
-        ],
-        "examples": [
-          "I told a white lie to avoid hurting her."
-        ]
-      }
-    },
-    "theme": "communication",
-    "sub_theme": "general",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "noun",
-    "unit_type": "idiom",
-    "register": "neutral",
-    "transcription": "/waɪt laɪ/",
-    "sense_group": "en:white-lie:noun"
+    "sense_group": "en:wet-blanket:noun",
+    "alternative_forms": [
+      "a wet blanket"
+    ]
   },
   {
     "id": "en:winging-it:idiom",
@@ -5600,7 +5571,7 @@
     },
     "theme": "general",
     "sub_theme": "abstract_concepts",
-    "updated": "2026-12-13",
+    "updated": "2027-01-02",
     "no_emoji": true,
     "no_antonym": true,
     "pos": "verb",
@@ -5608,7 +5579,10 @@
     "unit_type": "idiom",
     "register": "informal",
     "transcription": "/dɑʤ ə ˈbʊlət/",
-    "sense_group": "en:dodge-a-bullet:verb"
+    "sense_group": "en:dodge-a-bullet:verb",
+    "alternative_forms": [
+      "dodged a bullet"
+    ]
   },
   {
     "id": "en:put-your-foot-in-your-mouth:idiom",
@@ -6492,63 +6466,6 @@
     "register": "neutral",
     "transcription": "/hæv ə sɔːft spɑːt fɔːr/",
     "sense_group": "en:have-a-soft-spot-for:verb"
-  },
-  {
-    "id": "en:have-butterflies-in-ones-stomach:idiom",
-    "word": "Have butterflies in one's stomach",
-    "language": "en",
-    "form": "idiom",
-    "level": "B2",
-    "introduced_at": "B2",
-    "cefr_views": {
-      "B2": {
-        "definitions": [
-          "To feel nervous."
-        ],
-        "examples": [
-          "I had butterflies in my stomach before the speech."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "negative_feelings",
-    "updated": "2026-12-13",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "verb",
-    "transitivity": "intransitive",
-    "unit_type": "idiom",
-    "register": "neutral",
-    "transcription": "/hæv ˈbʌtərflaɪz ɪn wʌnz ˈstʌmək/",
-    "sense_group": "en:have-butterflies-in-ones-stomach:verb"
-  },
-  {
-    "id": "en:heart-of-gold:idiom",
-    "word": "Heart of gold",
-    "language": "en",
-    "form": "idiom",
-    "level": "B2",
-    "introduced_at": "B2",
-    "cefr_views": {
-      "B2": {
-        "definitions": [
-          "A very kind person."
-        ],
-        "examples": [
-          "She has a heart of gold."
-        ]
-      }
-    },
-    "theme": "emotions",
-    "sub_theme": "positive_feelings",
-    "updated": "2026-12-11",
-    "no_emoji": true,
-    "no_antonym": true,
-    "pos": "noun",
-    "unit_type": "idiom",
-    "register": "neutral",
-    "transcription": "/hɑːrt əv ɡoʊld/",
-    "sense_group": "en:heart-of-gold:noun"
   },
   {
     "id": "en:hold-ones-horses:idiom",
