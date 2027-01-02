@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 - Personal information: added the A1 Countries and Nationality & languages decks in fr, es, it, de, pt, ru, el (94 new words, 119 language meanings added).
+- Dictionary pages: idioms and proverbs no longer show a second part-of-speech badge such as "Verb", and proverbs are labelled "Proverb" instead of "Clause".
 
 - Personal information (en): added A1 Countries and Nationality & languages decks; eight countries moved to A1; nationality and language meanings share one card.
 

@@ -492,7 +492,7 @@ export function attachPopupHandler(root = typeof document !== 'undefined' ? docu
         wordRow.appendChild(transEl);
       }
 
-      const formLabel = entry.form || entry.pos || entry.unit_type;
+      const formLabel = entry.form || (entry.unit_type === 'proverb' ? 'proverb' : '') || entry.pos || entry.unit_type;
       if (formLabel) {
         const formEl = doc.createElement('span');
         formEl.className = 'cosy-popup-badge';

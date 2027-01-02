@@ -2837,6 +2837,13 @@ function getWordOfTheDay(entries) {
   return getDailyPick(entries, '');
 }
 
+// Helper: the kind of entry shown on badges and used by the category filter.
+// Proverbs have no `form`, and their `pos` ("clause") would hide that they are proverbs.
+function entryKind(entry) {
+  if (!entry) return '';
+  return entry.form || (entry.unit_type === 'proverb' ? 'proverb' : '') || entry.pos || entry.unit_type || '';
+}
+
 // Helper: Idiom candidates, with a phrase fallback for languages without idioms.
 function getIdiomCandidates(entries) {
   if (!Array.isArray(entries)) return [];
@@ -3932,7 +3939,7 @@ export async function initDictionaryUI(container, options = {}) {
           ${entry.emoji ? emojiHtml(entry.emoji, { className: 'cosy-dict-wotd-emoji' }) : ''}
           <strong class="cosy-dict-wotd-word">${escapeHtml(displayWord(entry))}</strong>
 ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transliteration ? `<span class="cosy-dict-ipa cosy-dict-translit" title="${escapeHtml(i18n.transliteration || 'Transliteration')}">${escapeHtml(entry.transliteration)}</span>` : '')}
-          <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(entry.form || entry.pos || entry.unit_type || '', lang, 'form'))}</span>
+          <span class="cosy-dict-badge cosy-dict-badge-form">${escapeHtml(formatSlugLabelLocalized(entryKind(entry), lang, 'form'))}</span>
           <span class="cosy-dict-badge cosy-dict-badge-level cosy-dict-level-${escapeHtml((level || 'a1').toLowerCase())}">${escapeHtml(level)}</span>
         </div>
         ${def ? `<p class="cosy-dict-wotd-def">${escapeHtml(def)}</p>` : ''}
@@ -4314,7 +4321,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
             <div class="cosy-dict-brainstorm-grid">
               ${picks.map((entry) => {
                 const definition = viewDefinitions(entry, level)[0] || viewDefinitions(entry, entryLevels(entry)[0])[0] || '';
-                const form = formatSlugLabelLocalized(entry.form || entry.pos || entry.unit_type || '', lang, 'form');
+                const form = formatSlugLabelLocalized(entryKind(entry), lang, 'form');
                 const emoji = entry.emoji ? `<span class="cosy-dict-brainstorm-emoji">${emojiHtml(entry.emoji)}</span>` : '';
                 return `
                   <button type="button" class="cosy-dict-brainstorm-tile cosy-dict-level-${level.toLowerCase()}" data-brainstorm-id="${escapeHtml(entry.id)}">
@@ -4453,7 +4460,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       filtered = filtered.filter((e) => e && entryLevels(e).includes(activeState.filterLevel));
     }
     if (activeState.filterForm !== 'ALL') {
-      filtered = filtered.filter((e) => e && (e.form || e.pos || e.unit_type) === activeState.filterForm);
+      filtered = filtered.filter((e) => e && entryKind(e) === activeState.filterForm);
     }
     if (activeState.filterSubTheme !== 'ALL') {
       filtered = filtered.filter((e) => e && e.sub_theme === activeState.filterSubTheme);
@@ -4672,7 +4679,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
           const row = [
             `"${entry.id || ''}"`,
             `"${(entry.word || '').replace(/"/g, '""')}"`,
-            `"${(entry.form || entry.pos || entry.unit_type || '').replace(/"/g, '""')}"`,
+            `"${entryKind(entry).replace(/"/g, '""')}"`,
             `"${(entry.level || '').replace(/"/g, '""')}"`,
             `"${(entry.theme || '').replace(/"/g, '""')}"`
           ].join(',');
@@ -4852,7 +4859,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
     const card = document.createElement('article');
     card.className = `cosy-dict-card ${isExpanded ? 'is-expanded' : ''}`;
     card.setAttribute('data-entry-id', lightweightEntry.id);
-    const posKey = lightweightEntry.form || lightweightEntry.pos;
+    const posKey = entryKind(lightweightEntry);
     if (posKey) card.setAttribute('data-form', posKey);
 
     // Card Header Row
@@ -4878,7 +4885,7 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
       titleGroup.appendChild(senseSpan);
     }
 
-    const formKey = lightweightEntry.form || lightweightEntry.pos || lightweightEntry.unit_type;
+    const formKey = entryKind(lightweightEntry);
     if (formKey) {
       const formBadge = document.createElement('span');
       formBadge.className = 'cosy-dict-badge cosy-dict-badge-form';
@@ -5018,8 +5025,10 @@ ${ipa ? `<span class="cosy-dict-ipa">${escapeHtml(ipa)}</span>` : (entry.transli
           html += `</div>`;
         }
 
-        // Secondary part-of-speech role (e.g. an idiom used as a verb).
-        if (fullEntry.pos && fullEntry.pos !== fullEntry.form) {
+        // Secondary part-of-speech role. Idioms and proverbs are phrases, so they
+        // are not labelled as verbs, adverbs and so on.
+        const isFixedPhrase = ['idiom', 'proverb'].includes(entryKind(fullEntry));
+        if (!isFixedPhrase && fullEntry.pos && fullEntry.pos !== fullEntry.form) {
           const posLabel = formatSlugLabelLocalized(fullEntry.pos, lang, 'form');
           html += `<div class="cosy-dict-meta-row cosy-dict-pos-row"><span class="cosy-dict-badge cosy-dict-badge-pos">${escapeHtml(posLabel)}</span></div>`;
         }
