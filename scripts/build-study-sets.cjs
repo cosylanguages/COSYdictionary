@@ -336,6 +336,7 @@ function main() {
       if (personal) data.categories.push(personal);
       [buildGroup(lang, 'family', 'Family', [['immediate', 'family-immediate', 'Immediate family'], ['extended', 'family-extended', 'Extended family']]),
         buildGroup(lang, 'people', 'People', [['people', 'people-general', 'People']]),
+        buildGroup(lang, 'origin', 'Personal information', [['countries', 'origin-countries', 'Countries'], ['nationalities', 'origin-nationalities', 'Nationality & languages']]),
         buildGroup(lang, 'people-traits', 'People', [['appearance', 'people-appearance', 'Appearance'],
           ['character', 'people-character', 'Character'], ['feelings', 'people-feelings', 'Feelings & Emotions']])]
         .filter(Boolean).forEach((category) => data.categories.push(category));
