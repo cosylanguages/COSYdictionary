@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ## [Unreleased]
 
 - Brainstorm: clicking a word that has a preferred-variety form (such as "color" / "colour") opens its card again.
+- Italian: merged 146 doubled or padded idioms into 117 basic entries (aliases added) and broadened 16 definitions.
 
 - English: merged 36 doubled idioms into their main entries (aliases added; other wordings kept in `alternative_forms`).
 
