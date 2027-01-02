@@ -38,7 +38,7 @@ All C2 idioms were read; doubtful ones were searched. Still unconfirmed:
 - chercher des puces: no French source found in the search; the usual expressions are "chercher des poux" and "chercher la petite bête"
 - poser un œil averti: looks like an ordinary word combination, not a set expression
 
-A2 to C1 French idioms have not had this check.
+French C1 idioms have been read and the clear errors fixed. A2 to B2 idioms have not had this check.
 
 ### Other languages
 

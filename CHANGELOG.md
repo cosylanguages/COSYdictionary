@@ -7,6 +7,7 @@ All notable changes to this project will be documented in this file.
 - Personal information (en): added A1 Countries and Nationality & languages decks; eight countries moved to A1; nationality and language meanings share one card.
 
 - People: added Appearance, Character and Feelings decks in hy, ka, ba, br, cv, tt from existing words only (20 moved to A1); definitions unchanged.
+- French: checked C1 idioms; corrected 9 entries and merged 29 repeated ones (aliases added).
 
 - French: checked all C2 idioms; corrected 7 and merged 6 repeated entries (aliases added).
 
